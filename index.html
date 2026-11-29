@@ -1107,7 +1107,7 @@ const HANC=/\p{Script=Han}/u;
 const LNZH={daily:'日常生活',family:'家庭与人际关系',edu:'学习与教育',career:'工作与职业',office:'职场与面试',travel:'旅游与交通',health:'健康',scitech:'科学与技术',society:'社会',nature:'自然与环境',culture:'文化与文学',economy:'经济',web3:'Web3、区块链与加密货币'};
 const LNICO={daily:'日',family:'家',edu:'学',career:'职',office:'办',travel:'旅',health:'健',scitech:'科',society:'社',nature:'自',culture:'文',economy:'经',web3:'链'};
 function lnDec(s){if(!s)return '';try{const k=new TextEncoder().encode(window.LISTEN_KEY||'');const b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));for(let i=0;i<b.length;i++)b[i]^=k[i%k.length]^((i*31)&255);return new TextDecoder().decode(b)}catch(e){return ''}}
-function lnLoad(cb){const done=()=>{if(window.TR_TOPICS)cb();else{const s=document.createElement('script');s.src='tr-meta.js?v=20261128';s.onload=s.onerror=()=>cb();document.head.appendChild(s)}};
+function lnLoad(cb){const done=()=>{if(window.TR_TOPICS)cb();else{const s=document.createElement('script');s.src='tr-meta.js?v=20261129wp';s.onload=s.onerror=()=>cb();document.head.appendChild(s)}};
  if(window.LISTEN_LESSONS)return done();const s=document.createElement('script');s.src='listen-data.js?v=20261129yt';s.onload=done;s.onerror=done;document.head.appendChild(s)}
 const lnAll=()=>window.LISTEN_LESSONS||[];
 const lnSt=id=>(LN.lessons[id]||{}).st||'new';
@@ -2521,7 +2521,7 @@ function check(u){
 /* ---- Luyện dịch theo chủ đề (kho tr-*.js, AI soạn, chưa duyệt). Tiến độ dùng chung T (hanziai.translation.v1): T.answers[id]={a:[...],c}, T.self[id] ---- */
 const TXN={sentence:'Câu',paragraph:'Đoạn văn',dialogue:'Hội thoại'},DIRN={'vi-zh':'Việt → Trung','zh-vi':'Trung → Việt'};
 const LEG_MODE={S:'sentence',PC:'para',DC:'dlg'};
-const trf=f=>{const b=String(f).replace(/^.*\//,'');return /^tr-(src-|web3-trading)/.test(b)?b:'tr-bank.js'};
+const trf=f=>{const b=String(f).replace(/^.*\//,'');return /^tr-(src-|web3-trading|workplace)/.test(b)?b:'tr-bank.js'};
 const lvTag=v=>/^(\d|7-9)/.test(String(v))?'HSK '+v:String(v);
 const SRCN={tatoeba:'Tatoeba',flores200:'FLORES-200'};
 let TXback=null;
@@ -2531,6 +2531,7 @@ function txAll(){/* mọi bài: mới (TR_INDEX) + 26 bài HSK 1 cũ (TR_LEGACY)
  for(const k in I){const p=I[k];p.items.forEach(it=>out.push({id:it.id,pack:k,file:trf(p.file),src:p.src||'ai',t:p.topic_id,b:p.band,x:it.exercise_type,d:it.direction,lv:it.hsk30_level,title:it.title,q:it.quality_status}))}
  const L=window.TR_LEGACY||{};
  for(const id in L){const m=L[id];out.push({id,legacy:1,src:'ai',t:m.topic_id,b:m.hsk30_level<=2?'b12':'b34',x:m.exercise_type,d:m.direction,lv:m.hsk30_level,title:null})}
+ const BO={b12:0,b34:1,b56:2,b79:3};out.forEach((e,i)=>e._i=i);out.sort((a,b)=>(BO[a.b]??9)-(BO[b.b]??9)||a._i-b._i);/* dễ trước, khó sau */
  return out}
 function txDone(e){if(e.legacy){const mode=LEG_MODE[e.id.split('-')[1]];const u=units(mode).find(x=>x.id===e.id);return !!(u&&isDone(u))}const a=T.answers[e.id];return !!(a&&a.c)}
 function txPass(e,F){return (!F.b||e.b===F.b)&&(!F.x||e.x===F.x)&&(!F.d||e.d===F.d)}
