@@ -1101,7 +1101,7 @@ const LNZH={daily:'日常生活',family:'家庭与人际关系',edu:'学习与�
 const LNICO={daily:'日',family:'家',edu:'学',career:'职',office:'办',travel:'旅',health:'健',scitech:'科',society:'社',nature:'自',culture:'文',economy:'经',web3:'链'};
 function lnDec(s){if(!s)return '';try{const k=new TextEncoder().encode(window.LISTEN_KEY||'');const b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));for(let i=0;i<b.length;i++)b[i]^=k[i%k.length]^((i*31)&255);return new TextDecoder().decode(b)}catch(e){return ''}}
 function lnLoad(cb){const done=()=>{if(window.TR_TOPICS)cb();else{const s=document.createElement('script');s.src='tr-meta.js?v=20261128';s.onload=s.onerror=()=>cb();document.head.appendChild(s)}};
- if(window.LISTEN_LESSONS)return done();const s=document.createElement('script');s.src='listen-data.js?v=20261129e';s.onload=done;s.onerror=done;document.head.appendChild(s)}
+ if(window.LISTEN_LESSONS)return done();const s=document.createElement('script');s.src='listen-data.js?v=20261129f';s.onload=done;s.onerror=done;document.head.appendChild(s)}
 const lnAll=()=>window.LISTEN_LESSONS||[];
 const lnSt=id=>(LN.lessons[id]||{}).st||'new';
 const lnDur=(n,rate)=>Math.max(3,Math.round(n/(3.6*(rate||1))));
@@ -1122,7 +1122,7 @@ function lnMatch(input,L){const a=L.need.map(i=>L.chars[i]),b=[...input].filter(
 function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('div');root0.replaceChildren(root);const L=lnOpenLesson(x),N=L.segs.length,P=LN.lessons[x.id]||{},rate=()=>+LN.rate||1;
  let REL={};try{REL=x.rel?JSON.parse(lnDec(x.rel)):{}}catch(e){}
  const DL={easy:['Dễ','入门'],normal:['Thường','标准'],hard:['Khó','挑战']},RATIO={easy:0.6,normal:0.25,hard:0};
- const D0=P.draft&&typeof P.draft==='object'&&P.draft.v===3?P.draft:null;
+ const D0=P.draft&&typeof P.draft==='object'&&P.draft.v===3&&Array.isArray(P.draft.oks)&&P.draft.oks.length===N?P.draft:null;
  const diff=D0?D0.diff:(LN.diff&&DL[LN.diff]?LN.diff:'normal');
  /* ----- từ của từng câu ----- */
  const WL=L.segs.map((s,k)=>{let pos=L.chars.findIndex((c,i)=>L.segOf[i]===k);const raw=s.k||[...s.zh].map(c=>HANC.test(c)?[c,'',0,'',0]:c);const toks=[],wl=[];
