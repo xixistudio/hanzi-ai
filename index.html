@@ -676,6 +676,12 @@ details.sec>summary svg.ic{width:28px;height:28px}
 #lnpx .lnrev{display:grid;gap:6px}#lnpx .lnrvw{display:flex;gap:6px;align-items:center;flex-wrap:wrap}#lnpx .lnrvw .zh{font-size:1.15rem}#lnpx .lnrvw .btn{padding:3px 10px;font-size:.8rem;margin-left:auto}
 #lnpx .lnhist{font-size:.85rem;padding-left:18px}#lnpx .lnc.pre{border-color:#cfc3f3;color:#4b3a8f}
 :root[data-theme=dark] #lnpx .lnword.pre .lnchip{background:rgba(124,92,214,.18);color:#d9d3ff}:root[data-theme=dark] #lnpx .lnword.ok .lnchip{background:rgba(31,138,85,.18);color:#8fe0b4}
+#lnpx .lnmkbtn{width:100%;margin-top:10px}#lnpx .lnmkst{font-size:.76rem;margin:4px 0 0;text-align:center}
+#lnpx .lnmark{display:grid;gap:10px;text-align:left}#lnpx .lnmkhelp{margin:0;padding-left:18px;font-size:.88rem;line-height:1.5}
+#lnpx .lnmkbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}#lnpx .lnmkt{font-variant-numeric:tabular-nums}
+#lnpx .lnmkgo{background:#7c5cd6;font-size:1.1rem;padding:16px}#lnpx .lnmkgo:disabled{opacity:.5}
+#lnpx .lnmknext{font-size:1.05rem}#lnpx .lnmknext .zh{font-size:1.2rem}#lnpx .lnmklist{font-size:.8rem;font-variant-numeric:tabular-nums}
+#lnpx .lnmkrev{display:grid;gap:6px;max-height:55vh;overflow:auto}#lnpx .lnmkrow{display:flex;align-items:center;gap:6px;flex-wrap:wrap}#lnpx .lnmkrow .btn{padding:3px 10px}#lnpx .lnmkts{font-variant-numeric:tabular-nums;min-width:4.2em}#lnpx .lnmkrow .zh{font-size:1rem}
 #lnpx .lncards{display:grid;gap:10px;max-height:70vh;overflow:auto;padding:2px}
 #lnpx .lncard2{position:relative;text-align:left;border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--card);cursor:pointer;color:var(--ink)}
 #lnpx .lncard2.cur{border-color:#e6a3b4;background:#fff7f9}#lnpx .lncard2.dn{border-color:#8fd5ad}#lnpx .lncard2.dn.cur{background:#f2fbf6}
@@ -1147,6 +1153,7 @@ function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('
   <p class="lnsrc">${srcNote}</p>
   <div class="lnlbl">Điều khiển</div>
   <div class="lnctl"><button class="lnbig lnstart">▶ Bắt đầu</button><button class="lnbig lnagain2">↺ Phát lại</button></div>
+  ${x.au?'<button class="btn ghost lnmkbtn">✂ Chỉnh mốc câu</button><p class="lnmkst c"></p>':''}
   <img class="lnmascot" src="hz-panda.png" alt="">
  </aside>
  <section class="lnM card">
@@ -1164,6 +1171,7 @@ function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('
   <div class="lnhint c"></div>
   <div class="lnwpop" hidden></div>
   <div class="lndone" hidden></div>
+  <div class="lnmark" hidden></div>
  </section>
  <aside class="lnR card">
   <div class="lnrh"><b>BẢN CHÉP</b><span class="lnpct2">0%</span></div><div class="pbar"><i class="lnpb"></i></div>
@@ -1180,7 +1188,7 @@ function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('
   AFT=L.segs.map((s,k)=>k===N-1?0:(/[。？！；]["”’]?$/.test(s.zh)?0.6:/[，、：]$/.test(s.zh)?0.32:0.2));
  function estimate(d,a,b,noI){a=a||0.25;b=b||Math.max(a+1,d-0.3);const iw=noI?0:IW;let P=INP.reduce((x,y)=>x+y,0)+AFT.reduce((x,y)=>x+y,0)+(iw?0.7:0);const C=NC.reduce((x,y)=>x+y,0)+iw;
   let sc=1,c=(b-a-P)/C;if(c<0.14){sc=Math.max(0,(b-a-0.14*C)/P);c=0.14}let t=a+iw*c+(iw?0.7*sc:0);T=NC.map((n,k)=>{const s=t;t+=n*c+INP[k]*sc;const e=t;t+=AFT[k]*sc;return {s,e,g:AFT[k]*sc}})}
- async function detect(){try{const r=await fetch(x.au,{mode:'cors'});if(!r.ok)return;const buf=await r.arrayBuffer();const AC=window.AudioContext||window.webkitAudioContext;const ac=new AC();const ab=await ac.decodeAudioData(buf);ac.close&&ac.close();
+ async function detect(){if(getMarks())return;try{const r=await fetch(x.au,{mode:'cors'});if(!r.ok)return;const buf=await r.arrayBuffer();const AC=window.AudioContext||window.webkitAudioContext;const ac=new AC();const ab=await ac.decodeAudioData(buf);ac.close&&ac.close();
    const ch=ab.getChannelData(0),fr=Math.round(ab.sampleRate*0.02),E=[];for(let i=0;i+fr<=ch.length;i+=fr){let s=0;for(let j=i;j<i+fr;j++)s+=ch[j]*ch[j];E.push(Math.sqrt(s/fr))}
    const so=[...E].sort((a,b)=>a-b),thr=Math.max(so[Math.floor(so.length*0.1)]*2.5,so[so.length-1]*0.03),sil=E.map(e=>e<thr);
    const a=sil.indexOf(false),b=sil.lastIndexOf(false);if(a<0)return;const d=ab.duration,f2t=i=>i*0.02;
@@ -1189,12 +1197,15 @@ function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('
    const gaps=G.filter(g=>g.s>=a0).map(g=>(g.s+g.e)/2);estimate(d,Math.max(0,a0-0.1),Math.min(d,f2t(b)+0.15),noI);const used=new Set();
    for(let k=1;k<N;k++){const t=T[k].s,lim=Math.max(2.5,(T[k].e-T[k].s)*0.5);let best=-1,bd=1e9;gaps.forEach((g,i)=>{const dd=Math.abs(g-t);if(!used.has(i)&&dd<bd&&dd<=lim&&g>T[k-1].s+0.5){bd=dd;best=i}});if(best>=0){used.add(best);T[k-1].e=gaps[best];T[k].s=gaps[best]}}
    exact=true;hint()}catch(e){}}
- function hint(){q('.lnhint').textContent=x.au&&!exact?'Mốc đầu/cuối câu là ước tính – nếu câu bị lệch, nghe lại hoặc dùng thanh audio bên trái.':''}
+ function hint(){const m=x.au&&exact==='manual';q('.lnhint').innerHTML=x.au&&!exact?'Mốc đầu/cuối câu là ước tính – nếu câu bị cắt lệch, bấm <a href="#" class="lnmklink">✂ Chỉnh mốc câu</a> để đánh dấu lại.':'';const ms=q('.lnmkst');if(ms)ms.textContent=m?'✓ Mốc câu đã được chỉnh tay.':'Câu bị cắt lệch? Nghe cả bài và tự đánh dấu.'}
+ /* ----- mốc câu chỉnh tay (lưu trong máy) ----- */
+ function getMarks(){const m=(LN.marks||{})[x.id]||x.marks;return m&&Array.isArray(m.s)&&m.s.length===N?m:null}
+ function applyMarks(){const m=getMarks();if(!m||!au)return false;const end=m.end||au.duration||(m.s[N-1]+5);T=m.s.map((t,k)=>({s:t,e:k<N-1?m.s[k+1]:end,g:0}));exact='manual';return true}
  /* ----- audio (tốc độ độc lập với độ khó) ----- */
  const au=q('.lnaudio');let watch=null,stopAt=null;
  const isPlaying=()=>au&&!au.paused;
  function ui(){const p=isPlaying();q('.lnpp').textContent=p?'⏸':'▶';q('.lnstart').textContent=p?'⏸ Tạm dừng':'▶ Bắt đầu'}
- if(au){au.playbackRate=rate();au.defaultPlaybackRate=rate();au.addEventListener('loadedmetadata',()=>{au.playbackRate=rate();if(!T)estimate(au.duration)});['play','pause','ended'].forEach(ev=>au.addEventListener(ev,ui));
+ if(au){au.playbackRate=rate();au.defaultPlaybackRate=rate();au.addEventListener('loadedmetadata',()=>{au.playbackRate=rate();if(!applyMarks()&&!T)estimate(au.duration);hint()});['play','pause','ended'].forEach(ev=>au.addEventListener(ev,ui));
   au.addEventListener('ratechange',()=>{if(Math.abs(au.playbackRate-rate())>0.001){LN.rate=au.playbackRate;lnSave();spd()}});
   au.addEventListener('error',()=>toast('Không tải được audio từ trang gốc. Kiểm tra mạng hoặc thử lại sau.'));au.addEventListener('seeking',()=>{if(!watch)stopAt=null})}
  function stop(){clearInterval(watch);watch=null;stopAt=null;if(au)au.pause();if('speechSynthesis' in window)speechSynthesis.cancel()}
@@ -1203,9 +1214,9 @@ function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('
   if(au.readyState>=1)go();else au.addEventListener('loadedmetadata',go,{once:true})}
  function playSent(k){k=k==null?cur:k;started=true;st.rp[k]=(st.rp[k]||0)+1;
   if(!au){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(L.segs[k].zh);u.lang='zh-CN';u.rate=0.9*rate();speechSynthesis.speak(u);return}
-  const run=()=>{if(!T)estimate(au.duration);const t=T[k];playRange(exact?t.s-0.12:Math.max(0,t.s-0.05),exact?t.e+0.08:t.e+Math.min(0.22,(t.g||0.3)*0.6))};
+  const run=()=>{if(!T&&!applyMarks())estimate(au.duration);const t=T[k];if(exact==='manual'){playRange(Math.max(0,t.s-0.05),t.e-0.03);return}playRange(exact?t.s-0.12:Math.max(0,t.s-0.05),exact?t.e+0.08:t.e+Math.min(0.22,(t.g||0.3)*0.6))};
   if(T||au.readyState>=1)run();else au.addEventListener('loadedmetadata',run,{once:true})}
- function playAll(){if(!au)return;stop();const run=()=>{if(!T)estimate(au.duration);playRange(x.intro?Math.max(0,T[0].s-(exact?0.12:0.1)):0,null)};if(T||au.readyState>=1)run();else au.addEventListener('loadedmetadata',run,{once:true})}
+ function playAll(){if(!au)return;stop();const run=()=>{if(!T&&!applyMarks())estimate(au.duration);playRange(exact==='manual'||x.intro?Math.max(0,T[0].s-(exact===true?0.12:0.1)):0,null)};if(T||au.readyState>=1)run();else au.addEventListener('loadedmetadata',run,{once:true})}
  function toggle(){if(!au){playSent();return}if(isPlaying()){au.pause();return}if(au.currentTime>0&&stopAt!=null&&au.currentTime<stopAt){au.play().catch(()=>{});return}playSent()}
  function spd(){q('.lnspeed b').textContent=rl(rate());q('.lnspm').querySelectorAll('button').forEach(b=>b.setAttribute('aria-checked',+b.dataset.r===rate()))}
  function setRate(r){LN.rate=r;lnSave();if(au){au.playbackRate=r;au.defaultPlaybackRate=r}spd()}
@@ -1334,8 +1345,47 @@ function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('
  q('.lnset').onclick=()=>{showPop(`<label><input type="checkbox" class="lnoA" ${LN.auto!==false?'checked':''}> Tự phát câu tiếp theo khi bấm “Tiếp theo”</label><label><input type="checkbox" class="lnoP" ${LN.showpy!==false?'checked':''}> Hiện pinyin trên từ đã đúng / mở sẵn</label><button class="btn ghost lnall2">🎧 Nghe cả bài</button>`,'set');
   pop.querySelector('.lnoA').onchange=e=>{LN.auto=e.target.checked;lnSave()};pop.querySelector('.lnoP').onchange=e=>{LN.showpy=e.target.checked;lnSave();full()};pop.querySelector('.lnall2').onclick=playAll};
  q('.lnkey').onclick=()=>showPop(`<b>Phím tắt</b><ul><li><kbd>Enter</kbd> nghe lại câu · khi đã đúng: sang câu tiếp</li><li><kbd>Space</kbd> ô tiếp theo · <kbd>Backspace</kbd> (ô trống) ô trước</li><li><kbd>Ctrl</kbd>+<kbd>Enter</kbd> phát / tạm dừng</li></ul><p class="c"><b>Dễ (入门)</b> mở sẵn khoảng 60% chữ · <b>Thường (标准)</b> khoảng 25% · <b>Khó (挑战)</b> không mở sẵn, tự gõ cả câu. Tốc độ phát chọn riêng, không phụ thuộc độ khó.</p>`,'key');
- spd();if(au)detect();hint();full();
+ spd();if(au){applyMarks();detect()}hint();full();
+ openMarkInit();
  if(st.oks.every(Boolean)&&D0)finish();
+ /* ----- công cụ đánh dấu mốc câu ----- */
+ function openMarkInit(){root.addEventListener('click',e=>{if(e.target.closest('.lnmkbtn')||e.target.closest('.lnmklink')){e.preventDefault();openMark()}})}
+ const f1=t=>{t=Math.max(0,t||0);const m=Math.floor(t/60),ss=(t-m*60).toFixed(1);return m+':'+(ss<10?'0':'')+ss};
+ let MKS=null;
+ function openMark(){if(!au)return;stop();const pane=q('.lnmark');q('.lnbody').hidden=true;q('.lntool').hidden=true;q('.lndiff').hidden=true;q('.lndone').hidden=true;q('.lnwpop').hidden=true;pane.hidden=false;
+  MKS={marks:[],end:null,phase:'mark'};const old=getMarks();drawMark(old);pane.querySelector('.lnmkgo').focus()}
+ function closeMark(){stop();MKS=null;const pane=q('.lnmark');pane.hidden=true;pane.innerHTML='';if(done){q('.lndone').hidden=false}else{q('.lnbody').hidden=false;q('.lntool').hidden=false;q('.lndiff').hidden=false}hint();full()}
+ function drawMark(old){const pane=q('.lnmark'),M=MKS;if(!M)return;
+  if(M.phase==='mark'){const k=M.marks.length,nx=L.segs[k];
+   pane.innerHTML=`<h3 style="margin:0 0 6px">✂ Chỉnh mốc câu</h3>
+    <ol class="c lnmkhelp"><li>Bấm <b>▶ Phát từ đầu</b> để nghe cả bài.</li><li>Mỗi khi người đọc <b>bắt đầu</b> một câu mới, bấm <b>Đánh dấu</b> (hoặc phím <kbd>Space</kbd>). Câu 1 là lúc bắt đầu câu đầu tiên – bỏ qua phần đọc tên bài.</li><li>Đánh dấu xong ${N} câu thì nghe thử và chỉnh lại từng câu nếu cần, rồi bấm <b>Lưu</b>.</li></ol>
+    <div class="lnmkbar"><button class="btn ghost lnmkplay">${isPlaying()?'⏸ Tạm dừng':'▶ Phát từ đầu'}</button><span class="lnmkt">${f1(au.currentTime)} / ${f1(au.duration)}</span><span class="chips lnmkspd">${[0.75,1].map(r=>`<button data-mr="${r}" aria-pressed="${rate()===r}">${r===1?'1.0':r}x</button>`).join('')}</span></div>
+    <button class="lnbig lnmkgo" ${k>=N?'disabled':''}>${k<N?`Đánh dấu câu ${k+1}/${N}`:'Đã đánh dấu đủ'}</button>
+    <div class="lnmknext">${k<N?`<span class="c">Chờ câu ${k+1}:</span> <span class="zh">${esc(nx.zh)}</span>`:'<span class="c">Nghe tiếp đến hết câu cuối rồi bấm “Kết thúc câu cuối”, hoặc bấm “Xong” để dùng cuối file.</span>'}</div>
+    <div class="bar">${k?'<button class="btn ghost lnmkundo">↶ Bỏ dấu vừa rồi</button>':''}${k>=N?'<button class="btn ghost lnmkend">⏹ Kết thúc câu cuối</button><button class="btn lnmkdone">Xong →</button>':''}<button class="btn ghost lnmkx">Hủy</button>${old?'<button class="btn ghost lnmkdel">Xóa mốc đã chỉnh</button>':''}</div>
+    <div class="lnmklist c">${M.marks.map((t,i)=>`#${i+1} ${f1(t)}`).join(' · ')}</div>`}
+  else{pane.innerHTML=`<h3 style="margin:0 0 6px">Kiểm tra mốc câu</h3><p class="c" style="margin:0 0 8px">Bấm ▶ để nghe thử từng câu. Nếu đầu câu bị dính câu trước, bấm “+” (muộn hơn); nếu bị mất chữ đầu, bấm “−” (sớm hơn). Mỗi lần 0,2 giây.</p>
+    <div class="lnmkrev">${M.marks.map((t,i)=>`<div class="lnmkrow"><b>#${i+1}</b><button class="btn ghost lnmkp" data-i="${i}">▶</button><span class="lnmkts">${f1(t)}</span><button class="btn ghost lnmkm" data-i="${i}" title="Sớm hơn 0,2 giây">−</button><button class="btn ghost lnmkpl" data-i="${i}" title="Muộn hơn 0,2 giây">+</button><span class="zh">${esc(L.segs[i].zh)}</span></div>`).join('')}</div>
+    <div class="bar"><button class="btn lnmksave">💾 Lưu mốc</button><button class="btn ghost lnmkre">Đánh dấu lại</button><button class="btn ghost lnmkcp">📋 Sao chép mốc (gửi cho Claude)</button><button class="btn ghost lnmkx">Hủy</button></div>`}}
+ function markTick(){if(!MKS||MKS.phase!=='mark')return;const t=q('.lnmkt');if(t)t.textContent=f1(au.currentTime)+' / '+f1(au.duration);const pb=q('.lnmkplay');if(pb)pb.textContent=isPlaying()?'⏸ Tạm dừng':(au.currentTime>0.1?'▶ Phát tiếp':'▶ Phát từ đầu')}
+ if(au){au.addEventListener('timeupdate',markTick);au.addEventListener('play',markTick);au.addEventListener('pause',markTick)}
+ function doMark(){const M=MKS;if(!M||M.phase!=='mark'||M.marks.length>=N)return;if(!isPlaying()){toast('Hãy bấm ▶ Phát trước rồi mới đánh dấu.');return}const t=Math.max(0,au.currentTime-0.25);if(M.marks.length&&t<=M.marks[M.marks.length-1]+0.3)return;M.marks.push(+t.toFixed(2));drawMark(getMarks());q('.lnmkgo')&&q('.lnmkgo').focus()}
+ function testSeg(i){const M=MKS,s0=M.marks[i],e0=i<N-1?M.marks[i+1]:(M.end||au.duration);playRange(Math.max(0,s0-0.05),e0-0.03)}
+ root.addEventListener('keydown',e=>{if(!MKS||MKS.phase!=='mark')return;if(e.key===' '||e.code==='Space'){e.preventDefault();doMark()}},true);
+ root.addEventListener('click',e=>{if(!MKS)return;const t=e.target,M=MKS;
+  if(t.closest('.lnmkplay')){if(isPlaying())au.pause();else{clearInterval(watch);watch=null;stopAt=null;au.playbackRate=rate();if(au.currentTime<0.1||au.ended)au.currentTime=0;au.play().catch(()=>{})}return}
+  const r=t.closest('[data-mr]');if(r){setRate(+r.dataset.mr);drawMark(getMarks());return}
+  if(t.closest('.lnmkgo')){doMark();return}
+  if(t.closest('.lnmkundo')){M.marks.pop();drawMark(getMarks());return}
+  if(t.closest('.lnmkend')){M.end=+au.currentTime.toFixed(2);au.pause();M.phase='review';drawMark();return}
+  if(t.closest('.lnmkdone')){au.pause();M.phase='review';drawMark();return}
+  if(t.closest('.lnmkx')){closeMark();return}
+  if(t.closest('.lnmkdel')){if(confirm('Xóa mốc câu đã chỉnh tay của bài này?')){if(LN.marks)delete LN.marks[x.id];lnSave();T=null;exact=false;estimate(au.duration||0);closeMark()}return}
+  if(t.closest('.lnmkre')){stop();MKS={marks:[],end:null,phase:'mark'};au.currentTime=0;drawMark(getMarks());return}
+  const p=t.closest('.lnmkp');if(p){testSeg(+p.dataset.i);return}
+  const mm=t.closest('.lnmkm,.lnmkpl');if(mm){const i=+mm.dataset.i,d=mm.classList.contains('lnmkm')?-0.2:0.2,lo=i?M.marks[i-1]+0.3:0,hi=i<N-1?M.marks[i+1]-0.3:(M.end||au.duration)-0.3;M.marks[i]=+Math.min(hi,Math.max(lo,M.marks[i]+d)).toFixed(2);drawMark();testSeg(i);return}
+  if(t.closest('.lnmksave')){LN.marks=LN.marks||{};LN.marks[x.id]={v:1,s:M.marks.slice(),end:M.end||null,at:Date.now()};lnSave();T=null;applyMarks();toast('Đã lưu mốc câu cho bài này.');closeMark();return}
+  if(t.closest('.lnmkcp')){const txt=JSON.stringify({id:x.id,s:M.marks,end:M.end||null});(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Đã sao chép – dán vào chat gửi Claude để lưu cố định.'),()=>prompt('Sao chép đoạn này:',txt));return}});
  const api={stop:()=>{stop();clearInterval(tim)}};return api}
 /* ---------- trang chủ ---------- */
 let LNP=null;/* bộ máy đang chạy */
