@@ -1101,7 +1101,7 @@ const LNZH={daily:'日常生活',family:'家庭与人际关系',edu:'学习与�
 const LNICO={daily:'日',family:'家',edu:'学',career:'职',office:'办',travel:'旅',health:'健',scitech:'科',society:'社',nature:'自',culture:'文',economy:'经',web3:'链'};
 function lnDec(s){if(!s)return '';try{const k=new TextEncoder().encode(window.LISTEN_KEY||'');const b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));for(let i=0;i<b.length;i++)b[i]^=k[i%k.length]^((i*31)&255);return new TextDecoder().decode(b)}catch(e){return ''}}
 function lnLoad(cb){const done=()=>{if(window.TR_TOPICS)cb();else{const s=document.createElement('script');s.src='tr-meta.js?v=20261128';s.onload=s.onerror=()=>cb();document.head.appendChild(s)}};
- if(window.LISTEN_LESSONS)return done();const s=document.createElement('script');s.src='listen-data.js?v=20261129h';s.onload=done;s.onerror=done;document.head.appendChild(s)}
+ if(window.LISTEN_LESSONS)return done();const s=document.createElement('script');s.src='listen-data.js?v=20261129i';s.onload=done;s.onerror=done;document.head.appendChild(s)}
 const lnAll=()=>window.LISTEN_LESSONS||[];
 const lnSt=id=>(LN.lessons[id]||{}).st||'new';
 const lnDur=(n,rate)=>Math.max(3,Math.round(n/(3.6*(rate||1))));
