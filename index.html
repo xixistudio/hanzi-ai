@@ -626,6 +626,10 @@ details.sec>summary svg.ic{width:28px;height:28px}
 #vocab .awsel{width:18px;height:18px}
 @media(max-width:640px){#vocab .awg{grid-template-columns:1fr 1fr}}
 /* Luyện nghe */
+#dict .lnsent{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}#dict .lnsent b{font-size:1.05rem}#dict .lnhint{font-size:.78rem}
+#dict .lnline{cursor:default;border-radius:10px;padding:4px 8px;margin:2px -8px}#dict .lnline.cur{background:var(--lav-l,#f1ecff);outline:2px solid var(--lav-m,#cdbcf5)}#dict .lnline.fut{opacity:.45}#dict .lnline.dn{cursor:pointer}#dict .lnline.dn:hover{background:rgba(0,0,0,.03)}
+#dict .lnsub{font-family:system-ui,sans-serif;letter-spacing:normal;line-height:1.45;font-size:.82rem;color:var(--muted,#666);margin-top:2px}
+
 .tag.lnreal{background:#e3f4ea;color:#1f7a4d;border-color:#bfe3cd}
 
 #dict .vback{background:none;border:0;color:var(--accent);font-weight:700;cursor:pointer;padding:4px 0;font-size:.95rem}#dict .vback:hover{text-decoration:underline}
@@ -810,7 +814,7 @@ details.sec>summary svg.ic{width:28px;height:28px}
 <section id="dict" hidden>
  <div id="lnhome">
   <div class="card lnban">
-    <div class="lnbt"><h2>Luyện nghe 听力</h2><p>Nghe trọn một đoạn, gõ lại từng chữ. Mỗi chữ bạn nghe ra là một bước tai quen với tiếng Trung.</p></div>
+    <div class="lnbt"><h2>Luyện nghe 听力</h2><p>Nghe trọn một đoạn, gõ lại từng chữ. Mỗi chữ bạn nghe ra là một bước tai quen với tiếng Trung.</p><p class="c" style="font-size:.82rem">🎧 Tất cả bài dùng giọng người thật từ nguồn có giấy phép mở.</p></div>
     <div class="lnov"><div class="lnring" id="lnring"><span id="lnpct">0%</span></div><div><b id="lnovt">0/0 bài</b><span id="lnovs">đã hoàn thành</span></div></div>
   </div>
   <div class="card lnsample">
@@ -1041,7 +1045,7 @@ const LNZH={daily:'日常生活',family:'家庭与人际关系',edu:'学习与�
 const LNICO={daily:'日',family:'家',edu:'学',career:'职',office:'办',travel:'旅',health:'健',scitech:'科',society:'社',nature:'自',culture:'文',economy:'经',web3:'链'};
 function lnDec(s){if(!s)return '';try{const k=new TextEncoder().encode(window.LISTEN_KEY||'');const b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));for(let i=0;i<b.length;i++)b[i]^=k[i%k.length]^((i*31)&255);return new TextDecoder().decode(b)}catch(e){return ''}}
 function lnLoad(cb){const done=()=>{if(window.TR_TOPICS)cb();else{const s=document.createElement('script');s.src='tr-meta.js?v=20261128';s.onload=s.onerror=()=>cb();document.head.appendChild(s)}};
- if(window.LISTEN_LESSONS)return done();const s=document.createElement('script');s.src='listen-data.js?v=20261128c';s.onload=done;s.onerror=done;document.head.appendChild(s)}
+ if(window.LISTEN_LESSONS)return done();const s=document.createElement('script');s.src='listen-data.js?v=20261129b';s.onload=done;s.onerror=done;document.head.appendChild(s)}
 const lnAll=()=>window.LISTEN_LESSONS||[];
 const lnSt=id=>(LN.lessons[id]||{}).st||'new';
 const lnDur=(n,rate)=>Math.max(3,Math.round(n/(3.6*(rate||1))));
@@ -1059,57 +1063,82 @@ function lnMatch(input,L){const a=L.need.map(i=>L.chars[i]),b=[...input].filter(
  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)T[i][j]=a[i]===b[j]?T[i+1][j+1]+1:Math.max(T[i+1][j],T[i][j+1]);
  const ok=new Set();let i=0,j=0;while(i<n&&j<m){if(a[i]===b[j]){ok.add(L.need[i]);i++;j++}else if(T[i+1][j]>=T[i][j+1])i++;else j++}
  return {ok,typed:m}}
-function lnPractice(root,x,opt){opt=opt||{};const L=lnOpenLesson(x),P=LN.lessons[x.id]||{},rate=()=>+LN.rate||1;let done=false,errs=P.errsNow||0,lastBad=0,t0=Date.now();
- const dur=()=>lnDur(L.need.length,rate());
- root.innerHTML=`<div class="lnplayer"><div class="lnbtns"><button class="btn lnpl" aria-label="Phát">▶ Phát</button><button class="btn ghost lnpa" aria-label="Tạm dừng">⏸ Tạm dừng</button><button class="btn ghost lnre" aria-label="Nghe lại từ đầu">↺ Nghe lại</button></div>
-  <div class="lntrack"><span class="lnt0">0:00</span><div class="pbar"><i class="lnpos"></i></div><span class="lnt1">≈${mmss(dur())}</span></div>
+function lnPractice(root,x,opt){opt=opt||{};const L=lnOpenLesson(x),P=LN.lessons[x.id]||{},rate=()=>+LN.rate||1,N=L.segs.length;let done=false,errs=P.errsNow||0,lastBad=0,t0=Date.now();
+ const D0=P.draft&&typeof P.draft==='object'?P.draft:null;let cur=D0&&D0.i<N?D0.i:0;
+ const segNeed=L.segs.map((s,k)=>L.need.filter(i=>L.segOf[i]===k));
+ root.innerHTML=`<div class="lnplayer"><div class="lnsent"><b class="lnsk"></b><span class="c lnhint"></span></div>
+  <div class="lnbtns"><button class="btn lnpl">▶ Nghe câu này</button><button class="btn ghost lnpa">⏸ Tạm dừng</button><button class="btn ghost lnprev" title="Câu trước">◀</button><button class="btn ghost lnnext" title="Câu sau">▶|</button><button class="btn ghost lnall">🎧 Nghe cả bài</button></div>
+  <div class="lntrack"><span class="lnt0">0:00</span><div class="pbar"><i class="lnpos"></i></div><span class="lnt1">–:–</span></div>
   <div class="chips lnspd" role="group" aria-label="Tốc độ">${[0.75,1,1.25].map(r=>`<button data-r="${r}" aria-pressed="${r===rate()}">${r===1?'1.0':r}x</button>`).join('')}</div></div>
   ${x.ctx?`<p class="c" style="text-align:left;margin:6px 0">Bối cảnh: ${esc(x.ctx)}</p>`:''}
-  <div class="lnmask zh" aria-live="polite" aria-label="Kết quả từng chữ"></div>
+  <div class="lnmask zh" aria-live="polite" aria-label="Kết quả từng câu"></div>
   <div class="lsstat"><span class="lnstat"></span><div class="pbar"><i class="lnpb"></i></div></div>
-  <textarea class="zh lnin" rows="${opt.small?3:4}" placeholder="Nghe rồi gõ lại toàn bộ chữ Hán…" aria-label="Gõ nội dung nghe được" autocomplete="off" spellcheck="false"></textarea>
-  <div class="bar"><button class="btn ghost lnclr">Xóa làm lại</button>${opt.sample?'<button class="btn ghost lnpeek">Xem kết quả mẫu</button>':''}</div><div class="lndone" hidden></div>`;
+  <textarea class="zh lnin" rows="2" placeholder="Nghe câu đang phát rồi gõ lại chữ Hán… (Enter = nghe lại câu)" aria-label="Gõ câu nghe được" autocomplete="off" spellcheck="false"></textarea>
+  <div class="bar"><button class="btn ghost lnshow">Xem đáp án câu này</button><button class="btn ghost lnclr">Làm lại từ đầu</button>${opt.sample?'<button class="btn ghost lnpeek">Xem kết quả mẫu</button>':''}</div><div class="lndone" hidden></div>`;
  const q=s=>root.querySelector(s),ta=q('.lnin');
+ /* ----- mốc thời gian từng câu ----- */
+ let T=null,exact=false;const W=L.segs.map(s=>[...s.zh].filter(c=>HANC.test(c)).length+1.5);
+ function estimate(d,a,b){a=a||0;b=b||d;const tot=W.reduce((p,c)=>p+c,0);let acc=0;T=W.map(w=>{const s=a+(b-a)*acc/tot;acc+=w;return {s,e:a+(b-a)*acc/tot}})}
+ async function detect(){try{const r=await fetch(x.au,{mode:'cors'});if(!r.ok)return;const buf=await r.arrayBuffer();const AC=window.AudioContext||window.webkitAudioContext;const ac=new AC();const ab=await ac.decodeAudioData(buf);ac.close&&ac.close();
+   const ch=ab.getChannelData(0),sr=ab.sampleRate,fr=Math.round(sr*0.02),E=[];for(let i=0;i+fr<=ch.length;i+=fr){let s=0;for(let j=i;j<i+fr;j++)s+=ch[j]*ch[j];E.push(Math.sqrt(s/fr))}
+   const so=[...E].sort((a,b)=>a-b),thr=Math.max(so[Math.floor(so.length*0.1)]*2.5,so[so.length-1]*0.03),sil=E.map(e=>e<thr);
+   let a=sil.indexOf(false),b=sil.lastIndexOf(false);if(a<0)return;const d=ab.duration,f2t=i=>i*0.02;
+   const gaps=[];for(let i=a,st=-1;i<=b;i++){if(sil[i]){if(st<0)st=i}else if(st>=0){if(i-st>=9)gaps.push(f2t((st+i)/2));st=-1}}
+   estimate(d,Math.max(0,f2t(a)-0.1),Math.min(d,f2t(b)+0.15));const used=new Set();
+   for(let k=1;k<N;k++){const t=T[k].s,lim=Math.max(2.5,(T[k].e-T[k].s)*0.5);let best=-1,bd=1e9;gaps.forEach((g,i)=>{const dd=Math.abs(g-t);if(!used.has(i)&&dd<bd&&dd<=lim&&g>T[k-1].s+0.5){bd=dd;best=i}});if(best>=0){used.add(best);T[k-1].e=gaps[best];T[k].s=gaps[best]}}
+   exact=true;hint()}catch(e){}}
+ function hint(){q('.lnhint').textContent=x.au?(exact?'':'Mốc câu là ước tính – nếu đầu/cuối câu bị lệch, bấm “Nghe cả bài” hoặc nghe lại.'):''}
  /* ----- audio ----- */
- let au=null,timer=null,el=0,playing=false,paused=false,segI=0;const total=()=>dur();
- const tick=()=>{q('.lnt0').textContent=mmss(Math.min(el,total()));q('.lnpos').style.width=Math.min(100,el/total()*100)+'%'};
- const stopT=()=>{clearInterval(timer);timer=null};const startT=()=>{stopT();timer=setInterval(()=>{if(playing&&!paused){el+=0.2;tick()}},200)};
- function stop(){stopT();if(au){au.pause();au=null}if('speechSynthesis' in window)speechSynthesis.cancel();playing=false;paused=false}
- function speakFrom(k){if(k>=L.segs.length){playing=false;stopT();el=total();tick();return}segI=k;const s=L.segs[k];
-  const u=new SpeechSynthesisUtterance(s.zh);u.lang='zh-CN';u.rate=0.9*rate();if(L.x.type==='dialogue')u.pitch=(['A','女','客服'].includes(s.w)||k%2===0)?1:1.35;
-  const v=speechSynthesis.getVoices().find(v=>/^zh(-|_)?(CN|Hans)?/i.test(v.lang));if(v)u.voice=v;
-  u.onend=()=>{if(!playing)return;const before=L.segs.slice(0,k+1).reduce((a,s)=>a+[...s.zh].filter(c=>HANC.test(c)).length,0);el=Math.max(el,lnDur(before,rate()));tick();setTimeout(()=>{if(playing&&!paused)speakFrom(k+1)},L.x.type==='dialogue'?450:250)};
-  speechSynthesis.speak(u)}
- function play(restart){if(x.au){if(!au||restart){stop();const A=au=new Audio(x.au);A.ontimeupdate=()=>{if(au!==A)return;q('.lnt0').textContent=mmss(A.currentTime);if(A.duration){q('.lnt1').textContent=mmss(A.duration);q('.lnpos').style.width=A.currentTime/A.duration*100+'%'}};A.onerror=()=>{if(au!==A)return;toast('Không tải được audio từ trang gốc. Kiểm tra mạng hoặc thử lại sau.');playing=false};A.onended=()=>{if(au!==A)return;playing=false;paused=false;q('.lnpos').style.width='100%'}}au.playbackRate=rate();if(restart)au.currentTime=0;au.play().catch(()=>{});playing=true;paused=false;return}
-  if(!('speechSynthesis' in window)){toast('Trình duyệt không hỗ trợ đọc thành tiếng.');return}
-  if(!speechSynthesis.getVoices().some(v=>/^zh/i.test(v.lang)))toast('Máy chưa có giọng tiếng Trung. Hãy cài thêm trong cài đặt hệ thống.');
-  if(paused&&!restart){speechSynthesis.resume();paused=false;startT();return}
-  speechSynthesis.cancel();el=0;tick();playing=true;paused=false;startT();speakFrom(0)}
- function pause(){if(au&&!au.paused){au.pause();paused=true;return}if(playing&&'speechSynthesis' in window){speechSynthesis.pause();paused=true}}
- q('.lnpl').onclick=()=>play(false);q('.lnpa').onclick=pause;q('.lnre').onclick=()=>play(true);
- q('.lnspd').onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;LN.rate=+b.dataset.r;lnSave();q('.lnspd').querySelectorAll('button').forEach(z=>z.setAttribute('aria-pressed',z===b));q('.lnt1').textContent='≈'+mmss(dur());if(au)au.playbackRate=LN.rate;else if(playing){const k=segI;speechSynthesis.cancel();playing=true;paused=false;startT();speakFrom(k)}};
- /* ----- nghe chép ----- */
- function render(){const {ok,typed}=lnMatch(ta.value,L);let h='',prev=-1;
-  L.chars.forEach((c,i)=>{const k=L.segOf[i];if(k!==prev){if(prev>=0)h+='</div>';h+='<div class="lnline">'+(L.segs[k].w?`<span class="role">${esc(L.segs[k].w)}:</span>`:'');prev=k}
-   h+=HANC.test(c)?(ok.has(i)?`<span class="ok1">${esc(c)}</span>`:'<span class="no1">*</span>'):`<span class="pu">${esc(c)}</span>`});
-  q('.lnmask').innerHTML=h+'</div>';
-  const n=L.need.length,k=ok.size,bad=typed-k;if(bad>lastBad)errs+=bad-lastBad;lastBad=bad;
-  q('.lnstat').textContent='Đúng '+k+'/'+n+' chữ · '+(n?Math.round(k/n*100):0)+'%'+(bad>0?' · '+bad+(k===n?' chữ thừa, hãy xóa bớt':' chữ chưa khớp'):'');q('.lnpb').style.width=(n?k/n*100:0)+'%';
-  if(!opt.sample){const r=LN.lessons[x.id]=LN.lessons[x.id]||{st:'new',tries:0};if(r.st!=='done'&&ta.value.trim())r.st='doing';r.draft=ta.value;r.errsNow=errs;lnSave()}
-  if(n&&k===n&&typed===k&&!done)finish()}
- function finish(){done=true;const n=L.need.length,acc=Math.round(n/(n+errs)*100),sec=Math.round((Date.now()-t0)/1000);
-  if(!opt.sample){const r=LN.lessons[x.id]=LN.lessons[x.id]||{tries:0};r.st='done';r.tries=(r.tries||0)+1;r.last={acc,errs,sec,at:Date.now()};r.best=Math.max(r.best||0,acc);r.draft='';r.errsNow=0;lnSave()}
-  showFull(`<div class="lsok"><b>🎉 Hoàn thành!</b> Bạn đã nghe chép đúng toàn bộ ${n} chữ. Độ chính xác: <b>${acc}%</b> (${errs} lần gõ sai)${opt.sample?'':' · lần luyện thứ '+(LN.lessons[x.id].tries)}.</div>`);ta.disabled=true}
+ let au=null,watch=null,playing=false,stopAt=null;
+ function ensure(){if(au)return au;const A=au=new Audio(x.au);A.preload='auto';
+  A.onloadedmetadata=()=>{if(!T)estimate(A.duration);q('.lnt1').textContent=mmss(A.duration)};
+  A.ontimeupdate=()=>{if(au!==A)return;q('.lnt0').textContent=mmss(A.currentTime);if(A.duration)q('.lnpos').style.width=A.currentTime/A.duration*100+'%'};
+  A.onerror=()=>{if(au!==A)return;toast('Không tải được audio từ trang gốc. Kiểm tra mạng hoặc thử lại sau.');playing=false};
+  A.onended=()=>{if(au!==A)return;playing=false;stopAt=null};return A}
+ function stop(){clearInterval(watch);watch=null;if(au){au.pause()}if('speechSynthesis' in window)speechSynthesis.cancel();playing=false}
+ function playRange(s,e){const A=ensure();A.playbackRate=rate();clearInterval(watch);stopAt=e;
+  const go=()=>{A.currentTime=Math.max(0,s);A.play().catch(()=>{});playing=true;
+   watch=setInterval(()=>{if(stopAt!=null&&A.currentTime>=stopAt){A.pause();playing=false;clearInterval(watch);watch=null}},40)};
+  if(A.readyState>=1)go();else A.addEventListener('loadedmetadata',go,{once:true})}
+ function playSent(k){k=k==null?cur:k;if(!x.au){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(L.segs[k].zh);u.lang='zh-CN';u.rate=0.9*rate();speechSynthesis.speak(u);return}
+  const A=ensure();const run=()=>{if(!T)estimate(A.duration);const pad=exact?0.12:0.6;playRange(T[k].s-pad,T[k].e+(exact?0.08:0.5))};
+  if(T||A.readyState>=1)run();else A.addEventListener('loadedmetadata',run,{once:true})}
+ function playAll(){if(!x.au)return;stop();playRange(0,null)}
+ q('.lnpl').onclick=()=>playSent();q('.lnpa').onclick=()=>{if(au&&!au.paused){au.pause();playing=false}else if(au&&au.currentTime>0&&(stopAt==null||au.currentTime<stopAt)){au.play().catch(()=>{});playing=true}};
+ q('.lnall').onclick=playAll;q('.lnprev').onclick=()=>{if(cur>0)playSent(cur-1)};q('.lnnext').onclick=()=>{if(cur<N-1)playSent(cur+1)};
+ q('.lnspd').onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;LN.rate=+b.dataset.r;lnSave();q('.lnspd').querySelectorAll('button').forEach(z=>z.setAttribute('aria-pressed',z===b));if(au)au.playbackRate=LN.rate};
+ /* ----- nghe chép từng câu ----- */
+ function render(){const sub={need:segNeed[cur],chars:L.chars};const {ok,typed}=lnMatch(ta.value,sub);let h='';
+  L.segs.forEach((s,k)=>{const st=k<cur?'dn':k===cur?'cur':'fut';h+=`<div class="lnline ${st}" data-k="${k}">${s.w?`<span class="role">${esc(s.w)}:</span>`:''}`;
+   L.chars.forEach((c,i)=>{if(L.segOf[i]!==k)return;h+=HANC.test(c)?((k<cur||(k===cur&&ok.has(i)))?`<span class="ok1">${esc(c)}</span>`:'<span class="no1">*</span>'):`<span class="pu">${esc(c)}</span>`});
+   if(k<cur)h+=`<div class="lnsub"><span class="rp">${esc(s.py)}</span> · ${esc(s.vi)}</div>`;h+='</div>'});
+  q('.lnmask').innerHTML=h;const cl=q('.lnline.cur');if(cl&&ta===document.activeElement)cl.scrollIntoView({block:'nearest'});
+  const n=segNeed[cur].length,k=ok.size,bad=typed-k;if(bad>lastBad)errs+=bad-lastBad;lastBad=bad;
+  const dn=segNeed.slice(0,cur).reduce((a,b)=>a+b.length,0)+k,all=L.need.length;
+  q('.lnsk').textContent=`Câu ${cur+1}/${N}`;
+  q('.lnstat').textContent=`Câu này: đúng ${k}/${n} chữ`+(bad>0?' · '+bad+(k===n?' chữ thừa, hãy xóa bớt':' chữ chưa khớp'):'')+` · Cả bài: ${dn}/${all} chữ`;q('.lnpb').style.width=(all?dn/all*100:0)+'%';
+  save();if(n&&k===n&&typed===k&&!done)next()}
+ function save(){if(opt.sample)return;const r=LN.lessons[x.id]=LN.lessons[x.id]||{st:'new',tries:0};if(r.st!=='done'&&(cur>0||ta.value.trim()))r.st='doing';r.draft={i:cur,v:ta.value};r.errsNow=errs;lnSave()}
+ let advancing=false;function next(){if(advancing)return;advancing=true;
+  setTimeout(()=>{advancing=false;if(done)return;lastBad=0;if(cur>=N-1){cur=N;finish();return}cur++;ta.value='';render();playSent()},650)}
+ function finish(){done=true;stop();cur=N;const n=L.need.length,acc=Math.round(n/(n+errs)*100),sec=Math.round((Date.now()-t0)/1000);
+  if(!opt.sample){const r=LN.lessons[x.id]=LN.lessons[x.id]||{tries:0};r.st='done';r.tries=(r.tries||0)+1;r.last={acc,errs,sec,at:Date.now()};r.best=Math.max(r.best||0,acc);r.draft=null;r.errsNow=0;lnSave()}
+  ta.disabled=true;q('.lnsk').textContent=`Đã xong ${N}/${N} câu`;
+  showFull(`<div class="lsok"><b>🎉 Hoàn thành!</b> Bạn đã nghe chép xong ${N} câu, ${n} chữ. Độ chính xác: <b>${acc}%</b> (${errs} lần gõ sai/xem đáp án)${opt.sample?'':' · lần luyện thứ '+(LN.lessons[x.id].tries)}.</div>`)}
  function showFull(head){const d=q('.lndone');d.hidden=false;
   d.innerHTML=head+`<div class="lnfull">${L.segs.map(s=>`<div class="lnfs">${s.w?`<span class="role">${esc(s.w)}:</span>`:''}<div class="zh">${esc(s.zh)}</div><div class="rp">${esc(s.py)}</div><div>${esc(s.vi)}</div></div>`).join('')}</div>`+
   (L.voc.length?`<details><summary>Từ vựng quan trọng (${L.voc.length})</summary><ul>${L.voc.map(v=>`<li><span class="zh">${esc(v[0])}</span> · ${esc(v[1])} · ${esc(v[2])}</li>`).join('')}</ul></details>`:'')+
-  `<p class="c" style="text-align:left;font-size:.8rem">${x.src==='everflow'?`Nguồn: <a href="${esc(x.ref)}" target="_blank" rel="noopener">EverFlow Mandarin 开源中文</a> (University of Colorado Boulder) – ${esc(x.part||'')}, văn bản và audio theo giấy phép <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Audio phát trực tiếp từ trang gốc. Hanzi AI thêm pinyin, bản dịch tiếng Việt (AI dịch, chưa duyệt) và từ vựng.${x.note?' '+esc(x.note):''}${x.flags&&x.flags.length?'<br>⚠ '+x.flags.map(esc).join('<br>⚠ '):''}${x.checked?'':'<br>Chữ lấy từ văn bản gốc, chưa nghe đối chiếu từng chữ với audio – nếu thấy chỗ lệch, hãy báo lại.'}`:x.src==='flores'?'Nguồn: FLORES-200 (NLLB Team, Meta AI), CC BY-SA 4.0.':'Bài trong kho Luyện dịch, do AI soạn, chưa được người duyệt. Pinyin đã kiểm tra tự động.'}</p>`+
-  `<div class="bar"><button class="btn ghost lnrp">↺ Nghe lại</button>${opt.onNext?'<button class="btn lnnx">Bài tiếp theo →</button>':''}${opt.sample?'<button class="btn ghost lnagain">Làm lại bài mẫu</button>':''}</div>`;
-  d.querySelector('.lnrp').onclick=()=>play(true);if(opt.onNext)d.querySelector('.lnnx').onclick=()=>{stop();opt.onNext()};if(opt.sample)d.querySelector('.lnagain').onclick=()=>{stop();lnPractice(root,x,opt)}}
+  `<p class="c" style="text-align:left;font-size:.8rem">${x.src==='everflow'?`Nguồn: <a href="${esc(x.ref)}" target="_blank" rel="noopener">EverFlow Mandarin 开源中文</a> (University of Colorado Boulder) – ${esc(x.part||'')}, văn bản và audio theo giấy phép <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Audio phát trực tiếp từ trang gốc. Hanzi AI thêm pinyin, bản dịch tiếng Việt (AI dịch, chưa duyệt) và từ vựng.${x.note?' '+esc(x.note):''}${x.flags&&x.flags.length?'<br>⚠ '+x.flags.map(esc).join('<br>⚠ '):''}${x.checked?'':'<br>Chữ lấy từ văn bản gốc, chưa nghe đối chiếu từng chữ với audio – nếu thấy chỗ lệch, hãy báo lại.'}`:''}</p>`+
+  `<div class="bar"><button class="btn ghost lnrp">🎧 Nghe lại cả bài</button>${opt.onNext?'<button class="btn lnnx">Bài tiếp theo →</button>':''}${opt.sample?'<button class="btn ghost lnagain">Làm lại bài mẫu</button>':''}</div>`;
+  d.querySelector('.lnrp').onclick=playAll;if(opt.onNext)d.querySelector('.lnnx').onclick=()=>{stop();opt.onNext()};if(opt.sample)d.querySelector('.lnagain').onclick=()=>{stop();lnPractice(root,x,opt)}}
  ta.addEventListener('input',()=>{if(!done)render()});ta.addEventListener('compositionend',()=>{if(!done)render()});
- q('.lnclr').onclick=()=>{if(done){stop();lnPractice(root,x,opt);return}ta.value='';render();ta.focus()};
- if(q('.lnpeek'))q('.lnpeek').onclick=()=>{done=true;ta.disabled=true;showFull('<div class="lsok"><b>Kết quả mẫu</b> – toàn bộ đoạn gốc của bài mẫu:</div>')};
- if(!opt.sample&&P.draft&&P.st!=='done')ta.value=P.draft;render();
+ ta.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();playSent()}});
+ q('.lnmask').onclick=e=>{const l=e.target.closest('.lnline');if(l&&+l.dataset.k<=cur&&!done)playSent(+l.dataset.k);else if(l&&done)playSent(+l.dataset.k)};
+ q('.lnshow').onclick=()=>{if(done)return;const sub={need:segNeed[cur],chars:L.chars};const {ok}=lnMatch(ta.value,sub);errs+=segNeed[cur].length-ok.size;ta.value=L.segs[cur].zh;render()};
+ q('.lnclr').onclick=()=>{stop();if(!opt.sample){const r=LN.lessons[x.id];if(r){r.draft=null;r.errsNow=0;if(r.st==='doing')r.st='new';lnSave()}}LN.lessons[x.id]&&(LN.lessons[x.id].errsNow=0);P.draft=null;P.errsNow=0;lnPractice(root,x,opt)};
+ if(q('.lnpeek'))q('.lnpeek').onclick=()=>{done=true;stop();ta.disabled=true;cur=N;render();showFull('<div class="lsok"><b>Kết quả mẫu</b> – toàn bộ đoạn gốc của bài mẫu:</div>')};
+ if(D0&&!opt.sample&&P.st!=='done')ta.value=D0.v||'';
+ if(x.au){ensure();detect()}hint();render();
  return {stop}}
 /* ---------- trang chủ ---------- */
 let LNP=null;/* bộ máy đang chạy */
@@ -1118,8 +1147,9 @@ function lnHome(){if(LNP){LNP.stop();LNP=null}lnShow('lnhome');const A=lnAll(),d
  const tops=(window.TR_TOPICS||{}).topics||[];
  $('#lngrid').innerHTML=tops.map(tp=>{const ls=A.filter(x=>x.t===tp.id);if(!ls.length)return '';const d=ls.filter(x=>lnSt(x.id)==='done').length;
   return `<button class="lncard" data-tp="${tp.id}"><span class="lnico">${LNICO[tp.id]||'听'}</span><span class="lncb"><b>${esc(tp.name)}</b><span class="c">${ls.length} bài · ${lvR(ls)}</span><span class="pbar"><i style="width:${Math.round(d/ls.length*100)}%"></i></span><span class="lncd">${d?'Đã xong '+d+'/'+ls.length:'Chưa học'}</span></span></button>`}).join('');
- /* bài mẫu: hội thoại ngắn cấp thấp nhất */
- if(!LNV.sample){LNV.sample=A.filter(x=>x.type==='dialogue'&&x.lv<=2&&x.src==='ai').sort((a,b)=>a.n-b.n)[0]||A[0]}
+ /* bài mẫu: bài giọng thật ngắn nhất */
+ if(!LNV.sample){LNV.sample=A.filter(x=>x.au).sort((a,b)=>a.n-b.n)[0]||null}
+ $('.lnsample').hidden=!LNV.sample;if(!A.length)$('#lngrid').innerHTML='<p class="c">Chưa có bài nghe. Hanzi AI chỉ dùng audio giọng người thật từ nguồn có giấy phép; bài mới sẽ được thêm dần.</p>';
  if(LNV.sample){$('#lnsmt').textContent=LNV.sample.title+' · HSK '+(LNV.sample.lv>=7?'7–9':LNV.sample.lv);if(!$('#lnsample').firstChild)LNV.sp=lnPractice($('#lnsample'),LNV.sample,{sample:true,small:true})}}
 $('#lngrid').onclick=e=>{const b=e.target.closest('[data-tp]');if(b){if(LNV.sp)LNV.sp.stop();lnTopic(b.dataset.tp)}};
 /* ---------- danh sách bài ---------- */
