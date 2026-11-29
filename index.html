@@ -1101,7 +1101,7 @@ const LNZH={daily:'日常生活',family:'家庭与人际关系',edu:'学习与�
 const LNICO={daily:'日',family:'家',edu:'学',career:'职',office:'办',travel:'旅',health:'健',scitech:'科',society:'社',nature:'自',culture:'文',economy:'经',web3:'链'};
 function lnDec(s){if(!s)return '';try{const k=new TextEncoder().encode(window.LISTEN_KEY||'');const b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));for(let i=0;i<b.length;i++)b[i]^=k[i%k.length]^((i*31)&255);return new TextDecoder().decode(b)}catch(e){return ''}}
 function lnLoad(cb){const done=()=>{if(window.TR_TOPICS)cb();else{const s=document.createElement('script');s.src='tr-meta.js?v=20261128';s.onload=s.onerror=()=>cb();document.head.appendChild(s)}};
- if(window.LISTEN_LESSONS)return done();const s=document.createElement('script');s.src='listen-data.js?v=20261129g';s.onload=done;s.onerror=done;document.head.appendChild(s)}
+ if(window.LISTEN_LESSONS)return done();const s=document.createElement('script');s.src='listen-data.js?v=20261129h';s.onload=done;s.onerror=done;document.head.appendChild(s)}
 const lnAll=()=>window.LISTEN_LESSONS||[];
 const lnSt=id=>(LN.lessons[id]||{}).st||'new';
 const lnDur=(n,rate)=>Math.max(3,Math.round(n/(3.6*(rate||1))));
@@ -1173,8 +1173,13 @@ function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('
  /* ----- thời gian luyện ----- */
  const tim=setInterval(()=>{if(started&&!done&&document.visibilityState==='visible'){st.sec++;q('.lnsec').textContent=mmss(st.sec);if(st.sec%5===0)save()}},1000);q('.lnsec').textContent=mmss(st.sec);
  /* ----- mốc thời gian từng câu ----- */
- let T=null,exact=false;const W=L.segs.map(s=>[...s.zh].filter(c=>HANC.test(c)).length+1.5),IW=x.intro?12:0;
- function estimate(d,a,b,noI){a=a||0;b=b||d;const iw=noI?0:IW,tot=W.reduce((p,c)=>p+c,0)+iw;let acc=iw;T=W.map(w=>{const s=a+(b-a)*acc/tot;acc+=w;return {s,e:a+(b-a)*acc/tot}})}
+ let T=null,exact=false;const IW=x.intro?10:0;
+ /* ước tính mốc câu: thời lượng = số chữ × tốc độ đọc + khoảng ngừng theo dấu câu */
+ const NC=L.segs.map(s=>[...s.zh].filter(c=>HANC.test(c)).length),
+  INP=L.segs.map(s=>{const z=[...s.zh];return z.slice(0,-1).reduce((a,c)=>a+(/[。？！；]/.test(c)?0.45:/[，、：]/.test(c)?0.25:0),0)}),
+  AFT=L.segs.map((s,k)=>k===N-1?0:(/[。？！；]["”’]?$/.test(s.zh)?0.6:/[，、：]$/.test(s.zh)?0.32:0.2));
+ function estimate(d,a,b,noI){a=a||0.25;b=b||Math.max(a+1,d-0.3);const iw=noI?0:IW;let P=INP.reduce((x,y)=>x+y,0)+AFT.reduce((x,y)=>x+y,0)+(iw?0.7:0);const C=NC.reduce((x,y)=>x+y,0)+iw;
+  let sc=1,c=(b-a-P)/C;if(c<0.14){sc=Math.max(0,(b-a-0.14*C)/P);c=0.14}let t=a+iw*c+(iw?0.7*sc:0);T=NC.map((n,k)=>{const s=t;t+=n*c+INP[k]*sc;const e=t;t+=AFT[k]*sc;return {s,e,g:AFT[k]*sc}})}
  async function detect(){try{const r=await fetch(x.au,{mode:'cors'});if(!r.ok)return;const buf=await r.arrayBuffer();const AC=window.AudioContext||window.webkitAudioContext;const ac=new AC();const ab=await ac.decodeAudioData(buf);ac.close&&ac.close();
    const ch=ab.getChannelData(0),fr=Math.round(ab.sampleRate*0.02),E=[];for(let i=0;i+fr<=ch.length;i+=fr){let s=0;for(let j=i;j<i+fr;j++)s+=ch[j]*ch[j];E.push(Math.sqrt(s/fr))}
    const so=[...E].sort((a,b)=>a-b),thr=Math.max(so[Math.floor(so.length*0.1)]*2.5,so[so.length-1]*0.03),sil=E.map(e=>e<thr);
@@ -1198,9 +1203,9 @@ function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('
   if(au.readyState>=1)go();else au.addEventListener('loadedmetadata',go,{once:true})}
  function playSent(k){k=k==null?cur:k;started=true;st.rp[k]=(st.rp[k]||0)+1;
   if(!au){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(L.segs[k].zh);u.lang='zh-CN';u.rate=0.9*rate();speechSynthesis.speak(u);return}
-  const run=()=>{if(!T)estimate(au.duration);playRange(T[k].s-(exact?0.12:0.6),T[k].e+(exact?0.08:0.5))};
+  const run=()=>{if(!T)estimate(au.duration);const t=T[k];playRange(exact?t.s-0.12:Math.max(0,t.s-0.05),exact?t.e+0.08:t.e+Math.min(0.22,(t.g||0.3)*0.6))};
   if(T||au.readyState>=1)run();else au.addEventListener('loadedmetadata',run,{once:true})}
- function playAll(){if(!au)return;stop();const run=()=>{if(!T)estimate(au.duration);playRange(x.intro?Math.max(0,T[0].s-(exact?0.12:0.4)):0,null)};if(T||au.readyState>=1)run();else au.addEventListener('loadedmetadata',run,{once:true})}
+ function playAll(){if(!au)return;stop();const run=()=>{if(!T)estimate(au.duration);playRange(x.intro?Math.max(0,T[0].s-(exact?0.12:0.1)):0,null)};if(T||au.readyState>=1)run();else au.addEventListener('loadedmetadata',run,{once:true})}
  function toggle(){if(!au){playSent();return}if(isPlaying()){au.pause();return}if(au.currentTime>0&&stopAt!=null&&au.currentTime<stopAt){au.play().catch(()=>{});return}playSent()}
  function spd(){q('.lnspeed b').textContent=rl(rate());q('.lnspm').querySelectorAll('button').forEach(b=>b.setAttribute('aria-checked',+b.dataset.r===rate()))}
  function setRate(r){LN.rate=r;lnSave();if(au){au.playbackRate=r;au.defaultPlaybackRate=r}spd()}
