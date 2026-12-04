@@ -742,6 +742,24 @@ details.sec>summary svg.ic{width:28px;height:28px}
 #dict .lnfs{padding:8px 0;border-bottom:1px dashed var(--line)}#dict .lnfs .zh{font-size:1.25rem}#dict .lnfs .role{color:var(--accent);font-weight:700}
 @media(max-width:640px){#dict .lnmask{font-size:1.35rem}#dict .lngrid,#dict .lnlist{grid-template-columns:1fr}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Luyện nói (lý thuyết thi nói HSK 3.0, dữ liệu speak-theory.js) */
+#speak .spkban{background:linear-gradient(135deg,var(--lav-s),var(--blu-s));border:1px solid var(--lav-m)}#speak .spkban h2{margin:0 0 4px;color:var(--brand)}#speak .spkban p{margin:0;color:var(--ink);max-width:640px}
+#speak .spkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:12px}
+#speak .spkcard{text-align:left;border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);cursor:pointer;color:var(--ink);font:inherit;display:flex;flex-direction:column;gap:6px}
+#speak .spkcard:hover,#speak .spkcard:focus-visible{border-color:var(--lav);box-shadow:0 2px 10px rgba(115,86,232,.15);outline:0}
+#speak .spkn{font-weight:800;color:var(--lav);font-size:.8rem;letter-spacing:.04em}#speak .spkt{font-weight:700;color:var(--brand);line-height:1.35}
+#speak .spkg{color:var(--mute);font-size:.88rem;line-height:1.4}#speak .spktags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+#speak .vback{background:none;border:0;color:var(--accent);font-weight:700;cursor:pointer;padding:4px 0;font-size:.95rem}#speak .vback:hover{text-decoration:underline}
+#speak .spkh{margin:4px 0 8px;color:var(--brand);line-height:1.3}#speak .spkst{margin:0 0 8px;color:var(--mute);font-size:.85rem}
+#speak .spksec{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}#speak .spksec>h3{margin:0 0 6px;color:var(--brand);font-size:1.05rem}
+#speak .spkmd{line-height:1.7;overflow-wrap:anywhere}#speak .spkmd p{margin:.4em 0}#speak .spkmd h4,#speak .spkmd h5{margin:.9em 0 .3em;color:var(--brand)}
+#speak .spkmd ul,#speak .spkmd ol{margin:.4em 0;padding-left:1.4em}#speak .spkmd li{margin:.15em 0}
+#speak .spkmd blockquote{margin:.6em 0;padding:.3em .9em;border-left:3px solid var(--lav-m);background:var(--lav-s);border-radius:0 8px 8px 0}
+#speak .spkmd blockquote p{margin:.2em 0}#speak .spkmd hr{border:0;border-top:1px solid var(--line);margin:1em 0}
+#speak .spkmd code{background:var(--tile);border-radius:4px;padding:0 4px}#speak .spkmd a{color:var(--accent)}
+#speak .spktw{overflow-x:auto;margin:.6em 0}#speak .spkmd table{border-collapse:collapse;min-width:100%;font-size:.93rem}
+#speak .spkmd th,#speak .spkmd td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}#speak .spkmd th{background:var(--lav-s);color:var(--brand)}
 </style>
 </head>
 <body>
@@ -756,6 +774,7 @@ details.sec>summary svg.ic{width:28px;height:28px}
     <button role="tab" data-t="hz" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fl" d="M12 2 6.2 9.2h3.3L4.6 15.6h5.7V22h3.4v-6.4h5.7l-4.9-6.4h3.3z"/></svg><span>Chiết tự</span></button>
     <button role="tab" data-t="copy" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg><span>Luyện chép</span></button>
     <button role="tab" data-t="dict" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Luyện nghe</span></button>
+    <button role="tab" data-t="speak" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg><span>Luyện nói</span></button>
     <button role="tab" data-t="review" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="2.5"/><path d="M9 3v3M15 3v3M8.5 13.5l2.5 2.5 4.5-5"/></svg><span>Ôn tập</span></button>
   </nav>
   <div class="sbx">
@@ -944,6 +963,10 @@ details.sec>summary svg.ic{width:28px;height:28px}
   <form class="gs" id="gs" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gsq" class="zh" placeholder="Nhập chữ Hán cần tra…" aria-label="Tra chữ Hán (Chiết tự)" autocomplete="off"><button class="btn" type="submit">Tìm kiếm</button></form>
   <div id="hzbody"></div>
 </section>
+<section id="speak" hidden>
+ <div id="spkhome"></div>
+ <div id="spkview" hidden></div>
+</section>
 </main>
 </div>
 </div>
@@ -1019,7 +1042,7 @@ const th=localStorage.getItem('hanziai.theme');if(th)document.documentElement.da
 $('#theme').onclick=()=>{const dark=document.documentElement.dataset.theme?document.documentElement.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;const n=dark?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('hanziai.theme',n)}catch(e){}};
 
 /* Tabs */
-const HERO={vocab:['Từ vựng','Học chữ như trồng cây: gieo hôm nay, hái quả ngày sau'],hsk:['Kho HSK','Duyệt từ vựng HSK theo từng cấp và thêm vào sổ ôn'],grammar:['Ngữ pháp','Học các điểm ngữ pháp HSK kèm ví dụ và cách dùng'],trans:['Luyện dịch','Luyện dịch theo chủ đề và cấp độ HSK'],hz:['Chiết tự','Khám phá cấu tạo, ý nghĩa và cách ghi nhớ chữ Hán'],copy:['Luyện chép','Tập viết chữ Hán theo thứ tự nét và in trang luyện viết'],dict:['Luyện nghe','Nghe trọn đoạn hội thoại, đoạn văn và gõ lại từng chữ'],review:['Ôn tập','Ôn lại từ vựng đúng lúc với phương pháp lặp lại ngắt quãng'],data:['Dữ liệu','Sao lưu và khôi phục dữ liệu học tập của bạn']};
+const HERO={vocab:['Từ vựng','Học chữ như trồng cây: gieo hôm nay, hái quả ngày sau'],hsk:['Kho HSK','Duyệt từ vựng HSK theo từng cấp và thêm vào sổ ôn'],grammar:['Ngữ pháp','Học các điểm ngữ pháp HSK kèm ví dụ và cách dùng'],trans:['Luyện dịch','Luyện dịch theo chủ đề và cấp độ HSK'],hz:['Chiết tự','Khám phá cấu tạo, ý nghĩa và cách ghi nhớ chữ Hán'],copy:['Luyện chép','Tập viết chữ Hán theo thứ tự nét và in trang luyện viết'],dict:['Luyện nghe','Nghe trọn đoạn hội thoại, đoạn văn và gõ lại từng chữ'],speak:['Luyện nói','Lý thuyết thi nói HSK 3.0: 10 bài hướng dẫn từng dạng bài'],review:['Ôn tập','Ôn lại từ vựng đúng lúc với phương pháp lặp lại ngắt quãng'],data:['Dữ liệu','Sao lưu và khôi phục dữ liệu học tập của bạn']};
 function setHero(t){const h=HERO[t]||HERO.vocab;$('#heroT').textContent=h[0];$('#heroP').textContent=h[1];
   const I={vocab:'vocabulary',hsk:'hsk-library',grammar:'grammar',trans:'translation',hz:'character-analysis',copy:'copywriting',dict:'dictation',review:'review'}[t];
   $('#heroIco').hidden=!I;$('#heroIco').innerHTML=I?'<img src="tab-'+I+'.webp" alt="" width="96" height="96">':''}
@@ -1027,7 +1050,7 @@ setHero('vocab');
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{setHero(b.dataset.t);
   document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
   document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==b.dataset.t);
-  if(b.dataset.t==='hz')hzTab();window.scrollTo(0,0);if(b.dataset.t==='review')rstart();if(b.dataset.t==='vocab'&&$('#vmain').hidden){vShow('vmain');vlist()}if(b.dataset.t==='grammar')grender();if(b.dataset.t==='dict')dictTab();
+  if(b.dataset.t==='hz')hzTab();window.scrollTo(0,0);if(b.dataset.t==='review')rstart();if(b.dataset.t==='vocab'&&$('#vmain').hidden){vShow('vmain');vlist()}if(b.dataset.t==='grammar')grender();if(b.dataset.t==='dict')dictTab();if(b.dataset.t==='speak'&&window.spkTab)spkTab();
 });
 
 /* Vocab – Sổ từ của tôi (dữ liệu: S.words trong hanziai.v1; không đổi cấu trúc, chỉ thêm trường tuỳ chọn lapse/rv) */
@@ -2661,6 +2684,58 @@ function show(){if(!loaded){load(show);return}if(T.mode&&MODES.some(m=>m.k===T.m
  if(window.TR_INDEX&&window.TR_TOPICS){const t=txF().t;if(t&&txAll().some(e=>e.t===t&&txPass(e,txF()))){topicStart(t);return}thome();return}
  home()}
 document.querySelectorAll('#tabs button').forEach(b=>{if(b.dataset.t==='trans')b.addEventListener('click',show)});
+})();
+</script>
+<script>
+/* Luyện nói: lý thuyết thi nói HSK 3.0. Dữ liệu window.SPEAK_THEORY (speak-theory.js, nạp khi mở tab). Không lưu tiến độ, không audio. */
+(function(){
+const q=s=>document.querySelector(s);
+const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function inl(t){
+ const L=[];t=t.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,a,u)=>{L.push([a,u]);return '\u0001'+(L.length-1)+'\u0002'});
+ t=E(t).replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g,(m,a,u)=>{L.push([u,u.replace(/&amp;/g,'&')]);return a+'\u0001'+(L.length-1)+'\u0002'});
+ t=t.replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\*([^*\n]+)\*/g,'<i>$1</i>');
+ return t.replace(/\u0001(\d+)\u0002/g,(m,i)=>{const l=L[+i];return '<a href="'+E(l[1])+'" target="_blank" rel="noopener noreferrer">'+E(l[0])+'</a>'}).replace(/\\\|/g,'|')}
+const cells=r=>r.trim().replace(/^\||\|$/g,'').split(/(?<!\\)\|/).map(c=>c.trim());
+function md(src){
+ const ln=String(src||'').split('\n');let o='',i=0;
+ while(i<ln.length){let l=ln[i];
+  if(!l.trim()){i++;continue}
+  if(/^\s*---+\s*$/.test(l)){o+='<hr>';i++;continue}
+  let m=l.match(/^(#{3,6})\s+(.*)/);if(m){o+='<h4>'+inl(m[2])+'</h4>';i++;continue}
+  if(/^>/.test(l)){const b=[];while(i<ln.length&&/^>/.test(ln[i])){b.push(ln[i].replace(/^>\s?/,''));i++}o+='<blockquote>'+md(b.join('\n'))+'</blockquote>';continue}
+  if(/^\s*\|/.test(l)&&i+1<ln.length&&/^\s*\|[\s:|-]+\|\s*$/.test(ln[i+1])){const h=cells(l);i+=2;let t='<div class="spktw"><table><thead><tr>'+h.map(c=>'<th>'+inl(c)+'</th>').join('')+'</tr></thead><tbody>';
+   while(i<ln.length&&/^\s*\|/.test(ln[i])){t+='<tr>'+cells(ln[i]).map(c=>'<td>'+inl(c)+'</td>').join('')+'</tr>';i++}o+=t+'</tbody></table></div>';continue}
+  if(/^\s*([-*]|\d+\.)\s+/.test(l)){const ord=/^\s*\d+\./.test(l);const base=l.match(/^\s*/)[0].length;let t=ord?'<ol>':'<ul>';
+   while(i<ln.length&&/^\s*([-*]|\d+\.)\s+/.test(ln[i])&&ln[i].match(/^\s*/)[0].length>=base){
+    const cur=ln[i].match(/^\s*/)[0].length;if(cur>base){const sub=[];while(i<ln.length&&/^\s*([-*]|\d+\.)\s+/.test(ln[i])&&ln[i].match(/^\s*/)[0].length>base){sub.push(ln[i]);i++}t=t.replace(/<\/li>$/,'')+md(sub.join('\n'))+'</li>';continue}
+    t+='<li>'+inl(ln[i].replace(/^\s*([-*]|\d+\.)\s+/,''))+'</li>';i++}
+   o+=t+(ord?'</ol>':'</ul>');continue}
+  const p=[];while(i<ln.length&&ln[i].trim()&&!/^(#{3,6}\s|>|\s*---+\s*$)/.test(ln[i])&&!/^\s*\|/.test(ln[i])&&!/^\s*([-*]|\d+\.)\s+/.test(ln[i])){p.push(ln[i]);i++}
+  if(!p.length){o+='<p>'+inl(l)+'</p>';i++}else o+='<p>'+p.map(inl).join('<br>')+'</p>'}
+ return o}
+const lvTxt=l=>{const a=l.levels||[];const r=a.length>1&&a[a.length-1]-a[0]===a.length-1?'HSK '+a[0]+'–'+a[a.length-1]:'HSK '+a.join(', ');return r+(l.levelNote?' ('+l.levelNote+')':'')};
+const short=l=>{let g=(l.goal||'').replace(/\s+/g,' ').trim();if(!g){const s=(l.sections||[])[0];g=s?s.md.replace(/[#>*`|\-]/g,' ').replace(/\s+/g,' ').trim():''}return g.length>150?g.slice(0,147).replace(/\s\S*$/,'')+'…':g};
+const lessons=()=>(window.SPEAK_THEORY&&window.SPEAK_THEORY.lessons)||[];
+function home(){
+ q('#spkview').hidden=true;q('#spkhome').hidden=false;
+ const L=lessons();
+ q('#spkhome').innerHTML='<div class="card spkban"><h2>Luyện nói 口语</h2><p>Lý thuyết thi nói HSK 3.0 qua 10 bài: cấu trúc đề, kỹ năng nói nền và cách làm từng dạng bài. Bài nháp do Hanzi AI biên soạn, chưa phải tài liệu chính thức; mục có nhãn 🔎 cần người có chuyên môn xác nhận.</p></div>'
+  +'<div class="spkgrid">'+L.map((l,k)=>'<button class="spkcard" data-i="'+k+'"><span class="spkn">BÀI '+l.order+'</span><span class="spkt">'+E(l.title.replace(/^Bài\s*\d+\.\s*/,''))+'</span><span class="spkg">'+E(short(l))+'</span><span class="spktags"><span class="tag">'+E(lvTxt(l))+'</span><span class="tag">'+E(l.reviewStatus||'')+'</span></span></button>').join('')+'</div>';
+ q('#spkhome').querySelectorAll('.spkcard').forEach(b=>b.onclick=()=>open(+b.dataset.i))}
+function open(k){
+ const l=lessons()[k];if(!l)return;
+ q('#spkhome').hidden=true;const v=q('#spkview');v.hidden=false;
+ v.innerHTML='<div class="card"><button class="vback" id="spkback">← Luyện nói</button><h2 class="spkh">'+E(l.title)+'</h2><p class="spkst"><span class="tag">'+E(lvTxt(l))+'</span> <span class="tag">'+E(l.reviewStatus||'')+'</span></p>'
+  +(l.intro&&l.intro.trim()?'<div class="spkmd">'+md(l.intro)+'</div>':'')
+  +(l.sections||[]).map(s=>'<div class="spksec"><h3>'+E(s.heading)+'</h3><div class="spkmd">'+md(s.md)+'</div></div>').join('')
+  +'<p style="margin-top:16px"><button class="vback" id="spkback2">← Luyện nói</button></p></div>';
+ q('#spkback').onclick=q('#spkback2').onclick=()=>{home();window.scrollTo(0,0)};window.scrollTo(0,0)}
+window.spkTab=function(){
+ const go=()=>{if(!lessons().length){q('#spkhome').innerHTML='<div class="card"><p class="c">Chưa nạp được dữ liệu Luyện nói. Hãy kiểm tra file speak-theory.js.</p></div>';return}
+  if(q('#spkview').hidden)home()};
+ if(window.SPEAK_THEORY)return go();
+ const s=document.createElement('script');s.src='speak-theory.js?v=20261204a';s.onload=s.onerror=go;document.head.appendChild(s)};
 })();
 </script>
 
