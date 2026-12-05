@@ -442,6 +442,22 @@ details.sec>summary svg.ic{width:28px;height:28px}
 #hero{padding-right:24px!important}
 @media(max-width:900px){.sb>#theme{top:4px;right:2px;width:42px;height:42px}}
 @media(max-width:900px){.ck .dots{gap:3px}.ck .dot{width:16px!important;height:16px!important;font-size:.55rem}.ck .dot.gift{font-size:.7rem}}
+/* Thanh điều hướng chuyển lên đầu, nằm ngang (theo yêu cầu bố cục mới) — áp dụng mọi kích thước màn hình */
+.app{grid-template-columns:1fr!important;max-width:1400px}
+.sb{position:sticky;top:0;z-index:30;display:flex!important;flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 16px;max-height:none;overflow:visible;background:var(--card);padding:10px 16px;margin:0 0 16px;border-radius:0 0 18px 18px;box-shadow:var(--sh)}
+.sb .brand{flex-direction:row;gap:10px;text-align:left;padding:0;order:1;flex:none}
+.sb .brand img{width:38px;height:auto}
+.sb .brand h1{font-size:1.1rem;margin:0;line-height:1.1}
+.sb .brand small{font-size:.66rem;line-height:1.2}
+.sb #tabs{flex-direction:row!important;flex:1 1 auto;overflow-x:auto;gap:4px;order:2;scrollbar-width:none;padding:2px 2px}
+.sb #tabs::-webkit-scrollbar{display:none}
+.sb #tabs button{flex:none;padding:8px 12px;font-size:.88rem;gap:7px;border-radius:10px}
+.sb #tabs button svg{width:19px;height:19px}
+.sb>#theme{position:static!important;order:3;flex:none;margin-left:4px}
+.sb .sbx{flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:10px;width:100%;order:4}
+.sb .sbx .sbc{flex:1 1 200px}
+.sb .sbx .deco{display:none}
+@media(max-width:760px){.sb .brand small{display:none}.sb .sbx .sbc.bk{flex-basis:100%}}
 .hemo{font-size:50px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;filter:drop-shadow(0 3px 4px rgba(60,50,140,.18))}
 @media(max-width:640px){.hemo{font-size:36px}}
 /* icon tab trên banner (bộ Hanzial Tab UI Asset Kit) */
@@ -575,11 +591,8 @@ details.sec>summary svg.ic{width:28px;height:28px}
 #review .rv-tip b{font-size:.82rem;color:var(--brand)}
 #review .rv-tip p{margin:2px 0 0;font-size:.78rem;color:var(--mute)}
 #review .rv-side-deco{width:86px;object-fit:contain;margin:10px 0 28px;z-index:1;opacity:.95}
-#review .rv-headrow{display:flex;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(135deg,var(--lav-s),var(--blu-s));border-color:var(--lav-m)}
-#review .rv-title{margin:0;font-size:1.3rem;color:var(--brand);display:flex;align-items:center;gap:8px}
-#review .rv-target{font-size:1.3rem}
-#review .rv-cal{width:150px;border-radius:14px;flex:none;object-fit:contain}
-#review .rv-stats{display:grid;grid-template-columns:repeat(4,1fr) minmax(76px,.9fr);gap:10px;align-items:center}
+#review .rv-cal{width:100%;max-width:150px;border-radius:14px;object-fit:contain;justify-self:center}
+#review .rv-stats{display:grid;grid-template-columns:repeat(4,1fr) minmax(76px,.9fr) minmax(110px,1.2fr);gap:10px;align-items:center}
 #review .rv-s{background:var(--tile);border-radius:14px;padding:8px 4px;text-align:center;transition:transform .15s}
 #review .rv-s:hover{transform:translateY(-2px)}
 #review .rv-s img{width:30px;height:30px;object-fit:contain}
@@ -604,9 +617,14 @@ details.sec>summary svg.ic{width:28px;height:28px}
 #review .rv-f{display:flex;flex-direction:column;gap:4px;font-size:.8rem;color:var(--mute);flex:1;min-width:120px}
 #review .rv-f select{border-radius:10px}
 #review .rv-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-#review .rv-mode{background:var(--tile);border:2px solid transparent;border-radius:16px;padding:12px 6px 10px;cursor:pointer;text-align:center;font-weight:600;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .15s,border-color .15s,box-shadow .15s;font-size:.84rem}
+#review .rv-mode{background:var(--tile);border:2.5px solid transparent;border-radius:16px;padding:12px 6px 10px;cursor:pointer;text-align:center;font-weight:600;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .15s,border-color .15s,box-shadow .15s;font-size:.84rem}
 #review .rv-mode:hover{transform:translateY(-3px);box-shadow:var(--sh)}
-#review .rv-mode.active{border-color:var(--lav);background:var(--lav-s)}
+#review .rv-mode[data-m=card]{background:var(--blu-s)}
+#review .rv-mode[data-m=mcz]{background:var(--okb)}
+#review .rv-mode[data-m=mcp]{background:var(--lav-s)}
+#review .rv-mode[data-m=card].active{border-color:var(--accent)}
+#review .rv-mode[data-m=mcz].active{border-color:var(--ok2)}
+#review .rv-mode[data-m=mcp].active{border-color:var(--lav)}
 #review .rv-mode .rv-mimg{width:64px;height:78px;object-fit:contain;margin-bottom:2px}
 #review .rv-mode b{line-height:1.25}
 #review .rv-mode small{color:var(--mute);font-weight:400;font-size:.68rem;margin-top:2px}
@@ -631,7 +649,7 @@ details.sec>summary svg.ic{width:28px;height:28px}
 #review .rv-pmascot{position:absolute;right:10px;bottom:6px;width:76px;object-fit:contain;opacity:.95;pointer-events:none}
 @media(max-width:500px){#review .rv-progress{padding-right:16px}#review .rv-pmascot{position:static;display:block;margin:10px auto 0}}
 @media(max-width:860px){#review .rv-grid{grid-template-columns:1fr}#review .rv-side{flex-direction:row;flex-wrap:wrap;justify-content:center;padding-top:14px}#review .rv-deco-mtn{display:none}#review .rv-cols2{grid-template-columns:1fr}}
-@media(max-width:560px){#review .rv-stats{grid-template-columns:repeat(2,1fr)}#review .rv-ring{grid-column:span 2;margin:4px auto}#review .rv-modes{grid-template-columns:1fr}#review .rv-headrow{flex-wrap:wrap}#review .rv-cal{width:120px}#review .rv-pmascot{width:56px}}
+@media(max-width:560px){#review .rv-stats{grid-template-columns:repeat(2,1fr)}#review .rv-ring{grid-column:span 2;margin:4px auto}#review .rv-cal{grid-column:span 2;max-width:150px}#review .rv-modes{grid-template-columns:1fr}#review .rv-pmascot{width:56px}}
 #vocab .stdone{text-align:center;padding:20px 0}#vocab .stdone h3{color:var(--brand);margin:0 0 6px}
 @media(max-width:800px){#vocab .vres{grid-template-columns:1fr}#vocab .vlist{max-height:260px}}
 @media(max-width:640px){#vocab .vsec{padding:14px}#vocab .nbstats{grid-template-columns:repeat(2,1fr)}
@@ -984,11 +1002,6 @@ details.sec>summary svg.ic{width:28px;height:28px}
   </aside>
 
   <div class="rv-main">
-    <div class="card rv-headrow">
-      <div><h2 class="rv-title"><span class="rv-target" aria-hidden="true">🎯</span>Ôn tập</h2><p class="c" style="margin:2px 0 0;text-align:left">Củng cố kiến thức, ghi nhớ lâu hơn</p></div>
-      <img src="assets/review/icons/icon-review-calendar.webp" alt="Lịch ôn gợi ý: ôn lại sau 3, 7, 14, 30, 60 ngày" class="rv-cal" loading="lazy">
-    </div>
-
     <div class="card rv-stats" id="rstats" aria-live="polite"></div>
 
     <div class="rv-cols2">
@@ -1247,7 +1260,8 @@ function rstatRender(){const r=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};const el=$(
     `<div class="rv-s rv-s2"><img src="${RI}icon-correct.webp" alt=""><b>${r.r}</b><small>Nhớ rõ</small></div>`+
     `<div class="rv-s rv-s3"><img src="${RI}icon-unsure.webp" alt=""><b>${r.h}</b><small>Hơi nhớ</small></div>`+
     `<div class="rv-s rv-s4"><img src="${RI}icon-wrong.webp" alt=""><b>${r.f}</b><small>Chưa nhớ</small></div>`+
-    `<div class="rv-ring" style="--p:${pct}"><svg viewBox="0 0 70 70"><circle cx="35" cy="35" r="28"/><circle cx="35" cy="35" r="28" style="stroke-dasharray:${2*Math.PI*28};stroke-dashoffset:${2*Math.PI*28*(1-pct/100)}"/></svg><div class="rv-ringt"><b>${pct}%</b><small>phiên này${R.total?' ('+R.done+'/'+R.total+')':''}</small></div></div>`;
+    `<div class="rv-ring" style="--p:${pct}"><svg viewBox="0 0 70 70"><circle cx="35" cy="35" r="28"/><circle cx="35" cy="35" r="28" style="stroke-dasharray:${2*Math.PI*28};stroke-dashoffset:${2*Math.PI*28*(1-pct/100)}"/></svg><div class="rv-ringt"><b>${pct}%</b><small>phiên này${R.total?' ('+R.done+'/'+R.total+')':''}</small></div></div>`+
+    `<img src="${RI}icon-review-calendar.webp" alt="Lịch ôn gợi ý: ôn lại sau 3, 7, 14, 30, 60 ngày" class="rv-cal">`;
 }
 /* Cần ôn lại: 3 nhóm suy ra từ dữ liệu thật (box/lapse) đã có sẵn, không thêm dữ liệu mới */
 function rgCounts(){const lv=$('#rl').value;const W=S.words.filter(w=>!lv||w.l===lv);
