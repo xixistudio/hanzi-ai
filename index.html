@@ -195,7 +195,7 @@ textarea{min-height:90px}
 .ib svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 main{min-width:0;max-width:none;margin:0;padding:0}
 main>section{max-width:900px;margin-left:auto;margin-right:auto}
-main>section#hz{max-width:none}
+main>section#hz,main>section#review{max-width:none}
 body.wide main>section{max-width:1180px}
 /* ===== Tab Chiết tự ===== */
 #hero{position:relative;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:linear-gradient(90deg,var(--hero) 0%,var(--hero) 42%,transparent 78%),url(hz-banner.jpg) right center/auto 100% no-repeat,var(--hero);padding:16px 26px;display:flex;align-items:center;gap:18px;margin-bottom:16px;min-height:96px;box-shadow:var(--sh)}
@@ -571,76 +571,110 @@ details.sec>summary svg.ic{width:28px;height:28px}
 #review .qo.right{border-color:var(--ok2);background:var(--okb);color:var(--okt);font-weight:600}
 #review .qo.wrong{border-color:var(--seal);background:color-mix(in srgb,var(--seal) 10%,var(--card));color:var(--seal)}
 #review .qo:disabled{cursor:default}
-/* Ôn tập — dashboard pastel cartoon, linh vật gấu trúc */
+/* Ôn tập — dashboard pastel cartoon. Bố cục 2 cột riêng cho tab này: cột trái hẹp (~18-19%)
+   + nội dung chính (~81-82%), độc lập với khung .sb/.mw dùng chung các tab khác. */
 #review{position:relative}
-/* Khung cổ vũ: thay chỗ widget Điểm danh/Tiến độ học ở sidebar khi đang ở tab Ôn tập */
-.sb-review-cheer{display:none}
-body.t-review .sb .sbx{display:none}
-body.t-review .sb-review-cheer{display:flex;flex-direction:column;align-items:center;text-align:center;background:linear-gradient(160deg,var(--lav-s) 0%,var(--blu-s) 55%,var(--ck2) 100%);border-color:var(--lav-m);padding:18px 10px}
-.sb-review-cheer .rv-bubble{position:relative;background:var(--card);border:1.5px solid var(--lav-m);border-radius:16px;padding:8px 12px;font-size:.82rem;font-weight:600;color:var(--brand);margin:0 6px 14px;box-shadow:var(--sh)}
-.sb-review-cheer .rv-bubble::after{content:"";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);border:8px solid transparent;border-top-color:var(--card)}
-.sb-review-cheer .rv-mascot{width:82%;max-width:190px;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(80,60,160,.25))}
-.sb-review-cheer .rv-tip{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--sun);border:1px solid var(--sun-b);border-radius:14px;padding:10px 12px;margin:16px 4px 0}
-.sb-review-cheer .rv-tip-ic{width:26px;height:26px;flex:none;margin-top:1px}
-.sb-review-cheer .rv-tip b{font-size:.82rem;color:var(--brand)}
-.sb-review-cheer .rv-tip p{margin:2px 0 0;font-size:.78rem;color:var(--mute)}
-@media(max-width:900px){body.t-review .sb-review-cheer{padding:16px 14px}.sb-review-cheer .rv-mascot{max-width:150px}}
-#review .rv-cal{width:100%;max-width:130px;border-radius:14px;object-fit:contain;justify-self:center}
-#review .rv-stats{display:grid;grid-template-columns:repeat(4,1fr) minmax(76px,.9fr) minmax(110px,1.2fr);gap:10px;align-items:center}
-#review .rv-s{background:var(--tile);border-radius:14px;padding:8px 4px;text-align:center;transition:transform .15s}
+body.t-review .sb{display:none}
+body.t-review .app{grid-template-columns:minmax(0,1fr)}
+#review .rv-dash{display:grid;grid-template-columns:minmax(190px,19%) 1fr;gap:20px;align-items:stretch;max-width:1400px;margin:0 auto}
+#review .rv-right{display:flex;flex-direction:column;gap:16px;min-width:0}
+
+/* Cột trái: nền pastel xanh nhạt + phong cảnh trang trí (tái dùng ảnh decor có sẵn) */
+#review .rv-left{position:sticky;top:16px;display:flex;flex-direction:column;align-items:center;text-align:center;
+  border:1px solid var(--line);border-radius:22px;padding:20px 12px;overflow:hidden;min-height:560px;
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,.15) 40%,rgba(180,220,190,.35) 100%),
+    url(assets/review/decor/decor-mountains.webp) center 70% / 160% no-repeat,
+    linear-gradient(180deg,var(--blu-s) 0%,var(--ck2) 100%)}
+#review .rv-bubble{position:relative;z-index:1;background:var(--card);border:1.5px solid var(--lav-m);border-radius:16px;padding:10px 14px;font-size:.84rem;font-weight:600;color:var(--brand);margin:0 2px 16px;box-shadow:var(--sh)}
+#review .rv-bubble::after{content:"";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);border:8px solid transparent;border-top-color:var(--card)}
+#review .rv-mascot{position:relative;z-index:1;width:92%;max-width:190px;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(80,60,160,.25))}
+#review .rv-tip{position:relative;z-index:1;display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;box-sizing:border-box;background:var(--sun);border:1px solid var(--sun-b);border-radius:16px;padding:12px 14px;margin:16px 0 0}
+#review .rv-tip-ic{width:26px;height:26px;flex:none;margin-top:1px}
+#review .rv-tip b{font-size:.82rem;color:var(--brand)}
+#review .rv-tip p{margin:3px 0 0;font-size:.78rem;color:var(--mute)}
+
+/* Khung hero lớn: tiêu đề + lịch gợi ý + thống kê + nút bắt đầu, trong CÙNG một khối */
+#review .rv-hero{border:1px solid var(--line);border-radius:22px;padding:18px 22px 22px;background:linear-gradient(120deg,var(--hero) 0%,var(--sun) 55%,var(--lav-s) 100%)}
+#review .rv-hero-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+#review .rv-hero-title{display:flex;align-items:center;gap:12px}
+#review .rv-hero-ico{width:50px;height:50px;flex:none;border-radius:16px;background:var(--card);display:flex;align-items:center;justify-content:center;box-shadow:var(--sh)}
+#review .rv-hero-ico img{width:30px;height:30px;object-fit:contain}
+#review .rv-hero-title h2{margin:0;font-size:1.3rem;color:var(--brand)}
+#review .rv-hero-title p{margin:2px 0 0;color:var(--mute);font-size:.88rem}
+#review .rv-cal{display:flex;align-items:center;gap:8px;flex:none;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 16px 8px 8px;box-shadow:var(--sh)}
+#review .rv-cal-ic{width:28px;height:28px;object-fit:contain;flex:none}
+#review .rv-cal span{color:var(--brand);font-size:.82rem;font-weight:600;white-space:nowrap}
+#review .rv-hero-bottom{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#review .rv-stats{flex:1;min-width:0;display:grid;grid-template-columns:repeat(4,1fr) minmax(110px,1fr);gap:12px;align-items:center}
+#review .rv-s{background:var(--card);border-radius:16px;padding:12px 6px;text-align:center;transition:transform .15s;box-shadow:var(--sh)}
 #review .rv-s:hover{transform:translateY(-2px)}
 #review .rv-s img{width:30px;height:30px;object-fit:contain}
-#review .rv-s b{display:block;font-size:1.25rem;line-height:1.2}
-#review .rv-s small{color:var(--mute);font-size:.68rem}
+#review .rv-s b{display:block;font-size:1.35rem;line-height:1.2;margin-top:4px}
+#review .rv-s small{color:var(--mute);font-size:.66rem}
 #review .rv-s1{background:var(--blu-s)}
 #review .rv-s2{background:var(--okb)}
 #review .rv-s3{background:var(--sun)}
-#review .rv-s4{background:color-mix(in srgb,#ef5fa3 14%,var(--tile))}
-#review .rv-ring{position:relative;width:70px;height:70px;margin:0 auto}
-#review .rv-ring svg{width:70px;height:70px;transform:rotate(-90deg)}
+#review .rv-s4{background:color-mix(in srgb,#ef5fa3 14%,var(--card))}
+#review .rv-ring{position:relative;width:78px;height:78px;margin:0 auto}
+#review .rv-ring svg{width:78px;height:78px;transform:rotate(-90deg)}
 #review .rv-ring circle{fill:none;stroke-width:7}
 #review .rv-ring circle:first-child{stroke:var(--line)}
 #review .rv-ring circle:last-child{stroke:var(--ok2);stroke-linecap:round;transition:stroke-dashoffset .4s}
 #review .rv-ringt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 #review .rv-ringt b{font-size:.92rem;line-height:1.1}
 #review .rv-ringt small{font-size:.55rem;color:var(--mute)}
+#review .rv-start{flex:none;background:linear-gradient(135deg,#ff9a3c,#ff6f3c);color:#fff;font-size:1rem;padding:16px 30px;border-radius:99px;box-shadow:0 6px 16px rgba(255,122,60,.35);transition:transform .15s,box-shadow .15s}
+#review .rv-start:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 8px 20px rgba(255,122,60,.45)}
+#review .rv-start:active{transform:translateY(0) scale(.98)}
+
 #review .rv-cols2{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;align-items:start}
-#review .rv-h3{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-size:1rem;color:var(--brand)}
-#review .rv-h3i{width:24px;height:24px;object-fit:contain;border-radius:7px}
+#review .rv-h3{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-size:1.02rem;color:var(--brand)}
+#review .rv-h3i{width:22px;height:22px;object-fit:contain;border-radius:7px}
 #review .rv-filter{background:linear-gradient(135deg,var(--card),var(--hero))}
-#review .rv-f{display:flex;flex-direction:column;gap:4px;font-size:.8rem;color:var(--mute);flex:1;min-width:120px}
+#review .rv-frow{display:flex;flex-wrap:wrap;gap:10px 16px;margin:0 0 14px}
+#review .rv-f{display:flex;flex-direction:column;gap:4px;font-size:.78rem;color:var(--mute);flex:1;min-width:110px}
 #review .rv-f select{border-radius:10px}
-#review .rv-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-#review .rv-mode{background:var(--tile);border:2.5px solid transparent;border-radius:16px;padding:12px 6px 10px;cursor:pointer;text-align:center;font-weight:600;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .15s,border-color .15s,box-shadow .15s;font-size:.84rem}
-#review .rv-mode:hover{transform:translateY(-3px);box-shadow:var(--sh)}
+#review .rv-dirinline{max-width:200px;margin:14px 0 0}
+#review .rv-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#review .rv-mode{background:var(--tile);border:2px solid transparent;border-radius:18px;padding:14px 6px 10px;cursor:pointer;text-align:center;font-weight:600;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:3px;transition:transform .15s,border-color .15s,box-shadow .15s;font-size:.82rem;box-shadow:var(--sh)}
+#review .rv-mode:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(80,60,160,.15)}
 #review .rv-mode[data-m=card]{background:var(--blu-s)}
 #review .rv-mode[data-m=mcz]{background:var(--okb)}
 #review .rv-mode[data-m=mcp]{background:var(--lav-s)}
-#review .rv-mode[data-m=card].active{border-color:var(--accent)}
-#review .rv-mode[data-m=mcz].active{border-color:var(--ok2)}
-#review .rv-mode[data-m=mcp].active{border-color:var(--lav)}
-#review .rv-mode .rv-mimg{width:72px;height:72px;object-fit:contain;margin-bottom:2px}
+#review .rv-mode[data-m=card].active{border-color:#5b7cf0;box-shadow:0 0 0 3px rgba(91,124,240,.18)}
+#review .rv-mode[data-m=mcz].active{border-color:#2fa76a;box-shadow:0 0 0 3px rgba(47,167,106,.18)}
+#review .rv-mode[data-m=mcp].active{border-color:#8a6fe0;box-shadow:0 0 0 3px rgba(138,111,224,.18)}
+#review .rv-mode .rv-mimg{width:64px;height:64px;object-fit:contain;margin-bottom:2px}
+#review .rv-mimg-hanzi{position:relative;width:64px;height:64px;display:flex;align-items:center;justify-content:center;margin-bottom:2px}
+#review .rv-mimg-hanzi b{font-size:2rem;color:#1f7a45}
+#review .rv-mimg-hanzi svg{position:absolute;right:-4px;bottom:-4px;width:24px;height:24px}
 #review .rv-mode b{line-height:1.25}
 #review .rv-mode small{color:var(--mute);font-weight:400;font-size:.68rem;margin-top:2px}
-#review .rv-start{background:linear-gradient(135deg,#ff9a3c,#ff6f3c);color:#fff;font-size:1.02rem;padding:12px 28px;border-radius:99px;box-shadow:0 6px 16px rgba(255,122,60,.35);transition:transform .15s,box-shadow .15s}
-#review .rv-start:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 8px 20px rgba(255,122,60,.45)}
-#review .rv-start:active{transform:translateY(0) scale(.98)}
-#review .rv-redo{background:linear-gradient(160deg,var(--card),color-mix(in srgb,var(--seal) 6%,var(--card)))}
-#review .rv-redo-row{display:flex;align-items:center;gap:8px;padding:8px 6px;border-radius:10px;cursor:pointer;font-size:.86rem}
+#review .rv-redo{background:linear-gradient(160deg,var(--card),color-mix(in srgb,var(--seal) 7%,var(--card)));border-radius:20px}
+#review .rv-redo-row{display:flex;align-items:center;gap:10px;padding:10px 8px;border-radius:12px;cursor:pointer;font-size:.86rem}
 #review .rv-redo-row:hover{background:var(--tile)}
-#review .rv-redo-row input{width:auto}
-#review .rv-redo-row b{margin-left:auto;font-size:.95rem}
-#review .rv-ri{width:22px;height:22px;object-fit:contain;flex:none;border-radius:6px}
+#review .rv-redo-row input{width:auto;margin:0}
+#review .rv-redo-row b{margin-left:auto;font-size:1rem}
+#review .rv-dot{width:11px;height:11px;border-radius:50%;flex:none}
+#review .rv-dot-r{background:var(--seal)}
+#review .rv-dot-o{background:#f2a93b}
+#review .rv-dot-b{background:#5b7cf0}
 #review .rv-box #rbox{min-height:40px}
-#review .rv-progress{position:relative;overflow:hidden;padding-right:100px}
+#review .rv-progress{border-radius:20px}
+#review .rv-prog-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+#review .rv-prog-more{color:var(--accent);font-size:.84rem;font-weight:600;cursor:default}
 #review .rv-pbar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--line);margin-bottom:10px}
 #review .rv-pseg{height:100%;transition:width .4s}
-#review .rv-prow{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.84rem;color:var(--mute)}
+#review .rv-prow{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.84rem;color:var(--mute);margin-bottom:10px}
 #review .rv-prow b{color:var(--ink)}
-#review .rv-pmascot{position:absolute;right:10px;bottom:6px;width:76px;object-fit:contain;opacity:.95;pointer-events:none}
-@media(max-width:500px){#review .rv-progress{padding-right:16px}#review .rv-pmascot{position:static;display:block;margin:10px auto 0}}
+#review .rv-prog-body{display:flex;align-items:flex-end;gap:16px}
+#review .rv-pmascot{flex:none;width:96px;object-fit:contain;opacity:.98}
+#review .rv-chart{flex:1;min-width:0;background:var(--tile);border-radius:16px;padding:6px 14px;display:flex;align-items:center}
+@media(max-width:1100px){#review .rv-dash{grid-template-columns:1fr}#review .rv-left{position:static;min-height:0;flex-direction:row;justify-content:center;flex-wrap:wrap;gap:14px;padding:16px}#review .rv-bubble,#review .rv-tip{margin:0}#review .rv-mascot{max-width:150px}}
+@media(max-width:900px){#review .rv-stats{grid-template-columns:repeat(2,1fr)}#review .rv-ring{grid-column:span 2;margin:4px auto}#review .rv-hero-bottom{flex-direction:column;align-items:stretch}#review .rv-start{width:100%}}
 @media(max-width:860px){#review .rv-cols2{grid-template-columns:1fr}}
-@media(max-width:560px){#review .rv-stats{grid-template-columns:repeat(2,1fr)}#review .rv-ring{grid-column:span 2;margin:4px auto}#review .rv-cal{grid-column:span 2;max-width:130px}#review .rv-modes{grid-template-columns:1fr}#review .rv-pmascot{width:56px}}
+@media(max-width:600px){#review .rv-prog-body{flex-direction:column;align-items:center}#review .rv-chart{width:100%}#review .rv-modes{grid-template-columns:1fr}#review .rv-mode .rv-mimg,#review .rv-mimg-hanzi{width:56px;height:56px}}
 #vocab .stdone{text-align:center;padding:20px 0}#vocab .stdone h3{color:var(--brand);margin:0 0 6px}
 @media(max-width:800px){#vocab .vres{grid-template-columns:1fr}#vocab .vlist{max-height:260px}}
 @media(max-width:640px){#vocab .vsec{padding:14px}#vocab .nbstats{grid-template-columns:repeat(2,1fr)}
@@ -877,14 +911,6 @@ body.t-review .sb-review-cheer{display:flex;flex-direction:column;align-items:ce
     </details>
     <div class="sbc deco" aria-hidden="true"><img src="hz-pagoda.jpg" alt="" width="200" height="125" loading="lazy"></div>
   </div>
-  <div class="sbc sb-review-cheer" id="rvCheer">
-    <div class="rv-bubble">Cùng ôn tập để tiến bộ hơn nhé!</div>
-    <img src="assets/review/pandas/panda-reading.png" alt="Gấu trúc Hanzi AI đang đọc sách" class="rv-mascot" loading="lazy">
-    <div class="rv-tip">
-      <svg class="rv-tip-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21h6M9.5 17h5M12 3a6 6 0 0 0-3.2 11.1c.6.4 1 1 1.1 1.7l.1.7h4l.1-.7c.1-.7.5-1.3 1.1-1.7A6 6 0 0 0 12 3Z" fill="#ffd978" stroke="#e8a93b" stroke-width="1.3" stroke-linejoin="round"/></svg>
-      <div><b>Mẹo nhỏ</b><p>Ôn tập đều đặn mỗi ngày giúp bạn ghi nhớ lâu hơn!</p></div>
-    </div>
-  </div>
 </aside>
 <div class="mw">
 <div class="hero" id="hero"><span class="hico" id="heroIco" aria-hidden="true"></span><div><h2 id="heroT">Từ vựng</h2><p id="heroP"></p></div></div>
@@ -988,55 +1014,87 @@ body.t-review .sb-review-cheer{display:flex;flex-direction:column;align-items:ce
 </section>
 
 <section id="review" hidden>
-  <div class="rv-main">
-    <div class="card rv-stats" id="rstats" aria-live="polite"></div>
+  <div class="rv-dash">
+    <aside class="rv-left">
+      <div class="rv-bubble">Cùng ôn tập để tiến bộ hơn nhé!</div>
+      <img src="assets/review/pandas/panda-hanzi-card.png" alt="Gấu trúc Hanzi AI cầm thẻ chữ Hán" class="rv-mascot" loading="lazy">
+      <div class="rv-tip">
+        <svg class="rv-tip-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21h6M9.5 17h5M12 3a6 6 0 0 0-3.2 11.1c.6.4 1 1 1.1 1.7l.1.7h4l.1-.7c.1-.7.5-1.3 1.1-1.7A6 6 0 0 0 12 3Z" fill="#ffd978" stroke="#e8a93b" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        <div><b>Mẹo nhỏ</b><p>Ôn tập đều đặn giúp bạn ghi nhớ lâu hơn!</p></div>
+      </div>
+    </aside>
 
-    <div class="rv-cols2">
-      <div class="card rv-filter">
-        <h3 class="rv-h3"><img src="assets/review/icons/icon-settings.webp" class="rv-h3i" alt="">Chọn nội dung</h3>
-        <div class="bar" style="flex-wrap:wrap;gap:10px 14px;margin:0 0 12px">
-          <label class="rv-f"><span>Cấp HSK</span><select id="rl" aria-label="Lọc cấp ôn"><option value="">Tất cả cấp</option><option value="HSK1">HSK1</option><option value="HSK2">HSK2</option><option value="HSK3">HSK3</option><option value="HSK4">HSK4</option><option value="HSK5">HSK5</option><option value="HSK6">HSK6</option><option value="HSK7-9">HSK7-9</option></select></label>
-          <label class="rv-f"><span>Số từ / phiên</span><select id="rn" aria-label="Số từ mỗi phiên"><option>10</option><option>20</option><option selected>30</option><option>50</option></select></label>
-          <label class="rv-f" id="rdirwrap"><span>Chiều ôn</span><select id="dir" aria-label="Chiều ôn"><option value="zv">Trung → Việt</option><option value="vz">Việt → Trung</option></select></label>
+    <div class="rv-right">
+      <div class="rv-hero">
+        <div class="rv-hero-top">
+          <div class="rv-hero-title">
+            <span class="rv-hero-ico"><img src="assets/review/icons/icon-target-hd.webp" alt=""></span>
+            <div><h2>Ôn tập</h2><p>Củng cố kiến thức, ghi nhớ lâu hơn</p></div>
+          </div>
+          <div class="rv-cal">
+            <img src="assets/review/icons/icon-calendar-hd.webp" alt="" class="rv-cal-ic">
+            <span>Gợi ý: Ôn sau 1, 3, 7, 14, 30, 60 ngày</span>
+          </div>
         </div>
-        <select id="rmode" aria-label="Kiểu ôn" hidden><option value="card">Thẻ ghi nhớ</option><option value="mcz">Nhìn nghĩa, chọn chữ Hán</option><option value="mcp">Nhìn chữ Hán, chọn pinyin</option></select>
-        <div class="rv-modes" id="rvmodes" role="group" aria-label="Chọn kiểu ôn">
-          <button type="button" class="rv-mode active" data-m="card">
-            <svg class="rv-mimg" viewBox="0 0 100 100" aria-hidden="true"><rect x="22" y="38" width="56" height="38" rx="7" fill="#fff" stroke="#5b7cf0" stroke-width="3"/><rect x="14" y="28" width="56" height="38" rx="7" fill="#eaf0ff" stroke="#5b7cf0" stroke-width="3"/><text x="42" y="54" font-size="20" text-anchor="middle" fill="#3a56c4" font-family="sans-serif" font-weight="700">汉</text></svg>
-            <b>Thẻ ghi nhớ</b><small>Ôn theo thẻ, tự chấm mức nhớ</small>
-          </button>
-          <button type="button" class="rv-mode" data-m="mcz">
-            <svg class="rv-mimg" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="34" width="38" height="32" rx="6" fill="#fff" stroke="#2fa76a" stroke-width="3"/><text x="27" y="55" font-size="13" text-anchor="middle" fill="#1f7a45" font-family="sans-serif" font-weight="700">nghĩa</text><path d="M50 50h20" stroke="#2fa76a" stroke-width="3" stroke-linecap="round"/><path d="M64 43l8 7-8 7" fill="none" stroke="#2fa76a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="54" y="34" width="38" height="32" rx="6" fill="#e5f6ec" stroke="#2fa76a" stroke-width="3"/><text x="73" y="55" font-size="20" text-anchor="middle" fill="#1f7a45" font-family="sans-serif" font-weight="700">汉</text></svg>
-            <b>Nhìn nghĩa, chọn chữ Hán</b><small>Trắc nghiệm 4 đáp án</small>
-          </button>
-          <button type="button" class="rv-mode" data-m="mcp">
-            <svg class="rv-mimg" viewBox="0 0 100 100" aria-hidden="true"><text x="50" y="52" font-size="30" text-anchor="middle" fill="#6a4fc9" font-family="sans-serif" font-weight="700">学习</text><text x="50" y="76" font-size="16" text-anchor="middle" fill="#8a6fe0" font-family="sans-serif" font-weight="600">xuéxí</text></svg>
-            <b>Nhìn chữ, chọn pinyin</b><small>Trắc nghiệm 4 đáp án</small>
-          </button>
+        <div class="rv-hero-bottom">
+          <div class="rv-stats" id="rstats" aria-live="polite"></div>
+          <button class="btn rv-start" id="rstart"><span aria-hidden="true">▶</span> Bắt đầu ôn tập</button>
         </div>
-        <div class="bar" style="justify-content:center;margin:14px 0 0"><button class="btn rv-start" id="rstart"><span aria-hidden="true">▶</span> Bắt đầu ôn tập</button></div>
-        <p class="c" id="rsum" style="margin:8px 0 0"></p>
       </div>
 
-      <div class="card rv-redo">
-        <h3 class="rv-h3"><img src="assets/review/icons/icon-checklist.webp" class="rv-h3i" alt="">Cần ôn lại</h3>
-        <label class="rv-redo-row"><input type="checkbox" id="rg0"><img src="assets/review/icons/icon-wrong.webp" alt="" class="rv-ri">Từ chưa nhớ<b id="rg0n">0</b></label>
-        <label class="rv-redo-row"><input type="checkbox" id="rg1"><img src="assets/review/icons/icon-unsure.webp" alt="" class="rv-ri">Nhớ chưa chắc<b id="rg1n">0</b></label>
-        <label class="rv-redo-row"><input type="checkbox" id="rg2"><svg class="rv-ri" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20z" fill="#ffd9b3" stroke="#e08a3c" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9v5M12 17h.01" stroke="#b5631f" stroke-width="1.8" stroke-linecap="round"/></svg>Sai nhiều lần<b id="rg2n">0</b></label>
-        <button class="btn ghost" id="rgstart" style="width:100%;margin-top:10px">Tạo phiên ôn từ danh sách này</button>
+      <div class="rv-cols2">
+        <div class="card rv-filter">
+          <h3 class="rv-h3"><svg class="rv-h3i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M7 12h10M10 19h4" stroke="#6a4fc9" stroke-width="2" stroke-linecap="round"/></svg>Chọn nội dung</h3>
+          <div class="rv-frow">
+            <label class="rv-f"><span>HSK</span><select id="rl" aria-label="Lọc cấp ôn"><option value="">Tất cả</option><option value="HSK1">HSK1</option><option value="HSK2">HSK2</option><option value="HSK3">HSK3</option><option value="HSK4">HSK4</option><option value="HSK5">HSK5</option><option value="HSK6">HSK6</option><option value="HSK7-9">HSK7-9</option></select></label>
+            <label class="rv-f"><span>Chủ đề</span><select id="rtp" aria-label="Lọc chủ đề"><option value="">Tất cả</option></select></label>
+            <label class="rv-f"><span>Số lượng</span><select id="rn" aria-label="Số từ mỗi phiên"><option>10</option><option>20</option><option selected>30</option><option>50</option></select></label>
+          </div>
+          <select id="rmode" aria-label="Kiểu ôn" hidden><option value="card">Thẻ ghi nhớ</option><option value="mcz">Nhìn nghĩa, chọn chữ Hán</option><option value="mcp">Nhìn chữ Hán, chọn pinyin</option></select>
+          <div class="rv-modes" id="rvmodes" role="group" aria-label="Chọn kiểu ôn">
+            <button type="button" class="rv-mode active" data-m="card">
+              <img class="rv-mimg" src="assets/review/icons/mode-flashcard-icon.webp" alt="" loading="lazy">
+              <b>Thẻ ghi nhớ</b><small>Ôn theo thẻ, tự chấm mức nhớ</small>
+            </button>
+            <button type="button" class="rv-mode" data-m="mcz">
+              <span class="rv-mimg rv-mimg-hanzi"><b>汉</b><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2fa76a"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <b>Nhìn nghĩa, chọn chữ Hán</b><small>Trắc nghiệm 4 đáp án</small>
+            </button>
+            <button type="button" class="rv-mode" data-m="mcp">
+              <img class="rv-mimg" src="assets/review/icons/mode-hanzi-pinyin-icon.webp" alt="" loading="lazy">
+              <b>Nhìn chữ, chọn pinyin</b><small>Trắc nghiệm 4 đáp án</small>
+            </button>
+          </div>
+          <label class="rv-f rv-dirinline" id="rdirwrap"><span>Chiều ôn</span><select id="dir" aria-label="Chiều ôn"><option value="zv">Trung → Việt</option><option value="vz">Việt → Trung</option></select></label>
+          <p class="c" id="rsum" style="margin:10px 0 0"></p>
+        </div>
+
+        <div class="card rv-redo">
+          <h3 class="rv-h3"><svg class="rv-h3i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#f3505f"/><path d="M12 7v6M12 16h.01" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>Cần ôn lại</h3>
+          <label class="rv-redo-row"><span class="rv-dot rv-dot-r"></span>Từ chưa nhớ<b id="rg0n">0</b><input type="checkbox" id="rg0"></label>
+          <label class="rv-redo-row"><span class="rv-dot rv-dot-o"></span>Nhớ chưa chắc<b id="rg1n">0</b><input type="checkbox" id="rg1"></label>
+          <label class="rv-redo-row"><span class="rv-dot rv-dot-b"></span>Sai nhiều lần<b id="rg2n">0</b><input type="checkbox" id="rg2"></label>
+          <button class="btn ghost" id="rgstart" style="width:100%;margin-top:10px">Tạo phiên ôn từ danh sách này</button>
+        </div>
       </div>
-    </div>
 
-    <div class="card rv-box">
-      <p class="c" id="rinfo" style="margin:0 0 8px"></p>
-      <div id="rbox"></div>
-    </div>
+      <div class="card rv-box">
+        <p class="c" id="rinfo" style="margin:0 0 8px"></p>
+        <div id="rbox"></div>
+      </div>
 
-    <div class="card rv-progress">
-      <h3 class="rv-h3"><img src="assets/review/icons/icon-chart.webp" class="rv-h3i" alt="">Tiến độ của bạn</h3>
-      <div class="rv-pbar" id="rpbar"></div>
-      <div class="rv-prow" id="rprow"></div>
-      <img src="assets/review/pandas/panda-celebrating.png" alt="" class="rv-pmascot" loading="lazy">
+      <div class="card rv-progress">
+        <div class="rv-prog-head">
+          <h3 class="rv-h3"><img src="assets/review/icons/icon-chart-hd.webp" class="rv-h3i" alt="">Tiến độ của bạn</h3>
+          <span class="rv-prog-more">Xem chi tiết →</span>
+        </div>
+        <div class="rv-prow" id="rprow"></div>
+        <div class="rv-pbar" id="rpbar"></div>
+        <div class="rv-prog-body">
+          <img src="assets/review/pandas/panda-reading-hd.webp" alt="" class="rv-pmascot" loading="lazy">
+          <div id="rchart" class="rv-chart"></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -1245,48 +1303,64 @@ $('#list').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.data
 /* Review (Leitner) */
 let R={q:[],cur:null,shown:false,done:0};
 /* Giai đoạn 1: lọc theo cấp HSK, chọn số từ mỗi phiên, 3 kiểu ôn, chấm 3 mức, thống kê lũy kế.
-   Lịch ngày đến hạn (due) chỉ là gợi ý ưu tiên, không bắt buộc. */
-function rsum(){const W=S.words.filter(w=>!$('#rl').value||w.l===$('#rl').value);const c={due:0,learning:0,known:0,new:0};
+   Lịch ngày đến hạn (due) chỉ là gợi ý ưu tiên, không bắt buộc.
+   Chủ đề: lấy từ trường "topic" có thật của từ tự thêm/bổ sung (CW.words[h].topic), không tạo dữ liệu giả. */
+function wTopics(w){const c=CW.words[w.h];if(!c||!c.topic)return[];return String(c.topic).split(/[,;]\s*/).map(s=>s.trim()).filter(Boolean)}
+function rtopicList(){const set=new Set();S.words.forEach(w=>wTopics(w).forEach(t=>set.add(t)));return[...set].sort((a,b)=>a.localeCompare(b,'vi'))}
+function rtopicsInit(){const sel=$('#rtp');if(!sel)return;const cur=sel.value,list=rtopicList();
+  sel.innerHTML='<option value="">Tất cả</option>'+list.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  if(list.includes(cur))sel.value=cur}
+function rMatch(w){return(!$('#rl').value||w.l===$('#rl').value)&&(!$('#rtp').value||wTopics(w).includes($('#rtp').value))}
+function rsum(){const W=S.words.filter(rMatch);const c={due:0,learning:0,known:0,new:0};
   W.forEach(w=>{if(w.due<=today())c.due++;c[wst(w)]++});
   $('#rsum').textContent='Trong phạm vi đã chọn: '+W.length+' từ · đến hạn gợi ý: '+c.due+' · mới: '+c.new+' · đang học: '+c.learning+' · đã thuộc: '+c.known}
 /* Thống kê ôn tập lũy kế, lưu trong S.rstat (bên trong hanziai.v1) */
 const RI='assets/review/icons/',RP='assets/review/pandas/';
 function rstatRender(){const r=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};const el=$('#rstats');if(!el)return;
   const pct=R.total?Math.round(R.done/R.total*100):0;
-  el.innerHTML=`<div class="rv-s rv-s1"><img src="${RI}icon-book.webp" alt=""><b>${r.n}</b><small>Tổng số lượt ôn</small></div>`+
-    `<div class="rv-s rv-s2"><img src="${RI}icon-correct.webp" alt=""><b>${r.r}</b><small>Nhớ rõ</small></div>`+
-    `<div class="rv-s rv-s3"><img src="${RI}icon-unsure.webp" alt=""><b>${r.h}</b><small>Hơi nhớ</small></div>`+
-    `<div class="rv-s rv-s4"><img src="${RI}icon-wrong.webp" alt=""><b>${r.f}</b><small>Chưa nhớ</small></div>`+
-    `<div class="rv-ring" style="--p:${pct}"><svg viewBox="0 0 70 70"><circle cx="35" cy="35" r="28"/><circle cx="35" cy="35" r="28" style="stroke-dasharray:${2*Math.PI*28};stroke-dashoffset:${2*Math.PI*28*(1-pct/100)}"/></svg><div class="rv-ringt"><b>${pct}%</b><small>phiên này${R.total?' ('+R.done+'/'+R.total+')':''}</small></div></div>`+
-    `<img src="${RI}icon-review-calendar.webp" alt="Lịch ôn gợi ý: ôn lại sau 3, 7, 14, 30, 60 ngày" class="rv-cal">`;
+  el.innerHTML=`<div class="rv-s rv-s1"><img src="${RI}icon-book-hd.webp" alt=""><b>${r.n}</b><small>Tổng số lượt ôn</small></div>`+
+    `<div class="rv-s rv-s2"><img src="${RI}icon-correct-hd.webp" alt=""><b>${r.r}</b><small>Nhớ rõ</small></div>`+
+    `<div class="rv-s rv-s3"><img src="${RI}icon-unsure-hd.webp" alt=""><b>${r.h}</b><small>Hơi nhớ</small></div>`+
+    `<div class="rv-s rv-s4"><img src="${RI}icon-wrong-hd.webp" alt=""><b>${r.f}</b><small>Chưa nhớ</small></div>`+
+    `<div class="rv-ring" style="--p:${pct}"><svg viewBox="0 0 70 70"><circle cx="35" cy="35" r="28"/><circle cx="35" cy="35" r="28" style="stroke-dasharray:${2*Math.PI*28};stroke-dashoffset:${2*Math.PI*28*(1-pct/100)}"/></svg><div class="rv-ringt"><b>${pct}%</b><small>phiên này${R.total?' ('+R.done+'/'+R.total+')':''}</small></div></div>`;
 }
 /* Cần ôn lại: 3 nhóm suy ra từ dữ liệu thật (box/lapse) đã có sẵn, không thêm dữ liệu mới */
-function rgCounts(){const lv=$('#rl').value;const W=S.words.filter(w=>!lv||w.l===lv);
+function rgCounts(){const W=S.words.filter(rMatch);
   return {g0:W.filter(w=>(w.box||0)===0).length,g1:W.filter(w=>wst(w)==='learning').length,g2:W.filter(whard).length}}
 function rgRender(){const c=rgCounts();$('#rg0n').textContent=c.g0;$('#rg1n').textContent=c.g1;$('#rg2n').textContent=c.g2}
 $('#rgstart').onclick=()=>{
-  const lv=$('#rl').value,fs=[];
+  const fs=[];
   if($('#rg0').checked)fs.push(w=>(w.box||0)===0);if($('#rg1').checked)fs.push(w=>wst(w)==='learning');if($('#rg2').checked)fs.push(whard);
   if(!fs.length){toast('Hãy chọn ít nhất một nhóm cần ôn lại.');return}
-  const pool=S.words.filter(w=>(!lv||w.l===lv)&&fs.some(f=>f(w)));
+  const pool=S.words.filter(w=>rMatch(w)&&fs.some(f=>f(w)));
   if(!pool.length){toast('Không có từ nào trong nhóm đã chọn.');return}
   S.rstat=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};S.rstat.sessions=(S.rstat.sessions||0)+1;save();
   R.q=pool.sort(()=>Math.random()-.5).map(w=>w.id);R.done=0;R.total=R.q.length;rsum();rpanel();rnext();
   $('#rbox').scrollIntoView({behavior:'smooth',block:'center'});
 };
-/* Tiến độ của bạn: tái dùng đúng số liệu lũy kế S.rstat, không fabricate dữ liệu mới */
+/* Tiến độ của bạn: tái dùng đúng số liệu lũy kế S.rstat, không fabricate dữ liệu mới.
+   S.rstat.history: mỗi lần hoàn thành 1 phiên ôn, lưu thêm 1 điểm {t,pct} = tỷ lệ nhớ rõ lũy kế tại thời điểm đó
+   (dữ liệu thật theo thời gian thực tế sử dụng, không có điểm nào là bịa). Giữ tối đa 20 điểm gần nhất. */
 function rprogRender(){const r=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};const tot=r.n||0;
   const pr=tot?Math.round(r.r/tot*100):0,ph=tot?Math.round(r.h/tot*100):0,pf=tot?Math.max(0,100-pr-ph):0;
   $('#rpbar').innerHTML=tot?`<div class="rv-pseg" style="width:${pr}%;background:var(--ok2)"></div><div class="rv-pseg" style="width:${ph}%;background:#f2a93b"></div><div class="rv-pseg" style="width:${pf}%;background:var(--seal)"></div>`:'';
-  $('#rprow').innerHTML=`<span>✅ <b>${r.r}</b> Đã nhớ</span><span>❓ <b>${r.h}</b> Hơi nhớ</span><span>❌ <b>${r.f}</b> Chưa nhớ</span><span>·</span><span>Tổng số phiên ôn: <b>${r.sessions||0}</b></span><span>Tỷ lệ nhớ rõ: <b>${pr}%</b></span>`;
+  $('#rprow').innerHTML=`<span>✅ <b>${r.r}</b> Đã nhớ</span><span>❓ <b>${r.h}</b> Hơi nhớ</span><span>❌ <b>${r.f}</b> Chưa nhớ</span><span>·</span><span>Tổng số phiên ôn: <b>${r.sessions||0}</b></span><span>Tỷ lệ đúng: <b>${pr}%</b></span>`;
+  const hist=r.history||[],chartEl=$('#rchart');if(!chartEl)return;
+  if(hist.length<2){chartEl.innerHTML='<p class="c" style="margin:0;padding:18px 0">Biểu đồ sẽ hiện ra sau khi bạn hoàn thành thêm vài phiên ôn tập.</p>';return}
+  const W=560,H=120,pad=10,vals=hist.map(p=>p.pct),max=Math.max(100,...vals),min=Math.min(0,...vals);
+  const pt=(i,v)=>[pad+i*(W-2*pad)/(hist.length-1), H-pad-(v-min)/((max-min)||1)*(H-2*pad)];
+  const pts=vals.map((v,i)=>pt(i,v));
+  const line=pts.map(p=>p.join(',')).join(' ');
+  const dots=pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3.5" fill="var(--accent)"/>`).join('');
+  chartEl.innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:120px"><polyline points="${line}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>${dots}</svg>`;
 }
 function rpanel(){rstatRender();rgRender();rprogRender()}
-function rstart(){const lv=$('#rl').value,n=+$('#rn').value||30;
-  let pool=S.words.filter(w=>(!lv||w.l===lv)&&w.due<=today());
-  if(!pool.length)pool=S.words.filter(w=>!lv||w.l===lv);
-  R.q=pool.sort(()=>Math.random()-.5).slice(0,n).map(w=>w.id);R.done=0;R.total=R.q.length;rsum();rpanel();rnext()}
+function rstart(){rtopicsInit();const n=+$('#rn').value||30;
+  let pool=S.words.filter(w=>rMatch(w)&&w.due<=today());
+  if(!pool.length)pool=S.words.filter(rMatch);
+  R.q=pool.sort(()=>Math.random()-.5).slice(0,n).map(w=>w.id);R.done=0;R.total=R.q.length;R.logged=false;rsum();rpanel();rnext()}
 $('#rstart').onclick=()=>{S.rstat=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};S.rstat.sessions=(S.rstat.sessions||0)+1;save();rstart()};
-$('#dir').onchange=()=>rnext(true);$('#rl').onchange=()=>{rsum();rgRender()};
+$('#dir').onchange=()=>rnext(true);$('#rl').onchange=()=>{rsum();rgRender()};$('#rtp').onchange=()=>{rsum();rgRender()};
 $('#rmode').onchange=()=>{$('#rdirwrap').hidden=$('#rmode').value!=='card';rnext(true)};
 $('#rdirwrap').hidden=$('#rmode').value!=='card';
 document.querySelectorAll('.rv-mode').forEach(b=>b.onclick=()=>{
@@ -1304,7 +1378,10 @@ function rnext(keep){
   if(!keep)R.cur=R.q.shift()||null;R.shown=false;
   const w=S.words.find(x=>x.id===R.cur);const box=$('#rbox');
   $('#rinfo').textContent='Đã ôn '+R.done+' · còn '+(R.q.length+(w?1:0));
-  if(!w){box.innerHTML=`<div class="c" style="display:flex;flex-direction:column;align-items:center;gap:6px"><img src="${RP}${R.done?'panda-celebrating.png':'panda-sleeping.png'}" alt="" style="width:90px;object-fit:contain"><p class="mid">${R.done?'Xong phiên ôn. Hẹn bạn lần sau!':'Hôm nay không có từ nào đến hạn ôn.'}</p></div>`;return}
+  if(!w){box.innerHTML=`<div class="c" style="display:flex;flex-direction:column;align-items:center;gap:6px"><img src="${RP}${R.done?'panda-celebrating.png':'panda-sleeping.png'}" alt="" style="width:90px;object-fit:contain"><p class="mid">${R.done?'Xong phiên ôn. Hẹn bạn lần sau!':'Hôm nay không có từ nào đến hạn ôn.'}</p></div>`;
+    if(R.done&&!R.logged){R.logged=true;S.rstat=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};const h=S.rstat.history=S.rstat.history||[];
+      h.push({t:Date.now(),pct:S.rstat.n?Math.round(S.rstat.r/S.rstat.n*100):0});if(h.length>20)S.rstat.history=h.slice(-20);save();rprogRender()}
+    return}
   const mode=$('#rmode').value;
   if(mode==='mcz'||mode==='mcp'){mcRender(w,mode);return}
   const zv=$('#dir').value==='zv';
