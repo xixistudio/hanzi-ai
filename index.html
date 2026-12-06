@@ -577,6 +577,7 @@ details.sec>summary svg.ic{width:28px;height:28px}
 body.t-review .sb{display:none}
 body.t-review .app{grid-template-columns:minmax(0,1fr)}
 #review .rv-dash{display:grid;grid-template-columns:minmax(190px,19%) 1fr;gap:20px;align-items:stretch;max-width:1400px;margin:0 auto}
+#review .rv-dash[hidden]{display:none}
 #review .rv-right{display:flex;flex-direction:column;gap:16px;min-width:0}
 
 /* Cột trái: nền pastel xanh nhạt + phong cảnh trang trí (tái dùng ảnh decor có sẵn) */
@@ -663,7 +664,22 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 #review .rv-box #rbox{min-height:40px}
 #review .rv-progress{border-radius:20px}
 #review .rv-prog-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-#review .rv-prog-more{color:var(--accent);font-size:.84rem;font-weight:600;cursor:default}
+#review .rv-prog-more{background:none;border:0;padding:6px 8px;border-radius:10px;color:var(--accent);font:inherit;font-size:.84rem;font-weight:600;cursor:pointer}
+#review .rv-prog-more:hover{background:var(--lav-s)}
+#review .rv-prog-more:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
+#review .rv-detail{display:flex;flex-direction:column;gap:16px;max-width:980px;margin:0 auto}
+#review .rv-detail[hidden]{display:none}
+#review .rv-det-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(120deg,var(--hero),var(--sun) 60%,var(--lav-s))}
+#review .rv-det-head h2{margin:0;font-size:1.25rem;color:var(--brand)}
+#review .rv-det-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+#review .rv-det-stats .rv-s{box-shadow:none}
+#review .rv-dtable{width:100%;border-collapse:collapse;font-size:.88rem}
+#review .rv-dtable th{text-align:left;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line)}
+#review .rv-dtable td{padding:9px 10px;border-bottom:1px solid var(--line)}
+#review .rv-dtable tr:last-child td{border-bottom:0}
+#review .rv-dtable .na{color:var(--mute)}
+.rv-dpill{display:inline-block;border-radius:99px;padding:2px 9px;font-size:.78rem;font-weight:600;margin-right:4px}
+@media(max-width:600px){#review .rv-dtable{font-size:.8rem}#review .rv-dtable th,#review .rv-dtable td{padding:7px 5px}}
 #review .rv-pbar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--line);margin-bottom:10px}
 #review .rv-pseg{height:100%;transition:width .4s}
 #review .rv-prow{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.84rem;color:var(--mute);margin-bottom:10px}
@@ -1086,7 +1102,7 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
       <div class="card rv-progress">
         <div class="rv-prog-head">
           <h3 class="rv-h3"><img src="assets/review/icons/icon-chart-hd.webp" class="rv-h3i" alt="">Tiến độ của bạn</h3>
-          <span class="rv-prog-more">Xem chi tiết →</span>
+          <button type="button" class="rv-prog-more" id="rdetbtn" aria-controls="rdetail">Xem chi tiết →</button>
         </div>
         <div class="rv-prow" id="rprow"></div>
         <div class="rv-pbar" id="rpbar"></div>
@@ -1096,6 +1112,15 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
         </div>
       </div>
     </div>
+  </div>
+  <div class="rv-detail" id="rdetail" hidden>
+    <div class="card rv-det-head">
+      <button type="button" class="btn ghost" id="rdetback">← Quay lại Ôn tập</button>
+      <h2>Chi tiết tiến độ ôn tập</h2>
+    </div>
+    <div class="card"><div class="rv-det-stats" id="rdetstats"></div></div>
+    <div class="card"><h3 class="rv-h3">Tỷ lệ nhớ rõ theo ngày</h3><div class="rv-chart" id="rdetchart"></div><p class="c" id="rdetnote" style="margin:8px 0 0"></p></div>
+    <div class="card"><h3 class="rv-h3">Lịch sử các phiên ôn</h3><div id="rdetlist"></div></div>
   </div>
 </section>
 
@@ -1301,7 +1326,7 @@ $('#list').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.data
   if(b.dataset.d){const w=S.words.find(x=>x.id===b.dataset.d);if(w&&confirm('Xóa "'+w.h+'" khỏi sổ từ? Tiến độ ôn của từ này cũng mất.')){S.words=S.words.filter(x=>x.id!==b.dataset.d);save();vlist();if(typeof vrefresh==='function')vrefresh()}}};
 
 /* Review (Leitner) */
-let R={q:[],cur:null,shown:false,done:0};
+let R={q:[],cur:null,shown:false,done:0,c:[0,0,0]};
 /* Giai đoạn 1: lọc theo cấp HSK, chọn số từ mỗi phiên, 3 kiểu ôn, chấm 3 mức, thống kê lũy kế.
    Lịch ngày đến hạn (due) chỉ là gợi ý ưu tiên, không bắt buộc.
    Chủ đề: lấy từ trường "topic" có thật của từ tự thêm/bổ sung (CW.words[h].topic), không tạo dữ liệu giả. */
@@ -1335,30 +1360,45 @@ $('#rgstart').onclick=()=>{
   const pool=S.words.filter(w=>rMatch(w)&&fs.some(f=>f(w)));
   if(!pool.length){toast('Không có từ nào trong nhóm đã chọn.');return}
   S.rstat=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};S.rstat.sessions=(S.rstat.sessions||0)+1;save();
-  R.q=pool.sort(()=>Math.random()-.5).map(w=>w.id);R.done=0;R.total=R.q.length;rsum();rpanel();rnext();
+  R.q=pool.sort(()=>Math.random()-.5).map(w=>w.id);R.done=0;R.total=R.q.length;R.logged=false;R.c=[0,0,0];rsum();rpanel();rnext();
   $('#rbox').scrollIntoView({behavior:'smooth',block:'center'});
 };
 /* Tiến độ của bạn: tái dùng đúng số liệu lũy kế S.rstat, không fabricate dữ liệu mới.
    S.rstat.history: mỗi lần hoàn thành 1 phiên ôn, lưu thêm 1 điểm {t,pct} = tỷ lệ nhớ rõ lũy kế tại thời điểm đó
    (dữ liệu thật theo thời gian thực tế sử dụng, không có điểm nào là bịa). Giữ tối đa 20 điểm gần nhất. */
+function rlineSvg(vals,H){const W=560,pad=10,max=Math.max(100,...vals),min=Math.min(0,...vals);
+  const pts=vals.map((v,i)=>[pad+i*(W-2*pad)/(vals.length-1),H-pad-(v-min)/((max-min)||1)*(H-2*pad)]);
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:${H}px"><polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>${pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3.5" fill="var(--accent)"/>`).join('')}</svg>`}
 function rprogRender(){const r=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};const tot=r.n||0;
   const pr=tot?Math.round(r.r/tot*100):0,ph=tot?Math.round(r.h/tot*100):0,pf=tot?Math.max(0,100-pr-ph):0;
   $('#rpbar').innerHTML=tot?`<div class="rv-pseg" style="width:${pr}%;background:var(--ok2)"></div><div class="rv-pseg" style="width:${ph}%;background:#f2a93b"></div><div class="rv-pseg" style="width:${pf}%;background:var(--seal)"></div>`:'';
   $('#rprow').innerHTML=`<span>✅ <b>${r.r}</b> Đã nhớ</span><span>❓ <b>${r.h}</b> Hơi nhớ</span><span>❌ <b>${r.f}</b> Chưa nhớ</span><span>·</span><span>Tổng số phiên ôn: <b>${r.sessions||0}</b></span><span>Tỷ lệ đúng: <b>${pr}%</b></span>`;
   const hist=r.history||[],chartEl=$('#rchart');if(!chartEl)return;
   if(hist.length<2){chartEl.innerHTML='<p class="c" style="margin:0;padding:18px 0">Biểu đồ sẽ hiện ra sau khi bạn hoàn thành thêm vài phiên ôn tập.</p>';return}
-  const W=560,H=120,pad=10,vals=hist.map(p=>p.pct),max=Math.max(100,...vals),min=Math.min(0,...vals);
-  const pt=(i,v)=>[pad+i*(W-2*pad)/(hist.length-1), H-pad-(v-min)/((max-min)||1)*(H-2*pad)];
-  const pts=vals.map((v,i)=>pt(i,v));
-  const line=pts.map(p=>p.join(',')).join(' ');
-  const dots=pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3.5" fill="var(--accent)"/>`).join('');
-  chartEl.innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:120px"><polyline points="${line}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>${dots}</svg>`;
+  chartEl.innerHTML=rlineSvg(hist.map(p=>p.pct),120);
 }
 function rpanel(){rstatRender();rgRender();rprogRender()}
+/* Chi tiết tiến độ: chỉ đọc S.rstat. Phiên cũ chưa lưu số từ/kết quả thì hiện "chưa lưu", không bịa số. */
+function rdetRender(){const r=S.rstat||{n:0,f:0,h:0,r:0,sessions:0},hist=r.history||[],pr=r.n?Math.round(r.r/r.n*100):0;
+  const tile=(c,v,l)=>`<div class="rv-s ${c}"><b>${v}</b><small>${l}</small></div>`;
+  $('#rdetstats').innerHTML=tile('rv-s1',r.n||0,'Tổng lượt đã ôn')+tile('rv-s2',r.r||0,'Đã nhớ')+tile('rv-s3',r.h||0,'Hơi nhớ')+tile('rv-s4',r.f||0,'Chưa nhớ')+tile('',r.sessions||0,'Số phiên bắt đầu')+tile('',pr+'%','Tỷ lệ nhớ rõ');
+  const day=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+  const byDay=new Map();hist.filter(p=>p.t).forEach(p=>byDay.set(day(p.t),p.pct));/* điểm cuối cùng của mỗi ngày */
+  const days=[...byDay.entries()],ch=$('#rdetchart');
+  if(days.length<2){ch.innerHTML='<p class="c" style="margin:0;padding:18px 0">Cần dữ liệu của ít nhất 2 ngày ôn để vẽ biểu đồ theo ngày.</p>';$('#rdetnote').textContent=hist.length?'Đã có '+hist.length+' phiên hoàn thành, nhưng mới thuộc '+days.length+' ngày.':'Chưa có phiên nào được hoàn thành và ghi lại.'}
+  else{ch.innerHTML=rlineSvg(days.map(d=>d[1]),150);$('#rdetnote').textContent='Từ '+days[0][0]+' đến '+days[days.length-1][0]+' ('+days.length+' ngày). Mỗi điểm là tỷ lệ nhớ rõ lũy kế cuối ngày.'}
+  const L=$('#rdetlist');
+  if(!hist.length){L.innerHTML='<p class="c" style="margin:0;padding:12px 0">Chưa có phiên ôn nào được hoàn thành. Hoàn thành một phiên để lịch sử xuất hiện ở đây.</p>';return}
+  const na='<span class="na">chưa lưu</span>';
+  L.innerHTML='<table class="rv-dtable"><thead><tr><th>Ngày ôn</th><th>Số từ đã ôn</th><th>Kết quả phiên</th><th>Nhớ rõ lũy kế</th></tr></thead><tbody>'+
+   hist.slice().reverse().map(p=>{const has=p.done!=null;
+    return `<tr><td>${p.t?new Date(p.t).toLocaleString('vi-VN',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}):na}</td><td>${has?p.done:na}</td><td>${has?`<span class="rv-dpill" style="background:var(--okb)">✅ ${p.r}</span><span class="rv-dpill" style="background:var(--sun)">❓ ${p.h}</span><span class="rv-dpill" style="background:color-mix(in srgb,var(--seal) 14%,var(--card))">❌ ${p.f}</span>`:na}</td><td>${p.pct}%</td></tr>`}).join('')+'</tbody></table>'}
+function rdetShow(on){$('#rdetail').hidden=!on;document.querySelector('#review .rv-dash').hidden=on;if(on){rdetRender();window.scrollTo({top:0})}}
+$('#rdetbtn').onclick=()=>rdetShow(true);$('#rdetback').onclick=()=>{rdetShow(false);$('#rdetbtn').focus()};
 function rstart(){rtopicsInit();const n=+$('#rn').value||30;
   let pool=S.words.filter(w=>rMatch(w)&&w.due<=today());
   if(!pool.length)pool=S.words.filter(rMatch);
-  R.q=pool.sort(()=>Math.random()-.5).slice(0,n).map(w=>w.id);R.done=0;R.total=R.q.length;R.logged=false;rsum();rpanel();rnext()}
+  R.q=pool.sort(()=>Math.random()-.5).slice(0,n).map(w=>w.id);R.done=0;R.total=R.q.length;R.logged=false;R.c=[0,0,0];rsum();rpanel();rnext()}
 $('#rstart').onclick=()=>{S.rstat=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};S.rstat.sessions=(S.rstat.sessions||0)+1;save();rstart()};
 $('#dir').onchange=()=>rnext(true);$('#rl').onchange=()=>{rsum();rgRender()};$('#rtp').onchange=()=>{rsum();rgRender()};
 $('#rmode').onchange=()=>{$('#rdirwrap').hidden=$('#rmode').value!=='card';rnext(true)};
@@ -1380,7 +1420,7 @@ function rnext(keep){
   $('#rinfo').textContent='Đã ôn '+R.done+' · còn '+(R.q.length+(w?1:0));
   if(!w){box.innerHTML=`<div class="c" style="display:flex;flex-direction:column;align-items:center;gap:6px"><img src="${RP}${R.done?'panda-celebrating.png':'panda-sleeping.png'}" alt="" style="width:90px;object-fit:contain"><p class="mid">${R.done?'Xong phiên ôn. Hẹn bạn lần sau!':'Hôm nay không có từ nào đến hạn ôn.'}</p></div>`;
     if(R.done&&!R.logged){R.logged=true;S.rstat=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};const h=S.rstat.history=S.rstat.history||[];
-      h.push({t:Date.now(),pct:S.rstat.n?Math.round(S.rstat.r/S.rstat.n*100):0});if(h.length>20)S.rstat.history=h.slice(-20);save();rprogRender()}
+      h.push({t:Date.now(),pct:S.rstat.n?Math.round(S.rstat.r/S.rstat.n*100):0,done:R.done,f:(R.c||[])[0]||0,h:(R.c||[])[1]||0,r:(R.c||[])[2]||0});if(h.length>20)S.rstat.history=h.slice(-20);save();rprogRender()}
     return}
   const mode=$('#rmode').value;
   if(mode==='mcz'||mode==='mcp'){mcRender(w,mode);return}
@@ -1410,7 +1450,7 @@ function mcRender(w,mode){
 function grade(w,q){
   srsGrade(w,q);if(q===0)R.q.push(w.id);
   S.rstat=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};S.rstat.n++;if(q===0)S.rstat.f++;else if(q===1)S.rstat.h++;else S.rstat.r++;
-  R.done++;save();rpanel();rnext();
+  R.c=R.c||[0,0,0];R.c[q]++;R.done++;save();rpanel();rnext();
 }
 
 /* Luyện nghe (听力): Trang chủ → Danh sách bài theo chủ đề → Thực hành nghe chép cả đoạn.
