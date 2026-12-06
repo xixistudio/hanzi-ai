@@ -598,8 +598,8 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 #review .rv-hero{border:1px solid var(--line);border-radius:22px;padding:18px 22px 22px;background:linear-gradient(120deg,var(--hero) 0%,var(--sun) 55%,var(--lav-s) 100%)}
 #review .rv-hero-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
 #review .rv-hero-title{display:flex;align-items:center;gap:12px}
-#review .rv-hero-ico{width:50px;height:50px;flex:none;border-radius:16px;background:var(--card);display:flex;align-items:center;justify-content:center;box-shadow:var(--sh)}
-#review .rv-hero-ico img{width:30px;height:30px;object-fit:contain}
+#review .rv-hero-ico{width:46px;height:46px;flex:none;display:flex;align-items:center;justify-content:center}
+#review .rv-hero-ico img{width:46px;height:46px;object-fit:contain;filter:drop-shadow(0 3px 6px rgba(140,60,50,.22))}
 #review .rv-hero-title h2{margin:0;font-size:1.3rem;color:var(--brand)}
 #review .rv-hero-title p{margin:2px 0 0;color:var(--mute);font-size:.88rem}
 #review .rv-cal{display:flex;align-items:center;gap:8px;flex:none;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 16px 8px 8px;box-shadow:var(--sh)}
@@ -1057,7 +1057,7 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
               <b>Thẻ ghi nhớ</b><small>Ôn theo thẻ, tự chấm mức nhớ</small>
             </button>
             <button type="button" class="rv-mode" data-m="mcz">
-              <span class="rv-mimg rv-mimg-hanzi"><b>汉</b><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2fa76a"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <img class="rv-mimg" src="assets/review/icons/card-hanzi-check.webp" alt="" loading="lazy">
               <b>Nhìn nghĩa, chọn chữ Hán</b><small>Trắc nghiệm 4 đáp án</small>
             </button>
             <button type="button" class="rv-mode" data-m="mcp">
