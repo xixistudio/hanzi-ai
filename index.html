@@ -661,6 +661,7 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 #review .rv-dot-r{background:var(--seal)}
 #review .rv-dot-o{background:#f2a93b}
 #review .rv-dot-b{background:#5b7cf0}
+#review .rv-box{scroll-margin-top:84px}
 #review .rv-box #rbox{min-height:40px}
 #review .rv-progress{border-radius:20px}
 #review .rv-prog-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
@@ -1399,7 +1400,9 @@ function rstart(){rtopicsInit();const n=+$('#rn').value||30;
   let pool=S.words.filter(w=>rMatch(w)&&w.due<=today());
   if(!pool.length)pool=S.words.filter(rMatch);
   R.q=pool.sort(()=>Math.random()-.5).slice(0,n).map(w=>w.id);R.done=0;R.total=R.q.length;R.logged=false;R.c=[0,0,0];rsum();rpanel();rnext()}
-$('#rstart').onclick=()=>{S.rstat=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};S.rstat.sessions=(S.rstat.sessions||0)+1;save();rstart()};
+/* đưa khu vực làm bài vào tầm nhìn sau khi tạo phiên (khung này nằm dưới phần chọn nội dung) */
+function rvFocusBox(){const c=document.querySelector('#review .rv-box');if(c)c.scrollIntoView({behavior:'smooth',block:'start'})}
+$('#rstart').onclick=()=>{S.rstat=S.rstat||{n:0,f:0,h:0,r:0,sessions:0};S.rstat.sessions=(S.rstat.sessions||0)+1;save();rstart();rvFocusBox()};
 $('#dir').onchange=()=>rnext(true);$('#rl').onchange=()=>{rsum();rgRender()};$('#rtp').onchange=()=>{rsum();rgRender()};
 $('#rmode').onchange=()=>{$('#rdirwrap').hidden=$('#rmode').value!=='card';rnext(true)};
 $('#rdirwrap').hidden=$('#rmode').value!=='card';
