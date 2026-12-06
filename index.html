@@ -1458,7 +1458,7 @@ function rnext(keep){
    '<div id="ans"></div><div class="bar" style="justify-content:center"><button class="btn" id="show">Hiện đáp án</button></div>';
   $('#show').onclick=()=>{R.shown=true;
     $('#ans').innerHTML=(zv?`<div class="mid"><b>${esc(w.p)}</b><br>${esc(w.m)}</div>`:`<div class="big zh">${esc(w.h)}</div><div class="mid"><b>${esc(w.p)}</b></div>`);
-    $('#show').parentElement.innerHTML=`<button class="btn ghost" id="sp"><img src="${RI}icon-volume.webp" alt="" style="width:16px;height:16px;vertical-align:-3px;margin-right:4px">Nghe</button><button class="btn bad" id="no">Quên</button><button class="btn ghost" id="hz">Hơi nhớ</button><button class="btn" id="yes">Nhớ rõ</button>`;
+    $('#show').parentElement.innerHTML=`<button class="btn ghost" id="sp"><img src="${RI}icon-volume-clean.webp" alt="" style="width:14px;height:14px;object-fit:contain;vertical-align:-3px;margin-right:4px">Nghe</button><button class="btn bad" id="no">Quên</button><button class="btn ghost" id="hz">Hơi nhớ</button><button class="btn" id="yes">Nhớ rõ</button>`;
     $('#sp').onclick=e=>{speak(w.h);if(e.detail>0)e.currentTarget.blur()};$('#no').onclick=()=>grade(w,0);$('#hz').onclick=()=>grade(w,1);$('#yes').onclick=()=>grade(w,2)};
 }
 /* mode mcz: nhìn nghĩa tiếng Việt, chọn đúng chữ Hán. mode mcp: nhìn chữ Hán, chọn đúng pinyin. */
@@ -1472,7 +1472,7 @@ function mcRender(w,mode){
   $('#mcopts').onclick=e=>{const b=e.target.closest('.qo');if(!b||R.shown)return;R.shown=true;
     const ok=b.dataset.v===w[key];
     [...$('#mcopts').children].forEach(x=>{x.disabled=true;if(x.dataset.v===w[key])x.classList.add('right');else if(x===b)x.classList.add('wrong')});
-    $('#ans').innerHTML=`<div class="mid">${esc(w.h)} · <b>${esc(w.p)}</b> · ${esc(w.m)}</div><div class="bar" style="justify-content:center"><button class="btn ghost" id="sp"><img src="${RI}icon-volume.webp" alt="" style="width:16px;height:16px;vertical-align:-3px;margin-right:4px">Nghe</button><button class="btn" id="mcnext">Tiếp tục →</button></div>`;
+    $('#ans').innerHTML=`<div class="mid">${esc(w.h)} · <b>${esc(w.p)}</b> · ${esc(w.m)}</div><div class="bar" style="justify-content:center"><button class="btn ghost" id="sp"><img src="${RI}icon-volume-clean.webp" alt="" style="width:14px;height:14px;object-fit:contain;vertical-align:-3px;margin-right:4px">Nghe</button><button class="btn" id="mcnext">Tiếp tục →</button></div>`;
     $('#sp').onclick=e=>{speak(w.h);if(e.detail>0)e.currentTarget.blur()};$('#mcnext').onclick=()=>grade(w,ok?2:0);
   };
 }
