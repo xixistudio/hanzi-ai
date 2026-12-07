@@ -2939,6 +2939,8 @@ $('#cpause').onclick=()=>{if(!hasTTS)return;if(paused){speechSynthesis.resume();
 
 /* ---- In A4 ---- */
 function printSheet(){
+  /* nội dung đã sửa sau lần tách chữ cuối: tách lại để bản in khớp với ô nhập */
+  if($('#ctext').value!==cfg.text){cfg.text=$('#ctext').value;store();tokenize(cfg.text);render()}
   if(!toks.some(k=>k.t==='h')){toast('Hãy nhập chữ Hán và bấm “Tách chữ và hiện nét” trước khi in.');return}
   const mm=cfg.size,W=186,po={light:.22,mid:.55,dark:1}[cfg.dens],cw=mm+.6,pw=Math.max(3.5,mm*.45),sw=mm*.5;
   const gw=g=>g.reduce((a,k)=>a+(k.t==='h'?cw:k.t==='p'?pw:sw),0);
