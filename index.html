@@ -83,9 +83,13 @@ textarea{min-height:90px}
  #printRoot .pr{display:flex;align-items:flex-end;break-inside:avoid;page-break-inside:avoid;margin-bottom:2.2mm}
  #printRoot .pc{display:flex;flex-direction:column;align-items:center;margin-right:.6mm}
  #printRoot .pp{font:7.5pt/4mm system-ui,sans-serif;height:4mm;color:#333;white-space:nowrap}
- #printRoot .pb{box-sizing:border-box;border:.25mm solid #777;display:grid;place-items:center;font-family:"Kaiti SC","STKaiti","KaiTi","DFKai-SB","Noto Serif CJK SC","PingFang SC","Microsoft YaHei",serif;line-height:1;
-  background-image:linear-gradient(to right,transparent calc(50% - .1mm),#bbb calc(50% - .1mm),#bbb calc(50% + .1mm),transparent calc(50% + .1mm)),linear-gradient(to bottom,transparent calc(50% - .1mm),#bbb calc(50% - .1mm),#bbb calc(50% + .1mm),transparent calc(50% + .1mm))}
- #printRoot .pb span{opacity:var(--po,.55)}
+ #printRoot .pb{box-sizing:border-box;border:.25mm solid #777;display:grid;place-items:center;position:relative;isolation:isolate;font-family:"Kaiti SC","STKaiti","KaiTi","DFKai-SB","Noto Serif CJK SC","PingFang SC","Microsoft YaHei",serif;line-height:1}
+ /* ô kẻ chữ thập bằng hai hình chữ nhật đặc (vector nhẹ), không dùng gradient/ảnh */
+ #printRoot .pb::before,#printRoot .pb::after{content:'';position:absolute;background:#bbb;z-index:-1}
+ #printRoot .pb::before{left:0;right:0;top:50%;height:.2mm;transform:translateY(-50%)}
+ #printRoot .pb::after{top:0;bottom:0;left:50%;width:.2mm;transform:translateX(-50%)}
+ /* màu chữ đậm nhạt tính sẵn thành mã màu đặc, không dùng opacity (opacity làm PDF nặng thêm) */
+ #printRoot .pb span{color:var(--pc,#737373)}
  #printRoot .pun{display:flex;flex-direction:column;align-items:flex-start;margin-right:.6mm}
  #printRoot .pun b{font-weight:400;display:flex;align-items:flex-end}
  #printRoot .psp{display:inline-block}
@@ -2954,7 +2958,8 @@ function printSheet(){
     ?`<div class="pc">${cfg.py?`<div class="pp">${esc(k.py)}</div>`:''}<div class="pb" style="width:${mm}mm;height:${mm}mm;font-size:${(mm*.74).toFixed(1)}mm"><span${cfg.hide?' style="visibility:hidden"':''}>${esc(k.ch)}</span></div></div>`
     :k.t==='p'?`<div class="pun" style="width:${pw}mm">${cfg.py?'<div class="pp"></div>':''}<b class="zh" style="height:${mm}mm;font-size:${(mm*.5).toFixed(1)}mm">${esc(k.s)}</b></div>`
     :`<span class="psp" style="width:${sw}mm"></span>`;
-  $('#printRoot').style.setProperty('--po',po);
+  const gv=Math.round(255*(1-po)).toString(16).padStart(2,'0');
+  $('#printRoot').style.setProperty('--pc',`#${gv}${gv}${gv}`);
   $('#printRoot').innerHTML=rows.map(r=>`<div class="pr" ${r.length?'':`style="height:${mm*.6}mm"`}>${r.map(g=>g.map(cell).join('')).join('')}</div>`).join('');
   const clear=()=>{$('#printRoot').innerHTML='';removeEventListener('afterprint',clear)};
   addEventListener('afterprint',clear);
