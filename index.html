@@ -812,6 +812,8 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 .ovi{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}
 .ovr{margin-top:6px}
 .awai{margin:6px 0;padding:8px;border:1px dashed #b9a8d9;border-radius:8px}
+.awsn{border:1px solid #d9d3ee;border-radius:8px;padding:8px;margin:6px 0}
+.awsenw{margin-top:8px}
 .tier.t-unk{font-style:italic}
 .tier.t-ai{color:#a0640c;border-color:var(--sun-b);background:var(--sun);font-style:normal}
 #vocab .awsel{width:18px;height:18px}
@@ -2117,6 +2119,7 @@ function curInfo(h,noOv){/* gộp: HSK + Sổ từ + phần đã tự thêm/bổ
  if(!cfirst)nb();
  if(c){for(const k of ['p','ps','pos','vi','more','ex','topic','note','en']){if(c[k]&&(Array.isArray(c[k])?c[k].length:String(c[k]).trim())&&!o[k]){o[k]=c[k];o.src[k]=(c.src&&c.src[k])||'Từ tự thêm';if(k==='ex'&&c.src&&c.src.expy)o.src.expy=c.src.expy}}if(c.kind==='new')o.hsk=c.hsk||o.hsk}
  if(cfirst)nb();
+ if(c){const sn=Array.isArray(c.sen)&&c.sen.length?c.sen:(typeof c.more==='string'&&c.more.trim()?[{vi:c.more.trim(),zh:'',py:'',evi:''}]:[]);if(sn.length){o.sen=sn;o.src.sen=(c.src&&c.src.sen)||'Người học nhập'}}
  if(!noOv)applyOv(o,h);
  o.inKho=!!(hr||c||w||te);o.kind=hr?'hsk':(c&&c.kind==='new')?'own':te?'topic':w?'nb':'none';
  o.missing=NEED.filter(k=>!(o[k]&&(Array.isArray(o[k])?o[k].length:String(o[k]).trim())));
@@ -2149,6 +2152,8 @@ function aiVals(o,ced,h){o=o||{};const clean=s=>String(s||'').replace(/\s+/g,' '
   const py=clean(o.expy);if(py&&py.length<=200&&!CJK.test(py)&&/^[A-Za-züÜāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ'’ ,.!?，。！？]+$/.test(py))out.ex0py=py;
   const evi=clean(o.exvi);if(evi&&evi.length<=240&&!CJK.test(evi)&&!/[A-Za-z]{4,}\s+[A-Za-z]{4,}/.test(evi))out.ex0vi=evi}
  return out}
+function senHTML(it){const L=it.d.sen||[];
+ return `<div class="awsenw"><b>Nghĩa khác</b>${L.map((x,i)=>`<div class="awsn"><label class="awf"><span>Nghĩa ${i+1}</span><input data-k="sen" data-i="${i}" data-f="vi" value="${esc(x.vi||'')}" placeholder="Nghĩa tiếng Việt"></label><label class="awf"><span>Câu ví dụ</span><input data-k="sen" data-i="${i}" data-f="zh" value="${esc(x.zh||'')}" placeholder="Câu tiếng Trung"></label><label class="awf"><span>Pinyin ví dụ</span><input data-k="sen" data-i="${i}" data-f="py" value="${esc(x.py||'')}"></label><label class="awf"><span>Dịch ví dụ</span><input data-k="sen" data-i="${i}" data-f="evi" value="${esc(x.evi||'')}"></label><button class="btn ghost sm" type="button" data-act="senrm" data-i="${i}">Xóa nghĩa này</button></div>`).join('')}<button class="btn ghost sm" type="button" data-act="senadd">+ Thêm nghĩa khác</button></div>`}
 function aiNeeds(d){return !String(d.vi||'').trim()||!String(d.p||'').trim()||!String(d.pos||'').trim()||!String((d.ex&&d.ex[0]||{}).zh||'').trim()}
 /* Chỉ điền trường đang trống; không ghi đè nội dung nguồn hay người học */
 function applyAI(it,prop){const d=it.d,A=aiLbl();
@@ -2204,7 +2209,7 @@ async function awCheck(edit){if(AW.busy)return;const raw=$('#awin').value.split(
   if(cur.inKho&&!cur.missing.length&&!edit){it.state='have';return it}
   it.state=edit&&cur.inKho?'edit':cur.inKho?'miss':(it.ced.length?'new':'none');
   /* bản nháp: chỉ điền trường còn thiếu */
-  const d={h,p:cur.p||'',ps:[],pos:cur.pos||'',vi:cur.vi||'',more:cur.more||'',ex:cur.ex&&cur.ex.length?cur.ex.slice(0,1):[],topic:cur.topic||'',note:cur.note||'',en:'',hsk:cur.hsk,src:Object.assign({},cur.src)};
+  const d={h,p:cur.p||'',ps:[],pos:cur.pos||'',vi:cur.vi||'',sen:(cur.sen||[]).map(x=>Object.assign({},x)),ex:cur.ex&&cur.ex.length?cur.ex.slice(0,1):[],topic:cur.topic||'',note:cur.note||'',en:'',hsk:cur.hsk,src:Object.assign({},cur.src)};
   if(it.ced.length){d.ps=it.ced.map(x=>x.p);d.en=it.ced.map(x=>(it.ced.length>1?x.p+': ':'')+x.d).join(' || ');d.src.en='CC-CEDICT';
    if(!d.p){const rs=[...new Set(it.ced.map(x=>x.p))];if(rs.length===1){d.p=rs[0];d.src.p='CC-CEDICT'}}}
   /* không tự ghép pinyin từng chữ cho từ đầu: để trống nếu không có nguồn, người học tự nhập (awSave yêu cầu có pinyin) */
@@ -2250,14 +2255,14 @@ function awRender(){const el=$('#awres');if(!el)return;
   if(it.state==='have'){const c=it.cur;h+=`<div class="awinfo"><div><b>${esc(c.p||'')}</b> · ${esc(c.pos||'')} · <span class="st">${esc(c.hsk)}</span></div><div>${esc(c.vi||'')}</div>${c.ex&&c.ex[0]?`<div class="vex"><div class="zh">${esc(c.ex[0].zh)}</div><div class="p">${esc(c.ex[0].py||'')}</div><div>${esc(c.ex[0].vi||'')}</div></div>`:''}<div class="bar"><button class="btn ghost sm" data-act="edit">Sửa / bổ sung</button></div></div>`}
   if(it.d&&!['have','saved','skip','trad','bad'].includes(it.state)){const d=it.d;
    if(it.state==='miss'||it.state==='edit')h+=`<p class="c" style="text-align:left;margin:6px 0">Từ đã có trong kho (${esc(it.cur.kind==='hsk'?'kho HSK':it.cur.kind==='own'?'từ tự thêm':it.cur.kind==='topic'?'kho từ vựng theo chủ đề':'Sổ từ')}). Còn thiếu: <b>${it.cur.missing.map(k=>NEEDN[k]).join(', ')||'—'}</b>. Chỉ bổ sung trường còn thiếu, giữ nguyên dữ liệu cũ.</p>`;
-   if(it.state==='none')h+=`<p class="c" style="text-align:left;margin:6px 0">Không có trong kho HSK và CC-CEDICT, nên không có pinyin hay nghĩa tự động. Nội dung chỉ do người học nhập, cần tự kiểm tra kỹ trước khi lưu.</p>`;
+   if(it.state==='none')h+=`<p class="c" style="text-align:left;margin:6px 0">Không có trong kho HSK và CC-CEDICT, nên không có pinyin hay nghĩa tự động. ${$('#awai')&&$('#awai').checked?'AI đề xuất nội dung bên dưới (AI tạo, chưa xác minh), người học cần kiểm tra trước khi lưu.':'Nội dung chỉ do người học nhập, cần tự kiểm tra kỹ trước khi lưu.'}</p>`;
    if(it.aierr)h+=`<p class="no" style="margin:6px 0">${esc(it.aierr)}</p>`;
    const emp=[['p',!String(d.p||'').trim()],['vi',!String(d.vi||'').trim()],['pos',!String(d.pos||'').trim()],['ex',!d.ex.some(e=>e&&e.zh&&e.zh.trim())]].filter(x=>x[1]).map(x=>NEEDN[x[0]]);
    if(emp.length&&(it.state==='new'||it.state==='none'))h+=`<p class="c" style="text-align:left;margin:6px 0">Còn trống: <b>${emp.join(', ')}</b>. Có thể lưu ngay; phần trống sẽ hiện là "Chưa có dữ liệu".</p>`;
    h+=`<div class="awg">`;
    h+=d.ps.length>1&&(!d.p||d.ps.includes(d.p))?`<label class="awf"><span>Pinyin ${srcTag(d.src.p)}</span><select data-k="p">${d.p?'':'<option value="" selected>— chọn cách đọc —</option>'}${d.ps.map(p=>`<option ${p===d.p?'selected':''}>${esc(p)}</option>`).join('')}</select></label>`:awField(it,'p','Pinyin');
    h+=awField(it,'pos','Từ loại')+`<label class="awf"><span>Cấp HSK</span><input value="${esc(d.hsk)}" disabled></label>`+awField(it,'topic','Chủ đề')+`</div>`;
-   h+=awField(it,'vi','Nghĩa tiếng Việt',1)+awField(it,'more','Nghĩa khác, cách dùng',1);
+   h+=awField(it,'vi','Nghĩa tiếng Việt',1)+senHTML(it);
    if(d.en)h+=`<div class="awen"><span>Nghĩa theo CC-CEDICT (tiếng Anh) ${srcTag('CC-CEDICT')}</span><div>${esc(d.en)}</div></div>`;
    h+=awField(it,'ex0zh','Câu ví dụ',1)+awField(it,'ex0py','Pinyin câu ví dụ')+awField(it,'ex0vi','Dịch câu ví dụ',1)+awField(it,'note','Ghi chú cách dùng',1);
    h+=aiPreviewHTML(it);
@@ -2278,7 +2283,7 @@ function awSave(it){const d=it.d;if(!d)return false;
  rec.src=Object.assign({},rec.src||{});
  const base=curInfo(it.h,true);/* dữ liệu nền: không gồm chỉnh sửa cá nhân */
  const ownLbl=s=>!s||/Người học|Từ tự thêm/.test(s);/* nhãn do người học/tự thêm, không phải nguồn gốc */
- for(const k of ['p','pos','vi','more','topic','note']){
+ for(const k of ['p','pos','vi','topic','note']){
   const dv=String(d[k]??'').trim();if(!dv){if(old&&String(old[k]??'').trim()&&/AI/.test((old.src&&old.src[k])||'')){delete rec[k];delete rec.src[k];clearOv(it.h,k)}continue}/* không ghi đè bằng giá trị rỗng; nội dung AI bị xóa thì xóa thật */
   const bv=String(base[k]??'').trim();
   const recHas=!!(old&&String(old[k]??'').trim()&&ownLbl(old.src&&old.src[k]));
@@ -2286,6 +2291,9 @@ function awSave(it){const d=it.d;if(!d)return false;
   if(!bv){rec[k]=dv;rec.src[k]=d.src[k]||'Người học nhập';continue}
   if(dv===bv){clearOv(it.h,k);continue}/* giống dữ liệu gốc: bỏ chỉnh sửa */
   setOv(it.h,k,dv)}
+ const sen=(d.sen||[]).map(x=>({vi:String(x.vi||'').trim(),zh:String(x.zh||'').trim(),py:String(x.py||'').trim(),evi:String(x.evi||'').trim()})).filter(x=>x.vi||x.zh||x.py||x.evi);
+ if(sen.length){rec.sen=sen;rec.src.sen='Người học nhập'}else if(old){delete rec.sen;delete rec.src.sen}
+ if(old&&typeof old.more==='string'&&old.more.trim()){delete rec.more;delete rec.src.more}
  const exDraft=d.ex.filter(e=>e&&e.zh&&e.zh.trim());
  const b0=(base.ex||[])[0]||{},d0=d.ex[0]||{};
  const recEx=!!(old&&Array.isArray(old.ex)&&old.ex.length&&ownLbl(old.src&&old.src.ex));
@@ -2308,6 +2316,7 @@ $('#awback').onclick=()=>{if(history.state&&history.state.hz==='aw')history.back
 $('#vaddbtn').onclick=()=>awOpen();
 $('#awres').addEventListener('input',e=>{const c=e.target.closest('.awc');if(!c)return;const it=AW.items[+c.dataset.i],k=e.target.dataset.k;if(!it||!it.d)return;
  if(e.target.classList.contains('awsel')){it.sel=e.target.checked;awRender();return}
+ if(k==='sen'){const i=+e.target.dataset.i,f=e.target.dataset.f,dd=it.d;dd.sen=dd.sen||[];dd.sen[i]=dd.sen[i]||{vi:'',zh:'',py:'',evi:''};dd.sen[i][f]=e.target.value;return}
  if(!k)return;const v=e.target.value,d=it.d,base=curInfo(it.h,true);
  const EK={ex0zh:'zh',ex0py:'py',ex0vi:'vi'};
  const bv=EK[k]?String((((base.ex||[])[0])||{})[EK[k]]??'').trim():String(base[k]??'').trim();
@@ -2317,6 +2326,8 @@ $('#awres').addEventListener('input',e=>{const c=e.target.closest('.awc');if(!c)
  if(EK[k]){d.ex[0]=d.ex[0]||{zh:'',py:'',vi:''};d.ex[0][EK[k]]=v}else d[k]=v});
 $('#awres').addEventListener('change',e=>{if(e.target.classList.contains('awsel')){const c=e.target.closest('.awc');AW.items[+c.dataset.i].sel=e.target.checked;awRender()}});
 $('#awres').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const it=AW.items[+b.closest('.awc').dataset.i];
+ if(b.dataset.act==='senadd'){it.d.sen=it.d.sen||[];it.d.sen.push({vi:'',zh:'',py:'',evi:''});awRender();return}
+ if(b.dataset.act==='senrm'){it.d.sen.splice(+b.dataset.i,1);awRender();return}
  if(b.dataset.act==='regen'){regenAI(it);return}
  if(b.dataset.act==='acc'){acceptAI(it,[b.dataset.k]);return}
  if(b.dataset.act==='accall'){acceptAI(it,['p','pos','vi','ex0zh']);return}
@@ -2335,7 +2346,7 @@ function cDetailHTML(h){const c=curInfo(h),w=S.words.find(z=>z.h===h),src=k=>tie
  let o=`<div class="vdh"><div><div class="vdz zh">${esc(h)}</div><div class="vdp">${c.p?esc(c.p)+' '+tierTag(c.src.p||'?'):'<span class="c">Chưa có pinyin</span>'} <button class="ic" data-s="${esc(h)}" aria-label="Nghe ${esc(h)}" title="Nghe">🔊</button></div></div><div class="vdtags"><span class="st ${c.kind==='hsk'?'st-lv':''}">${esc(c.hsk)}</span>${c.kind==='own'?'<span class="st st-new">Từ tự thêm</span>':''}${w?nbStatus(w):''}</div></div>`;
  if(c.ps&&c.ps.length>1)o+=`<div class="vdr"><span class="k">Cách đọc</span><span>${c.ps.map(esc).join(' · ')}</span></div>`;
  o+=`<div class="vdr"><span class="k">Nghĩa</span><span>${esc(c.vi||'Chưa có dữ liệu')}${c.vi?src('vi'):''}</span></div><div class="vdr"><span class="k">Từ loại</span><span>${esc(c.pos||'Chưa có dữ liệu')}${c.pos?src('pos'):''}</span></div>`;
- if(c.more){const mt=`<span>${esc(c.more)}</span>`;o+=/AI/.test(c.src.more||'')&&c.more.length>120?`<details class="vdr col"><summary class="k">Nghĩa khác${src('more')} <span class="c">(nội dung dài, bấm để xem)</span></summary>${mt}</details>`:`<div class="vdr"><span class="k">Nghĩa khác</span><span>${esc(c.more)}${src('more')}</span></div>`}
+ const sens=c.sen||[];if(sens.length){o+=`<div class="vdr col"><span class="k">Nghĩa khác (${sens.length})${src('sen')}</span>${sens.map(x=>`<div class="vex">${x.vi?`<div><b>${esc(x.vi)}</b></div>`:''}${x.zh?`<div class="zh">${esc(x.zh)}</div>`:''}${x.py?`<div class="p">${esc(x.py)}</div>`:''}${x.evi?`<div>${esc(x.evi)}</div>`:''}</div>`).join('')}</div>`}
  if(c.en)o+=`<div class="vdr"><span class="k">Nghĩa tiếng Anh</span><span class="c" style="text-align:left">${esc(c.en)}${src('en')}</span></div>`;
  o+=`<div class="vdr col"><span class="k">Ví dụ và bản dịch${(c.ex||[]).length?src('ex'):''}</span>${(c.ex||[]).slice(0,3).map(e=>`<div class="vex"><div class="zh">${esc(e.zh)} <button class="ic sm" data-s="${esc(e.zh)}" aria-label="Nghe câu ví dụ" title="Nghe">🔊</button></div><div class="p">${esc(e.py||'')}${e.py?tierTag(c.src.expy||c.src.ex||'?'):''}</div><div>${esc(e.vi||'')}</div></div>`).join('')||'<span class="c">Chưa có dữ liệu.</span>'}</div>`;
  if(c.topic)o+=`<div class="vdr"><span class="k">Chủ đề</span><span>${esc(c.topic)}${src('topic')}</span></div>`;
