@@ -2151,12 +2151,33 @@ function aiWhy(o){o=o||{};const L=[['pinyin','p'],['từ loại','pos'],['nghĩa
  return L.map(([n,k])=>{const v=String(o[k]??'').trim();return v?n+' «'+v+'» không đạt kiểm tra cấu trúc':n+' để trống'}).join('; ')}
 function aiLbl(){return 'AI tạo, chưa xác minh (Ollama '+aiCfg().model+')'}
 /* Xác thực cấu trúc từng trường đề xuất; trường nào không đạt thì bỏ, không ép kết quả */
+const PY_TONE={a:['ā','á','ǎ','à'],e:['ē','é','ě','è'],i:['ī','í','ǐ','ì'],o:['ō','ó','ǒ','ò'],u:['ū','ú','ǔ','ù'],'ü':['ǖ','ǘ','ǚ','ǜ']};
+function pyNumToMark(p){return String(p||'').replace(/\b([a-zA-ZüvÜV:]+)([0-5])\b/g,(m,syl,t)=>{let x=syl.replace(/u:/g,'ü').replace(/v/g,'ü').replace(/U:/g,'Ü');const tone=+t;
+ if(!tone||tone===5)return x;let k=null;if(/[aA]/.test(x))k='a';else if(/[eE]/.test(x))k='e';else if(/ou/i.test(x))k='o';else{const vs=x.match(/[oOiIuUüÜ]/g)||[];k=vs.length?vs[vs.length-1].toLowerCase():null}
+ if(!k)return x;const idx=x.toLowerCase().lastIndexOf(k==='a'?'a':k==='e'?'e':k==='o'?'o':k,x.length);
+ const at=x.toLowerCase().indexOf(k);const pos=k==='a'||k==='e'||k==='o'?at:x.toLowerCase().lastIndexOf(k);
+ if(pos<0)return x;const mk=PY_TONE[k==='ü'?'ü':k];return x.slice(0,pos)+mk[tone-1]+x.slice(pos+1)})}
+const POS_VI={noun:'danh từ',verb:'động từ',adj:'tính từ',adjective:'tính từ',adv:'phó từ',adverb:'phó từ',pron:'đại từ',pronoun:'đại từ',prep:'giới từ',preposition:'giới từ',conj:'liên từ',conjunction:'liên từ',particle:'trợ từ',measure:'lượng từ',classifier:'lượng từ',num:'số từ',numeral:'số từ',interj:'thán từ',interjection:'thán từ'};
+async function aiFallback(h){const cfg=aiCfg();
+ const ask=async q=>{try{const res=await fetch(cfg.url+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:cfg.model,messages:[{role:'system',content:'Trả lời ngắn gọn bằng đúng một dòng, chỉ đưa thông tin được hỏi, không giải thích.'},{role:'user',content:q}],stream:false,think:false,keep_alive:'10m',options:{temperature:0.2,num_predict:120,num_ctx:2048}})});
+   if(!res.ok)return '';const j=await res.json();return String((j.message&&j.message.content)||'').replace(/<think>[\s\S]*?<\/think>/g,'').trim().split('\n')[0].replace(/^["'“”「」]+|["'“”「」]+$/g,'').trim()}catch(e){return ''}};
+ const q={p:await ask(`Viết pinyin có dấu thanh của từ tiếng Trung "${h}". Chỉ trả lời pinyin.`),
+  pos:await ask(`Từ loại tiếng Việt của từ tiếng Trung "${h}" (danh từ, động từ, tính từ, phó từ…). Chỉ trả lời từ loại.`),
+  vi:await ask(`Nghĩa tiếng Việt ngắn của từ tiếng Trung "${h}". Chỉ trả lời nghĩa.`),
+  exzh:await ask(`Viết một câu tiếng Trung ngắn có chứa đúng từ "${h}". Chỉ trả lời câu đó.`)};
+ if(q.exzh){q.expy=await ask(`Viết pinyin có dấu thanh của câu: ${q.exzh}. Chỉ trả lời pinyin.`);q.exvi=await ask(`Dịch sang tiếng Việt: ${q.exzh}. Chỉ trả lời bản dịch.`)}
+ return q}
+/* Dùng đầu ra chính; nếu rỗng hoàn toàn thì hỏi từng trường. Lý do không đạt lưu vào it.aiWhyTxt */
+async function aiWithFallback(it,o){let pr=aiVals(o,it.ced||[],it.h);
+ if(Object.keys(pr).length){it.aiWhyTxt='';return pr}
+ const q=await aiFallback(it.h);pr=aiVals(q,it.ced||[],it.h);
+ it.aiWhyTxt=Object.keys(pr).length?'':aiWhy(q);return pr}
 function aiVals(o,ced,h){o=o||{};const clean=s=>String(s||'').replace(/\s+/g,' ').trim(),CJK=/[\u3400-\u9fff\uf900-\ufaff]/;
  const out={};
- const p=clean(o.p);if(p&&p.length<=60&&!CJK.test(p)&&/^[A-Za-züÜāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ'’ ]+$/.test(p))out.p=p;
- const pos=clean(o.pos);if(pos&&pos.length<=40&&!CJK.test(pos)&&!/\b(noun|verb|adjective|adverb|pronoun|preposition|conjunction|particle|numeral|measure|interjection)\b/i.test(pos))out.pos=pos;
+ const p=pyNumToMark(clean(o.p));if(p&&p.length<=60&&!CJK.test(p)&&/^[A-Za-züÜāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ'’ ]+$/.test(p))out.p=p;
+ const pos0=clean(o.pos).toLowerCase().replace(/\.$/,''),pos=POS_VI[pos0]||clean(o.pos);if(pos&&pos.length<=40&&!CJK.test(pos)&&!/\b(noun|verb|adjective|adverb|pronoun|preposition|conjunction|particle|numeral|measure|interjection)\b/i.test(pos))out.pos=pos;
  const vi=aiVi(o,ced);if(vi)out.vi=vi;
- const zh=clean(o.exzh);if(zh&&zh.length<=80&&/[\u3400-\u9fff]/.test(zh)&&zh.includes(h)&&!/[A-Za-z]{3,}/.test(zh)){out.ex0zh=zh;
+ const zh=clean(o.exzh);const hasWord=zh.includes(h)||(h.length>1&&[...h].every(c=>zh.includes(c)));if(zh&&zh.length<=80&&/[\u3400-\u9fff]/.test(zh)&&hasWord&&!/[A-Za-z]{3,}/.test(zh)){out.ex0zh=zh;
   const py=clean(o.expy);if(py&&py.length<=200&&!CJK.test(py)&&/^[A-Za-züÜāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ'’ ,.!?，。！？]+$/.test(py))out.ex0py=py;
   const evi=clean(o.exvi);if(evi&&evi.length<=240&&!CJK.test(evi)&&!/[A-Za-z]{4,}\s+[A-Za-z]{4,}/.test(evi))out.ex0vi=evi}
  return out}
@@ -2220,8 +2241,8 @@ function clearAI(it,k){const d=it.d;
 async function regenAI(it){if(!it.d||it.ai==='run')return;it.ai='run';awRender();
  const r=await aiFill(it.h,it.d,it.ced||[]);
  if(r.err){it.ai='err';it.aierr=r.err;awRender();return}
- it.ai='ok';it.aierr='';it.aiProp=aiVals(r.o,it.ced||[],it.h);
- if(!Object.keys(it.aiProp).length)it.aierr='AI chưa đề xuất được nội dung hợp lệ: '+aiWhy(r.o)+'.';
+ it.ai='ok';it.aierr='';it.aiProp=await aiWithFallback(it,r.o);
+ if(!Object.keys(it.aiProp).length)it.aierr='AI chưa đề xuất được nội dung hợp lệ: '+(it.aiWhyTxt||aiWhy(r.o))+'.';
  awRender()}
 function aiPreviewHTML(it){const P=it.aiProp;if(!P)return '';const ks=['p','pos','vi','ex0zh'].filter(k=>P[k]);if(!ks.length)return '';
  return `<div class="awai"><b>Đề xuất AI (AI tạo, chưa xác minh):</b>${ks.map(k=>`<div class="ovi"><span>${OV_LBL[k]==='Câu ví dụ'?'Câu ví dụ':OV_LBL[k]}: ${esc(k==='ex0zh'?[P.ex0zh,P.ex0py,P.ex0vi].filter(Boolean).join(' · '):P[k])}</span><button class="btn ghost sm" type="button" data-act="acc" data-k="${k}">Chấp nhận</button></div>`).join('')}<div class="bar"><button class="btn ghost sm" data-act="accall">Chấp nhận phần còn trống</button><button class="btn ghost sm" data-act="dismiss">Đóng đề xuất</button></div></div>`}
@@ -2263,9 +2284,9 @@ async function awCheck(edit){if(AW.busy)return;const raw=$('#awin').value.split(
  const use=$('#awai').checked,todo=AW.items.filter(it=>['new','miss','edit','none'].includes(it.state)&&it.d&&aiNeeds(it.d));
  if(use&&todo.length){for(let k=0;k<todo.length;k++){const it=todo[k];$('#awst').textContent='AI đang soạn '+(k+1)+'/'+todo.length+': '+it.h+'…';it.ai='run';awRender();
    const r=await aiFill(it.h,it.d,it.ced);if(r.err){it.ai='err';it.aierr=r.err;awRender();if(/kết nối/.test(r.err)){todo.slice(k+1).forEach(x=>{x.ai='err';x.aierr=r.err});break}continue}
-   it.aiProp=aiVals(r.o,it.ced,it.h);applyAI(it,it.aiProp);
+   it.aiProp=await aiWithFallback(it,r.o);applyAI(it,it.aiProp);
    if(r.cryp&&!/crypto/i.test(it.d.topic||'')){it.d.topic=(it.d.topic?it.d.topic+', ':'')+'Crypto & Trading'}
-   it.ai='ok';if(!Object.keys(it.aiProp).length)it.aierr='AI chưa đề xuất được nội dung hợp lệ: '+aiWhy(r.o)+'. Người học tự điền nếu cần.';awRender()}}
+   it.ai='ok';if(!Object.keys(it.aiProp).length)it.aierr='AI chưa đề xuất được nội dung hợp lệ: '+(it.aiWhyTxt||aiWhy(r.o))+'. Người học tự điền nếu cần.';awRender()}}
  $('#awst').textContent=AW.items.length+' từ đã kiểm tra.'+(use?'':' (Đang tắt AI: nghĩa tiếng Việt và ví dụ của từ mới cần tự điền.)');AW.busy=false;$('#awgo').disabled=false;awRender()}
 const STN={edit:['Đang sửa / bổ sung','st-learning'],have:['Đã có trong kho','st-known'],miss:['Thiếu thông tin','st-learning'],new:['Từ mới đã tra cứu','st-new'],none:['Không tìm thấy dữ liệu đáng tin cậy','st-hard'],trad:['Cần nhập chữ giản thể','st-hard'],bad:['Không hợp lệ','st-hard'],saved:['Đã lưu','st-known'],skip:['Đã bỏ qua','']};
 /* Nhãn độ tin cậy cho từng trường: dict = nguồn từ điển cụ thể; int = kho nội bộ chưa rõ nguồn; ai = AI tạo, chưa xác minh; unk = chưa xác định nguồn */
