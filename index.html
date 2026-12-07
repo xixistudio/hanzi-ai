@@ -2094,18 +2094,23 @@ function hskRow(h){const L=window.HSK||{};for(const lv of LVS){const r=(L[lv]||[
 const NEED=['p','pos','vi','ex'];
 const NEEDN={p:'pinyin',pos:'từ loại',vi:'nghĩa tiếng Việt',ex:'câu ví dụ'};
 /* Chỉnh sửa cá nhân (override): CW.ov[từ][trường]; không ghi vào dữ liệu gốc (HSK, CC-CEDICT, chủ đề) */
-const OV_KEYS=['p','pos','vi','more','topic','note','ex0zh','ex0py','ex0vi'];
-const OV_LBL={p:'Pinyin',pos:'Từ loại',vi:'Nghĩa tiếng Việt',more:'Nghĩa khác, cách dùng',topic:'Chủ đề',note:'Ghi chú',ex0zh:'Câu ví dụ',ex0py:'Pinyin câu ví dụ',ex0vi:'Dịch câu ví dụ'};
+const OV_KEYS=['han_viet','p','pos','vi','more','topic','note','ex0zh','ex0py','ex0vi'];
+const OV_LBL={han_viet:'Hán Việt',p:'Pinyin',pos:'Từ loại',vi:'Nghĩa tiếng Việt',more:'Nghĩa khác, cách dùng',topic:'Chủ đề',note:'Ghi chú',ex0zh:'Câu ví dụ',ex0py:'Pinyin câu ví dụ',ex0vi:'Dịch câu ví dụ'};
 function ovHas(h,k){return !!(CW.ov&&CW.ov[h]&&CW.ov[h][k]!==undefined)}
 function setOv(h,k,v){CW.ov=CW.ov||{};CW.ov[h]=CW.ov[h]||{};CW.ov[h][k]=String(v)}
 function clearOv(h,k){if(CW.ov&&CW.ov[h]){delete CW.ov[h][k];if(!Object.keys(CW.ov[h]).length)delete CW.ov[h]}}
 function restoreOv(h,k){CW=cwLoad();clearOv(h,k);cwSave()}
 function applyOv(o,h){const ov=(CW.ov||{})[h];if(!ov)return;
- for(const k of ['p','pos','vi','more','topic','note']){if(ov[k]!==undefined&&String(ov[k]).trim()){o[k]=ov[k];o.src[k]='Người học sửa'}}
+ for(const k of ['han_viet','p','pos','vi','more','topic','note']){if(ov[k]!==undefined&&String(ov[k]).trim()){o[k]=ov[k];o.src[k]='Người học sửa'}}
  const ek={ex0zh:'zh',ex0py:'py',ex0vi:'vi'},sub=Object.keys(ek).filter(k=>ov[k]!==undefined&&String(ov[k]).trim());
  if(sub.length){o.ex=(o.ex&&o.ex.length)?o.ex.map(e=>Object.assign({},e)):[{zh:'',py:'',vi:''}];
   for(const k of sub)o.ex[0][ek[k]]=ov[k];
   o.src.ex='Người học sửa';if(sub.includes('ex0py'))o.src.expy='Người học sửa'}}
+/* Hán Việt: ghép âm từng chữ từ hz-hv.js (Thiều Chửu, CC0). Chữ đa âm: liệt kê các âm và đánh dấu chưa xác minh. */
+function hvCompute(h){const H=window.HZ_HV||{};const cs=[...h];if(!cs.length||!cs.every(c=>H[c]&&H[c].length))return null;
+ const amb=cs.some(c=>H[c].length>1);
+ if(!amb)return {v:cs.map(c=>H[c][0]).join(' '),st:'ok',label:'Thiều Chửu (hz-hv.js, CC0), ghép theo từng chữ'};
+ return {v:cs.map(c=>H[c].length>1?'['+H[c].join(' / ')+']':H[c][0]).join(' '),st:'unv',label:'Ghép từ Thiều Chửu, chưa xác minh âm (chữ đa âm)'}}
 function curInfo(h,noOv){/* gộp: HSK + Sổ từ + phần đã tự thêm/bổ sung */
  const o={h,src:{}},hr=hskRow(h),c=CW.words[h],w=S.words.find(x=>x.h===h);
  if(hr){o.hsk='HSK '+LVN(hr.lv);o.p=String(hr.r[1]);o.src.p='Danh sách HSK 3.0 (hsk-tutor.com)';const vi=(window.HSK_VI||{})[h];if(vi){o.vi=vi;o.src.vi='Kho nội bộ, chưa rõ nguồn'}
@@ -2117,9 +2122,10 @@ function curInfo(h,noOv){/* gộp: HSK + Sổ từ + phần đã tự thêm/bổ
  const cfirst=c&&c.kind==='new';
  const nb=()=>{if(w){if(!o.p&&w.p){o.p=w.p;o.src.p='Sổ từ'}if(!o.vi&&w.m){o.vi=w.m;o.src.vi='Sổ từ'}}};
  if(!cfirst)nb();
- if(c){for(const k of ['p','ps','pos','vi','more','ex','topic','note','en']){if(c[k]&&(Array.isArray(c[k])?c[k].length:String(c[k]).trim())&&!o[k]){o[k]=c[k];o.src[k]=(c.src&&c.src[k])||'Từ tự thêm';if(k==='ex'&&c.src&&c.src.expy)o.src.expy=c.src.expy}}if(c.kind==='new')o.hsk=c.hsk||o.hsk}
+ if(c){for(const k of ['p','ps','pos','vi','more','ex','topic','note','en','han_viet']){if(c[k]&&(Array.isArray(c[k])?c[k].length:String(c[k]).trim())&&!o[k]){o[k]=c[k];o.src[k]=(c.src&&c.src[k])||'Từ tự thêm';if(k==='ex'&&c.src&&c.src.expy)o.src.expy=c.src.expy}}if(c.kind==='new')o.hsk=c.hsk||o.hsk}
  if(cfirst)nb();
  if(c){const sn=Array.isArray(c.sen)&&c.sen.length?c.sen:(typeof c.more==='string'&&c.more.trim()?[{vi:c.more.trim(),zh:'',py:'',evi:''}]:[]);if(sn.length){o.sen=sn;o.src.sen=(c.src&&c.src.sen)||'Người học nhập'}}
+ if(!o.han_viet){const hv=hvCompute(h);if(hv){o.han_viet=hv.v;o.src.han_viet=hv.label;o.hv_status=hv.st}}
  if(!noOv)applyOv(o,h);
  o.inKho=!!(hr||c||w||te);o.kind=hr?'hsk':(c&&c.kind==='new')?'own':te?'topic':w?'nb':'none';
  o.missing=NEED.filter(k=>!(o[k]&&(Array.isArray(o[k])?o[k].length:String(o[k]).trim())));
@@ -2156,6 +2162,43 @@ function aiVals(o,ced,h){o=o||{};const clean=s=>String(s||'').replace(/\s+/g,' '
  return out}
 function senHTML(it){const L=it.d.sen||[];
  return `<div class="awsenw"><b>Nghĩa khác</b>${L.map((x,i)=>`<div class="awsn"><label class="awf"><span>Nghĩa ${i+1}</span><input data-k="sen" data-i="${i}" data-f="vi" value="${esc(x.vi||'')}" placeholder="Nghĩa tiếng Việt"></label><label class="awf"><span>Câu ví dụ</span><input data-k="sen" data-i="${i}" data-f="zh" value="${esc(x.zh||'')}" placeholder="Câu tiếng Trung"></label><label class="awf"><span>Pinyin ví dụ</span><input data-k="sen" data-i="${i}" data-f="py" value="${esc(x.py||'')}"></label><label class="awf"><span>Dịch ví dụ</span><input data-k="sen" data-i="${i}" data-f="evi" value="${esc(x.evi||'')}"></label><button class="btn ghost sm" type="button" data-act="senrm" data-i="${i}">Xóa nghĩa này</button></div>`).join('')}<button class="btn ghost sm" type="button" data-act="senadd">+ Thêm nghĩa khác</button></div>`}
+function noteMaterial(it){const ced=(it.ced||[]).map(x=>x.p+': '+x.d);const ex=((window.HSK_EX||{})[it.h]||[]).map(e=>e[0]+' ('+e[1]+') = '+e[2]);return {ced,ex}}
+async function noteGen(it){if(!it.d||it.noteBusy)return;const M=noteMaterial(it);const hasMat=!!(M.ced.length||M.ex.length);
+ it.noteBusy=true;it.noteErr='';it.noteProp=null;awRender();
+ const cfg=aiCfg();const src=M.ced.join(' | ')+' || '+M.ex.join(' | ');
+ const sys=hasMat
+  ?'Bạn tổng hợp nhận xét ghi chú cách dùng tiếng Trung cho người Việt, dựa chủ yếu trên tư liệu được cung cấp. Được phép đề xuất cụm từ kết hợp và cấu trúc ngắn có chứa từ đang tra; nếu bạn tự viết câu ví dụ thì không được coi đó là câu từ từ điển hay HSK. Không bịa tên nguồn, tần suất hay số liệu thống kê. Nếu không đủ căn cứ để nhận xét, trả status "insufficient". Chỉ trả JSON đúng schema.'
+  :'Bạn đề xuất ghi chú cách dùng tiếng Trung cho người Việt từ kiến thức tiếng Trung của bạn. Trong dự án không có tư liệu cho từ này, nên nội dung chỉ là đề xuất chưa được xác minh. Được phép đề xuất cụm từ kết hợp và cấu trúc ngắn có chứa từ. Không nêu tên nguồn, không nêu số liệu tần suất. Nếu không chắc, trả status "insufficient". Chỉ trả JSON đúng schema.';
+ const usr=(hasMat?`Từ: ${it.h}\nTừ loại: ${it.d.pos||'chưa có'}\nTư liệu có sẵn trong dự án (CC-CEDICT và ví dụ HSK): ${src}\nYêu cầu: tối đa 3 gạch đầu dòng ngắn bằng tiếng Việt về sắc thái, phạm vi dùng, cụm từ kết hợp, cấu trúc hoặc lỗi dễ nhầm. Có thể đưa cụm từ ngắn chứa "${it.h}". Chỉ trích câu nào có trong tư liệu là ví dụ từ HSK/nguồn; câu tự viết phải ghi rõ là tự viết.`
+  :`Từ: ${it.h}\nTừ loại: ${it.d.pos||'chưa có'}\nYêu cầu: tối đa 3 gạch đầu dòng ngắn bằng tiếng Việt, ưu tiên: sắc thái và phạm vi; cụm từ kết hợp và cấu trúc ngắn chứa "${it.h}" (chỉ khi chắc chắn); ngữ cảnh; từ gần nghĩa và cách phân biệt; lỗi dễ nhầm. Không viết nội dung chung chung cho đủ mục.`);
+ const NS={type:'object',properties:{status:{type:'string',enum:['summarized','insufficient']},note:{type:'string'}},required:['status','note']};
+ const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),120000);
+ try{const res=await fetch(cfg.url+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},signal:ctl.signal,body:JSON.stringify({model:cfg.model,messages:[{role:'system',content:sys},{role:'user',content:usr}],stream:false,format:NS,think:false,keep_alive:'10m',options:{temperature:0.2,num_predict:600,num_ctx:3072}})});
+  if(!res.ok)throw new Error('HTTP '+res.status);
+  const j=await res.json();let o;try{o=JSON.parse(j.message&&j.message.content||'')}catch(e){throw new Error('AI trả về dữ liệu không đọc được')}
+  const note=String(o.note||'').trim();
+  if(o.status!=='summarized'||!note){it.noteErr='AI chưa đề xuất được ghi chú.'}
+  else if(/\d+\s*%|\d+\s*lần|\d+\s*(triệu|nghìn|ngàn)/i.test(note)){it.noteErr='Ghi chú có số liệu thống kê không kiểm chứng được, không dùng.'}
+  else if(!hasMat&&/BCC|Grammar\s*Wiki|CC-CEDICT|HSK|ngữ liệu|tần suất/i.test(note)){it.noteErr='Ghi chú đề xuất có tên nguồn không kiểm chứng được, không dùng.'}
+  else{
+   /* Câu/cụm tiếng Trung không có trong tư liệu là do AI tự viết: gắn nhãn từng dòng, không bị loại */
+   const tagged=note.split('\n').map(l=>{const runs=(l.match(/[\u3400-\u9fff]{2,}/g)||[]).filter(r=>r!==it.h&&!src.includes(r));
+    if(!runs.length)return l;const long=runs.some(r=>r.length>=5);
+    return (long?'(Ví dụ AI tự tạo – chưa xác minh) ':'(Cụm AI tự đề xuất – chưa xác minh) ')+l}).join('\n');
+   it.noteProp=tagged;it.noteMode=hasMat?'mat':'ai';it.noteMat=M}
+ }catch(e){it.noteErr=e.name==='AbortError'?'AI phản hồi quá lâu (quá 2 phút).':'Không tạo được ghi chú AI ('+e.message+'). Hãy kiểm tra Ollama.'}
+ finally{clearTimeout(t);it.noteBusy=false;awRender()}}
+function noteLbl(mode){return mode==='mat'?'AI tổng hợp từ dữ liệu có sẵn, chưa xác minh (Ollama '+aiCfg().model+')':'AI đề xuất – chưa xác minh (Ollama '+aiCfg().model+')'}
+function notePreviewHTML(it){if(!it.noteProp&&!it.noteErr)return '';
+ if(it.noteErr&&!it.noteProp)return `<p class="no" style="margin:6px 0">${esc(it.noteErr)}</p>`;
+ const allowed=!String(it.d.note||'').trim()||/AI/.test(it.d.src.note||'');
+ const M=it.noteMat||{ced:[],ex:[]};
+ const srcPart=it.noteMode==='mat'?`<div class="c" style="text-align:left;margin:6px 0"><b>Tư liệu có sẵn trong dự án (nguồn):</b>${M.ced.map(x=>`<div>${esc(x)}</div>`).join('')}${M.ex.map(x=>`<div>Ví dụ HSK: ${esc(x)}</div>`).join('')}</div>`:'<p class="c" style="text-align:left;margin:6px 0">Không có tư liệu trong dự án cho từ này.</p>';
+ const head=it.noteMode==='mat'?'Nhận xét AI tổng hợp, chưa xác minh:':'AI đề xuất – chưa xác minh:';
+ return `<div class="awai"><b>${esc(head)}</b>${srcPart}<p style="margin:6px 0;white-space:pre-line">${esc(it.noteProp)}</p>${allowed?'<button class="btn ghost sm" type="button" data-act="noteacc">Dùng ghi chú này</button>':'<p class="c">Ghi chú hiện là do người học nhập, không bị thay thế.</p>'}<button class="btn ghost sm" type="button" data-act="notedis">Đóng</button></div>`}
+function acceptNote(it){const allowed=!String(it.d.note||'').trim()||/AI/.test(it.d.src.note||'');
+ if(!allowed||!it.noteProp){toast('Ghi chú hiện là do người học nhập, không bị thay thế.');return}
+ it.d.note=it.noteProp;it.d.src.note=noteLbl(it.noteMode);it.noteProp=null;awRender()}
 function aiNeeds(d){return !String(d.vi||'').trim()||!String(d.p||'').trim()||!String(d.pos||'').trim()||!String((d.ex&&d.ex[0]||{}).zh||'').trim()}
 /* Chỉ điền trường đang trống; không ghi đè nội dung nguồn hay người học */
 function applyAI(it,prop){const d=it.d,A=aiLbl();
@@ -2211,7 +2254,7 @@ async function awCheck(edit){if(AW.busy)return;const raw=$('#awin').value.split(
   if(cur.inKho&&!cur.missing.length&&!edit){it.state='have';return it}
   it.state=edit&&cur.inKho?'edit':cur.inKho?'miss':(it.ced.length?'new':'none');
   /* bản nháp: chỉ điền trường còn thiếu */
-  const d={h,p:cur.p||'',ps:[],pos:cur.pos||'',vi:cur.vi||'',sen:(cur.sen||[]).map(x=>Object.assign({},x)),ex:cur.ex&&cur.ex.length?cur.ex.slice(0,1):[],topic:cur.topic||'',note:cur.note||'',en:'',hsk:cur.hsk,src:Object.assign({},cur.src)};
+  const d={h,p:cur.p||'',han_viet:cur.han_viet||'',ps:[],pos:cur.pos||'',vi:cur.vi||'',sen:(cur.sen||[]).map(x=>Object.assign({},x)),ex:cur.ex&&cur.ex.length?cur.ex.slice(0,1):[],topic:cur.topic||'',note:cur.note||'',en:'',hsk:cur.hsk,src:Object.assign({},cur.src)};
   if(it.ced.length){d.ps=it.ced.map(x=>x.p);d.en=it.ced.map(x=>(it.ced.length>1?x.p+': ':'')+x.d).join(' || ');d.src.en='CC-CEDICT';
    if(!d.p){const rs=[...new Set(it.ced.map(x=>x.p))];if(rs.length===1){d.p=rs[0];d.src.p='CC-CEDICT'}}}
   /* không tự ghép pinyin từng chữ cho từ đầu: để trống nếu không có nguồn, người học tự nhập (awSave yêu cầu có pinyin) */
@@ -2263,12 +2306,12 @@ function awRender(){const el=$('#awres');if(!el)return;
    if(emp.length&&(it.state==='new'||it.state==='none'))h+=`<p class="c" style="text-align:left;margin:6px 0">Còn trống: <b>${emp.join(', ')}</b>. Có thể lưu ngay; phần trống sẽ hiện là "Chưa có dữ liệu".</p>`;
    h+=`<div class="awg">`;
    h+=d.ps.length>1&&(!d.p||d.ps.includes(d.p))?`<label class="awf"><span>Pinyin ${srcTag(d.src.p)}</span><select data-k="p">${d.p?'':'<option value="" selected>— chọn cách đọc —</option>'}${d.ps.map(p=>`<option ${p===d.p?'selected':''}>${esc(p)}</option>`).join('')}</select></label>`:awField(it,'p','Pinyin');
-   h+=awField(it,'pos','Từ loại')+`<label class="awf"><span>Cấp HSK</span><input value="${esc(d.hsk)}" disabled></label>`+awField(it,'topic','Chủ đề')+`</div>`;
+   h+=awField(it,'han_viet','Hán Việt')+awField(it,'pos','Từ loại')+`<label class="awf"><span>Cấp HSK</span><input value="${esc(d.hsk)}" disabled></label>`+awField(it,'topic','Chủ đề')+`</div>`;
    h+=awField(it,'vi','Nghĩa tiếng Việt',1)+senHTML(it);
    if(d.en)h+=`<div class="awen"><span>Nghĩa theo CC-CEDICT (tiếng Anh) ${srcTag('CC-CEDICT')}</span><div>${esc(d.en)}</div></div>`;
    h+=awField(it,'ex0zh','Câu ví dụ',1)+awField(it,'ex0py','Pinyin câu ví dụ')+awField(it,'ex0vi','Dịch câu ví dụ',1)+awField(it,'note','Ghi chú cách dùng',1);
-   h+=aiPreviewHTML(it);
-   h+=`<div class="bar"><button class="btn ghost sm" data-act="regen">Tạo lại bằng AI</button><button class="btn sm" data-act="save">${it.state==='miss'?'Bổ sung vào kho':it.state==='edit'?'Lưu thay đổi':'Thêm từ này'}</button><button class="btn ghost sm" data-act="skip">Bỏ qua</button></div>`}
+   h+=aiPreviewHTML(it)+notePreviewHTML(it);
+   h+=`<div class="bar"><button class="btn ghost sm" data-act="regen">Tạo lại bằng AI</button><button class="btn ghost sm" data-act="notegen" ${it.noteBusy?'disabled':''}>AI hỗ trợ ghi chú</button><button class="btn sm" data-act="save">${it.state==='miss'?'Bổ sung vào kho':it.state==='edit'?'Lưu thay đổi':'Thêm từ này'}</button><button class="btn ghost sm" data-act="skip">Bỏ qua</button></div>`}
   return h+'</div>'}).join('');
  const n=AW.items.filter(it=>it.sel&&it.d&&!['saved','skip','have'].includes(it.state)).length;
  $('#awbulk').hidden=!AW.items.some(it=>it.d&&['new','miss','none','edit'].includes(it.state));$('#awsaveall').textContent='Thêm '+n+' từ đã chọn';$('#awsaveall').disabled=!n}
@@ -2285,7 +2328,7 @@ function awSave(it){const d=it.d;if(!d)return false;
  rec.src=Object.assign({},rec.src||{});
  const base=curInfo(it.h,true);/* dữ liệu nền: không gồm chỉnh sửa cá nhân */
  const ownLbl=s=>!s||/Người học|Từ tự thêm/.test(s);/* nhãn do người học/tự thêm, không phải nguồn gốc */
- for(const k of ['p','pos','vi','topic','note']){
+ for(const k of ['han_viet','p','pos','vi','topic','note']){
   const dv=String(d[k]??'').trim();if(!dv){if(old&&String(old[k]??'').trim()&&/AI/.test((old.src&&old.src[k])||'')){delete rec[k];delete rec.src[k];clearOv(it.h,k)}continue}/* không ghi đè bằng giá trị rỗng; nội dung AI bị xóa thì xóa thật */
   const bv=String(base[k]??'').trim();
   const recHas=!!(old&&String(old[k]??'').trim()&&ownLbl(old.src&&old.src[k]));
@@ -2315,6 +2358,7 @@ function awSave(it){const d=it.d;if(!d)return false;
 $('#awgo').onclick=()=>awCheck(false);
 $('#awin').onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();awCheck(false)}};
 $('#awback').onclick=()=>{if(history.state&&history.state.hz==='aw')history.back();else awBack()};
+hzLoadJs('hz-hv.js',1);
 $('#vaddbtn').onclick=()=>awOpen();
 $('#awres').addEventListener('input',e=>{const c=e.target.closest('.awc');if(!c)return;const it=AW.items[+c.dataset.i],k=e.target.dataset.k;if(!it||!it.d)return;
  if(e.target.classList.contains('awsel')){it.sel=e.target.checked;awRender();return}
@@ -2330,6 +2374,9 @@ $('#awres').addEventListener('change',e=>{if(e.target.classList.contains('awsel'
 $('#awres').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const it=AW.items[+b.closest('.awc').dataset.i];
  if(b.dataset.act==='senadd'){it.d.sen=it.d.sen||[];it.d.sen.push({vi:'',zh:'',py:'',evi:''});awRender();return}
  if(b.dataset.act==='senrm'){it.d.sen.splice(+b.dataset.i,1);awRender();return}
+ if(b.dataset.act==='notegen'){noteGen(it);return}
+ if(b.dataset.act==='noteacc'){acceptNote(it);return}
+ if(b.dataset.act==='notedis'){it.noteProp=null;it.noteErr='';awRender();return}
  if(b.dataset.act==='regen'){regenAI(it);return}
  if(b.dataset.act==='acc'){acceptAI(it,[b.dataset.k]);return}
  if(b.dataset.act==='accall'){acceptAI(it,['p','pos','vi','ex0zh']);return}
@@ -2347,6 +2394,7 @@ function ovRows(h){const ov=(CW.ov||{})[h]||{};const ks=Object.keys(ov).filter(k
 function cDetailHTML(h){const c=curInfo(h),w=S.words.find(z=>z.h===h),src=k=>tierTag(c.src[k]||'?');
  let o=`<div class="vdh"><div><div class="vdz zh">${esc(h)}</div><div class="vdp">${c.p?esc(c.p)+' '+tierTag(c.src.p||'?'):'<span class="c">Chưa có pinyin</span>'} <button class="ic" data-s="${esc(h)}" aria-label="Nghe ${esc(h)}" title="Nghe">🔊</button></div></div><div class="vdtags"><span class="st ${c.kind==='hsk'?'st-lv':''}">${esc(c.hsk)}</span>${c.kind==='own'?'<span class="st st-new">Từ tự thêm</span>':''}${w?nbStatus(w):''}</div></div>`;
  if(c.ps&&c.ps.length>1)o+=`<div class="vdr"><span class="k">Cách đọc</span><span>${c.ps.map(esc).join(' · ')}</span></div>`;
+ o+=`<div class="vdr"><span class="k">Hán Việt</span><span>${c.han_viet?esc(c.han_viet)+src('han_viet')+(c.hv_status==='unv'?' <span class="c">(chữ đa âm, chưa chọn âm)</span>':''):'<span class="c">Chưa có dữ liệu</span>'}</span></div>`;
  o+=`<div class="vdr"><span class="k">Nghĩa</span><span>${esc(c.vi||'Chưa có dữ liệu')}${c.vi?src('vi'):''}</span></div><div class="vdr"><span class="k">Từ loại</span><span>${esc(c.pos||'Chưa có dữ liệu')}${c.pos?src('pos'):''}</span></div>`;
  const sens=c.sen||[];if(sens.length){o+=`<div class="vdr col"><span class="k">Nghĩa khác (${sens.length})${src('sen')}</span>${sens.map(x=>`<div class="vex">${x.vi?`<div><b>${esc(x.vi)}</b></div>`:''}${x.zh?`<div class="zh">${esc(x.zh)}</div>`:''}${x.py?`<div class="p">${esc(x.py)}</div>`:''}${x.evi?`<div>${esc(x.evi)}</div>`:''}</div>`).join('')}</div>`}
  if(c.en)o+=`<div class="vdr"><span class="k">Nghĩa tiếng Anh</span><span class="c" style="text-align:left">${esc(c.en)}${src('en')}</span></div>`;
