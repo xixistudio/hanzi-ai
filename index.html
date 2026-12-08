@@ -2530,7 +2530,10 @@ $('#awres').addEventListener('input',e=>{const c=e.target.closest('.awc');if(!c)
  const sk=k==='ex0py'?'expy':(k.startsWith('ex0')?'ex':k);
  const was=d.src[sk];
  d.src[sk]=(bv||(was&&!/Người học/.test(was)))?'Người học sửa':'Người học nhập';
- if(EK[k]){d.ex[0]=d.ex[0]||{zh:'',py:'',vi:''};d.ex[0][EK[k]]=v}else d[k]=v});
+ if(EK[k]){d.ex[0]=d.ex[0]||{zh:'',py:'',vi:''};d.ex[0][EK[k]]=v}else d[k]=v;
+ /* cập nhật nhãn ngay tại ô đang sửa (không dựng lại cả khung để khỏi mất con trỏ) */
+ const lab=e.target.closest('label.awf');if(lab){const t=lab.querySelector('.tier');if(t)t.outerHTML=v.trim()?srcTag(d.src[sk]):'<span class="tier t-none">Chưa có dữ liệu</span>';
+  const cb=lab.querySelector('[data-act="clearai"]');if(cb&&!/AI/.test(d.src[sk]||''))cb.remove()}});
 $('#awres').addEventListener('change',e=>{if(e.target.classList.contains('awsel')){const c=e.target.closest('.awc');AW.items[+c.dataset.i].sel=e.target.checked;awRender()}});
 $('#awres').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const it=AW.items[+b.closest('.awc').dataset.i];
  if(b.dataset.act==='senadd'){it.d.sen=it.d.sen||[];it.d.sen.push({vi:'',zh:'',py:'',evi:''});awRender();return}
