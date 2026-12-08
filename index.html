@@ -2453,6 +2453,11 @@ function awField(it,k,label,big){const d=it.d,v=k==='ex0zh'?(d.ex[0]||{}).zh:k==
  const ph=empty?'Chưa có dữ liệu. Nhập nếu biết':'';
  return `<label class="awf"><span>${label} ${tag}</span>${big?`<textarea data-k="${k}" rows="2" placeholder="${ph}">${esc(v||'')}</textarea>`:`<input data-k="${k}" value="${esc(v||'')}" placeholder="${ph}">`}${rb}${ab}</label>`}
 
+/* Chủ đề: người học chọn trong danh sách; nếu không đồng ý với AI thì chỉ cần đổi lựa chọn */
+function awTopic(it){const d=it.d,v=String(d.topic||'').trim();const opts=TOPIC_AI.slice();if(v&&!opts.includes(v))opts.unshift(v);
+ const tag=v?srcTag(d.src.topic):'<span class="tier t-none">Chưa có dữ liệu</span>';
+ const rb=ovHas(it.h,'topic')?` <button class="btn ghost sm" type="button" data-act="restore" data-k="topic">Khôi phục dữ liệu gốc</button>`:'';
+ return `<label class="awf"><span>Chủ đề ${tag}</span><select data-k="topic"><option value="">Chưa chọn</option>${opts.map(o=>`<option value="${esc(o)}" ${o===v?'selected':''}>${esc(o)}</option>`).join('')}</select>${rb}</label>`}
 function awRender(){const el=$('#awres');if(!el)return;
  el.innerHTML=AW.items.map((it,i)=>{const [sn,sc]=STN[it.state]||['',''];let h=`<div class="awc" data-i="${i}"><div class="awh">`;
   const canSel=it.d&&['new','miss','none','edit'].includes(it.state)||it.edit&&it.d&&it.state!=='saved';
@@ -2468,7 +2473,7 @@ function awRender(){const el=$('#awres');if(!el)return;
    if(emp.length&&(it.state==='new'||it.state==='none'))h+=`<p class="c" style="text-align:left;margin:6px 0">Còn trống: <b>${emp.join(', ')}</b>. Có thể lưu ngay; phần trống sẽ hiện là "Chưa có dữ liệu".</p>`;
    h+=`<div class="awg">`;
    h+=d.ps.length>1&&(!d.p||d.ps.includes(d.p))?`<label class="awf"><span>Pinyin ${srcTag(d.src.p)}</span><select data-k="p">${d.p?'':'<option value="" selected>— chọn cách đọc —</option>'}${d.ps.map(p=>`<option ${p===d.p?'selected':''}>${esc(p)}</option>`).join('')}</select></label>`:awField(it,'p','Pinyin');
-   h+=awField(it,'han_viet','Hán Việt')+awField(it,'pos','Từ loại')+`<label class="awf"><span>Cấp HSK</span><input value="${esc(d.hsk)}" disabled></label>`+awField(it,'topic','Chủ đề')+`</div>`;
+   h+=awField(it,'han_viet','Hán Việt')+awField(it,'pos','Từ loại')+`<label class="awf"><span>Cấp HSK</span><input value="${esc(d.hsk)}" disabled></label>`+awTopic(it)+`</div>`;
    h+=awField(it,'vi','Nghĩa tiếng Việt',1)+senHTML(it);
    if(d.en)h+=`<div class="awen"><span>Nghĩa theo CC-CEDICT (tiếng Anh) ${srcTag('CC-CEDICT')}</span><div>${esc(d.en)}</div></div>`;
    h+=awField(it,'ex0zh','Câu ví dụ',1)+awField(it,'ex0py','Pinyin câu ví dụ')+awField(it,'ex0vi','Dịch câu ví dụ',1)+awField(it,'note','Ghi chú cách dùng',1);
