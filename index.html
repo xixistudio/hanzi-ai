@@ -969,23 +969,10 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 .cmp-search{position:relative;margin:14px 0 10px}
 .cmp-search img{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:24px;height:24px;pointer-events:none}
 .cmp-search input{width:100%;box-sizing:border-box;padding:11px 14px 11px 46px;border-radius:12px}
-.cmp-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.cmp-bar .cmp-f{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 14px;font:inherit;cursor:pointer}
-.cmp-bar .cmp-f[aria-pressed=true]{background:var(--lav);border-color:var(--lav);color:var(--card)}
-.cmp-bar select{margin-left:auto;width:auto}
-.cmp-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
-@media(max-width:760px){.cmp-list{grid-template-columns:1fr}.cmp-head .cmp-spark{display:none}}
-.cmp-card{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;box-shadow:var(--sh)}
-.cmp-thumb{width:72px;height:72px;border-radius:14px;background:var(--lav-s);display:grid;place-items:center;flex:none}
-.cmp-thumb img{width:60px;height:60px;object-fit:contain}
-.cmp-card .cmp-b{min-width:0;flex:1}
-.cmp-card h3{margin:0;font-size:1.2rem;color:var(--brand);font-family:"Kaiti SC","STKaiti","KaiTi","Noto Serif CJK SC",serif}
-.cmp-card .cmp-s{margin:2px 0 6px;color:var(--ink);font-size:.95rem}
 .cmp-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:.82rem;color:var(--mute)}
 .cmp-chip{border-radius:99px;padding:1px 9px;font-size:.78rem;background:var(--lav-s);color:var(--lav)}
 .cmp-chip.v{background:var(--okb);color:var(--okt)}
 .cmp-chip.done{background:var(--okb);color:var(--okt)}
-.cmp-open{margin-left:auto;background:none;border:0;color:var(--lav);font:inherit;font-weight:600;cursor:pointer;padding:4px 2px;white-space:nowrap}
 .cmp-empty{text-align:center;color:var(--mute);padding:18px 8px}
 .cmp-empty img{width:120px;height:120px;margin:0 auto 6px}
 .cmp-land{width:100%;max-width:420px;height:auto;aspect-ratio:426/163;margin:16px auto 0}
@@ -1063,6 +1050,105 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 .cmp-hint{font-size:.85rem;color:var(--mute);margin:6px 0}
 .cmp-wh .hv{color:var(--mute);font-size:.88rem;font-weight:400}
 .cmp-form{margin:4px 0 2px;font-size:.93rem;background:var(--tile);border-radius:8px;padding:6px 10px}
+/* ===== Từ điển phân biệt (giao diện mới). Màu nhóm lấy từ biến --ga, nền và viền pha bằng color-mix nên tự hợp sáng/tối ===== */
+@media(max-width:760px){.cmp-head .cmp-spark{display:none}}
+.cmp-cg1{--ga:#2fa76a}.cmp-cg2{--ga:#e8892b}.cmp-cg3{--ga:var(--lav)}
+.cmp-wi0{--wc:var(--lav)}.cmp-wi1{--wc:#2fa76a}.cmp-wi2{--wc:#e8892b}.cmp-wi3{--wc:#d65c8e}.cmp-wi4{--wc:#3a6cf0}
+.cmp-ico{width:1.1em;height:1.1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.17em}
+.cmp-stats{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.cmp-stat{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--tile);border-radius:99px;padding:4px 12px;font-size:.85rem;color:var(--mute)}
+.cmp-stat b{color:var(--brand);font-size:1rem}
+.cmp-stat.cmp-cg1,.cmp-stat.cmp-cg2,.cmp-stat.cmp-cg3{background:color-mix(in srgb,var(--ga) 12%,var(--card));border-color:color-mix(in srgb,var(--ga) 32%,var(--line));color:color-mix(in srgb,var(--ga) 70%,var(--ink))}
+.cmp-stat.cmp-cg1 b,.cmp-stat.cmp-cg2 b,.cmp-stat.cmp-cg3 b{color:inherit}
+.cmp-filters{display:grid;gap:10px;margin-top:6px}
+.cmp-seg{display:flex;flex-wrap:wrap;gap:8px}
+.cmp-seg[hidden]{display:none}
+.cmp-f{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 14px;font:inherit;font-size:.9rem;cursor:pointer;min-height:36px}
+.cmp-f small{color:var(--mute);margin-left:2px}
+.cmp-f[aria-pressed=true]{background:var(--lav);border-color:var(--lav);color:var(--card)}
+.cmp-f[aria-pressed=true] small{color:inherit;opacity:.85}
+.cmp-sel{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.cmp-sel label{display:grid;gap:2px;font-size:.78rem;color:var(--mute)}
+.cmp-sel select{width:100%}
+.cmp-clear{justify-self:start;background:none;border:0;color:var(--lav);font:inherit;font-size:.88rem;cursor:pointer;padding:2px 0;text-decoration:underline}
+.cmp-clear[hidden]{display:none}
+.cmp-list{display:grid;gap:16px;margin-top:14px}
+.cmp-grp{border:1px solid color-mix(in srgb,var(--ga) 30%,var(--line));border-radius:20px;background:color-mix(in srgb,var(--ga) 6%,var(--card));overflow:hidden}
+.cmp-gh{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;text-align:left;border:0;background:color-mix(in srgb,var(--ga) 14%,var(--card));color:inherit;font:inherit;padding:12px 14px;cursor:pointer}
+.cmp-gh:focus-visible{outline:2px solid var(--lav);outline-offset:-2px}
+.cmp-gi{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:var(--card);color:color-mix(in srgb,var(--ga) 78%,var(--ink));flex:none}
+.cmp-gi .cmp-ico{width:22px;height:22px;vertical-align:baseline}
+.cmp-gt{flex:1;min-width:0;display:grid;gap:1px}
+.cmp-gt b{font-size:1.05rem;color:color-mix(in srgb,var(--ga) 70%,var(--ink))}
+.cmp-gt small{color:var(--mute);font-size:.82rem;line-height:1.35}
+.cmp-gc{font-size:.82rem;white-space:nowrap;color:var(--mute)}
+.cmp-chev{color:var(--mute);transition:transform .15s}
+.cmp-gh[aria-expanded=false] .cmp-chev{transform:rotate(-90deg)}
+.cmp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:14px}
+.cmp-grid[hidden]{display:none}
+@media(max-width:760px){.cmp-grid{grid-template-columns:1fr;padding:10px}.cmp-gc{display:none}}
+.cmp-none{grid-column:1/-1;margin:0;color:var(--mute);text-align:center;padding:8px;font-size:.9rem}
+.cmp-card{position:relative;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--sh);min-width:0}
+.cmp-card:hover{border-color:color-mix(in srgb,var(--ga) 45%,var(--line))}
+.cmp-words{display:flex;flex-wrap:wrap;gap:6px 18px;padding-right:36px}
+.cmp-w{display:grid;gap:1px;min-width:0;max-width:100%}
+.cmp-w b{font-size:1.75rem;line-height:1.2;color:var(--brand);font-family:"Kaiti SC","STKaiti","KaiTi","Noto Serif CJK SC",serif}
+.cmp-words.many .cmp-w b{font-size:1.3rem}
+.cmp-wp{color:var(--lav);font-size:.85rem;line-height:1.3}
+.cmp-wv{color:var(--mute);font-size:.82rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cmp-card .cmp-s{margin:0;font-size:.9rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cmp-chip.grp{display:inline-flex;align-items:center;gap:4px;background:color-mix(in srgb,var(--ga) 14%,var(--card));border:1px solid color-mix(in srgb,var(--ga) 35%,var(--line));color:color-mix(in srgb,var(--ga) 72%,var(--ink))}
+.cmp-fav{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:var(--mute);display:grid;place-items:center;cursor:pointer}
+.cmp-fav:hover{background:var(--lav-s)}
+.cmp-fav[aria-pressed=true],.cmp-ic.fav[aria-pressed=true]{color:var(--seal)}
+.cmp-fav[aria-pressed=true] .cmp-ico,.cmp-ic.fav[aria-pressed=true] .cmp-ico{fill:currentColor}
+.cmp-open{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:4px;border:1px solid color-mix(in srgb,var(--ga) 40%,var(--line));background:color-mix(in srgb,var(--ga) 10%,var(--card));color:color-mix(in srgb,var(--ga) 72%,var(--ink));border-radius:99px;padding:6px 14px;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;min-height:36px}
+.cmp-open:hover{background:color-mix(in srgb,var(--ga) 18%,var(--card))}
+.cmp-fav:focus-visible,.cmp-open:focus-visible,.cmp-ic:focus-visible,.cmp-f:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
+/* trang chi tiết */
+.cmp-top{align-items:center}
+.cmp-tools{display:flex;gap:8px;flex-wrap:wrap}
+.cmp-edit{display:inline-flex;align-items:center;gap:4px}
+.cmp-ic{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid var(--line);color:var(--mute);border-radius:10px;padding:5px 12px;font:inherit;font-size:.88rem;cursor:pointer;min-height:34px}
+.cmp-ic:hover{color:var(--lav);border-color:var(--lav-m)}
+.cmp-ic[aria-pressed=true]{color:var(--okt);border-color:var(--ok2);background:var(--okb)}
+.cmp-ic.fav[aria-pressed=true]{background:transparent;border-color:var(--seal)}
+.cmp-hero{border-radius:18px;padding:14px 16px;border:1px solid color-mix(in srgb,var(--ga) 30%,var(--line));background:color-mix(in srgb,var(--ga) 9%,var(--card));margin-bottom:6px}
+.cmp-hero h2{margin:10px 0 4px;font-size:2.1rem;line-height:1.25;font-family:"Kaiti SC","STKaiti","KaiTi","Noto Serif CJK SC",serif;overflow-wrap:anywhere}
+.cmp-hero h2 span{color:color-mix(in srgb,var(--wc) 80%,var(--ink))}
+.cmp-vs{font-style:normal;color:var(--mute);margin:0 .35em}
+.cmp-sum{margin:0;color:var(--ink)}
+.cmp-ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px}
+.cmp-ovc{display:grid;gap:3px;align-content:start;border:1px solid color-mix(in srgb,var(--wc) 35%,var(--line));background:color-mix(in srgb,var(--wc) 8%,var(--card));border-radius:16px;padding:12px 14px;min-width:0}
+.cmp-ovc b{font-size:2.1rem;line-height:1.2;color:color-mix(in srgb,var(--wc) 80%,var(--ink));font-family:"Kaiti SC","STKaiti","KaiTi","Noto Serif CJK SC",serif;overflow-wrap:anywhere}
+.cmp-ovp{color:var(--lav);font-size:.95rem}
+.cmp-ovh{color:var(--mute);font-size:.85rem}
+.cmp-ovv{color:var(--ink);font-size:.93rem;line-height:1.4}
+.cmp-pos{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.cmp-pos em{font-style:normal;font-size:.75rem;border-radius:99px;padding:1px 8px;background:var(--card);border:1px solid var(--line);color:var(--mute)}
+.cmp-callout{margin-top:10px;border-radius:14px;padding:10px 14px;background:var(--lav-s);border:1px solid var(--lav-m)}
+.cmp-callout>b{display:block;margin-bottom:2px;color:var(--brand)}
+.cmp-callout ul{margin:4px 0 0;padding-left:20px}.cmp-callout li{margin:3px 0}
+.cmp-callout.tip{background:var(--sun);border-color:var(--sun-b)}
+.cmp-tipt{margin:0 0 6px;font-size:1.02rem}
+.cmp-tw thead th{text-align:left;font-size:1.15rem;color:color-mix(in srgb,var(--wc,var(--lav)) 80%,var(--ink));font-family:"Kaiti SC","STKaiti","KaiTi","Noto Serif CJK SC",serif}
+.cmp-tw tbody th{position:sticky;left:0;z-index:1}
+.cmp-tw td ul{margin:0;padding-left:18px}
+.cmp-sw2{display:flex;flex-wrap:wrap;gap:6px}
+.cmp-scn{margin:12px 0}
+.cmp-scn h4{margin:0 0 6px;font-size:.98rem;color:var(--brand)}
+.cmp-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.cmp-sb{border:1px solid color-mix(in srgb,var(--wc,var(--lav)) 32%,var(--line));background:color-mix(in srgb,var(--wc,var(--lav)) 7%,var(--card));border-radius:14px;padding:10px 12px;min-width:0}
+.cmp-wtag{display:inline-block;margin-bottom:4px;font-size:.82rem;font-weight:700;border-radius:99px;padding:1px 10px;background:color-mix(in srgb,var(--wc,var(--lav)) 16%,var(--card));color:color-mix(in srgb,var(--wc,var(--lav)) 78%,var(--ink))}
+.cmp-pair{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:stretch;margin:8px 0}
+.cmp-eq{display:grid;place-items:center;color:var(--mute)}
+@media(max-width:640px){.cmp-pair{grid-template-columns:1fr}.cmp-eq{transform:rotate(90deg)}}
+.cmp-sb.bad{--wc:var(--seal)}.cmp-sb.warn{--wc:#e8892b}.cmp-sb.good{--wc:#2fa76a}
+.cmp-vd{display:inline-block;margin-bottom:4px;font-size:.78rem;font-weight:700;border-radius:99px;padding:1px 10px;background:color-mix(in srgb,var(--wc) 16%,var(--card));color:color-mix(in srgb,var(--wc) 80%,var(--ink))}
+.cmp-pn{display:flex;justify-content:space-between;gap:10px;margin-top:14px;flex-wrap:wrap}
+.cmp-pn .cmp-edit{max-width:48%;text-align:left}
+.cmp-pn .cmp-edit span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cmp-blk .cmp-sb .cmp-zh{font-size:1.02rem}
 </style>
 </head>
 <body>
@@ -1201,10 +1287,20 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
   </div>
   <div id="gCmp" role="tabpanel" hidden>
     <div id="cmpHome" class="card">
-      <div class="cmp-head"><img src="assets/phan-biet/panda-reading-hd.webp" width="76" height="76" alt="" class="cmp-img cmp-pand"><div><h2>Phân biệt từ &amp; cấu trúc</h2><p>Hiểu rõ điểm giống, khác nhau và cách dùng trong từng ngữ cảnh.</p></div><img src="assets/phan-biet/decor_sparkles.png" width="110" height="50" alt="" class="cmp-img cmp-spark" loading="lazy"></div>
-      <div class="cmp-search"><img src="assets/phan-biet/icon_magnifier.png" width="24" height="24" alt="" class="cmp-img"><input id="cmpQ" type="search" placeholder="Tìm theo chữ Hán, pinyin hoặc tiếng Việt" aria-label="Tìm bài phân biệt"></div>
-      <div class="cmp-bar" id="cmpBar" role="group" aria-label="Lọc bài"><button class="cmp-f" data-f="all" aria-pressed="true">Tất cả</button><button class="cmp-f" data-f="vocab" aria-pressed="false">Từ vựng</button><button class="cmp-f" data-f="struct" aria-pressed="false">Cấu trúc</button><button class="cmp-f" data-f="done" aria-pressed="false">Đã học</button>
-        <select id="cmpSort" aria-label="Sắp xếp"><option value="new">Sắp xếp: Mới cập nhật</option><option value="name">Sắp xếp: Tên (pinyin)</option></select></div>
+      <div class="cmp-head"><img src="assets/phan-biet/panda-reading-hd.webp" width="76" height="76" alt="" class="cmp-img cmp-pand"><div><h2>Từ điển phân biệt</h2><p>Hiểu đúng sắc thái, cách dùng và sự khác biệt giữa các từ tiếng Trung.</p></div><img src="assets/phan-biet/decor_sparkles.png" width="110" height="50" alt="" class="cmp-img cmp-spark" loading="lazy"></div>
+      <div class="cmp-stats" id="cmpStats" aria-live="polite"></div>
+      <div class="cmp-search"><img src="assets/phan-biet/icon_magnifier.png" width="24" height="24" alt="" class="cmp-img"><input id="cmpQ" type="search" placeholder="Tìm theo chữ Hán, pinyin hoặc nghĩa tiếng Việt" aria-label="Tìm bài phân biệt"></div>
+      <div class="cmp-filters" id="cmpBar">
+        <div class="cmp-seg" id="cmpGSeg" role="group" aria-label="Lọc theo nhóm"></div>
+        <div class="cmp-sel">
+          <label><span>Loại bài</span><select id="cmpT"><option value="all">Tất cả</option><option value="vocab">Từ vựng</option><option value="struct">Cấu trúc</option></select></label>
+          <label><span>Từ loại</span><select id="cmpPos"></select></label>
+          <label><span>HSK</span><select id="cmpHsk"></select></label>
+          <label><span>Trạng thái</span><select id="cmpS"><option value="all">Tất cả</option><option value="todo">Chưa học</option><option value="done">Đã học</option><option value="fav">Yêu thích</option></select></label>
+          <label><span>Sắp xếp</span><select id="cmpSort"><option value="new">Mới cập nhật</option><option value="name">Tên (pinyin)</option><option value="hsk">HSK thấp đến cao</option></select></label>
+        </div>
+        <button class="cmp-clear" id="cmpClr" type="button" hidden>Xóa bộ lọc</button>
+      </div>
       <div class="cmp-list" id="cmpList"></div>
       <img src="assets/phan-biet/decor_bottom_landscape.png" width="426" height="163" alt="" class="cmp-img cmp-land" loading="lazy">
     </div>
@@ -3566,73 +3662,145 @@ window.spkTab=function(){
 /* ===== Ngữ pháp → Phân biệt (dữ liệu: grammar-compare.js; bản sửa cá nhân: localStorage hanziai.compare.v1) ===== */
 (function(){
 const K='hanziai.compare.v1',A='assets/phan-biet/',q=s=>document.querySelector(s);
-const C={f:'all',sort:'new',q:'',open:null,draft:null,ds:'cmp'};
+const C={g:'all',t:'all',pos:'all',hsk:'all',s:'all',sort:'new',q:'',open:null,draft:null,ds:'cmp',order:[]};
 const img=(n,w,h,cls)=>`<img src="${A}${/\./.test(n)?n:n+'.png'}" width="${w}" height="${h}" alt="" class="cmp-img ${cls||''}" loading="lazy" decoding="async">`;
+const IC={
+ swap:'<path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/>',
+ diff:'<circle cx="5" cy="6" r="3"/><path d="M12 6h5a2 2 0 0 1 2 2v7"/><path d="m15 9-3-3 3-3"/><circle cx="19" cy="18" r="3"/><path d="M12 18H7a2 2 0 0 1-2-2V9"/><path d="m9 15 3 3-3 3"/>',
+ talk:'<path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2v5Z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/>',
+ heart:'<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>',
+ chev:'<path d="m6 9 6 6 6-6"/>',
+ check:'<path d="M20 6 9 17l-5-5"/>',
+ left:'<path d="m15 18-6-6 6-6"/>',
+ right:'<path d="m9 18 6-6-6-6"/>',
+ both:'<path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/>',
+ pen:'<path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/>'};
+const ico=(n,cls)=>`<svg class="cmp-ico ${cls||''}" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+const GROUPS=[
+ {id:1,name:'Có thể thay thế',ic:'swap',desc:'Hai từ hoặc cấu trúc có thể dùng thay nhau trong một số ngữ cảnh. Vẫn còn khác biệt nhỏ về sắc thái.'},
+ {id:2,name:'Khác cách dùng',ic:'diff',desc:'Gần nghĩa nhưng khác cấu trúc, ngữ cảnh, đối tượng hoặc điều kiện sử dụng.'},
+ {id:3,name:'Khác văn phong',ic:'talk',desc:'Khác nhau về khẩu ngữ, văn viết, trang trọng, cổ văn hoặc sắc thái biểu đạt.'}];
 const LEVEL={full:'Thay thế hoàn toàn',partial:'Thay thế một phần',context:'Chỉ trong ngữ cảnh nhất định'};
 const KIND={grammar:'Sai ngữ pháp',unnatural:'Đúng ngữ pháp nhưng không tự nhiên',nuance:'Đúng nhưng đổi sắc thái hoặc ý nghĩa',context:'Phụ thuộc ngữ cảnh'};
-function st(){try{const o=JSON.parse(localStorage.getItem(K))||{};return {v:1,ov:o.ov||{},learned:o.learned||{}}}catch(e){return {v:1,ov:{},learned:{}}}}
+/* kho lưu: bản sửa (ov), đã học (learned), yêu thích (fav), nhóm đang thu gọn (col). Trường nào không có thì giữ nguyên rỗng, không làm mất dữ liệu cũ */
+function st(){try{const o=JSON.parse(localStorage.getItem(K))||{};return {v:1,ov:o.ov||{},learned:o.learned||{},fav:o.fav||{},col:o.col||{}}}catch(e){return {v:1,ov:{},learned:{},fav:{},col:{}}}}
 function put(s){try{localStorage.setItem(K,JSON.stringify(s));return true}catch(e){toast('Không lưu được trên trình duyệt này.');return false}}
-function base(){const seen=new Set();const src=C.ds==='syn'?window.HSK_SYN:window.HSK_CMP;return (src||[]).filter(x=>x&&x.id&&!seen.has(x.id)&&seen.add(x.id))}
+/* tab Phân biệt: toàn bộ bài (3 nhóm). Tab Gần nghĩa: chỉ nhóm Có thể thay thế */
+function base(){const seen=new Set();const src=C.ds==='syn'?(window.HSK_SYN||[]):(window.HSK_CMP||[]).concat(window.HSK_SYN||[]);return src.filter(x=>x&&x.id&&!seen.has(x.id)&&seen.add(x.id))}
+/* Nhóm phân loại (theo sổ tay): 1 = có thể thay thế (dữ liệu Gần nghĩa); 3 = khác văn phong; còn lại = 2 */
+const GRP3=new Set(['cmp-yi-ye','cmp-yu-he-ji-yiji','cmp-zhi-de-dinh-ngu','cmp-wei-meiyou','cmp-ci-zhe','cmp-jin-zhi','cmp-qi-ta','cmp-bi-na','cmp-ba-jiang','cmp-shang-hai','cmp-ruo-ruguo','cmp-yinwei-youyu','cmp-ranran-keshi-danshi','cmp-jiang-hui-tuonglai','cmp-cong-dao-zi-dao','cmp-cong-yilai-zi-yilai']);
+/* HSK của bài = cấp cao nhất trong các từ của bài, tra từ bảng từ vựng HSK sẵn có của app (window.HSK). Cấu trúc nhiều vế như 只要……就…… được tra theo từng vế. Không tra được thì để trống */
+let HM=null;
+function hskMap(){if(HM)return HM;HM={};const H=window.HSK||{};Object.keys(H).forEach(k=>(H[k]||[]).forEach(r=>{if(r&&r[0]&&!(r[0] in HM))HM[r[0]]=+k}));return HM}
+function hskOf(l){const m=hskMap();let best=0;(l.items||[]).forEach(it=>{const w=String(it.w||'');[w].concat(w.split(/[…·.\s]+/).filter(Boolean)).forEach(p=>{if(m[p]>best)best=m[p]})});return best}
+const hskLbl=n=>n>=7?'HSK 7-9':'HSK '+n;
+/* từ loại: đọc từ mệnh đề đầu của trường pos trong dữ liệu từng từ */
+const POSR=[['Động từ',/động từ/],['Danh từ',/danh từ/],['Tính từ',/tính từ/],['Phó từ',/phó từ|trạng từ/],['Liên từ',/liên từ/],['Giới từ',/giới từ/],['Đại từ',/đại từ/],['Trợ từ',/trợ từ/]];
+const posOfWord=d=>{const h=String((d&&d.pos)||'').split(/[.;:(]/)[0].toLowerCase();return POSR.filter(r=>r[1].test(h)).map(r=>r[0])};
+function posOf(l){const s=[];(l.deep||[]).forEach(d=>posOfWord(d).forEach(p=>{if(!s.includes(p))s.push(p)}));return s}
 /* bản sửa cá nhân được gộp lên bài gốc: trường nào người học chưa sửa vẫn lấy từ bài gốc */
-function all(){const s=st();return base().map((b,i)=>{const o=s.ov[b.id];const m=Object.assign({},b,o||{});m.id=b.id;m._i=i;m._ov=!!o;m._done=!!s.learned[b.id];return m})}
+function all(){const s=st(),syn=new Set((window.HSK_SYN||[]).map(x=>x&&x.id));return base().map((b,i)=>{const o=s.ov[b.id];const m=Object.assign({},b,o||{});m.id=b.id;m._i=i;m._ov=!!o;m._done=!!s.learned[b.id];m._fav=!!s.fav[b.id];m._g=syn.has(b.id)?1:(GRP3.has(b.id)?3:2);m._hsk=hskOf(m);m._pos=posOf(m);return m})}
 const title=l=>(l.items||[]).map(x=>x.w).filter(Boolean).join(' · ');
 const fold=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'d').toLowerCase().replace(/\s+/g,'');
-const typeLbl=t=>t==='vocab'?'Từ vựng':'Ngữ pháp';
+const typeLbl=t=>t==='vocab'?'Từ vựng':'Cấu trúc';
 const clone=o=>JSON.parse(JSON.stringify(o));
 const today=()=>new Date().toISOString().slice(0,10);
 
 function setTab(t){const cmp=t==='cmp'||t==='syn',ds=t==='syn'?'syn':'cmp';
- if(ds!==C.ds){C.ds=ds;C.open=null;C.draft=null}
+ if(ds!==C.ds){C.ds=ds;C.open=null;C.draft=null;C.order=[]}
  q('#gHSK').hidden=t!=='hsk';q('#gCmp').hidden=!cmp;
  document.querySelectorAll('#gseg button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.g===t)));
  if(cmp){const h=q('#cmpHome h2'),pp=q('#cmpHome .cmp-head p');
-  if(h)h.textContent=ds==='syn'?'Gần nghĩa':'Phân biệt từ & cấu trúc';
-  if(pp)pp.textContent=ds==='syn'?'Các từ và cấu trúc gần như thay được cho nhau. Ghi chú những chỗ vẫn khác biệt.':'Hiểu rõ điểm giống, khác nhau và cách dùng trong từng ngữ cảnh.';
+  if(h)h.textContent=ds==='syn'?'Gần nghĩa':'Từ điển phân biệt';
+  if(pp)pp.textContent=ds==='syn'?'Các từ và cấu trúc có thể dùng thay nhau trong một số ngữ cảnh, kèm ghi chú những chỗ vẫn khác biệt.':'Hiểu đúng sắc thái, cách dùng và sự khác biệt giữa các từ tiếng Trung.';
   C.open?view():list()}}
 
+/* ---- danh mục ---- */
+function visible(A_){const qq=fold(C.q),syn=C.ds==='syn';
+ let L=A_.filter(l=>(syn||C.g==='all'||l._g===+C.g)&&(C.t==='all'||(C.t==='vocab')===(l.type==='vocab'))&&(C.pos==='all'||l._pos.includes(C.pos))&&(C.hsk==='all'||(C.hsk==='0'?!l._hsk:l._hsk===+C.hsk))&&(C.s==='all'||(C.s==='done'&&l._done)||(C.s==='todo'&&!l._done)||(C.s==='fav'&&l._fav)));
+ if(qq)L=L.filter(l=>fold([title(l),l.summary,...(l.items||[]).flatMap(x=>[x.w,x.p,x.vi,x.hv])].join(' ')).includes(qq));
+ const py=l=>fold(((l.items||[])[0]||{}).p);
+ L.sort(C.sort==='name'?(a,b)=>py(a).localeCompare(py(b))||a._i-b._i:C.sort==='hsk'?(a,b)=>((a._hsk||99)-(b._hsk||99))||a._i-b._i:(a,b)=>String(b.updated||'').localeCompare(String(a.updated||''))||a._i-b._i);
+ return L}
+const groupsShown=()=>C.ds==='syn'?[GROUPS[0]]:GROUPS;
+const orderOf=L=>groupsShown().flatMap(g=>L.filter(l=>l._g===g.id)).map(l=>l.id);
+function opts(sel,arr,cur){if(!sel)return cur;sel.innerHTML=arr.map(o=>`<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');sel.value=arr.some(o=>o[0]===cur)?cur:arr[0][0];return sel.value}
+function buildFilters(A_){const syn=C.ds==='syn';
+ const seg=q('#cmpGSeg');seg.hidden=syn;
+ if(!syn)seg.innerHTML=[['all','Tất cả',A_.length]].concat(GROUPS.map(g=>[String(g.id),g.name,A_.filter(l=>l._g===g.id).length])).map(([k,lb,n])=>`<button class="cmp-f" data-g="${k}" aria-pressed="${C.g===k}">${esc(lb)} <small>${n}</small></button>`).join('');
+ const pc=POSR.map(r=>[r[0],A_.filter(l=>l._pos.includes(r[0])).length]).filter(x=>x[1]);
+ C.pos=opts(q('#cmpPos'),[['all','Tất cả từ loại']].concat(pc.map(x=>[x[0],`${x[0]} (${x[1]})`])),C.pos);
+ const lv=[...new Set(A_.map(l=>l._hsk))].filter(Boolean).sort((a,b)=>a-b),no=A_.filter(l=>!l._hsk).length;
+ C.hsk=opts(q('#cmpHsk'),[['all','Tất cả HSK']].concat(lv.map(n=>[String(n),`${hskLbl(n)} (${A_.filter(l=>l._hsk===n).length})`])).concat(no?[['0',`Chưa gắn HSK (${no})`]]:[]),C.hsk)}
+function stats(A_){const d=A_.filter(l=>l._done).length,f=A_.filter(l=>l._fav).length;
+ q('#cmpStats').innerHTML=`<span class="cmp-stat"><b>${A_.length}</b> bài học</span>`+groupsShown().map(g=>`<span class="cmp-stat cmp-cg${g.id}">${ico(g.ic)}<b>${A_.filter(l=>l._g===g.id).length}</b> ${esc(g.name)}</span>`).join('')+`<span class="cmp-stat"><b>${d}</b>/${A_.length} đã học</span><span class="cmp-stat"><b>${f}</b> yêu thích</span>`}
+function cardHTML(l){const W=l.items||[],ps=l._pos.slice(0,2).join(' · '),id=esc(l.id),t=esc(title(l));
+ return `<article class="cmp-card cmp-cg${l._g}">
+  <button class="cmp-fav" data-fav="${id}" aria-pressed="${l._fav}" aria-label="Yêu thích: ${t}">${ico('heart')}</button>
+  <div class="cmp-words${W.length>3?' many':''}">${W.map(w=>`<div class="cmp-w"><b lang="zh">${esc(w.w)}</b><span class="cmp-wp">${esc(w.p||'')}</span><span class="cmp-wv">${esc(w.vi||'')}</span></div>`).join('')}</div>
+  ${l.summary?`<p class="cmp-s">${esc(l.summary)}</p>`:''}
+  <div class="cmp-meta"><span class="cmp-chip grp">${esc(GROUPS[l._g-1].name)}</span><span class="cmp-chip ${l.type==='vocab'?'v':''}">${typeLbl(l.type)}</span>${ps?`<span class="cmp-chip">${esc(ps)}</span>`:''}${l._hsk?`<span class="cmp-chip">${hskLbl(l._hsk)}</span>`:''}${l._done?'<span class="cmp-chip done">✓ Đã học</span>':''}</div>
+  <button class="cmp-open" data-open="${id}" aria-label="Xem chi tiết ${t}">Xem chi tiết ${ico('right')}</button></article>`}
 function list(){C.open=null;C.draft=null;q('#cmpHome').hidden=false;q('#cmpView').hidden=true;
- const qq=fold(C.q);let L=all().filter(l=>C.f==='all'||(C.f==='vocab'&&l.type==='vocab')||(C.f==='struct'&&l.type!=='vocab')||(C.f==='done'&&l._done));
- if(qq)L=L.filter(l=>fold([title(l),l.summary,...(l.items||[]).flatMap(x=>[x.p,x.vi])].join(' ')).includes(qq));
- L.sort(C.sort==='name'?(a,b)=>fold((a.items[0]||{}).p).localeCompare(fold((b.items[0]||{}).p)):(a,b)=>String(b.updated||'').localeCompare(String(a.updated||''))||a._i-b._i);
+ const A_=all();buildFilters(A_);stats(A_);
+ ['t','s','sort'].forEach(k=>{const e=q({t:'#cmpT',s:'#cmpS',sort:'#cmpSort'}[k]);if(e)e.value=C[k]});
+ const syn=C.ds==='syn',L=visible(A_),col=st().col;C.order=orderOf(L);
+ const act=!!C.q||(!syn&&C.g!=='all')||C.t!=='all'||C.pos!=='all'||C.hsk!=='all'||C.s!=='all';
+ q('#cmpClr').hidden=!act;
  const el=q('#cmpList');
- if(!L.length){el.innerHTML=`<div class="cmp-empty" style="grid-column:1/-1">${img('mascot_panda_reading',120,116)}<p>${base().length?'Chưa có bài phù hợp. Thử từ khóa hoặc bộ lọc khác nhé.':'Chưa có dữ liệu Phân biệt. Hãy tải file grammar-compare.js lên cùng chỗ với index.html.'}</p></div>`;return}
- el.innerHTML=L.map(l=>`<article class="cmp-card"><div class="cmp-thumb">${img('icon-book-hd.webp',60,60)}</div><div class="cmp-b">
-  <h3 lang="zh">${esc(title(l))}</h3><p class="cmp-s">${esc(l.summary||'')}</p>
-  <div class="cmp-meta"><span>${(l.items||[]).length} từ · ${(l.scenes||[]).length} tình huống</span><span class="cmp-chip ${l.type==='vocab'?'v':''}">${typeLbl(l.type)}</span>${l._done?'<span class="cmp-chip done">✓ Đã học</span>':'<span>Chưa học</span>'}
-  <button class="cmp-open" data-open="${esc(l.id)}" aria-label="Mở bài ${esc(title(l))}">Mở bài học →</button></div></div></article>`).join('');
- const done=all().filter(l=>l._done).length;
- if(C.f==='done'&&done&&done===base().length)el.insertAdjacentHTML('beforeend',`<div class="cmp-empty" style="grid-column:1/-1">${img('mascot_panda_graduate',100,114)}<p>Bạn đã học hết các bài Phân biệt hiện có. Giỏi lắm!</p></div>`)}
+ if(!A_.length){el.innerHTML=`<div class="cmp-empty">${img('mascot_panda_reading',120,116)}<p>Chưa có dữ liệu Phân biệt. Hãy tải file grammar-compare.js lên cùng chỗ với index.html.</p></div>`;return}
+ if(!L.length){el.innerHTML=`<div class="cmp-empty">${img('mascot_panda_reading',120,116)}<p>Chưa có bài phù hợp. Thử từ khóa hoặc bộ lọc khác nhé.</p></div>`;return}
+ el.innerHTML=groupsShown().map(g=>{const tot=A_.filter(l=>l._g===g.id).length,items=L.filter(l=>l._g===g.id),open=!col[g.id];
+  return `<section class="cmp-grp cmp-cg${g.id}" aria-label="${esc(g.name)}"><button class="cmp-gh" data-col="${g.id}" aria-expanded="${open}"><span class="cmp-gi">${ico(g.ic)}</span><span class="cmp-gt"><b>${esc(g.name)}</b><small>${esc(g.desc)}</small></span><span class="cmp-gc">${act?items.length+' / '+tot:tot} bài</span>${ico('chev','cmp-chev')}</button>
+  <div class="cmp-grid" ${open?'':'hidden'}>${items.length?items.map(cardHTML).join(''):'<p class="cmp-none">Không có bài nào trong nhóm này với bộ lọc hiện tại.</p>'}</div></section>`}).join('');
+ const done=A_.filter(l=>l._done).length;
+ if(C.s==='done'&&done&&done===A_.length)el.insertAdjacentHTML('beforeend',`<div class="cmp-empty">${img('mascot_panda_graduate',100,114)}<p>Bạn đã học hết các bài Phân biệt hiện có. Giỏi lắm!</p></div>`)}
 
 /* ---- hiển thị ---- */
 function zhHTML(c){const t=String(c.zh||''),h=String(c.hl||'');const i=h?t.indexOf(h):-1;if(i<0)return esc(t);return esc(t.slice(0,i))+'<mark class="cmp-hl">'+esc(h)+'</mark>'+esc(t.slice(i+h.length))}
 function cellHTML(c){return c&&c.zh?`<div class="cmp-zh" lang="zh">${zhHTML(c)}</div><div class="cmp-py">${esc(c.py||'')}</div><div class="cmp-vi">${esc(c.vi||'')}</div>`:'<span class="cmp-na" aria-label="Không dùng">—</span>'}
-function pairHTML(lbl,c,cls){return `<div class="cmp-ba ${cls||''}"><span class="cmp-tag">${lbl}</span><div class="cmp-ba-b">${cellHTML(c)}</div></div>`}
 const ul=a=>Array.isArray(a)&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
-function deepHTML(d){const rows=[['Nghĩa cốt lõi',d.core?esc(d.core):''],['Từ loại và chức năng',d.pos?esc(d.pos):''],['Cấu trúc thường đi kèm',ul(d.patterns)],['Kết hợp thường gặp',ul(d.collocs)],['Sắc thái và ngữ cảnh',d.style?esc(d.style):''],['Lỗi người Việt thường mắc',ul(d.errors)]].filter(r=>r[1]);
- return rows.length?`<dl class="cmp-dl">${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>`:''}
 function sec(icon,ttl,body){return body?`<section class="cmp-sec"><h3>${img(icon,30,30)}${ttl}</h3>${body}</section>`:''}
+const sbox=(tag,cell,i,cls)=>`<div class="cmp-sb cmp-wi${i} ${cls||''}"><span class="cmp-wtag" lang="zh">${esc(tag)}</span>${cellHTML(cell)}</div>`;
 
-function view(){const l=all().find(x=>x.id===C.open);if(!l){list();return}
+function view(focus){const l=all().find(x=>x.id===C.open);if(!l){list();return}
  q('#cmpHome').hidden=true;const el=q('#cmpView');el.hidden=false;
- const W=l.items||[],D=l.deep||[],SC=l.scenes||[],R=l.replace||[],N=l.nonreplace||[];
- let h=`<div class="cmp-top"><button class="cmp-edit" data-act="back">← Danh sách Phân biệt</button><button class="cmp-edit" data-act="edit">✎ Sửa</button></div>
- <div class="cmp-dh"><div><h2 lang="zh">${esc(title(l))}</h2><div class="cmp-meta"><span class="cmp-chip ${l.type==='vocab'?'v':''}">${typeLbl(l.type)}</span><span>${esc(l.summary||'')}</span>${l._ov?'<span class="tier t-int">Người dùng nhập/thay đổi</span>':''}</div></div>${img('illustration_pagoda',88,80,'cmp-pag')}</div>`;
- h+=sec('icon_balance_scale','Điểm giống nhau',ul(l.same));
- h+=sec('icon_scroll_brush','Giải thích từng từ',W.map((w,i)=>`<div class="cmp-word"><div class="cmp-wh"><b lang="zh">${esc(w.w)}</b><span class="py">${esc(w.p||'')}</span><span class="vi">${esc(w.vi||'')}</span>${w.hv?`<span class="hv">Hán Việt: ${esc(w.hv)}</span>`:''}</div>${w.form?`<p class="cmp-form">Công thức: <b>${esc(w.form)}</b></p>`:''}${w.explain?`<p>${esc(w.explain)}</p>`:''}${deepHTML(D[i]||{})}</div>`).join(''));
- if(SC.length)h+=sec('icon_open_book','Bảng ví dụ đối chiếu',`<div class="cmp-tw" tabindex="0" role="region" aria-label="Bảng ví dụ đối chiếu"><table><thead><tr><th scope="col">Tình huống</th>${W.map(w=>`<th scope="col" lang="zh">${esc(w.w)}</th>`).join('')}</tr></thead><tbody>${SC.map(s=>`<tr><th scope="row">${esc(s.sit||'')}</th>${W.map((_,i)=>`<td>${cellHTML((s.cells||[])[i])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
- const RF=R.filter(r=>r.level==='full'),RP=R.filter(r=>r.level!=='full');
- const RB=r=>`<div class="cmp-blk"><div class="cmp-bh"><b>${esc(r.ctx||'')}</b><span class="cmp-lvl lv-${esc(r.level||'partial')}">${LEVEL[r.level]||LEVEL.partial}</span></div><div class="cmp-meta"><span>Từ: <b lang="zh">${esc(r.words||'')}</b></span></div><p>${esc(r.explain||'')}</p>${pairHTML('Trước',r.before)}${pairHTML('Sau',r.after)}</div>`;
- if(RF.length)h+=sec('icon-correct-hd.webp','Có thể thay thế',RF.map(RB).join(''));
- if(RP.length)h+=sec('icon-unsure-hd.webp','Có thể thay thế một phần / Tùy ngữ cảnh',RP.map(RB).join(''));
- if(!RF.length&&!RP.length)h+=sec('icon_balance_scale','Khi nào có thể thay thế',`<p class="c">Trong các ngữ cảnh đã nêu, hai bên không thay thế được cho nhau hoàn toàn. Xem mục dưới để biết lý do.</p>`);
- if(N.length)h+=sec('icon-wrong-hd.webp','Khi nào không thể thay thế',N.map(n=>`<div class="cmp-blk"><div class="cmp-bh"><b>${esc(n.ctx||'')}</b><span class="cmp-kind k-${esc(n.kind||'grammar')}">${KIND[n.kind]||KIND.grammar}</span></div>${pairHTML(n.kind==='nuance'?'⚠ Đổi nghĩa':'✗ Không đúng',n.bad,'bad')}${pairHTML('✓ Cách sửa',n.good,'good')}<p><b>Vì sao:</b> ${esc(n.why||'')}</p></div>`).join(''));
+ const W=l.items||[],D=l.deep||[],SC=l.scenes||[],R=l.replace||[],N=l.nonreplace||[],G=GROUPS[l._g-1],id=esc(l.id);
+ if(!C.order.includes(l.id))C.order=orderOf(visible(all()));
+ const k=C.order.indexOf(l.id),prev=k>0?all().find(x=>x.id===C.order[k-1]):null,next=k>=0&&k<C.order.length-1?all().find(x=>x.id===C.order[k+1]):null;
+ const wi=s=>{const j=W.findIndex(x=>x.w===s);return j<0?0:j};
+ let h=`<div class="cmp-top"><button class="cmp-edit" data-act="back">${ico('left')} Danh mục</button><div class="cmp-tools"><button class="cmp-ic fav" data-fav="${id}" aria-pressed="${l._fav}">${ico('heart')} Yêu thích</button><button class="cmp-ic" data-act="learn" aria-pressed="${l._done}">${ico('check')} ${l._done?'Đã học':'Đánh dấu đã học'}</button><button class="cmp-ic" data-act="edit">${ico('pen')} Sửa</button></div></div>
+ <div class="cmp-hero cmp-cg${l._g}"><div class="cmp-meta"><span class="cmp-chip grp">${ico(G.ic)} ${esc(G.name)}</span><span class="cmp-chip ${l.type==='vocab'?'v':''}">${typeLbl(l.type)}</span>${l._hsk?`<span class="cmp-chip">${hskLbl(l._hsk)}</span>`:''}${l._ov?'<span class="tier t-int">Người dùng nhập/thay đổi</span>':''}</div>
+ <h2 lang="zh">${W.map((w,i)=>`<span class="cmp-wi${i}">${esc(w.w)}</span>`).join('<i class="cmp-vs">·</i>')}</h2>${l.summary?`<p class="cmp-sum">${esc(l.summary)}</p>`:''}</div>`;
+ /* A. Tổng quan */
+ const OV=W.map((w,i)=>{const ps=posOfWord(D[i]);return `<div class="cmp-ovc cmp-wi${i}"><b lang="zh">${esc(w.w)}</b><span class="cmp-ovp">${esc(w.p||'')}</span>${w.hv?`<span class="cmp-ovh">Hán Việt: ${esc(w.hv)}</span>`:''}<span class="cmp-ovv">${esc(w.vi||'')}</span>${ps.length?`<span class="cmp-pos">${ps.map(p=>`<em>${p}</em>`).join('')}</span>`:''}</div>`}).join('');
+ h+=sec('icon_book_stack','Tổng quan',`<div class="cmp-ov">${OV}</div>`+(Array.isArray(l.same)&&l.same.length?`<div class="cmp-callout"><b>Điểm giống nhau</b>${ul(l.same)}</div>`:''));
+ /* B. Bảng so sánh: chỉ hiện tiêu chí mà bài có dữ liệu */
+ const RW=[['Điểm chính',i=>W[i].explain?esc(W[i].explain):''],['Nghĩa cốt lõi',i=>(D[i]||{}).core?esc(D[i].core):''],['Cấu trúc',i=>W[i].form?`<b>${esc(W[i].form)}</b>`:''],['Từ loại và chức năng',i=>(D[i]||{}).pos?esc(D[i].pos):''],['Cấu trúc thường đi kèm',i=>ul((D[i]||{}).patterns)],['Kết hợp thường gặp',i=>ul((D[i]||{}).collocs)],['Sắc thái và ngữ cảnh',i=>(D[i]||{}).style?esc(D[i].style):''],['Lỗi người Việt thường mắc',i=>ul((D[i]||{}).errors)]]
+  .map(([lb,fn])=>({lb,c:W.map((_,i)=>fn(i))})).filter(r=>r.c.some(Boolean));
+ const cnt={};R.forEach(r=>{const k2=LEVEL[r.level]?r.level:'partial';cnt[k2]=(cnt[k2]||0)+1});
+ const sw=Object.keys(LEVEL).filter(k2=>cnt[k2]).map(k2=>`<span class="cmp-lvl lv-${k2}">${LEVEL[k2]}: ${cnt[k2]}</span>`).concat(N.length?[`<span class="cmp-kind">Không thay được: ${N.length} trường hợp</span>`]:[]);
+ if(RW.length||sw.length)h+=sec('icon_balance_scale','Bảng so sánh',`<div class="cmp-tw" tabindex="0" role="region" aria-label="Bảng so sánh"><table><thead><tr><th scope="col"></th>${W.map((w,i)=>`<th scope="col" class="cmp-wi${i}" lang="zh">${esc(w.w)}</th>`).join('')}</tr></thead><tbody>${RW.map(r=>`<tr><th scope="row">${r.lb}</th>${r.c.map(c=>`<td>${c||'<span class="cmp-na">—</span>'}</td>`).join('')}</tr>`).join('')}${sw.length?`<tr><th scope="row">Khả năng thay thế</th><td colspan="${W.length}"><div class="cmp-sw2">${sw.join('')}</div></td></tr>`:''}</tbody></table></div>`);
+ /* C. Ví dụ đối chiếu: mỗi tình huống một khối, các từ đặt cạnh nhau */
+ if(SC.length)h+=sec('icon_open_book','Ví dụ đối chiếu',SC.map(s=>`<div class="cmp-scn"><h4>${esc(s.sit||'')}</h4><div class="cmp-cols">${W.map((w,i)=>sbox(w.w,(s.cells||[])[i],i)).join('')}</div></div>`).join(''));
+ /* D. Có thể thay thế / E. Không thể thay thế */
+ const RB=r=>{const ws=String(r.words||'').split(/\s*\/\s*/);return `<div class="cmp-blk"><div class="cmp-bh"><b>${esc(r.ctx||'')}</b><span class="cmp-lvl lv-${esc(r.level||'partial')}">${LEVEL[r.level]||LEVEL.partial}</span></div><div class="cmp-pair">${sbox(ws[0]||'Câu 1',r.before,wi(ws[0]))}<span class="cmp-eq" aria-hidden="true">${ico('both')}</span>${sbox(ws[1]||'Câu 2',r.after,wi(ws[1]))}</div>${r.explain?`<p>${esc(r.explain)}</p>`:''}</div>`};
+ const NB=n=>{const nu=n.kind==='nuance';return `<div class="cmp-blk"><div class="cmp-bh"><b>${esc(n.ctx||'')}</b><span class="cmp-kind k-${esc(n.kind||'grammar')}">${KIND[n.kind]||KIND.grammar}</span></div><div class="cmp-pair"><div class="cmp-sb ${nu?'warn':'bad'}"><span class="cmp-vd">${nu?'Khác sắc thái':'Không phù hợp'}</span>${cellHTML(n.bad)}</div><span class="cmp-eq" aria-hidden="true">${ico('right')}</span><div class="cmp-sb good"><span class="cmp-vd">Đúng</span>${cellHTML(n.good)}</div></div><p><b>Vì sao:</b> ${esc(n.why||'')}</p></div>`};
+ const RS=[...R.filter(r=>r.level==='full'),...R.filter(r=>r.level!=='full')];
+ const secD=RS.length?sec('icon-correct-hd.webp',l._g===1?'Trường hợp có thể thay thế':'Trường hợp vẫn thay được',(l._g===1?'<p class="cmp-hint">Thay được không có nghĩa là giống hệt nhau. Đọc phần giải thích để biết sắc thái còn lại.</p>':'')+RS.map(RB).join('')):(N.length?sec('icon_balance_scale','Trường hợp có thể thay thế',`<p class="c">Trong các ngữ cảnh đã nêu, hai bên không thay thế được cho nhau hoàn toàn. Xem mục dưới để biết lý do.</p>`):'');
+ const secE=N.length?sec('icon-wrong-hd.webp','Trường hợp không thể thay thế',N.map(NB).join('')):'';
+ h+=l._g===1?secD+secE:secE+secD;
  /* dữ liệu cũ do người học đã lưu trước khi có bảng đối chiếu: vẫn hiện, không bị mất */
  if((l.examples||[]).length)h+=sec('icon_open_book','Ví dụ (bản đã lưu trước đó)',l.examples.map(e=>`<div class="cmp-ex"><div class="cmp-zh" lang="zh">${esc(e.zh||'')}</div><div class="cmp-py">${esc(e.py||'')}</div><div class="cmp-vi">${esc(e.vi||'')}</div></div>`).join(''));
  if((l.swap||[]).length)h+=sec('icon_scroll_brush','Thay thế được hay không (bản đã lưu trước đó)',`<ul>${l.swap.map(s=>`<li>${s.ok?'✓':'✗'} ${esc(s.text||'')}</li>`).join('')}</ul>`);
- h+=sec('icon_lightbulb_flower','Lưu ý và lỗi thường gặp',ul(l.notes));
- h+=`<div class="cmp-foot">${img(l._done?'mascot_panda_graduate':'mascot_panda_heart',64,64)}<p>${l._done?'Bạn đã học bài này. Thỉnh thoảng xem lại để nhớ lâu nhé!':'Đọc kỹ bảng đối chiếu rồi đánh dấu đã học nhé!'}</p><button class="btn ${l._done?'ghost':''} sm" data-act="learn">${l._done?'Bỏ đánh dấu đã học':'Đánh dấu đã học'}</button></div>`;
+ /* F. Mẹo ghi nhớ: tip do người học nhập, kèm các ghi chú sẵn có */
+ const tip=String(l.tip||'').trim();
+ if(tip||(l.notes||[]).length)h+=sec('icon_lightbulb_flower','Mẹo ghi nhớ',`<div class="cmp-callout tip">${tip?`<p class="cmp-tipt">${esc(tip)}</p>`:''}${(l.notes||[]).length?`${tip?'<b>Lưu ý và lỗi thường gặp</b>':''}${ul(l.notes)}`:''}</div>`);
+ h+=`<div class="cmp-foot">${img(l._done?'mascot_panda_graduate':'mascot_panda_heart',64,64)}<p>${l._done?'Bạn đã học bài này. Thỉnh thoảng xem lại để nhớ lâu nhé!':'Đọc kỹ phần đối chiếu rồi đánh dấu đã học nhé!'}</p><button class="btn ${l._done?'ghost':''} sm" data-act="learn">${l._done?'Bỏ đánh dấu đã học':'Đánh dấu đã học'}</button></div>`;
+ h+=`<nav class="cmp-pn" aria-label="Chuyển bài">${prev?`<button class="cmp-edit" data-go="${esc(prev.id)}">${ico('left')} <span lang="zh">${esc(title(prev))}</span></button>`:'<span></span>'}${next?`<button class="cmp-edit" data-go="${esc(next.id)}"><span lang="zh">${esc(title(next))}</span> ${ico('right')}</button>`:'<span></span>'}</nav>`;
  if(l.source)h+=`<p class="cmp-src">Nguồn: ${esc(l.source)}${l._ov?' · Người dùng nhập/thay đổi':''}</p>`;
- el.innerHTML=`<div class="card">${h}</div>`}
+ el.innerHTML=`<div class="card">${h}</div>`;
+ if(focus){const f=el.querySelector(focus);if(f)f.focus()}}
 
 /* ---- sửa ---- */
 const inp=(path,v,ph,big)=>big?`<textarea data-p="${path}" placeholder="${esc(ph||'')}">${esc(v||'')}</textarea>`:`<input data-p="${path}" value="${esc(v||'')}" placeholder="${esc(ph||'')}">`;
@@ -3646,6 +3814,7 @@ function form(){const d=C.draft;
  <label>Bảng ví dụ đối chiếu, thay thế, không thay thế, giải thích sâu (JSON)</label>
  <p class="cmp-hint">Sửa phần chữ giữa dấu nháy kép. Giữ nguyên dấu [ ] { } , : Mỗi câu ví dụ là {"zh":"","py":"","vi":"","hl":"từ được làm nổi bật"}. Ô trống dùng null. Cột của bảng theo thứ tự của từ.</p>
  <textarea id="cmpJson" class="cmp-json" spellcheck="false" aria-label="Nội dung nâng cao">${esc(JSON.stringify(advPayload(d),null,1))}</textarea>
+ <label>Mẹo ghi nhớ (tuỳ chọn, một câu ngắn)</label>${inp('tip',d.tip,'Ví dụ: một câu giúp nhớ chỗ khác nhau',1)}
  <label>Lưu ý và lỗi thường gặp (mỗi dòng một ý)</label><textarea data-lines="notes">${esc((d.notes||[]).join('\n'))}</textarea>
  <div class="cmp-acts"><button class="btn sm" data-act="save">Lưu</button><button class="btn ghost sm" data-act="cancel">Hủy</button>${st().ov[d.id]?'<button class="btn ghost sm" data-act="reset">Khôi phục bản gốc</button>':''}</div></div>`;
  q('#cmpView').innerHTML=`<div class="card">${h}</div>`}
@@ -3663,15 +3832,25 @@ function save(){const d=C.draft;
  d.scenes=j.scenes||[];d.replace=j.replace||[];d.nonreplace=j.nonreplace||[];d.deep=j.deep||[];
  if(Array.isArray(j.examples)&&j.examples.length)d.examples=j.examples;else delete d.examples;
  if(Array.isArray(j.swap)&&j.swap.length)d.swap=j.swap;else delete d.swap;
+ if(!String(d.tip||'').trim())delete d.tip;
  delete d.table;
  d.updated=today();const s=st();s.ov[d.id]=d;if(put(s)){C.draft=null;toast('Đã lưu chỉnh sửa');view()}}
 
 q('#gseg').addEventListener('click',e=>{const b=e.target.closest('button[data-g]');if(b)setTab(b.dataset.g)});
 q('#cmpQ').addEventListener('input',e=>{C.q=e.target.value;list()});
-q('#cmpSort').addEventListener('change',e=>{C.sort=e.target.value;list()});
-q('#cmpBar').addEventListener('click',e=>{const b=e.target.closest('.cmp-f');if(!b)return;C.f=b.dataset.f;document.querySelectorAll('#cmpBar .cmp-f').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));list()});
-q('#cmpList').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b)return;C.open=b.dataset.open;view();window.scrollTo(0,0)});
-q('#cmpView').addEventListener('click',e=>{const b=e.target.closest('[data-act],[data-add],[data-rm]');if(!b)return;const d=C.draft;
+q('#cmpGSeg').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;C.g=b.dataset.g;list()});
+[['#cmpT','t'],['#cmpPos','pos'],['#cmpHsk','hsk'],['#cmpS','s'],['#cmpSort','sort']].forEach(([s,k])=>q(s).addEventListener('change',e=>{C[k]=e.target.value;list()}));
+q('#cmpClr').addEventListener('click',()=>{C.q='';C.g=C.t=C.pos=C.hsk=C.s='all';q('#cmpQ').value='';list()});
+function toggleFav(id){const s=st();if(s.fav[id])delete s.fav[id];else s.fav[id]=today();return put(s)}
+q('#cmpList').addEventListener('click',e=>{
+ const f=e.target.closest('[data-fav]');
+ if(f){if(toggleFav(f.dataset.fav)){const id=f.dataset.fav;list();const nb=[...document.querySelectorAll('#cmpList [data-fav]')].find(x=>x.dataset.fav===id);if(nb)nb.focus()}return}
+ const c=e.target.closest('[data-col]');
+ if(c){const g=c.dataset.col,s=st(),open=c.getAttribute('aria-expanded')==='true';if(open)s.col[g]=1;else delete s.col[g];if(put(s)){c.setAttribute('aria-expanded',String(!open));const gr=c.nextElementSibling;if(gr)gr.hidden=open}return}
+ const b=e.target.closest('[data-open]');if(!b)return;C.open=b.dataset.open;view();window.scrollTo(0,0)});
+q('#cmpView').addEventListener('click',e=>{const b=e.target.closest('[data-act],[data-add],[data-rm],[data-fav],[data-go]');if(!b)return;const d=C.draft;
+ if(b.dataset.go){C.open=b.dataset.go;view();window.scrollTo(0,0);return}
+ if(b.dataset.fav){if(toggleFav(b.dataset.fav))view('[data-fav]');return}
  if(b.dataset.add){if(b.dataset.add==='items'){d.items.push({w:'',p:'',vi:'',explain:''});d.scenes.forEach(s=>{s.cells=s.cells||[];s.cells.length=d.items.length})}
   form();return}
  if(b.dataset.rm){const ks=b.dataset.rm.split('.'),i=+ks.pop(),arr=getP(d,ks.join('.'));arr.splice(i,1);if(ks[0]==='items'){d.scenes.forEach(s=>(s.cells||[]).splice(i,1));d.deep.splice(i,1)}form();return}
@@ -3681,7 +3860,7 @@ q('#cmpView').addEventListener('click',e=>{const b=e.target.closest('[data-act],
  else if(a==='cancel'){C.draft=null;view()}
  else if(a==='save')save();
  else if(a==='reset'){if(!confirm('Xóa bản chỉnh sửa cá nhân của bài này và quay về nội dung gốc?'))return;const s=st();delete s.ov[C.open];if(put(s)){C.draft=null;toast('Đã khôi phục bản gốc');view()}}
- else if(a==='learn'){const s=st();if(s.learned[C.open])delete s.learned[C.open];else s.learned[C.open]=today();if(put(s))view()}});
+ else if(a==='learn'){const s=st();if(s.learned[C.open])delete s.learned[C.open];else s.learned[C.open]=today();if(put(s))view('[data-act=learn]')}});
 q('#cmpView').addEventListener('input',e=>{const t=e.target,d=C.draft;if(!d||!t.dataset)return;
  if(t.dataset.lines)d[t.dataset.lines]=t.value.split('\n').map(x=>x.trim()).filter(Boolean);
  else if(t.dataset.p&&t.tagName!=='SELECT'){setP(d,t.dataset.p,t.value)}});
