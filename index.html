@@ -1106,6 +1106,9 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 .cmp-open:hover{background:color-mix(in srgb,var(--ga) 18%,var(--card))}
 .cmp-fav:focus-visible,.cmp-open:focus-visible,.cmp-ic:focus-visible,.cmp-f:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
 /* trang chi tiết */
+.cmp-bdg{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--bc) 18%,var(--card));color:var(--bc);border:2px solid var(--bc)}
+.cmp-bdg svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.cmp-bdg.ok{--bc:var(--ok2)}.cmp-bdg.no{--bc:var(--seal)}.cmp-bdg.mid{--bc:#e8892b}
 .cmp-top{align-items:center}
 .cmp-tools{display:flex;gap:8px;flex-wrap:wrap}
 .cmp-edit{display:inline-flex;align-items:center;gap:4px}
@@ -3760,7 +3763,9 @@ function list(){C.open=null;C.draft=null;q('#cmpHome').hidden=false;q('#cmpView'
 function zhHTML(c){const t=String(c.zh||''),h=String(c.hl||'');const i=h?t.indexOf(h):-1;if(i<0)return esc(t);return esc(t.slice(0,i))+'<mark class="cmp-hl">'+esc(h)+'</mark>'+esc(t.slice(i+h.length))}
 function cellHTML(c){return c&&c.zh?`<div class="cmp-zh" lang="zh">${zhHTML(c)}</div><div class="cmp-py">${esc(c.py||'')}</div><div class="cmp-vi">${esc(c.vi||'')}</div>`:'<span class="cmp-na" aria-label="Không dùng">—</span>'}
 const ul=a=>Array.isArray(a)&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
-function sec(icon,ttl,body){return body?`<section class="cmp-sec"><h3>${img(icon,30,30)}${ttl}</h3>${body}</section>`:''}
+const BADGE={ok:['ok','<path d="M20 6 9 17l-5-5"/>'],no:['no','<path d="M18 6 6 18"/><path d="m6 6 12 12"/>'],mid:['mid','<path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>']};
+const badge=k=>`<span class="cmp-bdg ${BADGE[k][0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${BADGE[k][1]}</svg></span>`;
+function sec(icon,ttl,body){return body?`<section class="cmp-sec"><h3>${icon[0]==='@'?badge(icon.slice(1)):img(icon,30,30)}${ttl}</h3>${body}</section>`:''}
 const sbox=(tag,cell,i,cls)=>`<div class="cmp-sb cmp-wi${i} ${cls||''}"><span class="cmp-wtag" lang="zh">${esc(tag)}</span>${cellHTML(cell)}</div>`;
 
 function view(focus){const l=all().find(x=>x.id===C.open);if(!l){list();return}
@@ -3787,8 +3792,8 @@ function view(focus){const l=all().find(x=>x.id===C.open);if(!l){list();return}
  const RB=r=>{const ws=String(r.words||'').split(/\s*\/\s*/);return `<div class="cmp-blk"><div class="cmp-bh"><b>${esc(r.ctx||'')}</b><span class="cmp-lvl lv-${esc(r.level||'partial')}">${LEVEL[r.level]||LEVEL.partial}</span></div><div class="cmp-pair">${sbox(ws[0]||'Câu 1',r.before,wi(ws[0]))}<span class="cmp-eq" aria-hidden="true">${ico('both')}</span>${sbox(ws[1]||'Câu 2',r.after,wi(ws[1]))}</div>${r.explain?`<p>${esc(r.explain)}</p>`:''}</div>`};
  const NB=n=>{const nu=n.kind==='nuance';return `<div class="cmp-blk"><div class="cmp-bh"><b>${esc(n.ctx||'')}</b><span class="cmp-kind k-${esc(n.kind||'grammar')}">${KIND[n.kind]||KIND.grammar}</span></div><div class="cmp-pair"><div class="cmp-sb ${nu?'warn':'bad'}"><span class="cmp-vd">${nu?'Khác sắc thái':'Không phù hợp'}</span>${cellHTML(n.bad)}</div><span class="cmp-eq" aria-hidden="true">${ico('right')}</span><div class="cmp-sb good"><span class="cmp-vd">Đúng</span>${cellHTML(n.good)}</div></div><p><b>Vì sao:</b> ${esc(n.why||'')}</p></div>`};
  const RS=[...R.filter(r=>r.level==='full'),...R.filter(r=>r.level!=='full')];
- const secD=RS.length?sec('icon-correct-hd.webp',l._g===1?'Trường hợp có thể thay thế':'Trường hợp vẫn thay được',(l._g===1?'<p class="cmp-hint">Thay được không có nghĩa là giống hệt nhau. Đọc phần giải thích để biết sắc thái còn lại.</p>':'')+RS.map(RB).join('')):(N.length?sec('icon_balance_scale','Trường hợp có thể thay thế',`<p class="c">Trong các ngữ cảnh đã nêu, hai bên không thay thế được cho nhau hoàn toàn. Xem mục dưới để biết lý do.</p>`):'');
- const secE=N.length?sec('icon-wrong-hd.webp','Trường hợp không thể thay thế',N.map(NB).join('')):'';
+ const secD=RS.length?sec('@ok',l._g===1?'Trường hợp có thể thay thế':'Trường hợp vẫn thay được',(l._g===1?'<p class="cmp-hint">Thay được không có nghĩa là giống hệt nhau. Đọc phần giải thích để biết sắc thái còn lại.</p>':'')+RS.map(RB).join('')):(N.length?sec('icon_balance_scale','Trường hợp có thể thay thế',`<p class="c">Trong các ngữ cảnh đã nêu, hai bên không thay thế được cho nhau hoàn toàn. Xem mục dưới để biết lý do.</p>`):'');
+ const secE=N.length?sec('@no','Trường hợp không thể thay thế',N.map(NB).join('')):'';
  h+=l._g===1?secD+secE:secE+secD;
  /* dữ liệu cũ do người học đã lưu trước khi có bảng đối chiếu: vẫn hiện, không bị mất */
  if((l.examples||[]).length)h+=sec('icon_open_book','Ví dụ (bản đã lưu trước đó)',l.examples.map(e=>`<div class="cmp-ex"><div class="cmp-zh" lang="zh">${esc(e.zh||'')}</div><div class="cmp-py">${esc(e.py||'')}</div><div class="cmp-vi">${esc(e.vi||'')}</div></div>`).join(''));
