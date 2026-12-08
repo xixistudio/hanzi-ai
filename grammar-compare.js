@@ -327,7 +327,7 @@ window.HSK_CMP=[
  nonreplace:[
   {ctx:'Nói về nơi chốn',kind:'grammar',bad:c('我再家里。','Wǒ zài jiālǐ.','Tôi lại trong nhà. (sai)','再'),good:c('我在家里。','Wǒ zài jiālǐ.','Tôi ở trong nhà.','在'),why:'再 không chỉ nơi chốn; 在 mới là giới từ chỉ vị trí.'},
   {ctx:'Nói về việc lặp lại',kind:'grammar',bad:c('请在说一遍。','Qǐng zài shuō yí biàn.','Xin ở nói một lần. (sai)','在'),good:c('请再说一遍。','Qǐng zài shuō yí biàn.','Xin nói lại một lần nữa.','再'),why:'Lặp lại hành động dùng 再, không dùng 在.'}],
- notes:['Hai từ cùng âm zài, khi nghe dễ nhầm. Hỏi "ở đâu" hay "đang làm": 在. Nói lại, làm tiếp, làm sau: 再.']},
+ notes:['Hai từ cùng âm zài, khi nghe dễ nhầm. Hỏi "ở đâu" hay "đang làm": 在. Nói lại, làm tiếp, làm sau: 再.','又 (yòu) chỉ việc lặp lại đã xảy ra: 他又迟到了 (anh ấy lại đến muộn). 再 (zài) chỉ việc lặp lại trong tương lai: 明天再说 (ngày mai nói tiếp).']},
 {id:'cmp-xue-xueye',type:'vocab',updated:'2026-12-08',summary:'Máu và dịch máu',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'血',p:'xuè',vi:'máu',hv:'huyết',explain:'Danh từ. Chất lỏng đỏ trong cơ thể; cũng xuất hiện trong nhiều từ ghép và thành ngữ như 流血, 血型.'},
@@ -420,7 +420,7 @@ window.HSK_CMP=[
  nonreplace:[
   {ctx:'Nói về không gian',kind:'grammar',bad:c('这间教室坐不住这么多学生。','Zhè jiān jiàoshì zuò bu zhù zhème duō xuésheng.','Lớp học này không ngồi yên nổi nhiều học sinh như vậy. (sai nghĩa)','坐不住'),good:c('这间教室坐不下这么多学生。','Zhè jiān jiàoshì zuò bu xià zhème duō xuésheng.','Lớp học này không đủ chỗ cho nhiều học sinh như vậy.','坐不下'),why:'坐不住 nói về trạng thái người; không gian chật dùng 坐不下.'},
   {ctx:'Nói về trạng thái người',kind:'nuance',bad:c('他太紧张了，坐不下，一直在看表。','Tā tài jǐnzhāng le, zuò bu xià, yìzhí zài kàn biǎo.','Anh ấy quá căng thẳng, không đủ chỗ ngồi, cứ nhìn đồng hồ.','坐不下'),good:c('他太紧张了，坐不住，一直在看表。','Tā tài jǐnzhāng le, zuò bu zhù, yìzhí zài kàn biǎo.','Anh ấy quá căng thẳng, không ngồi yên được, cứ nhìn đồng hồ.','坐不住'),why:'Trạng thái bồn chồn dùng 坐不住; 坐不下 làm câu lạc nghĩa.'}],
- notes:['Không gian không đủ chỗ: 坐不下. Người không ngồi yên được vì sốt ruột: 坐不住.']},
+ notes:['Không gian không đủ chỗ: 坐不下. Người không ngồi yên được vì sốt ruột: 坐不住.','不下 cũng dùng cho 吃不下 (ăn không nổi, không ăn thêm được) và 装不下 (không chứa vừa). 吃不下 không chỉ có nghĩa “không muốn ăn”.']},
 {id:'cmp-cong-dao-zi-dao',type:'struct',updated:'2026-12-08',summary:'从……到…… và 自……到……: điểm đầu và điểm cuối',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'从……到……',p:'cóng…dào…',vi:'từ … đến …',hv:'tòng · đáo',form:'从 + điểm bắt đầu + 到 + điểm kết thúc',explain:'Cấu trúc hai đầu, chỉ phạm vi từ điểm này đến điểm kia: không gian, thời gian, số lượng, mức độ. Dùng phổ biến trong khẩu ngữ và văn viết.'},
@@ -439,7 +439,7 @@ window.HSK_CMP=[
  nonreplace:[
   {ctx:'Cụm cố định không đổi được',kind:'unnatural',bad:c('他自头到尾都没有说话。','Tā zì tóu dào wěi dōu méiyǒu shuōhuà.','Anh ấy từ đầu đến cuối không nói gì.','自'),good:c('他从头到尾都没有说话。','Tā cóng tóu dào wěi dōu méiyǒu shuōhuà.','Anh ấy từ đầu đến cuối không nói gì.','从'),why:'从头到尾 là cụm cố định; 自头到尾 không tồn tại trong cách dùng này. Lưu ý 自始至终 là một cụm khác.'},
   {ctx:'Nguồn tin, nguồn kiến thức',kind:'nuance',bad:c('我自朋友那儿听说了这件事。','Wǒ zì péngyou nàr tīngshuō le zhè jiàn shì.','Tôi nghe chuyện này từ bạn (nghe gượng).','自'),good:c('我从朋友那儿听说了这件事。','Wǒ cóng péngyou nàr tīngshuō le zhè jiàn shì.','Tôi nghe chuyện này từ bạn.','从'),why:'从 dùng được để nêu nguồn (从…那儿听说, 从书上学). Câu với 自 không tự nhiên trong khẩu ngữ.'}],
- notes:['Khẩu ngữ, cụm cố định: 从. Văn viết, khoảng không gian hay thời gian trang trọng: 自 cũng được. Cụm 从头到尾, 从来, 从小到大 giữ nguyên 从.','Khi đối chiếu, đặt 从 và 自 cạnh nhau: 从北京到上海 (đời thường) / 自北京到上海 (văn bản).']},
+ notes:['Khẩu ngữ, cụm cố định: 从. Văn viết, khoảng không gian hay thời gian trang trọng: 自 cũng được. Cụm 从头到尾, 从来, 从小到大 giữ nguyên 从.','Khi đối chiếu, đặt 从 và 自 cạnh nhau: 从北京到上海 (đời thường) / 自北京到上海 (văn bản).','Văn viết trang trọng: 自……至…… (từ … đến …, cô đọng) và 由……至…… (phạm vi, thời gian, tuyến đường). 至 đã mang nghĩa “đến”, nên không ghép 至……到…… như một cặp.']},
 {id:'cmp-cong-yilai-zi-yilai',type:'struct',updated:'2026-12-08',summary:'从……以来 và 自……以来: kể từ khi',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'从……以来',p:'cóng…yǐlái',vi:'kể từ khi … đến nay',hv:'tòng · dĩ lai',form:'从 + mốc thời gian quá khứ + 以来',explain:'Nêu mốc thời gian trong quá khứ và kéo dài đến hiện tại. Dùng phổ biến trong khẩu ngữ lẫn văn viết.'},
@@ -664,7 +664,285 @@ window.HSK_CMP=[
  nonreplace:[
   {ctx:'Xu hướng theo thời gian trong khẩu ngữ',kind:'unnatural',bad:c('天气越发冷了。','Tiānqì yuèfā lěng le.','Thời tiết càng thêm lạnh (nghe văn chương, không tự nhiên trong khẩu ngữ).','越发'),good:c('天气越来越冷了。','Tiānqì yuèláiyuè lěng le.','Thời tiết ngày càng lạnh.','越来越'),why:'Xu hướng thời gian đời thường dùng 越来越; 越发 nghe như miêu tả cảm xúc.'},
   {ctx:'Cấu trúc 越…越…',kind:'grammar',bad:c('越发努力，越发进步。','Yuèfā nǔlì, yuèfā jìnbù.','Càng cố gắng, càng tiến bộ (sai cấu trúc ở đây).','越发'),good:c('越努力，越进步。','Yuè nǔlì, yuè jìnbù.','Càng cố gắng càng tiến bộ.','越'),why:'Cấu trúc 越…越… dùng riêng, không dùng 越发 trong vế đầu.'}],
- notes:['Xu hướng theo thời gian, khẩu ngữ: 越来越. Mức độ tăng, văn viết, cảm xúc: 越发.']}
+ notes:['Xu hướng theo thời gian, khẩu ngữ: 越来越. Mức độ tăng, văn viết, cảm xúc: 越发.']},
+{id:'cmp-wenrou-wenhe-titie-qinqie-xixin',type:'vocab',updated:'2026-12-08',summary:'Tính cách và cách đối xử: dịu dàng, ôn hòa, chu đáo, thân thiết, cẩn thận',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'温柔',p:'wēnróu',vi:'dịu dàng; nhu mì',hv:'ôn nhu',explain:'Tính từ. Nói về tính cách, giọng nói hoặc cách đối xử mềm mại, nhẹ nhàng. Thường dùng cho người, giọng nói, ánh mắt.'},
+{w:'温和',p:'wēnhé',vi:'ôn hòa; điềm đạm',hv:'ôn hòa',explain:'Tính từ. Không gay gắt, không cực đoan. Dùng cho tính cách điềm tĩnh, cách nói ôn tồn, và cả thời tiết, khí hậu, thuốc hay biện pháp nhẹ nhàng.'},
+{w:'体贴',p:'tǐtiē',vi:'chu đáo; biết quan tâm',hv:'thể thiếp',explain:'Tính từ hoặc động từ. Tinh ý nhận ra nhu cầu và cảm nhận của người khác rồi quan tâm, chăm sóc. Thường chỉ dùng cho người.'},
+{w:'亲切',p:'qīnqiè',vi:'thân thiết; thân thiện',hv:'thân thiết',explain:'Tính từ. Gần gũi, dễ gần, khiến người khác thấy ấm áp. Dùng cho thái độ, nụ cười, giọng nói, cách tiếp đón.'},
+{w:'细心',p:'xìxīn',vi:'cẩn thận; tỉ mỉ',hv:'tế tâm',explain:'Tính từ. Chú ý đến chi tiết, ít sơ suất. Dùng cho công việc, học tập, việc chăm sóc.'}
+],
+deep:[
+{core:'Mềm mại, nhẹ nhàng trong tính cách hoặc cách đối xử.',pos:'Tính từ.',patterns:['人 + 很温柔','对…很温柔','温柔的 + 声音 / 眼神'],collocs:['温柔的声音','温柔地对待','温柔体贴'],style:'Dùng nhiều cho người, giọng nói, ánh mắt; mang sắc thái tình cảm.',errors:['Dùng 温柔 cho thời tiết là không tự nhiên; thời tiết dùng 温和.','Nhầm 温柔 với 温和: 温柔 nhấn vào sự mềm mại, 温和 nhấn vào sự không gay gắt.']},
+{core:'Không gay gắt, điềm tĩnh, ôn tồn.',pos:'Tính từ.',patterns:['性格 / 态度很温和','天气很温和','温和的 + 方法 / 气候'],collocs:['温和的人','温和地说','温和的气候'],style:'Trung tính; dùng được cho người, khí hậu, biện pháp.',errors:['Dùng 温和 để nói về tình yêu thương sâu đậm là chưa đúng; dùng 温柔 hoặc 体贴.']},
+{core:'Tinh ý nhận ra nhu cầu người khác và quan tâm đến họ.',pos:'Tính từ; cũng dùng như động từ (体贴别人).',patterns:['很体贴','体贴 + 人 / 照顾','对…很体贴'],collocs:['体贴入微','体贴的丈夫','体贴别人'],style:'Hay dùng trong quan hệ gia đình, tình cảm, chăm sóc.',errors:['Dùng 体贴 cho đồ vật (这把椅子很体贴) là sai; đồ vật thoải mái dùng 舒服.']},
+{core:'Thân thiện, gần gũi, khiến người khác thấy dễ chịu.',pos:'Tính từ.',patterns:['对…很亲切','亲切的 + 微笑 / 态度','亲切地 + 问候'],collocs:['亲切的笑容','亲切感','亲切地问候'],style:'Trung tính; dùng nhiều trong giao tiếp, dịch vụ, khi tiếp xúc với người mới quen.',errors:['Dùng 亲切 để nói việc làm tỉ mỉ là chưa đúng; việc tỉ mỉ dùng 细心.']},
+{core:'Cẩn thận, chú ý chi tiết, ít sơ suất.',pos:'Tính từ.',patterns:['做事很细心','细心 + 照顾 / 检查','细心的 + 人'],collocs:['细心观察','细心照顾','细心的人'],style:'Trung tính; dùng nhiều cho công việc, học tập và chăm sóc.',errors:['Nhầm 细心 với 体贴: 细心 nhấn vào chi tiết, 体贴 nhấn vào cảm nhận của người khác.']}
+],
+same:['Đều là tính từ chỉ phẩm chất tích cực về tính cách hoặc cách đối xử.','Đều có thể dùng để miêu tả một người trong quan hệ với người khác.'],
+scenes:[
+{sit:'Tính cách của một người',cells:[c('她说话很温柔。','Tā shuōhuà hěn wēnróu.','Cô ấy nói chuyện rất dịu dàng.','温柔'),c('他的性格很温和，从不生气。','Tā de xìnggé hěn wēnhé, cóng bù shēngqì.','Tính cách anh ấy rất ôn hòa, không bao giờ nổi giận.','温和'),c('他很体贴，总是想着别人的感受。','Tā hěn tǐtiē, zǒngshì xiǎngzhe biérén de gǎnshòu.','Anh ấy rất chu đáo, luôn nghĩ đến cảm nhận của người khác.','体贴'),c('老师对学生很亲切。','Lǎoshī duì xuésheng hěn qīnqiè.','Giáo viên rất thân thiết với học sinh.','亲切'),c('她做事很细心。','Tā zuòshì hěn xìxīn.','Cô ấy làm việc rất cẩn thận.','细心')]},
+{sit:'Thời tiết, khí hậu',cells:[null,c('今天天气很温和，适合散步。','Jīntiān tiānqì hěn wēnhé, shìhé sànbù.','Hôm nay thời tiết ôn hòa, thích hợp đi dạo.','温和'),null,null,null]},
+{sit:'Cách đối xử, chăm sóc người khác',cells:[c('妈妈温柔地抱着孩子。','Māma wēnróu de bàozhe háizi.','Mẹ dịu dàng ôm đứa bé.','温柔'),null,c('他很体贴，每天都帮妻子做饭。','Tā hěn tǐtiē, měitiān dōu bāng qīzi zuòfàn.','Anh ấy rất chu đáo, ngày nào cũng giúp vợ nấu cơm.','体贴'),null,c('他做事很细心，每个步骤都检查。','Tā zuòshì hěn xìxīn, měi ge bùzhòu dōu jiǎnchá.','Anh ấy làm việc rất cẩn thận, kiểm tra từng bước.','细心')]},
+{sit:'Thái độ tiếp đón, giao tiếp',cells:[null,null,null,c('店员的态度很亲切。','Diànyuán de tàidu hěn qīnqiè.','Thái độ của nhân viên rất thân thiện.','亲切'),null]}
+],
+replace:[{ctx:'Miêu tả tính cách hoặc cách đối xử nhẹ nhàng của một người',words:'温柔 / 温和',level:'partial',explain:'Hai từ đổi được cho nhau khi nói về người nhẹ nhàng, nhưng sắc thái khác: 温柔 mềm mại, tình cảm; 温和 điềm đạm, không gay gắt.',before:c('他说话很温柔。','Tā shuōhuà hěn wēnróu.','Anh ấy nói chuyện rất dịu dàng.','温柔'),after:c('他说话很温和。','Tā shuōhuà hěn wēnhé.','Anh ấy nói chuyện rất ôn hòa.','温和')}],
+nonreplace:[
+{ctx:'Miêu tả đồ vật',kind:'unnatural',bad:c('这把椅子很体贴。','Zhè bǎ yǐzi hěn tǐtiē.','Cái ghế này rất chu đáo.','体贴'),good:c('这把椅子很舒服。','Zhè bǎ yǐzi hěn shūfu.','Cái ghế này rất thoải mái.','舒服'),why:'体贴 chỉ dùng cho người. Đồ vật thoải mái dùng 舒服.'},
+{ctx:'Thời tiết và khí hậu',kind:'unnatural',bad:c('今天天气很温柔。','Jīntiān tiānqì hěn wēnróu.','Hôm nay thời tiết rất dịu dàng.','温柔'),good:c('今天天气很温和。','Jīntiān tiānqì hěn wēnhé.','Hôm nay thời tiết rất ôn hòa.','温和'),why:'温柔 không dùng cho khí hậu. Thời tiết không gắt, không lạnh quá dùng 温和.'},
+{ctx:'Làm việc cẩn thận hay thân thiện',kind:'nuance',bad:c('他做事很亲切。','Tā zuòshì hěn qīnqiè.','Anh ấy làm việc rất thân thiết.','亲切'),good:c('他做事很细心。','Tā zuòshì hěn xìxīn.','Anh ấy làm việc rất cẩn thận.','细心'),why:'亲切 nói về thái độ thân thiện với người khác, không nói về sự tỉ mỉ trong công việc. Muốn nói làm việc cẩn thận dùng 细心.'}
+],
+notes:['Nhớ nhanh: 温柔 mềm mại; 温和 ôn hòa; 体贴 tinh ý quan tâm; 亲切 thân thiện; 细心 cẩn thận tỉ mỉ.','温和 dùng được cho thời tiết, thuốc, cách làm; 温柔 và 体贴 thường chỉ dùng cho người.']},
+
+{id:'cmp-mingxian-qingchu-qingxi-xianran-xianzhu',type:'vocab',updated:'2026-12-08',summary:'Mức độ rõ ràng: rõ rệt, rõ ràng, rõ nét, hiển nhiên, đáng kể',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'明显',p:'míngxiǎn',vi:'rõ rệt; dễ nhận thấy',hv:'minh hiển',explain:'Tính từ. Dễ nhận ra bằng quan sát hoặc so sánh. Thường nói về thay đổi, khác biệt, xu hướng.'},
+{w:'清楚',p:'qīngchu',vi:'rõ ràng; hiểu rõ',hv:'thanh sở',explain:'Tính từ hoặc động từ (弄清楚). Rõ, không mơ hồ; dùng cho việc nghe, nhìn, hiểu, trình bày thông tin.'},
+{w:'清晰',p:'qīngxī',vi:'rõ nét; mạch lạc',hv:'thanh tích',explain:'Tính từ. Rõ về hình ảnh, âm thanh, đường nét, hoặc tư duy, lập luận có trình tự.'},
+{w:'显然',p:'xiǎnrán',vi:'hiển nhiên; rõ ràng',hv:'hiển nhiên',explain:'Phó từ. Đưa ra kết luận rõ ràng dựa trên căn cứ, thường đứng trước 是 / 不 / 有 hoặc một nhận định.'},
+{w:'显著',p:'xiǎnzhù',vi:'đáng kể; nổi bật',hv:'hiển trứ',explain:'Tính từ, thường dùng trong văn viết để nói về mức độ, kết quả hay hiệu quả đáng chú ý.'}
+],
+deep:[
+{core:'Dễ thấy rõ bằng mắt hoặc qua so sánh.',pos:'Tính từ.',patterns:['很明显','…明显 + 提高 / 下降 / 不同','明显的 + 变化 / 差别'],collocs:['明显的进步','明显的变化','差别很明显'],style:'Trung tính, dùng rất phổ biến.',errors:['Nhầm 明显 với 显然: 明显 nói về điều dễ thấy; 显然 nói về kết luận suy ra từ căn cứ.']},
+{core:'Rõ ràng, không mơ hồ; nghe hoặc hiểu rõ.',pos:'Tính từ; động từ (弄清楚, 说清楚).',patterns:['听 / 看得清楚','说清楚 / 讲清楚','弄清楚 / 搞清楚'],collocs:['说清楚','讲清楚','看得清楚'],style:'Khẩu ngữ, tự nhiên cho việc hiểu, nghe, nhìn, trình bày.',errors:['Khi nói về độ mạch lạc của lập luận, 清晰 chính xác hơn 清楚.']},
+{core:'Rõ nét về hình ảnh, âm thanh, hoặc mạch lạc về tư duy.',pos:'Tính từ.',patterns:['很清晰','画面 / 声音 / 思路很清晰','清晰的 + 图像 / 表达'],collocs:['清晰的图像','思路清晰','声音清晰'],style:'Thiên về miêu tả hình ảnh, kỹ thuật, tư duy, văn viết.',errors:['Nói 我清晰了这件事 để chỉ việc hiểu rõ là không tự nhiên; dùng 清楚.']},
+{core:'Rõ ràng theo suy luận; không cần chứng minh thêm.',pos:'Phó từ.',patterns:['显然 + 是 / 不 / 有…','…，显然…'],collocs:['显然不是','显然有问题'],style:'Trung tính đến hơi trang trọng; dùng để đưa ra kết luận.',errors:['Dùng 显然 để mô tả mức độ (进步很显然) là sai; phải nói 进步很明显.']},
+{core:'Đáng kể, khác biệt rõ về mức độ hoặc kết quả.',pos:'Tính từ.',patterns:['效果显著','显著的 + 提高 / 差异','显著提高 / 增加'],collocs:['效果显著','作用显著','显著差异'],style:'Trang trọng, hay gặp trong báo cáo, nghiên cứu, văn viết.',errors:['Dùng 显著 trong khẩu ngữ (他的进步很显著) nghe quá trang trọng; nói 明显 tự nhiên hơn.']}
+],
+same:['Đều chỉ mức độ rõ ràng, dễ nhận thấy.','明显 và 显著 đều dùng cho thay đổi hoặc kết quả; khác ở mức độ trang trọng.'],
+scenes:[
+{sit:'Tiến bộ, thay đổi, hiệu quả',cells:[c('他的进步很明显。','Tā de jìnbù hěn míngxiǎn.','Tiến bộ của anh ấy rất rõ rệt.','明显'),null,null,null,c('这次改革效果显著。','Zhè cì gǎigé xiàoguǒ xiǎnzhù.','Đợt cải cách lần này có hiệu quả rõ rệt.','显著')]},
+{sit:'Nghe, nhìn, hiểu',cells:[null,c('我听得很清楚，你说吧。','Wǒ tīng de hěn qīngchu, nǐ shuō ba.','Tôi nghe rất rõ, bạn cứ nói đi.','清楚'),c('这张照片很清晰。','Zhè zhāng zhàopiàn hěn qīngxī.','Bức ảnh này rất rõ nét.','清晰'),null,null]},
+{sit:'Suy luận, kết luận',cells:[null,null,null,c('他显然没有听懂我的问题。','Tā xiǎnrán méiyǒu tīng dǒng wǒ de wèntí.','Rõ ràng là anh ấy không hiểu câu hỏi của tôi.','显然'),null]},
+{sit:'Trình bày, lập luận',cells:[null,c('请把问题讲清楚。','Qǐng bǎ wèntí jiǎng qīngchu.','Xin hãy trình bày rõ vấn đề.','清楚'),c('他的思路很清晰。','Tā de sīlù hěn qīngxī.','Mạch suy nghĩ của anh ấy rất rõ ràng.','清晰'),null,null]}
+],
+replace:[{ctx:'Miêu tả một thay đổi hoặc khác biệt dễ nhận thấy',words:'明显 / 显著',level:'partial',explain:'Đều dùng được cho thay đổi, nhưng 明显 phổ biến trong giao tiếp; 显著 trang trọng và thường nói về mức độ hoặc hiệu quả.',before:c('价格有明显的变化。','Jiàgé yǒu míngxiǎn de biànhuà.','Giá cả có thay đổi rõ rệt.','明显'),after:c('价格有显著的变化。','Jiàgé yǒu xiǎnzhù de biànhuà.','Giá cả có thay đổi đáng kể.','显著')}],
+nonreplace:[
+{ctx:'Mô tả mức độ của tiến bộ',kind:'unnatural',bad:c('他的进步很显然。','Tā de jìnbù hěn xiǎnrán.','Tiến bộ của anh ấy rất hiển nhiên.','显然'),good:c('他的进步很明显。','Tā de jìnbù hěn míngxiǎn.','Tiến bộ của anh ấy rất rõ rệt.','明显'),why:'显然 dùng để đưa ra kết luận, không mô tả mức độ như 很明显.'},
+{ctx:'Nghe rõ lời nói',kind:'unnatural',bad:c('我听得很清晰。','Wǒ tīng de hěn qīngxī.','Tôi nghe rất rõ nét.','清晰'),good:c('我听得很清楚。','Wǒ tīng de hěn qīngchu.','Tôi nghe rất rõ.','清楚'),why:'清晰 thường dùng cho hình ảnh, âm thanh về chất lượng. Nghe hiểu lời nói dùng 清楚.'},
+{ctx:'Giải thích một vấn đề',kind:'context',bad:c('请把问题讲清晰。','Qǐng bǎ wèntí jiǎng qīngxī.','Xin hãy trình bày rõ vấn đề.','清晰'),good:c('请把问题讲清楚。','Qǐng bǎ wèntí jiǎng qīngchu.','Xin hãy trình bày rõ vấn đề.','清楚'),why:'讲清楚 là cụm thông dụng khi giải thích. 讲清晰 nghe không tự nhiên.'}
+],
+notes:['明显 và 显然 đều nói về điều hiển nhiên, nhưng 明显 nhấn vào điều dễ thấy, 显然 nhấn vào suy luận.']},
+
+{id:'cmp-renxing-xingge-gexing-benxing-renpin',type:'vocab',updated:'2026-12-08',summary:'Bản tính con người, tính cách, cá tính, bản chất và phẩm chất',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'人性',p:'rénxìng',vi:'nhân tính; bản tính con người',hv:'nhân tính',explain:'Danh từ. Nói chung về bản tính con người, không dùng để đánh giá một cá nhân cụ thể.'},
+{w:'性格',p:'xìnggé',vi:'tính cách',hv:'tính cách',explain:'Danh từ. Đặc điểm tâm lý tương đối ổn định của một người.'},
+{w:'个性',p:'gèxìng',vi:'cá tính; nét riêng',hv:'cá tính',explain:'Danh từ. Nét riêng nổi bật, khác với người khác; có thể dùng như tính cách độc đáo.'},
+{w:'本性',p:'běnxìng',vi:'bản tính vốn có; bản chất',hv:'bổn tính',explain:'Danh từ. Bản chất tự nhiên vốn có của một người hay sự vật.'},
+{w:'人品',p:'rénpǐn',vi:'phẩm chất; nhân cách',hv:'nhân phẩm',explain:'Danh từ. Phẩm chất đạo đức, tư cách của một cá nhân.'}
+],
+deep:[
+{core:'Bản tính chung của con người, như lòng thương, ích kỷ, tham lam.',pos:'Danh từ.',patterns:['研究 / 探讨人性','反映人性','人性的 + 弱点 / 复杂'],collocs:['人性的弱点','人性的复杂','人性光辉'],style:'Dùng trong văn học, triết học, bình luận xã hội.',errors:['Nói 他的人性很好 để khen một người là không đúng; khen phẩm chất cá nhân dùng 人品.']},
+{core:'Tính cách của một người được hình thành và tương đối ổn định.',pos:'Danh từ.',patterns:['性格 + 很 + 形容词','性格 + 外向 / 内向','性格 + 开朗 / 安静'],collocs:['性格开朗','性格内向','性格特点'],style:'Trung tính; dùng rất phổ biến trong đời sống.',errors:['Nhầm 性格 với 人品: 性格 là đặc điểm tính cách, không đánh giá đạo đức.']},
+{core:'Nét riêng nổi bật, làm người này khác người kia.',pos:'Danh từ.',patterns:['有个性','个性 + 鲜明 / 独特','尊重个性'],collocs:['有个性','个性鲜明','个性化'],style:'Hay dùng khi khen người có phong cách riêng, cá tính mạnh.',errors:['Nói 他个性很好 khi muốn khen phẩm chất đạo đức là không đúng; dùng 人品.']},
+{core:'Bản chất tự nhiên, vốn có từ trước.',pos:'Danh từ.',patterns:['…是他的本性','本性 + 难移','露出本性'],collocs:['本性难移','露出本性','善良的本性'],style:'Hơi trang trọng, dùng khi nói về bản chất sâu bên trong.',errors:['Dùng 本性 cho cả nhóm người đông (人类的本性) được, nhưng với một người thì nhấn mạnh bản chất vốn có.']},
+{core:'Phẩm chất đạo đức, nhân cách, tư cách làm người.',pos:'Danh từ.',patterns:['人品 + 好 / 差','相信 / 看重 + 人品','人品 + 端正'],collocs:['人品端正','人品好','看重人品'],style:'Trung tính; dùng khi đánh giá phẩm chất, nhân cách.',errors:['Dùng 人品 để nói về tính cách vui vẻ hay trầm lặng là không đúng; đó là 性格.']}
+],
+same:['Đều là danh từ nói về phẩm chất, đặc điểm của con người.','Trừ 人性 (nói chung), các từ còn lại đều có thể dùng cho một người cụ thể.'],
+scenes:[
+{sit:'Bản tính con người nói chung',cells:[c('这部电影探讨了人性的复杂。','Zhè bù diànyǐng tàntǎo le rénxìng de fùzá.','Bộ phim này khám phá sự phức tạp của nhân tính.','人性'),null,null,null,null]},
+{sit:'Tính cách của một người',cells:[null,c('他的性格比较安静。','Tā de xìnggé bǐjiào ānjìng.','Tính cách anh ấy khá trầm lặng.','性格'),null,null,null]},
+{sit:'Cá tính, nét riêng',cells:[null,null,c('她很有个性，穿衣风格很独特。','Tā hěn yǒu gèxìng, chuān yī fēnggé hěn dútè.','Cô ấy rất có cá tính, phong cách ăn mặc độc đáo.','个性'),null,null]},
+{sit:'Bản chất vốn có',cells:[null,null,null,c('善良是他的本性。','Shànliáng shì tā de běnxìng.','Lương thiện là bản tính vốn có của anh ấy.','本性'),null]},
+{sit:'Đánh giá đạo đức cá nhân',cells:[null,null,null,null,c('我相信他的人品。','Wǒ xiāngxìn tā de rénpǐn.','Tôi tin vào phẩm chất con người anh ấy.','人品')]}
+],
+replace:[{ctx:'Nói về nét nổi bật của một người',words:'性格 / 个性',level:'partial',explain:'Trong một số câu hai từ đổi được. 个性 nhấn vào nét riêng nổi bật; 性格 là tính cách ổn định nói chung. 有个性 tự nhiên hơn 有性格.',before:c('他很有个性。','Tā hěn yǒu gèxìng.','Anh ấy rất có cá tính.','个性'),after:c('他很有性格。','Tā hěn yǒu xìnggé.','Anh ấy rất có tính cách.','性格')}],
+nonreplace:[
+{ctx:'Đánh giá phẩm chất của một cá nhân',kind:'unnatural',bad:c('他的人性很好。','Tā de rénxìng hěn hǎo.','Nhân tính của anh ấy rất tốt.','人性'),good:c('他的人品很好。','Tā de rénpǐn hěn hǎo.','Phẩm chất của anh ấy rất tốt.','人品'),why:'人性 nói về bản tính chung của con người, không dùng để khen một cá nhân. Khen phẩm chất cá nhân dùng 人品.'},
+{ctx:'Bản chất vốn có của một người',kind:'nuance',bad:c('善良是他的人性。','Shànliáng shì tā de rénxìng.','Lương thiện là nhân tính của anh ấy.','人性'),good:c('善良是他的本性。','Shànliáng shì tā de běnxìng.','Lương thiện là bản tính vốn có của anh ấy.','本性'),why:'人性 chỉ bản tính chung của loài người; để nói bản tính của một người dùng 本性.'}
+],
+notes:['Nhớ nhanh: 人性 nói chung; 人品 đánh giá đạo đức; 性格 và 个性 nói về một người; 本性 là bản chất vốn có.']},
+
+{id:'cmp-jiating-jiaren-jiazu-qinren-jia',type:'vocab',updated:'2026-12-08',summary:'Gia đình, người nhà, dòng họ, người thân, nhà',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'家庭',p:'jiātíng',vi:'gia đình (đơn vị sinh hoạt)',hv:'gia đình',explain:'Danh từ. Gia đình như một đơn vị sinh hoạt hoặc xã hội; nói về cấu trúc, mô hình, bối cảnh của gia đình.'},
+{w:'家人',p:'jiārén',vi:'người nhà',hv:'gia nhân',explain:'Danh từ. Những người trong nhà, thành viên cùng sống hoặc rất thân thiết.'},
+{w:'家族',p:'jiāzú',vi:'gia tộc; dòng họ',hv:'gia tộc',explain:'Danh từ. Dòng họ, gia tộc, gồm nhiều thế hệ và nhiều nhánh.'},
+{w:'亲人',p:'qīnrén',vi:'người thân',hv:'thân nhân',explain:'Danh từ. Người thân, nhấn vào quan hệ huyết thống hoặc tình cảm gần gũi; có thể gồm người không sống chung.'},
+{w:'家',p:'jiā',vi:'nhà; gia đình',hv:'gia',explain:'Danh từ. Nhà, nơi ở, cũng chỉ mái ấm hoặc gia đình. Dùng linh hoạt trong nhiều cụm từ.'}
+],
+deep:[
+{core:'Gia đình như một đơn vị.',pos:'Danh từ.',patterns:['每个家庭 + 都…','组成家庭','家庭 + 成员 / 背景'],collocs:['家庭成员','家庭背景','幸福的家庭'],style:'Trung tính, dùng trong văn bản xã hội và đời sống.',errors:['Nói 家庭 để chỉ nhà ở (我想回家庭) là sai; dùng 家.']},
+{core:'Những người cùng sinh hoạt trong nhà.',pos:'Danh từ.',patterns:['和 + 家人 + 一起…','家人 + 的 + 关心'],collocs:['家人朋友','全家人','家人团聚'],style:'Thân mật, dùng nhiều trong giao tiếp.',errors:['Dùng 家人 cho cả một dòng họ rộng (这个家人有很长的历史) là sai; dùng 家族.']},
+{core:'Dòng họ, gia tộc, nhiều thế hệ.',pos:'Danh từ.',patterns:['家族 + 历史 / 企业 / 成员','家族 + 传统'],collocs:['家族史','家族企业','大家族'],style:'Trung tính đến hơi trang trọng; hay dùng khi nói về lịch sử, truyền thống.',errors:['Nói 家族 cho người trong nhà đơn lẻ là không tự nhiên; dùng 家人.']},
+{core:'Người thân, có thể không sống chung nhưng gần gũi.',pos:'Danh từ.',patterns:['想念 / 思念 + 亲人','见 / 找 + 亲人'],collocs:['亲人团聚','失去亲人','思念亲人'],style:'Giàu tình cảm, dùng khi nói về nỗi nhớ, sự đoàn tụ.',errors:['Dùng 亲人 cho người sống cùng nhà hằng ngày thì nghe xa cách; dùng 家人.']},
+{core:'Nhà, nơi ở, mái ấm.',pos:'Danh từ; trong một số cụm còn là lượng từ hoặc hậu tố (专家, 作家).',patterns:['回家','在家','家 + 里'],collocs:['回家','在家','家里'],style:'Rất thông dụng trong khẩu ngữ.',errors:['Dùng 家 để nói về cấu trúc gia đình (家的结构) là không tự nhiên; dùng 家庭.']}
+],
+same:['Đều liên quan đến gia đình, nhưng phạm vi và góc nhìn khác nhau.','家人 và 亲人 đều chỉ người thân; khác ở việc có sống chung hay không.'],
+scenes:[
+{sit:'Một đơn vị gia đình',cells:[c('每个家庭都有自己的生活方式。','Měi ge jiātíng dōu yǒu zìjǐ de shēnghuó fāngshì.','Mỗi gia đình đều có cách sống riêng.','家庭'),null,null,null,null]},
+{sit:'Sinh hoạt cùng người thân trong nhà',cells:[null,c('我想和家人一起吃饭。','Wǒ xiǎng hé jiārén yìqǐ chīfàn.','Tôi muốn ăn cơm cùng người nhà.','家人'),null,null,null]},
+{sit:'Lịch sử dòng họ',cells:[null,null,c('这个家族有很长的历史。','Zhège jiāzú yǒu hěn cháng de lìshǐ.','Gia tộc này có lịch sử lâu đời.','家族'),null,null]},
+{sit:'Nhớ người thân ở xa',cells:[null,null,null,c('她很想念自己的亲人。','Tā hěn xiǎngniàn zìjǐ de qīnrén.','Cô ấy rất nhớ người thân.','亲人'),null]},
+{sit:'Về nhà',cells:[null,null,null,null,c('我想回家。','Wǒ xiǎng huí jiā.','Tôi muốn về nhà.','家')]}
+],
+replace:[{ctx:'Nói về người thân trong gia đình',words:'家人 / 亲人',level:'partial',explain:'Người thân ở xa đổi được cho nhau. Với người sống cùng nhà, 家人 tự nhiên hơn.',before:c('我想念我的家人。','Wǒ xiǎngniàn wǒ de jiārén.','Tôi nhớ người nhà của mình.','家人'),after:c('我想念我的亲人。','Wǒ xiǎngniàn wǒ de qīnrén.','Tôi nhớ người thân của mình.','亲人')}],
+nonreplace:[
+{ctx:'Lịch sử dòng họ',kind:'unnatural',bad:c('这个家人有很长的历史。','Zhège jiārén yǒu hěn cháng de lìshǐ.','Gia tộc này có lịch sử lâu đời.','家人'),good:c('这个家族有很长的历史。','Zhège jiāzú yǒu hěn cháng de lìshǐ.','Gia tộc này có lịch sử lâu đời.','家族'),why:'家人 chỉ các thành viên trong nhà. Lịch sử dòng họ dùng 家族.'},
+{ctx:'Chỉ nơi ở',kind:'unnatural',bad:c('我想回家庭。','Wǒ xiǎng huí jiātíng.','Tôi muốn về gia đình.','家庭'),good:c('我想回家。','Wǒ xiǎng huí jiā.','Tôi muốn về nhà.','家'),why:'家庭 là đơn vị gia đình, không dùng để chỉ nơi ở. Về nhà dùng 回家.'}
+],
+notes:['Nhớ nhanh: 家 là nhà; 家庭 là đơn vị gia đình; 家人 là người trong nhà; 家族 là dòng họ; 亲人 là người thân.']},
+{id:'cmp-ranran-keshi-danshi',type:'struct',updated:'2026-12-08',summary:'然而, 但是, 可是: ba liên từ đối lập và sắc thái khác nhau',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'然而',p:'rán’ér',vi:'tuy nhiên',hv:'nhiên nhi',form:'…，然而…',explain:'Liên từ đối lập, trang trọng. Thường gặp trong văn viết, báo cáo, bài luận.'},
+{w:'但是',p:'dànshì',vi:'nhưng',hv:'đãn thị',form:'…，但是…',explain:'Liên từ đối lập, trung tính. Dùng rộng trong cả khẩu ngữ và văn viết.'},
+{w:'可是',p:'kěshì',vi:'nhưng; thế mà',hv:'khả thị',form:'…，可是…',explain:'Liên từ đối lập, tự nhiên trong hội thoại. Có thể dùng để nhấn mạnh ý “thật ra, đúng là”.'}
+],
+deep:[
+{core:'Chuyển ý đối lập với kết quả không như mong đợi.',pos:'Liên từ.',patterns:['…，然而…','虽然…，然而…','然而 + 结果 / 事实'],collocs:['然而事实是','然而结果','然而，…'],style:'Trang trọng; hay gặp trong văn viết, báo cáo, bài luận.',errors:['Dùng 然而 trong hội thoại đời thường nghe cứng; nên dùng 但是 hoặc 可是.']},
+{core:'Nối hai vế đối lập, dùng được ở mọi phong cách.',pos:'Liên từ.',patterns:['…，但是…','不是…，但是…','但是 + 主语 + …'],collocs:['但是没有','但是我觉得'],style:'Trung tính, dùng nhiều nhất trong đời sống và văn viết.',errors:['Dùng 但是 để nhấn mạnh (你但是个好人) là sai; để nhấn mạnh dùng 可是.']},
+{core:'Chuyển ý đối lập trong khẩu ngữ; có thể nhấn mạnh “thật ra”.',pos:'Liên từ; phó từ nhấn mạnh khi đứng trước danh từ.',patterns:['…，可是…','你可是 + 名词 (nhấn mạnh)','本来…，可是…'],collocs:['可是呢','可是啊','本来…可是…'],style:'Khẩu ngữ, thân mật.',errors:['Dùng 可是 trong báo cáo trang trọng nghe thiếu chỉnh chu; nên dùng 然而 hoặc 但是.']}
+],
+same:['Cả ba đều nối hai vế có ý đối lập.','Trong nhiều câu thông thường, 然而 và 但是 đổi được cho nhau.'],
+scenes:[
+{sit:'Đối lập trong câu văn bản',cells:[c('他很努力，然而结果并不理想。','Tā hěn nǔlì, rán’ér jiéguǒ bìng bù lǐxiǎng.','Anh ấy rất cố gắng, tuy nhiên kết quả chưa như mong đợi.','然而'),c('他很努力，但是结果并不理想。','Tā hěn nǔlì, dànshì jiéguǒ bìng bù lǐxiǎng.','Anh ấy rất cố gắng, nhưng kết quả chưa như mong đợi.','但是'),null]},
+{sit:'Đối lập trong hội thoại',cells:[null,c('我本来想去，但是下雨了。','Wǒ běnlái xiǎng qù, dànshì xià yǔ le.','Tôi vốn định đi, nhưng trời mưa rồi.','但是'),c('我本来想去，可是下雨了。','Wǒ běnlái xiǎng qù, kěshì xià yǔ le.','Tôi vốn định đi, nhưng trời mưa rồi.','可是')]},
+{sit:'Nhấn mạnh ý “thật ra”',cells:[null,null,c('你可是个好人啊！','Nǐ kěshì ge hǎorén a!','Bạn đúng là người tốt đấy!','可是')]}
+],
+replace:[{ctx:'Nối hai vế đối lập trong câu văn bản',words:'然而 / 但是',level:'partial',explain:'Trong nhiều câu hai từ đổi được cho nhau. 然而 trang trọng hơn, hợp với văn viết và báo cáo; 但是 trung tính.',before:c('他很努力，然而结果并不理想。','Tā hěn nǔlì, rán’ér jiéguǒ bìng bù lǐxiǎng.','Anh ấy rất cố gắng, tuy nhiên kết quả chưa như mong đợi.','然而'),after:c('他很努力，但是结果并不理想。','Tā hěn nǔlì, dànshì jiéguǒ bìng bù lǐxiǎng.','Anh ấy rất cố gắng, nhưng kết quả chưa như mong đợi.','但是')}],
+nonreplace:[
+{ctx:'Nhấn mạnh ý “thật ra, đúng là”',kind:'nuance',bad:c('你但是个好人。','Nǐ dànshì ge hǎorén.','Bạn nhưng là người tốt.','但是'),good:c('你可是个好人。','Nǐ kěshì ge hǎorén.','Bạn đúng là người tốt đấy.','可是'),why:'可是 có thể dùng để nhấn mạnh. 但是 chỉ nối hai vế đối lập, không mang nghĩa nhấn mạnh này.'},
+{ctx:'Mở đầu lời nói thường ngày',kind:'unnatural',bad:c('然而，我们走吧。','Rán’ér, wǒmen zǒu ba.','Tuy nhiên, chúng ta đi thôi.','然而'),good:c('不过，我们走吧。','Búguò, wǒmen zǒu ba.','Thôi, chúng ta đi thôi.','不过'),why:'然而 mang sắc thái văn viết, nói trong hội thoại nghe cứng. 不过 hoặc 可是 tự nhiên hơn.'}
+],
+notes:['Nhớ nhanh: 可是 khẩu ngữ và có thể nhấn mạnh; 但是 trung tính; 然而 văn viết trang trọng.']},
+
+{id:'cmp-jiang-hui-tuonglai',type:'struct',updated:'2026-12-08',summary:'将 và 会: cùng nói tương lai nhưng 将 trang trọng, 会 đa nghĩa trong khẩu ngữ',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'将',p:'jiāng',vi:'sẽ (trang trọng)',hv:'tương',form:'将 + 动词 / 将于 + 时间 + 动词',explain:'Phó từ chỉ tương lai, trang trọng, dùng trong thông báo và tin tức. Khi đứng trước tân ngữ, 将 là giới từ nghĩa “đem, đưa”.'},
+{w:'会',p:'huì',vi:'sẽ; biết; có thể',hv:'hội',form:'会 + 动词',explain:'Động từ năng nguyện, dự đoán tương lai hoặc chỉ khả năng. Trong khẩu ngữ dùng đa nghĩa (会游泳 = biết bơi).'}
+],
+deep:[
+{core:'Diễn đạt việc sắp xảy ra một cách trang trọng.',pos:'Phó từ; giới từ (将…放…).',patterns:['将 + 动词','将于 + 时间 + 动词','将 + 宾语 + 动词'],collocs:['将于明天','将来','即将'],style:'Trang trọng; hay gặp trong thông báo, tin tức, văn bản chính thức.',errors:['Dùng 将 để nói về năng lực (他将游泳) là sai; năng lực dùng 会.']},
+{core:'Dự đoán tương lai hoặc chỉ năng lực.',pos:'Động từ năng nguyện.',patterns:['会 + 动词','会 + 不 + 动词','会…吗？'],collocs:['会游泳','会不会','会来'],style:'Trung tính, thông dụng trong giao tiếp.',errors:['Dùng 会 trong thông báo trang trọng nghe kém chỉnh chu hơn 将.']}
+],
+same:['Đều có thể diễn đạt việc sẽ xảy ra trong tương lai.','Trong câu thông báo trung tính, hai từ đổi được cho nhau.'],
+scenes:[
+{sit:'Thông báo chính thức',cells:[c('会议将于明天举行。','Huìyì jiāng yú míngtiān jǔxíng.','Cuộc họp sẽ được tổ chức vào ngày mai.','将'),c('会议明天会举行。','Huìyì míngtiān huì jǔxíng.','Cuộc họp ngày mai sẽ được tổ chức.','会')]},
+{sit:'Dự đoán trong hội thoại',cells:[null,c('明天会下雨吗？','Míngtiān huì xià yǔ ma?','Ngày mai có mưa không?','会')]},
+{sit:'Năng lực',cells:[null,c('他会游泳。','Tā huì yóuyǒng.','Anh ấy biết bơi.','会')]}
+],
+replace:[{ctx:'Nói về sự việc sắp xảy ra, giọng trung tính',words:'将 / 会',level:'partial',explain:'Khi nói về một sự việc sắp xảy ra trong thông báo, hai từ đổi được. 将 trang trọng; 会 thân thuộc hơn trong giao tiếp.',before:c('会议将于明天举行。','Huìyì jiāng yú míngtiān jǔxíng.','Cuộc họp sẽ được tổ chức vào ngày mai.','将'),after:c('会议明天会举行。','Huìyì míngtiān huì jǔxíng.','Cuộc họp ngày mai sẽ được tổ chức.','会')}],
+nonreplace:[
+{ctx:'Chỉ năng lực',kind:'grammar',bad:c('他将游泳。','Tā jiāng yóuyǒng.','Anh ấy sẽ bơi.','将'),good:c('他会游泳。','Tā huì yóuyǒng.','Anh ấy biết bơi.','会'),why:'将 chỉ tương lai, không chỉ năng lực. 会 có nghĩa “biết làm” khi nói về kỹ năng.'},
+{ctx:'Câu có 将 là giới từ “đem, đưa”',kind:'grammar',bad:c('请会门关上。','Qǐng huì mén guānshàng.','Xin hãy đóng cửa lại.','会'),good:c('请将门关上。','Qǐng jiāng mén guānshàng.','Xin hãy đóng cửa lại.','将'),why:'将 ở đây là giới từ (đem, đưa). 会 không thể thay vào vị trí này.'}
+],
+notes:['将 đứng trước tân ngữ rồi mới đến động từ (将门关上) là giới từ, không phải phó từ tương lai.']},
+
+{id:'cmp-zhi-de-dinh-ngu',type:'struct',updated:'2026-12-08',summary:'之 và 的: đánh dấu định ngữ; 之 trang trọng, và một số cụm cố định chỉ dùng 之',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'之',p:'zhī',vi:'của (văn viết)',hv:'chi',form:'A 之 B',explain:'Trợ từ kết cấu, trang trọng, văn viết. Cũng xuất hiện trong các cụm cố định như 之前, 之后, 之一.'},
+{w:'的',p:'de',vi:'của',hv:'đích',form:'A 的 B',explain:'Trợ từ kết cấu thông dụng nhất trong tiếng Trung hiện đại.'}
+],
+deep:[
+{core:'Nối định ngữ với danh từ trong văn viết trang trọng.',pos:'Trợ từ kết cấu.',patterns:['…之 + 名词','…之一','…之前 / 之后'],collocs:['成功之路','三天之后','之一'],style:'Văn viết, văn chương, thành ngữ, tiêu đề.',errors:['Dùng 之 trong văn nói thường ngày nghe gượng; nên dùng 的.']},
+{core:'Nối định ngữ với danh từ trong mọi phong cách.',pos:'Trợ từ kết cấu.',patterns:['…的 + 名词','我的 + 名词','…的 + 时候'],collocs:['我的书','成功的道路'],style:'Thông dụng nhất, dùng được trong mọi ngữ cảnh.',errors:['Dùng 的 trong cụm cố định 之后 (三天的后) là sai; cụm này phải dùng 之.']}
+],
+same:['Cả hai đều đánh dấu quan hệ định ngữ giữa hai thành phần.','Trong câu văn viết, 之 và 的 đổi được cho nhau.'],
+scenes:[
+{sit:'Tiêu đề, văn viết',cells:[c('成功之路并不平坦。','Chénggōng zhī lù bìng bù píngtǎn.','Con đường thành công không bằng phẳng.','之'),c('成功的道路并不平坦。','Chénggōng de dàolù bìng bù píngtǎn.','Con đường thành công không bằng phẳng.','的')]},
+{sit:'Cụm cố định chỉ thời gian',cells:[c('三天之后我会回来。','Sān tiān zhī hòu wǒ huì huílái.','Ba ngày sau tôi sẽ quay lại.','之'),null]},
+{sit:'Khẩu ngữ',cells:[null,c('这是我的书。','Zhè shì wǒ de shū.','Đây là sách của tôi.','的')]}
+],
+replace:[{ctx:'Định ngữ trước danh từ trong văn viết',words:'之 / 的',level:'partial',explain:'Trong câu văn viết, hai từ đổi được. 之 mang sắc thái văn viết; 的 là cách thông dụng. Trong thành ngữ và cụm cố định thì không đổi.',before:c('成功之路并不平坦。','Chénggōng zhī lù bìng bù píngtǎn.','Con đường thành công không bằng phẳng.','之'),after:c('成功的道路并不平坦。','Chénggōng de dàolù bìng bù píngtǎn.','Con đường thành công không bằng phẳng.','的')}],
+nonreplace:[
+{ctx:'Cụm cố định 之后 chỉ thời gian',kind:'grammar',bad:c('三天的后我会回来。','Sān tiān de hòu wǒ huì huílái.','Ba ngày sau tôi sẽ quay lại.','的'),good:c('三天之后我会回来。','Sān tiān zhī hòu wǒ huì huílái.','Ba ngày sau tôi sẽ quay lại.','之'),why:'之后 là cụm cố định. 的后 không dùng được.'},
+{ctx:'Đại từ nhân xưng',kind:'unnatural',bad:c('我之书在桌子上。','Wǒ zhī shū zài zhuōzi shàng.','Sách của tôi ở trên bàn.','之'),good:c('我的书在桌子上。','Wǒ de shū zài zhuōzi shàng.','Sách của tôi ở trên bàn.','的'),why:'之 sau đại từ nhân xưng trong câu thường ngày nghe rất gượng; dùng 的.'}
+],
+notes:['之 đứng trong 之前, 之后, 之一, 之所以 là cụm cố định, không thay bằng 的.']},
+
+{id:'cmp-wei-meiyou',type:'struct',updated:'2026-12-08',summary:'未 và 没有: phủ định chưa xảy ra; 未 trang trọng, có các cụm cố định riêng',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'未',p:'wèi',vi:'chưa (văn viết)',hv:'vị',form:'未 + 动词 / 尚未 + 动词',explain:'Phó từ phủ định, trang trọng, văn viết. Thường gặp trong thành ngữ và cụm như 未来, 未必, 未经.'},
+{w:'没有',p:'méiyǒu',vi:'chưa; không có',hv:'một hữu',form:'没(有) + 动词 / 没(有) + 名词',explain:'Phủ định khẩu ngữ, dùng phổ biến cho việc chưa xảy ra và cho sự không có, không sở hữu.'}
+],
+deep:[
+{core:'Phủ định việc chưa xảy ra, trang trọng.',pos:'Phó từ phủ định.',patterns:['尚未 + 动词','未 + 动词','未 + 能 / 必 / 经'],collocs:['尚未完成','未来','未必'],style:'Trang trọng, văn viết, thông báo.',errors:['Dùng 未 để nói về việc sở hữu (我未钱) là sai; sở hữu dùng 没有.']},
+{core:'Phủ định việc chưa xảy ra hoặc không có.',pos:'Phó từ phủ định; động từ (没有 + 名词).',patterns:['还没有 + 动词','没有 + 名词','没有 + 动词 + 过'],collocs:['还没有吃','没有钱','没有时间'],style:'Khẩu ngữ, thông dụng.',errors:['Dùng 没有 trong cụm 未必 (没有必会) là không tự nhiên.']}
+],
+same:['Đều phủ định việc chưa xảy ra trong một số câu.','Với câu “chưa hoàn thành”, 未 và 没有 đổi được cho nhau.'],
+scenes:[
+{sit:'Việc chưa hoàn thành',cells:[c('任务尚未完成。','Rènwu shàng wèi wánchéng.','Nhiệm vụ vẫn chưa hoàn thành.','未'),c('任务还没有完成。','Rènwu hái méiyǒu wánchéng.','Nhiệm vụ vẫn chưa hoàn thành.','没有')]},
+{sit:'Từ ghép cố định',cells:[c('未来的生活充满希望。','Wèilái de shēnghuó chōngmǎn xīwàng.','Cuộc sống tương lai tràn đầy hy vọng.','未'),null]},
+{sit:'Khẩu ngữ hằng ngày',cells:[null,c('我还没有吃饭。','Wǒ hái méiyǒu chīfàn.','Tôi vẫn chưa ăn cơm.','没有')]}
+],
+replace:[{ctx:'Việc chưa hoàn thành, nói trong câu thông thường',words:'未 / 没有',level:'partial',explain:'Trong câu “chưa hoàn thành”, 未 có thể đổi thành 没有. Không đổi được trong các cụm cố định như 未来, 未必.',before:c('任务尚未完成。','Rènwu shàng wèi wánchéng.','Nhiệm vụ vẫn chưa hoàn thành.','未'),after:c('任务还没有完成。','Rènwu hái méiyǒu wánchéng.','Nhiệm vụ vẫn chưa hoàn thành.','没有')}],
+nonreplace:[
+{ctx:'Cụm 未必 (chưa chắc)',kind:'grammar',bad:c('他没有必会来。','Tā méiyǒu bì huì lái.','Anh ấy không chắc sẽ đến.','没有'),good:c('他未必会来。','Tā wèibì huì lái.','Anh ấy chưa chắc sẽ đến.','未'),why:'未必 là cụm cố định (chưa chắc). 没有必 không phải cách nói tự nhiên.'},
+{ctx:'Sở hữu hoặc có / không có',kind:'grammar',bad:c('我未钱。','Wǒ wèi qián.','Tôi chưa tiền.','未'),good:c('我没有钱。','Wǒ méiyǒu qián.','Tôi không có tiền.','没有'),why:'未 không dùng cho việc “không có”. Dùng 没有.'}
+],
+notes:['Nhớ nhanh: 未 văn viết và cụm cố định (未来, 未必); 没有 khẩu ngữ và dùng cho sở hữu.']},
+
+{id:'cmp-jin-zhi',type:'struct',updated:'2026-12-08',summary:'仅 và 只: “chỉ”; 仅 trang trọng, 只 dùng rộng hơn trong khẩu ngữ',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'仅',p:'jǐn',vi:'chỉ (trang trọng)',hv:'cận',form:'仅 + 限 / 有 / 是 + …',explain:'Phó từ, trang trọng, văn viết. Thường đi với 限, 有, 是 để nói phạm vi hẹp.'},
+{w:'只',p:'zhǐ',vi:'chỉ',hv:'chỉ',form:'只 + 有 / 是 / 要…就…',explain:'Phó từ thông dụng trong khẩu ngữ và văn viết. Dùng rộng hơn 仅, gồm cả 只是 và 只要…就….'}
+],
+deep:[
+{core:'Giới hạn phạm vi trong văn trang trọng.',pos:'Phó từ.',patterns:['仅限 + 对象','仅有 + 名词','仅是 + …'],collocs:['仅限会员','仅有','仅供参考'],style:'Trang trọng, thông báo, quy định.',errors:['Dùng 仅 trong cấu trúc 只要…就… (仅要努力) là sai.']},
+{core:'Giới hạn phạm vi, dùng được cả khẩu ngữ.',pos:'Phó từ.',patterns:['只是 + …','只要…就…','只有…才…'],collocs:['只是','只要','只有'],style:'Thông dụng; dùng được trong mọi phong cách.',errors:['Dùng 只 trong văn bản quy định vẫn đúng, nhưng sắc thái ít trang trọng hơn 仅.']}
+],
+same:['Đều có nghĩa “chỉ”, giới hạn phạm vi.','Trong câu quy định, 仅 và 只 đổi được cho nhau.'],
+scenes:[
+{sit:'Thông báo, quy định',cells:[c('本次活动仅限会员参加。','Běn cì huódòng jǐn xiàn huìyuán cānjiā.','Hoạt động lần này chỉ dành cho hội viên.','仅'),c('这次活动只允许会员参加。','Zhè cì huódòng zhǐ yǔnxǔ huìyuán cānjiā.','Hoạt động lần này chỉ cho phép hội viên tham gia.','只')]},
+{sit:'Khẩu ngữ thường ngày',cells:[null,c('我只是随便看看。','Wǒ zhǐshì suíbiàn kànkan.','Tôi chỉ xem qua thôi.','只')]},
+{sit:'Điều kiện',cells:[null,c('只要努力，就能进步。','Zhǐyào nǔlì, jiù néng jìnbù.','Chỉ cần cố gắng là có thể tiến bộ.','只')]}
+],
+replace:[{ctx:'Giới hạn phạm vi trong câu quy định',words:'仅 / 只',level:'partial',explain:'Trong câu quy định, hai từ đổi được. 只 dùng được rộng hơn (只是, 只要…就…); 仅 chủ yếu đi với 限, 有, 是 và trong văn trang trọng.',before:c('本次活动仅限会员参加。','Běn cì huódòng jǐn xiàn huìyuán cānjiā.','Hoạt động lần này chỉ dành cho hội viên.','仅'),after:c('本次活动只限会员参加。','Běn cì huódòng zhǐ xiàn huìyuán cānjiā.','Hoạt động lần này chỉ dành cho hội viên.','只')}],
+nonreplace:[
+{ctx:'Cấu trúc 只要…就…',kind:'grammar',bad:c('仅要努力，就能进步。','Jǐn yào nǔlì, jiù néng jìnbù.','Chỉ cần cố gắng là có thể tiến bộ.','仅'),good:c('只要努力，就能进步。','Zhǐyào nǔlì, jiù néng jìnbù.','Chỉ cần cố gắng là có thể tiến bộ.','只'),why:'只要…就… là cấu trúc cố định; 仅要 không dùng.'},
+{ctx:'Khẩu ngữ hội thoại',kind:'unnatural',bad:c('我仅是随便看看。','Wǒ jǐn shì suíbiàn kànkan.','Tôi chỉ xem qua thôi.','仅'),good:c('我只是随便看看。','Wǒ zhǐshì suíbiàn kànkan.','Tôi chỉ xem qua thôi.','只'),why:'仅是 nghe trang trọng, không hợp với lời nói thường ngày. 只是 tự nhiên hơn.'}
+],
+notes:['Nhớ nhanh: 只 dùng được trong mọi ngữ cảnh; 仅 trang trọng, hay đi với 限.']},
+
+{id:'cmp-yu-he-ji-yiji',type:'struct',updated:'2026-12-08',summary:'与, 和, 及, 以及: liên từ nối danh từ, khác mức độ trang trọng và vị trí',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'与',p:'yǔ',vi:'và; với (trang trọng)',hv:'dữ',form:'A 与 B',explain:'Liên từ nối danh từ, trang trọng, văn viết. Có cách dùng riêng như 与此同时, 参与.'},
+{w:'和',p:'hé',vi:'và; với',hv:'hòa',form:'A 和 B',explain:'Liên từ nối danh từ thông dụng nhất trong khẩu ngữ và văn viết.'},
+{w:'及',p:'jí',vi:'và; cùng với (văn viết)',hv:'cập',form:'A 及 B',explain:'Liên từ nối danh từ, trang trọng, thường dùng trong danh sách và văn bản chính thức.'},
+{w:'以及',p:'yǐjí',vi:'cùng với; và cả',hv:'dĩ cập',form:'A、B 以及 C',explain:'Thường dùng ở cuối danh sách để thêm thành phần cuối. Không thay được 与 trong mọi câu.'}
+],
+deep:[
+{core:'Nối hai danh từ theo kiểu trang trọng.',pos:'Liên từ; động từ (参与); cụm 与此同时.',patterns:['A 与 B','与此同时','参与 + 活动'],collocs:['与会','与此同时','参与'],style:'Trang trọng; văn viết, báo cáo.',errors:['Dùng 与 trong khẩu ngữ đời thường nghe gượng.']},
+{core:'Nối hai danh từ, dùng rộng nhất.',pos:'Liên từ.',patterns:['A 和 B','A 和 B 都…'],collocs:['我和你','爸爸和妈妈','和平'],style:'Trung tính, thông dụng.',errors:['Dùng 和 trong cụm cố định 与此同时 (和此同时) là sai.']},
+{core:'Nối danh từ trong văn bản chính thức hoặc danh sách.',pos:'Liên từ.',patterns:['A 及 B','学生及老师','…及其…'],collocs:['学生及老师','及时','及其'],style:'Trang trọng, ngắn gọn; thường gặp trong văn bản hành chính.',errors:['Dùng 及 trong câu thường ngày như 我及他是朋友 nghe gượng; dùng 和.']},
+{core:'Nối thành phần cuối trong danh sách.',pos:'Liên từ.',patterns:['A、B 以及 C','…以及其他…'],collocs:['以及其他','以及'],style:'Trung tính đến trang trọng; hay dùng để kết thúc danh sách.',errors:['Dùng 以及 cho hai thành phần đơn giản (我以及你) nghe thừa; dùng 和.']}
+],
+same:['Cả bốn đều nối danh từ hoặc cụm danh từ với nghĩa “và”.','Trong câu đơn giản, 与, 和, 及 có thể đổi cho nhau.'],
+scenes:[
+{sit:'Nối hai người hoặc sự vật',cells:[c('我与他是多年的朋友。','Wǒ yǔ tā shì duōnián de péngyou.','Tôi và anh ấy là bạn nhiều năm.','与'),c('我和他是多年的朋友。','Wǒ hé tā shì duōnián de péngyou.','Tôi và anh ấy là bạn nhiều năm.','和'),null,null]},
+{sit:'Liệt kê trong văn bản',cells:[null,null,c('学生及老师都参加了。','Xuésheng jí lǎoshī dōu cānjiā le.','Học sinh và giáo viên đều tham gia.','及'),null]},
+{sit:'Thêm thành phần cuối danh sách',cells:[null,null,null,c('书籍、文具以及其他用品。','Shūjí, wénjù yǐjí qítā yòngpǐn.','Sách vở, văn phòng phẩm và các đồ dùng khác.','以及')]}
+],
+replace:[{ctx:'Nối hai danh từ trong câu đơn giản',words:'与 / 和',level:'partial',explain:'Trong câu đơn giản hai từ đổi được. 与 trang trọng; 和 tự nhiên trong khẩu ngữ. 与此同时 và 参与 không đổi được.',before:c('我与他是多年的朋友。','Wǒ yǔ tā shì duōnián de péngyou.','Tôi và anh ấy là bạn nhiều năm.','与'),after:c('我和他是多年的朋友。','Wǒ hé tā shì duōnián de péngyou.','Tôi và anh ấy là bạn nhiều năm.','和')}],
+nonreplace:[
+{ctx:'Cụm cố định 与此同时',kind:'grammar',bad:c('和此同时，我们开始行动。','Hé cǐ tóngshí, wǒmen kāishǐ xíngdòng.','Cùng lúc đó, chúng tôi bắt đầu hành động.','和'),good:c('与此同时，我们开始行动。','Yǔ cǐ tóngshí, wǒmen kāishǐ xíngdòng.','Đồng thời với đó, chúng tôi bắt đầu hành động.','与'),why:'与此同时 là cụm cố định; 和 không dùng ở vị trí này.'},
+{ctx:'Câu thường ngày',kind:'unnatural',bad:c('我及他是朋友。','Wǒ jí tā shì péngyou.','Tôi và anh ấy là bạn.','及'),good:c('我和他是朋友。','Wǒ hé tā shì péngyou.','Tôi và anh ấy là bạn.','和'),why:'及 mang sắc thái văn viết; trong câu thường ngày nghe gượng. Dùng 和 tự nhiên hơn.'}
+],
+notes:['Mức trang trọng: 与 cao nhất, rồi đến 及; 和 là dạng thông dụng; 以及 dùng để kết thúc danh sách.']},
+
+{id:'cmp-ci-zhe',type:'struct',updated:'2026-12-08',summary:'此 và 这: chỉ định; 此 trang trọng và có các cụm cố định như 此时, 因此',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'此',p:'cǐ',vi:'này (văn viết)',hv:'thử',form:'此 + 名词 / 此 + 时 / 外 / 次',explain:'Đại từ chỉ định, trang trọng, văn viết. Thường gặp trong 此时, 此外, 此次, 因此.'},
+{w:'这',p:'zhè',vi:'này; đây',hv:'giá',form:'这 + 量词 + 名词',explain:'Đại từ chỉ định thông dụng trong khẩu ngữ và văn viết.'}
+],
+deep:[
+{core:'Chỉ định trong văn viết trang trọng.',pos:'Đại từ chỉ định.',patterns:['此 + 名词','此时 / 此外 / 此次','因此'],collocs:['此时','此外','因此'],style:'Trang trọng; văn bản, thông báo, luận văn.',errors:['Dùng 此 trong khẩu ngữ (此个东西) là sai; khẩu ngữ dùng 这个.']},
+{core:'Chỉ định thông dụng cho mọi phong cách.',pos:'Đại từ chỉ định.',patterns:['这 + 个 / 位 / 种 + 名词','这时候','这样'],collocs:['这个','这样','这时候'],style:'Trung tính, dùng nhiều nhất.',errors:['Dùng 这 trong cụm cố định 因此 (因这) là sai.']}
+],
+same:['Đều dùng để chỉ đối tượng đang nói đến.','Trước danh từ đơn giản trong văn viết, 此 và 这 đổi được cho nhau.'],
+scenes:[
+{sit:'Văn bản hướng dẫn',cells:[c('请仔细阅读此说明。','Qǐng zǐxì yuèdú cǐ shuōmíng.','Xin hãy đọc kỹ hướng dẫn này.','此'),c('请仔细阅读这个说明。','Qǐng zǐxì yuèdú zhège shuōmíng.','Xin hãy đọc kỹ hướng dẫn này.','这')]},
+{sit:'Cụm cố định',cells:[c('此时，大家都安静下来了。','Cǐ shí, dàjiā dōu ānjìng xiàlái le.','Lúc này, mọi người đều im lặng.','此'),null]},
+{sit:'Khẩu ngữ, chỉ vật gần',cells:[null,c('这个东西多少钱？','Zhège dōngxi duōshǎo qián?','Cái này bao nhiêu tiền?','这')]}
+],
+replace:[{ctx:'Chỉ một đối tượng trong văn viết',words:'此 / 这',level:'partial',explain:'Trước danh từ đơn giản, 此 có thể đổi thành 这 nhưng sắc thái kém trang trọng hơn. 此 không đổi được trong 此时, 此外, 因此.',before:c('请仔细阅读此说明。','Qǐng zǐxì yuèdú cǐ shuōmíng.','Xin hãy đọc kỹ hướng dẫn này.','此'),after:c('请仔细阅读这个说明。','Qǐng zǐxì yuèdú zhège shuōmíng.','Xin hãy đọc kỹ hướng dẫn này.','这')}],
+nonreplace:[
+{ctx:'Cụm 因此 (vì vậy)',kind:'grammar',bad:c('因这，我们决定延期。','Yīn zhè, wǒmen juédìng yánqī.','Vì vậy, chúng tôi quyết định hoãn.','这'),good:c('因此，我们决定延期。','Yīncǐ, wǒmen juédìng yánqī.','Vì vậy, chúng tôi quyết định hoãn.','此'),why:'因此 là cụm cố định; 因这 không dùng.'},
+{ctx:'Khẩu ngữ, chỉ đồ vật',kind:'unnatural',bad:c('此个东西多少钱？','Cǐ ge dōngxi duōshǎo qián?','Cái này bao nhiêu tiền?','此'),good:c('这个东西多少钱？','Zhège dōngxi duōshǎo qián?','Cái này bao nhiêu tiền?','这'),why:'此 không đi với 个 trong khẩu ngữ; dùng 这个.'}
+],
+notes:['Nhớ nhanh: 此 đi với 时, 外, 次, 因 là cụm cố định; ngoài ra khẩu ngữ dùng 这.']},
 ];
 window.HSK_SYN=[
 {id:'cmp-kongtiao-lengqi-nuanqi',type:'vocab',updated:'2026-12-08',summary:'Điều hòa, hơi lạnh và sưởi ấm',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
@@ -746,6 +1024,27 @@ window.HSK_SYN=[
  nonreplace:[
   {ctx:'Lời khuyên "nên là"',kind:'grammar',bad:c('这么晚了，仍然明天再去吧。','Zhème wǎn le, réngrán míngtiān zài qù ba.','Muộn thế này, vẫn mai hãy đi (không tự nhiên, sai cấu trúc).','仍然'),good:c('这么晚了，还是明天再去吧。','Zhème wǎn le, háishi míngtiān zài qù ba.','Muộn thế này, hay là mai hãy đi.','还是'),why:'还是…吧 là cấu trúc khuyên; 仍然 không dùng cho nghĩa này.'},
   {ctx:'Miêu tả văn chương',kind:'nuance',bad:c('他依然在努力工作。','Tā yīrán zài nǔlì gōngzuò.','Anh ấy vẫn đang nỗ lực làm việc (nghe văn chương hơn bình thường).','依然'),good:c('他仍然在努力工作。','Tā réngrán zài nǔlì gōngzuò.','Anh ấy vẫn đang nỗ lực làm việc.','仍然'),why:'Trong khẩu ngữ, 仍然 tự nhiên hơn; 依然 dùng khi muốn sắc thái văn chương.'}],
- notes:['Vẫn trung tính: 仍然. Văn chương, miêu tả: 依然. Lời khuyên "nên là", hoặc chọn lựa: 还是.']}
+ notes:['Vẫn trung tính: 仍然. Văn chương, miêu tả: 依然. Lời khuyên "nên là", hoặc chọn lựa: 还是.']},
+{id:'cmp-yi-ye',type:'struct',updated:'2026-12-08',summary:'亦 và 也: cùng nghĩa “cũng”; 亦 văn viết, 也 trung tính',source:'Sổ tay phân biệt của người dùng, bổ sung và kiểm tra bởi Claude – chưa xác minh bởi giáo viên',
+items:[
+{w:'亦',p:'yì',vi:'cũng (văn viết)',hv:'diệc',form:'亦 + 动词 / 亦 + 可 / 亦 + 是',explain:'Phó từ, trang trọng, văn viết, nghĩa “cũng”. Thường gặp trong văn bản, thành ngữ.'},
+{w:'也',p:'yě',vi:'cũng',hv:'dã',form:'也 + 动词 / 也 + 是…',explain:'Phó từ thông dụng trong khẩu ngữ và văn viết hiện đại, nghĩa “cũng”.'}
+],
+deep:[
+{core:'Chỉ sự tương tự “cũng” với trang trọng.',pos:'Phó từ.',patterns:['亦 + 动词','亦 + 可 + 动词','亦 + 是'],collocs:['亦可','亦是','亦然'],style:'Văn viết, văn bản trang trọng.',errors:['Dùng 亦 trong câu hội thoại thường ngày nghe cứng.']},
+{core:'Chỉ sự tương tự “cũng”, dùng rộng.',pos:'Phó từ.',patterns:['也 + 动词','也 + 是…','也 + 可以'],collocs:['也是','也可以','也就是说'],style:'Trung tính, thông dụng nhất.',errors:['Nhầm 也 với 还 khi nói “thêm nữa”: 也 là “cũng”, 还 là “vẫn/còn”.']}
+],
+same:['Cả hai đều mang nghĩa “cũng”.','Trong câu thông thường, 亦 và 也 đổi được cho nhau mà nghĩa không đổi.'],
+scenes:[
+{sit:'Đồng ý với ý kiến',cells:[c('他亦同意这个决定。','Tā yì tóngyì zhège juédìng.','Anh ấy cũng đồng ý với quyết định này.','亦'),c('他也同意这个决定。','Tā yě tóngyì zhège juédìng.','Anh ấy cũng đồng ý với quyết định này.','也')]},
+{sit:'Cụm cố định',cells:[null,c('也就是说，我们要早点出发。','Yě jiùshì shuō, wǒmen yào zǎo diǎn chūfā.','Tức là, chúng ta phải xuất phát sớm.','也')]},
+{sit:'Văn viết gợi ý',cells:[c('亦可参考附录。','Yì kě cānkǎo fùlù.','Cũng có thể tham khảo phụ lục.','亦'),c('也可以参考附录。','Yě kěyǐ cānkǎo fùlù.','Cũng có thể tham khảo phụ lục.','也')]}
+],
+replace:[{ctx:'Nói “cũng” trong câu khẳng định thông thường',words:'亦 / 也',level:'full',explain:'Trong câu thông thường, 亦 và 也 đổi được cho nhau mà nghĩa không đổi. Khác biệt chỉ ở sắc thái: 亦 văn viết, 也 trung tính.',before:c('他亦同意这个决定。','Tā yì tóngyì zhège juédìng.','Anh ấy cũng đồng ý với quyết định này.','亦'),after:c('他也同意这个决定。','Tā yě tóngyì zhège juédìng.','Anh ấy cũng đồng ý với quyết định này.','也')}],
+nonreplace:[
+{ctx:'Cụm cố định 也就是说 (tức là)',kind:'grammar',bad:c('亦就是说，我们要早点出发。','Yì jiùshì shuō, wǒmen yào zǎo diǎn chūfā.','Tức là, chúng ta phải xuất phát sớm.','亦'),good:c('也就是说，我们要早点出发。','Yě jiùshì shuō, wǒmen yào zǎo diǎn chūfā.','Tức là, chúng ta phải xuất phát sớm.','也'),why:'也就是说 là cụm cố định; 亦就是说 không dùng.'},
+{ctx:'Lời nói thường ngày',kind:'unnatural',bad:c('我亦不知道。','Wǒ yì bù zhīdào.','Tôi cũng không biết.','亦'),good:c('我也不知道。','Wǒ yě bù zhīdào.','Tôi cũng không biết.','也'),why:'亦 nghe trang trọng trong câu hội thoại thường ngày; dùng 也 tự nhiên hơn.'}
+],
+notes:['Khác biệt là sắc thái, không phải nghĩa: 亦 văn viết, 也 dùng khắp nơi.']},
 ];
 })();
