@@ -954,7 +954,7 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 #speak .spktw{overflow-x:auto;margin:.6em 0}#speak .spkmd table{border-collapse:collapse;min-width:100%;font-size:.93rem}
 #speak .spkmd th,#speak .spkmd td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}#speak .spkmd th{background:var(--lav-s);color:var(--brand)}
 /* ===== Ngữ pháp: thanh chuyển mục + Phân biệt ===== */
-.gseg{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-width:520px;margin:0 0 14px;padding:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh)}
+.gseg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-width:520px;margin:0 0 14px;padding:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh)}
 .gseg button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;border:1px solid transparent;border-radius:10px;background:transparent;color:var(--mute);font:inherit;font-weight:600;cursor:pointer}
 .gseg button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
 .gseg button img{width:24px;height:24px;object-fit:contain}
@@ -1186,6 +1186,7 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
   <div class="gseg" id="gseg" role="tablist" aria-label="Mục Ngữ pháp">
     <button role="tab" data-g="hsk" aria-selected="true" aria-controls="gHSK"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>Ngữ pháp HSK</button>
     <button role="tab" data-g="cmp" aria-selected="false" aria-controls="gCmp"><img src="assets/phan-biet/icon_balance_scale.png" width="24" height="24" alt="">Phân biệt</button>
+    <button role="tab" data-g="syn" aria-selected="false" aria-controls="gCmp">Dùng thay nhau</button>
   </div>
   <div id="gHSK" role="tabpanel">
   <div class="card">
@@ -3565,13 +3566,13 @@ window.spkTab=function(){
 /* ===== Ngữ pháp → Phân biệt (dữ liệu: grammar-compare.js; bản sửa cá nhân: localStorage hanziai.compare.v1) ===== */
 (function(){
 const K='hanziai.compare.v1',A='assets/phan-biet/',q=s=>document.querySelector(s);
-const C={f:'all',sort:'new',q:'',open:null,draft:null};
+const C={f:'all',sort:'new',q:'',open:null,draft:null,ds:'cmp'};
 const img=(n,w,h,cls)=>`<img src="${A}${/\./.test(n)?n:n+'.png'}" width="${w}" height="${h}" alt="" class="cmp-img ${cls||''}" loading="lazy" decoding="async">`;
 const LEVEL={full:'Thay thế hoàn toàn',partial:'Thay thế một phần',context:'Chỉ trong ngữ cảnh nhất định'};
 const KIND={grammar:'Sai ngữ pháp',unnatural:'Đúng ngữ pháp nhưng không tự nhiên',nuance:'Đúng nhưng đổi sắc thái hoặc ý nghĩa',context:'Phụ thuộc ngữ cảnh'};
 function st(){try{const o=JSON.parse(localStorage.getItem(K))||{};return {v:1,ov:o.ov||{},learned:o.learned||{}}}catch(e){return {v:1,ov:{},learned:{}}}}
 function put(s){try{localStorage.setItem(K,JSON.stringify(s));return true}catch(e){toast('Không lưu được trên trình duyệt này.');return false}}
-function base(){const seen=new Set();return (window.HSK_CMP||[]).filter(x=>x&&x.id&&!seen.has(x.id)&&seen.add(x.id))}
+function base(){const seen=new Set();const src=C.ds==='syn'?window.HSK_SYN:window.HSK_CMP;return (src||[]).filter(x=>x&&x.id&&!seen.has(x.id)&&seen.add(x.id))}
 /* bản sửa cá nhân được gộp lên bài gốc: trường nào người học chưa sửa vẫn lấy từ bài gốc */
 function all(){const s=st();return base().map((b,i)=>{const o=s.ov[b.id];const m=Object.assign({},b,o||{});m.id=b.id;m._i=i;m._ov=!!o;m._done=!!s.learned[b.id];return m})}
 const title=l=>(l.items||[]).map(x=>x.w).filter(Boolean).join(' · ');
@@ -3580,9 +3581,14 @@ const typeLbl=t=>t==='vocab'?'Từ vựng':'Ngữ pháp';
 const clone=o=>JSON.parse(JSON.stringify(o));
 const today=()=>new Date().toISOString().slice(0,10);
 
-function setTab(t){q('#gHSK').hidden=t!=='hsk';q('#gCmp').hidden=t!=='cmp';
+function setTab(t){const cmp=t==='cmp'||t==='syn',ds=t==='syn'?'syn':'cmp';
+ if(ds!==C.ds){C.ds=ds;C.open=null;C.draft=null}
+ q('#gHSK').hidden=t!=='hsk';q('#gCmp').hidden=!cmp;
  document.querySelectorAll('#gseg button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.g===t)));
- if(t==='cmp'){C.open?view():list()}}
+ if(cmp){const h=q('#cmpHome h2'),pp=q('#cmpHome .cmp-head p');
+  if(h)h.textContent=ds==='syn'?'Dùng thay nhau':'Phân biệt từ & cấu trúc';
+  if(pp)pp.textContent=ds==='syn'?'Các từ và cấu trúc gần như thay được cho nhau. Ghi chú những chỗ vẫn khác biệt.':'Hiểu rõ điểm giống, khác nhau và cách dùng trong từng ngữ cảnh.';
+  C.open?view():list()}}
 
 function list(){C.open=null;C.draft=null;q('#cmpHome').hidden=false;q('#cmpView').hidden=true;
  const qq=fold(C.q);let L=all().filter(l=>C.f==='all'||(C.f==='vocab'&&l.type==='vocab')||(C.f==='struct'&&l.type!=='vocab')||(C.f==='done'&&l._done));

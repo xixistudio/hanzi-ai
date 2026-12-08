@@ -37,7 +37,6 @@ window.HSK_CMP=[
   {ctx:'Nêu đánh giá, ý kiến về người khác',kind:'unnatural',bad:c('我感受他很努力。','Wǒ gǎnshòu tā hěn nǔlì.','Tôi cảm nhận anh ấy rất chăm chỉ.','感受'),good:c('我觉得他很努力。','Wǒ juéde tā hěn nǔlì.','Tôi thấy anh ấy rất chăm chỉ.','觉得'),why:'感受 gắn với trải nghiệm qua tiếp xúc, không dùng để đánh giá người khác.'},
   {ctx:'Danh từ trong cụm "cảm nhận"',kind:'grammar',bad:c('谈谈你的感到。','Tántan nǐ de gǎndào.','Nói về cảm thấy của bạn.','感到'),good:c('谈谈你的感受。','Tántan nǐ de gǎnshòu.','Hãy nói về cảm nhận của bạn.','感受'),why:'感到 là động từ, không đứng sau 的 làm danh từ.'}],
  notes:['Không nói *我感受很累: muốn nói cảm thấy mệt, dùng 觉得, 感觉 hoặc 感到.','感受 thường cần 到 khi nói cảm nhận được điều gì: 感受到压力, 感受到温暖.']},
-
 {id:'cmp-qingjing-qingkuang',type:'vocab',updated:'2026-12-08',
  summary:'Cảnh tượng và tình hình',
  source:'Claude biên soạn – chưa xác minh bởi giáo viên',
@@ -59,7 +58,6 @@ window.HSK_CMP=[
   {ctx:'Tình trạng sức khỏe',kind:'unnatural',bad:c('他的身体情景越来越好了。','Tā de shēntǐ qíngjǐng yuèláiyuè hǎo le.','Cảnh tượng sức khỏe của anh ấy ngày càng tốt.','情景'),good:c('他的身体情况越来越好了。','Tā de shēntǐ qíngkuàng yuèláiyuè hǎo le.','Tình trạng sức khỏe của anh ấy ngày càng tốt.','情况'),why:'情景 gắn với hình ảnh, không dùng cho tình trạng sức khỏe.'},
   {ctx:'Nhớ lại một khung cảnh',kind:'nuance',bad:c('我常常想起那天的情况。','Wǒ chángcháng xiǎngqǐ nà tiān de qíngkuàng.','Tôi thường nhớ lại tình hình ngày hôm đó.','情况'),good:c('我常常想起那天的情景。','Wǒ chángcháng xiǎngqǐ nà tiān de qíngjǐng.','Tôi thường nhớ lại cảnh ngày hôm đó.','情景'),why:'Câu với 情况 vẫn đúng ngữ pháp nhưng nghe như nhớ diễn biến, không phải hình ảnh.'}],
  notes:['Nói về sức khỏe, công việc, tiến độ: dùng 情况. Nói về một cảnh còn in trong trí nhớ: dùng 情景.']},
-
 {id:'cmp-yinci-suoyi',type:'struct',updated:'2026-12-08',
  summary:'Diễn đạt nguyên nhân – kết quả',
  source:'Claude biên soạn – chưa xác minh bởi giáo viên',
@@ -82,7 +80,6 @@ window.HSK_CMP=[
   {ctx:'Vị trí so với chủ ngữ',kind:'grammar',bad:c('他所以放弃了这个计划。','Tā suǒyǐ fàngqì le zhège jìhuà.','Anh ấy nên đã bỏ kế hoạch này.','所以'),good:c('他因此放弃了这个计划。','Tā yīncǐ fàngqì le zhège jìhuà.','Anh ấy vì thế đã bỏ kế hoạch này.','因此'),why:'所以 không đứng sau chủ ngữ như vậy; 因此 đứng được sau chủ ngữ.'},
   {ctx:'Cấu trúc 之所以…是因为…',kind:'grammar',bad:c('他之所以成功，因此他很努力。','Tā zhī suǒyǐ chénggōng, yīncǐ tā hěn nǔlì.','Anh ấy thành công, vì thế anh ấy rất cố gắng.','因此'),good:c('他之所以成功，是因为他很努力。','Tā zhī suǒyǐ chénggōng, shì yīnwèi tā hěn nǔlì.','Anh ấy thành công là vì anh ấy rất cố gắng.','是因为'),why:'之所以 đi với 是因为, không đi với 因此.'}],
  notes:['Trong văn nói hằng ngày, 所以 tự nhiên hơn. 因此 hợp với bài viết, báo cáo.']},
-
 {id:'cmp-ruo-ruguo',type:'struct',updated:'2026-12-08',
  summary:'Diễn đạt giả thiết "nếu"',
  source:'Claude biên soạn – chưa xác minh bởi giáo viên',
@@ -105,7 +102,6 @@ window.HSK_CMP=[
   {ctx:'Rủ rê trong đời thường',kind:'unnatural',bad:c('若我们一起去，好吗？','Ruò wǒmen yìqǐ qù, hǎo ma?','Nếu chúng ta cùng đi thì được không?','若'),good:c('如果我们一起去，好吗？','Rúguǒ wǒmen yìqǐ qù, hǎo ma?','Nếu chúng ta cùng đi thì được không?','如果'),why:'若 nghe quá trang trọng cho lời rủ rê thân mật.'},
   {ctx:'Cụm 的话 trong khẩu ngữ',kind:'nuance',bad:c('若你有时间的话，来我家玩吧。','Ruò nǐ yǒu shíjiān dehuà, lái wǒ jiā wán ba.','Nếu bạn có thời gian thì đến nhà tôi chơi nhé.','若'),good:c('如果你有时间的话，来我家玩吧。','Rúguǒ nǐ yǒu shíjiān dehuà, lái wǒ jiā wán ba.','Nếu bạn có thời gian thì đến nhà tôi chơi nhé.','如果'),why:'Câu vẫn đúng nhưng sắc thái quá trang trọng cho lời mời đời thường.'}],
  notes:['Khi nói chuyện hằng ngày, ưu tiên 如果. Gặp 若 chủ yếu khi đọc thông báo, văn bản.']},
-
 {id:'cmp-buzai-zaiyebu',type:'struct',updated:'2026-12-08',
  summary:'Cách diễn đạt không còn tiếp diễn',
  source:'Claude biên soạn – chưa xác minh bởi giáo viên',
@@ -128,7 +124,6 @@ window.HSK_CMP=[
   {ctx:'Việc đã không xảy ra trong quá khứ',kind:'unnatural',bad:c('他不再回来过。','Tā bú zài huílái guo.','Anh ấy không quay lại nữa.','不再'),good:c('他再也没回来过。','Tā zài yě méi huílái guo.','Anh ấy không bao giờ quay lại nữa.','再也没'),why:'Nói về việc không xảy ra trong quá khứ dùng 再也没; 不再 không kết hợp tự nhiên với 过.'},
   {ctx:'Thay đổi khách quan nhỏ',kind:'nuance',bad:c('天气再也不那么冷了。','Tiānqì zài yě bù nàme lěng le.','Thời tiết không bao giờ lạnh như thế nữa.','再也不'),good:c('天气不再那么冷了。','Tiānqì bú zài nàme lěng le.','Thời tiết không còn lạnh như thế nữa.','不再'),why:'Câu đúng ngữ pháp nhưng nghe quá mạnh cho một thay đổi khách quan.'}],
  notes:['Chú ý thanh điệu: 不 trước 再 (thanh 4) đọc bú.']},
-
 {id:'cmp-zai-zhengzai',type:'struct',updated:'2026-12-08',
  summary:'Diễn đạt hành động đang diễn ra',
  source:'Claude biên soạn – chưa xác minh bởi giáo viên',
@@ -151,7 +146,6 @@ window.HSK_CMP=[
   {ctx:'Thói quen kéo dài',kind:'unnatural',bad:c('他最近总是正在加班。','Tā zuìjìn zǒngshì zhèngzài jiābān.','Dạo này anh ấy lúc nào cũng đang tăng ca.','正在'),good:c('他最近总是在加班。','Tā zuìjìn zǒngshì zài jiābān.','Dạo này anh ấy lúc nào cũng tăng ca.','在'),why:'正在 không đi với 总是 vì nó nhấn mạnh một thời điểm cụ thể.'},
   {ctx:'Phủ định hành động đang diễn ra',kind:'grammar',bad:c('我没正在看书。','Wǒ méi zhèngzài kàn shū.','Tôi không đang đọc sách.','正在'),good:c('我没在看书。','Wǒ méi zài kàn shū.','Tôi không đang đọc sách.','没在'),why:'正在 không dùng với 没 để phủ định; dùng 没在.'}],
  notes:['Đừng nhầm phó từ 在 (đang) với giới từ 在 (ở): 他在家 là "anh ấy ở nhà".']},
-
 {id:'cmp-bucheng-peichang-mibu',type:'vocab',updated:'2026-12-08',summary:'Bù đắp, đền bù và khắc phục',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'补偿',p:'bǔcháng',vi:'bù đắp; đền bù',hv:'bổ thường',explain:'Động từ hoặc danh từ. Chỉ việc bù lại thiệt hại, tổn thất hoặc thiếu hụt, có thể bằng tiền, bằng vật chất hoặc bằng việc khác. Không nhất thiết có trách nhiệm pháp lý.'},
@@ -173,7 +167,6 @@ window.HSK_CMP=[
   {ctx:'Khắc phục sai lầm của bản thân',kind:'unnatural',bad:c('他想赔偿自己的错误。','Tā xiǎng péicháng zìjǐ de cuòwù.','Anh ấy muốn bồi thường cho sai lầm của mình.','赔偿'),good:c('他想弥补自己的错误。','Tā xiǎng míbǔ zìjǐ de cuòwù.','Anh ấy muốn khắc phục sai lầm của mình.','弥补'),why:'赔偿 gắn với việc trả tiền hoặc tài sản. Sai lầm cá nhân không "trả" theo nghĩa đó, nên dùng 弥补.'},
   {ctx:'Tai nạn có người bị hại',kind:'nuance',bad:c('肇事者只需要弥补一点损失。','Zhàoshìzhě zhǐ xūyào míbǔ yìdiǎn sǔnshī.','Người gây tai nạn chỉ cần khắc phục một chút tổn thất.','弥补'),good:c('肇事者需要赔偿受害人的损失。','Zhàoshìzhě xūyào péicháng shòuhàirén de sǔnshī.','Người gây tai nạn cần bồi thường tổn thất cho người bị hại.','赔偿'),why:'Câu với 弥补 đúng ngữ pháp nhưng làm nhẹ trách nhiệm pháp lý, đổi nghĩa so với ý muốn nói.'}],
  notes:['Nhấn trách nhiệm trả tiền: 赔偿. Đền bù chung hoặc theo chính sách: 补偿. Khắc phục sai sót, thiếu hụt: 弥补.']},
-
 {id:'cmp-chuxin-chuzhong',type:'vocab',updated:'2026-12-08',summary:'Lòng ban đầu và ý định ban đầu',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'初心',p:'chūxīn',vi:'tâm nguyện ban đầu; lòng ban đầu',hv:'sơ tâm',explain:'Danh từ. Chỉ tấm lòng, lý tưởng hoặc động lực ban đầu khi bắt đầu một việc. Thường dùng khi nói về sự giữ gìn lý tưởng.'},
@@ -192,7 +185,6 @@ window.HSK_CMP=[
   {ctx:'Mục đích của một quyết định cụ thể',kind:'nuance',bad:c('我当初的初心是去那家店买东西。','Wǒ dāngchū de chūxīn shì qù nà jiā diàn mǎi dōngxi.','Tấm lòng ban đầu của tôi là đến cửa hàng đó mua đồ.','初心'),good:c('我当初的初衷是去那家店买东西。','Wǒ dāngchū de chūzhōng shì qù nà jiā diàn mǎi dōngxi.','Ý định ban đầu của tôi là đến cửa hàng đó mua đồ.','初衷'),why:'Câu với 初心 nghe như lý tưởng lớn, không khớp với việc mua đồ đơn giản; đổi sắc thái.'},
   {ctx:'Lý tưởng sống lâu dài',kind:'unnatural',bad:c('他的初衷一直陪伴着他追求音乐的梦想。','Tā de chūzhōng yìzhí péibàn zhe tā zhuīqiú yīnyuè de mèngxiǎng.','Ý định ban đầu của anh ấy luôn đồng hành với ước mơ âm nhạc.','初衷'),good:c('他的初心一直陪伴着他追求音乐的梦想。','Tā de chūxīn yìzhí péibàn zhe tā zhuīqiú yīnyuè de mèngxiǎng.','Tấm lòng ban đầu của anh ấy luôn đồng hành với ước mơ âm nhạc.','初心'),why:'Ước mơ lâu dài gắn với lý tưởng, dùng 初心 tự nhiên hơn; 初衷 nghe như mục đích của một việc.'}],
  notes:['Khi nói về lý do của một việc cụ thể, dùng 初衷. Khi nói về lý tưởng, tấm lòng lâu dài, dùng 初心.']},
-
 {id:'cmp-feiyao-yidingyao-pianyao',type:'vocab',updated:'2026-12-08',summary:'Nhất định phải, cứ đòi, cố tình',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'非要',p:'fēiyào',vi:'cứ đòi; nhất quyết',hv:'phi yếu',explain:'Phó từ. Nhấn mạnh việc nhất quyết làm, thường trái với ý kiến hoặc khuyên can của người khác. Hay dùng với 不可, 才.'},
@@ -214,7 +206,6 @@ window.HSK_CMP=[
   {ctx:'Lời nhắc hoặc cam kết',kind:'nuance',bad:c('你非要记得带伞。','Nǐ fēiyào jìde dài sǎn.','Anh cứ đòi nhớ mang ô.','非要'),good:c('你一定要记得带伞。','Nǐ yídìng yào jìde dài sǎn.','Anh nhất định phải nhớ mang ô.','一定要'),why:'非要 gợi ý người nói đang phàn nàn hoặc trái ý, không phù hợp để nhắc nhở thân mật.'},
   {ctx:'Người khác cố tình làm ngược lại',kind:'unnatural',bad:c('他一定要不听我的话。','Tā yídìng yào bù tīng wǒ de huà.','Anh ấy nhất định phải không nghe lời tôi.','一定要'),good:c('他偏要不听我的话。','Tā piānyào bù tīng wǒ de huà.','Anh ấy cố tình không nghe lời tôi.','偏要'),why:'一定要 mang nghĩa bắt buộc, không diễn đạt được sự cố ý trái ý; 偏要 đúng nghĩa hơn.'}],
  notes:['Muốn nhắc nhở: 一定要. Muốn phàn nàn người khác cố chấp: 非要. Muốn nhấn mạnh sự cố tình ngược lại: 偏要.']},
-
 {id:'cmp-wujin-wuxian-wuqiong',type:'vocab',updated:'2026-12-08',summary:'Vô tận, vô hạn và vô cùng',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'无尽',p:'wújìn',vi:'vô tận',hv:'vô tận',explain:'Tính từ. Chỉ thứ kéo dài không dứt, thường dùng với cảm xúc, nỗi đau, sự nhớ nhung, khó khăn.'},
@@ -236,7 +227,6 @@ window.HSK_CMP=[
   {ctx:'Cảm xúc và trải nghiệm buồn',kind:'unnatural',bad:c('他承受着无限的痛苦。','Tā chéngshòu zhe wúxiàn de tòngkǔ.','Anh ấy chịu đựng nỗi đau vô hạn.','无限'),good:c('他承受着无尽的痛苦。','Tā chéngshòu zhe wújìn de tòngkǔ.','Anh ấy chịu đựng nỗi đau không dứt.','无尽'),why:'无限 dùng cho khả năng và giới hạn; nỗi đau kéo dài thì 无尽 tự nhiên hơn.'},
   {ctx:'Vũ trụ, toán học',kind:'nuance',bad:c('这个数列可以无尽地增加下去。','Zhège shùliè kěyǐ wújìn de zēngjiā xiàqu.','Dãy số này có thể tăng vô tận.','无尽'),good:c('这个数列可以无穷地增加下去。','Zhège shùliè kěyǐ wúqióng de zēngjiā xiàqu.','Dãy số này có thể tăng mãi không có điểm cuối.','无穷'),why:'Trong toán học, 无穷 là cách nói chuẩn; 无尽 nghe như cảm xúc hoặc trải nghiệm hơn là khái niệm toán.'}],
  notes:['Cảm xúc, khổ đau kéo dài: 无尽. Khả năng, giới hạn, tài nguyên: 无限. Không gian, số học, văn chương: 无穷.']},
-
 {id:'cmp-dingyue-dinggou-goumai',type:'vocab',updated:'2026-12-08',summary:'Đăng ký dịch vụ, đặt hàng và mua',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'订阅',p:'dìngyuè',vi:'đăng ký (báo, tạp chí, dịch vụ định kỳ)',hv:'đính duyệt',explain:'Động từ hoặc danh từ. Đăng ký nhận một thứ đều đặn theo kỳ, như báo, tạp chí, gói dữ liệu, kênh nội dung.'},
@@ -258,7 +248,6 @@ window.HSK_CMP=[
   {ctx:'Mua đồ một lần',kind:'unnatural',bad:c('我订阅了一瓶牛奶。','Wǒ dìngyuè le yì píng niúnǎi.','Tôi đăng ký một chai sữa.','订阅'),good:c('我购买了一瓶牛奶。','Wǒ gòumǎi le yì píng niúnǎi.','Tôi mua một chai sữa.','购买'),why:'订阅 gắn với việc nhận đều đặn; mua một lần không dùng 订阅.'},
   {ctx:'Đăng ký dịch vụ tháng',kind:'nuance',bad:c('他购买了杂志的服务，每个月都会收到。','Tā gòumǎi le zázhì de fúwù, měi ge yuè dōu huì shōudào.','Anh ấy mua dịch vụ tạp chí, mỗi tháng đều nhận được.','购买'),good:c('他订阅了杂志，每个月都会收到。','Tā dìngyuè le zázhì, měi ge yuè dōu huì shōudào.','Anh ấy đăng ký tạp chí, mỗi tháng đều nhận được.','订阅'),why:'Câu đúng ngữ pháp nhưng không nói rõ tính định kỳ; 订阅 mới diễn đạt đúng.'}],
  notes:['Nhận định kỳ: 订阅. Đặt trước để nhận sau: 订购. Mua nói chung, văn bản trang trọng: 购买.']},
-
 {id:'cmp-juezhao-jueji',type:'vocab',updated:'2026-12-08',summary:'Tuyệt chiêu và tuyệt kỹ',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'绝招',p:'juézhāo',vi:'tuyệt chiêu; đòn độc',hv:'tuyệt chiêu',explain:'Danh từ. Chiêu thức hoặc cách làm hiệu quả, bất ngờ mà người khác ít biết. Dùng cả nghĩa đen (thể thao, võ) và nghĩa bóng (công việc, thi đấu).'},
@@ -277,7 +266,6 @@ window.HSK_CMP=[
   {ctx:'Kỹ năng nghề nghiệp lâu năm',kind:'nuance',bad:c('这位木匠有一手绝招，能做出精美的家具。','Zhè wèi mùjiàng yǒu yì shǒu juézhāo, néng zuò chū jīngměi de jiāju.','Người thợ mộc này có một tuyệt chiêu, làm được đồ gỗ đẹp.','绝招'),good:c('这位木匠有一手绝技，能做出精美的家具。','Zhè wèi mùjiàng yǒu yì shǒu juéjì, néng zuò chū jīngměi de jiāju.','Người thợ mộc này có tuyệt kỹ, làm được đồ gỗ đẹp.','绝技'),why:'绝招 nghe như một mẹo đặc biệt; tay nghề lâu năm cần 绝技 để đúng nghĩa.'},
   {ctx:'Mẹo nhỏ trong trò chơi',kind:'unnatural',bad:c('他身怀绝技，在游戏里一直赢。','Tā shēn huái juéjì, zài yóuxì lǐ yìzhí yíng.','Anh ấy có tuyệt kỹ trong người, trong game luôn thắng.','绝技'),good:c('他有一个绝招，在游戏里一直赢。','Tā yǒu yí ge juézhāo, zài yóuxì lǐ yìzhí yíng.','Anh ấy có một tuyệt chiêu, trong game luôn thắng.','绝招'),why:'身怀绝技 gợi kỹ năng lớn; mẹo trong trò chơi thường dùng 绝招.'}],
  notes:['Chiêu thức, mẹo quyết định: 绝招. Tay nghề, năng lực đạt đỉnh: 绝技.']},
-
 {id:'cmp-tuice-caice-tuiduan-caixiang-guji',type:'vocab',updated:'2026-12-08',summary:'Suy đoán, phỏng đoán và ước lượng',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'推测',p:'tuīcè',vi:'suy đoán (dựa trên dấu hiệu)',hv:'thôi trắc',explain:'Động từ hoặc danh từ. Đoán điều chưa biết dựa trên dấu hiệu, thông tin có sẵn. Trang trọng hơn 猜测.'},
@@ -303,7 +291,6 @@ window.HSK_CMP=[
   {ctx:'Kết luận có lập luận từ dữ kiện',kind:'nuance',bad:c('由这些证据可以猜测，他是凶手。','Yóu zhèxiē zhèngjù kěyǐ cāicè, tā shì xiōngshǒu.','Từ những chứng cứ này có thể đoán anh ta là hung thủ.','猜测'),good:c('由这些证据可以推断，他是凶手。','Yóu zhèxiē zhèngjù kěyǐ tuīduàn, tā shì xiōngshǒu.','Từ những chứng cứ này có thể suy ra anh ta là hung thủ.','推断'),why:'猜测 nghe như đoán mò, không khớp với lập luận dựa trên chứng cứ. Đổi nghĩa mức độ chắc chắn.'},
   {ctx:'Số liệu, ước lượng',kind:'unnatural',bad:c('他估计的结论是经过严密推理得出的。','Tā gūjì de jiélùn shì jīngguò yánmì tuīlǐ dé chū de.','Kết luận ông ấy ước chừng được rút ra qua suy luận chặt chẽ.','估计'),good:c('他推断的结论是经过严密推理得出的。','Tā tuīduàn de jiélùn shì jīngguò yánmì tuīlǐ dé chū de.','Kết luận ông ấy suy ra là qua suy luận chặt chẽ.','推断'),why:'估计 nghe như ước chừng, không đúng với suy luận chặt chẽ.'}],
  notes:['Chắc chắn có căn cứ: 推断. Suy đoán trang trọng: 推测. Đoán cảm tính: 猜测. Ý nghĩ cá nhân, giả thuyết: 猜想. Ước chừng, khẩu ngữ: 估计.']},
-
 {id:'cmp-mudi-xianzai',type:'vocab',updated:'2026-12-08',summary:'Hiện nay và thời điểm hiện tại',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'目前',p:'mùqián',vi:'hiện nay; trước mắt',hv:'mục tiền',explain:'Trạng từ hoặc danh từ. Chỉ tình hình, trạng thái đang diễn ra trong một giai đoạn. Trang trọng, hay dùng trong báo cáo, thông báo.'},
@@ -322,7 +309,6 @@ window.HSK_CMP=[
   {ctx:'Hỏi thời điểm cụ thể',kind:'grammar',bad:c('目前几点了？','Mùqián jǐ diǎn le?','Hiện nay mấy giờ rồi?','目前'),good:c('现在几点了？','Xiànzài jǐ diǎn le?','Bây giờ mấy giờ rồi?','现在'),why:'目前 không dùng để chỉ một thời điểm cụ thể trong ngày.'},
   {ctx:'Chỉ thời điểm nói ngay lúc này',kind:'unnatural',bad:c('我目前要出门了。','Wǒ mùqián yào chūmén le.','Tôi hiện nay sắp ra ngoài rồi.','目前'),good:c('我现在要出门了。','Wǒ xiànzài yào chūmén le.','Bây giờ tôi sắp ra ngoài.','现在'),why:'Hành động ngay lúc nói dùng 现在; 目前 nghe như tình hình kéo dài.'}],
  notes:['Thời điểm cụ thể, hỏi giờ: 现在. Tình hình trong một giai đoạn, văn bản: 目前.']},
-
 {id:'cmp-zai-zai',type:'struct',updated:'2026-12-08',summary:'Phân biệt 在 và 再 (cùng âm zài, khác chức năng)',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'在',p:'zài',vi:'ở; đang (phó từ chỉ tiến hành)',hv:'tại',explain:'Giới từ chỉ nơi chốn (ở), hoặc phó từ đứng trước động từ chỉ hành động đang diễn ra. Không mang nghĩa lặp lại.'},
@@ -342,7 +328,6 @@ window.HSK_CMP=[
   {ctx:'Nói về nơi chốn',kind:'grammar',bad:c('我再家里。','Wǒ zài jiālǐ.','Tôi lại trong nhà. (sai)','再'),good:c('我在家里。','Wǒ zài jiālǐ.','Tôi ở trong nhà.','在'),why:'再 không chỉ nơi chốn; 在 mới là giới từ chỉ vị trí.'},
   {ctx:'Nói về việc lặp lại',kind:'grammar',bad:c('请在说一遍。','Qǐng zài shuō yí biàn.','Xin ở nói một lần. (sai)','在'),good:c('请再说一遍。','Qǐng zài shuō yí biàn.','Xin nói lại một lần nữa.','再'),why:'Lặp lại hành động dùng 再, không dùng 在.'}],
  notes:['Hai từ cùng âm zài, khi nghe dễ nhầm. Hỏi "ở đâu" hay "đang làm": 在. Nói lại, làm tiếp, làm sau: 再.']},
-
 {id:'cmp-xue-xueye',type:'vocab',updated:'2026-12-08',summary:'Máu và dịch máu',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'血',p:'xuè',vi:'máu',hv:'huyết',explain:'Danh từ. Chất lỏng đỏ trong cơ thể; cũng xuất hiện trong nhiều từ ghép và thành ngữ như 流血, 血型.'},
@@ -361,29 +346,6 @@ window.HSK_CMP=[
   {ctx:'Cụm cố định',kind:'unnatural',bad:c('他的血液型是 A 型。','Tā de xuèyè xíng shì A xíng.','Nhóm máu của anh ấy là A.','血液'),good:c('他是 A 型血。','Tā shì A xíng xuè.','Anh ấy nhóm máu A.','血'),why:'Cụm 血型 và 型血 có cách nói riêng; 血液型 không đúng.'},
   {ctx:'Chảy máu do vết thương',kind:'nuance',bad:c('伤口里流出了血液。','Shāngkǒu lǐ liúchū le xuèyè.','Từ vết thương chảy ra dịch máu.','血液'),good:c('伤口里流出了血。','Shāngkǒu lǐ liúchū le xuè.','Từ vết thương chảy ra máu.','血'),why:'Cách nói thân mật tự nhiên là 血; 血液 nghe như thuật ngữ y học.'}],
  notes:['Đời sống, cụm thành ngữ: 血. Y học, văn bản trang trọng: 血液.']},
-
-{id:'cmp-kongtiao-lengqi-nuanqi',type:'vocab',updated:'2026-12-08',summary:'Điều hòa, hơi lạnh và sưởi ấm',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
- items:[
-  {w:'空调',p:'kōngtiáo',vi:'điều hòa',hv:'không điều',explain:'Danh từ. Thiết bị điều hòa không khí nói chung, có thể làm mát hoặc sưởi tùy máy.'},
-  {w:'冷气',p:'lěngqì',vi:'hơi lạnh; máy lạnh (khẩu ngữ)',hv:'lãnh khí',explain:'Danh từ. Chỉ không khí lạnh hoặc việc làm mát; thường đi với 开, 关 khi nói về bật máy làm mát.'},
-  {w:'暖气',p:'nuǎnqì',vi:'hệ thống sưởi; hơi ấm',hv:'noãn khí',explain:'Danh từ. Chỉ thiết bị hoặc hệ thống sưởi ấm, thường là hệ thống sưởi trung tâm hoặc lò sưởi.'}],
- deep:[
-  {core:'Thiết bị điều hòa không khí, có thể làm mát và làm ấm.',pos:'Danh từ.',patterns:['开空调 / 关空调','空调 + 温度','空调 + 取暖'],collocs:['开空调','空调房','空调机'],style:'Trung tính, dùng rộng rãi trong mọi tình huống.',errors:['Nói "空调" khi chỉ muốn nói làm mát bằng quạt, không đúng cho quạt.']},
-  {core:'Không khí lạnh hoặc việc làm mát, nghiêng về khẩu ngữ.',pos:'Danh từ.',patterns:['开冷气 / 关冷气','冷气很足','有冷气'],collocs:['开冷气','有冷气的房间','冷气很强'],style:'Thân mật, khẩu ngữ, thường gặp ở miền Nam Trung Quốc và các cửa hàng.',errors:['Dùng 冷气 khi muốn sưởi ấm, câu sai nghĩa.']},
-  {core:'Hệ thống hoặc thiết bị làm ấm, thường cố định trong nhà.',pos:'Danh từ.',patterns:['开暖气','暖气片','供暖'],collocs:['开暖气','暖气片','暖气费'],style:'Trung tính; hay gặp ở miền Bắc Trung Quốc trong mùa lạnh.',errors:['Dùng 暖气 để nói về máy lạnh, nghe ngược.']}],
- same:['Đều liên quan đến việc điều chỉnh nhiệt độ trong phòng.','空调 có thể dùng để làm mát lẫn sưởi ấm.'],
- scenes:[
-  {sit:'Bật máy để làm mát vào mùa hè',cells:[c('天太热了，我们开空调吧。','Tiān tài rè le, wǒmen kāi kōngtiáo ba.','Trời nóng quá, mình bật điều hòa đi.','空调'),c('天太热了，我们开冷气吧。','Tiān tài rè le, wǒmen kāi lěngqì ba.','Trời nóng quá, mình bật máy lạnh đi.','冷气'),null]},
-  {sit:'Sưởi ấm vào mùa đông',cells:[c('冬天晚上开空调取暖也可以。','Dōngtiān wǎnshang kāi kōngtiáo qǔnuǎn yě kěyǐ.','Mùa đông buổi tối bật điều hòa để sưởi cũng được.','空调'),null,c('冬天家里要开暖气。','Dōngtiān jiālǐ yào kāi nuǎnqì.','Mùa đông trong nhà phải bật hệ thống sưởi.','暖气')]},
-  {sit:'Phòng có hệ thống sưởi trung tâm',cells:[null,null,c('这栋楼有集中供暖，还有暖气片。','Zhè dòng lóu yǒu jízhōng gōngnuǎn, hái yǒu nuǎnqìpiàn.','Tòa nhà này có sưởi trung tâm và có cả lò sưởi.','暖气')]},
-  {sit:'Cửa hàng, quán ăn quảng cáo',cells:[null,c('店里有冷气，很舒服。','Diàn lǐ yǒu lěngqì, hěn shūfu.','Trong quán có máy lạnh, rất dễ chịu.','冷气'),null]}],
- replace:[
-  {ctx:'Làm mát mùa hè',words:'空调 / 冷气',level:'full',explain:'Trong khẩu ngữ, khi nói về làm mát, hai từ thường thay được cho nhau. 冷气 thân mật hơn; 空调 là tên thiết bị đầy đủ.',before:c('房间里开空调很凉快。','Fángjiān lǐ kāi kōngtiáo hěn liángkuai.','Bật điều hòa trong phòng rất mát.','空调'),after:c('房间里开冷气很凉快。','Fángjiān lǐ kāi lěngqì hěn liángkuai.','Bật máy lạnh trong phòng rất mát.','冷气')}],
- nonreplace:[
-  {ctx:'Sưởi ấm mùa đông',kind:'grammar',bad:c('冬天要开冷气取暖。','Dōngtiān yào kāi lěngqì qǔnuǎn.','Mùa đông phải bật hơi lạnh để sưởi. (sai)','冷气'),good:c('冬天要开暖气取暖。','Dōngtiān yào kāi nuǎnqì qǔnuǎn.','Mùa đông phải bật hệ thống sưởi.','暖气'),why:'冷气 chỉ làm mát; sưởi ấm không dùng 冷气.'},
-  {ctx:'Máy điều hòa có cả chức năng sưởi',kind:'nuance',bad:c('这台暖气可以用来降温。','Zhè tái nuǎnqì kěyǐ yòng lái jiàngwēn.','Chiếc hệ thống sưởi này có thể dùng để hạ nhiệt.','暖气'),good:c('这台空调可以用来降温，也可以取暖。','Zhè tái kōngtiáo kěyǐ yòng lái jiàngwēn, yě kěyǐ qǔnuǎn.','Chiếc điều hòa này dùng để hạ nhiệt, cũng dùng để sưởi.','空调'),why:'暖气 chỉ hệ thống sưởi; máy điều hòa đa chức năng dùng 空调 mới đúng nghĩa.'}],
- notes:['Thiết bị chung hai chiều: 空调. Làm mát, khẩu ngữ: 冷气. Sưởi ấm: 暖气.']},
-
 {id:'cmp-zouxiaqu-jianchixiaqu-jixu',type:'vocab',updated:'2026-12-08',summary:'Tiếp tục đi tiếp, kiên trì và tiếp nối',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'走下去',p:'zǒu xiàqu',vi:'cứ đi tiếp; giữ con đường đã chọn',hv:'tẩu hạ khứ',explain:'Cụm động từ. Nghĩa đen là đi tiếp; nghĩa bóng là tiếp tục theo con đường, công việc hay cuộc sống đã chọn.'},
@@ -405,7 +367,6 @@ window.HSK_CMP=[
   {ctx:'Nói về con đường sống, lý tưởng',kind:'unnatural',bad:c('我要继续走下去，走我想走的路。','Wǒ yào jìxù zǒu xiàqu, zǒu wǒ xiǎng zǒu de lù.','Tôi sẽ tiếp tục đi, đi con đường tôi muốn đi.','继续'),good:c('我要一直走下去，走我想走的路。','Wǒ yào yìzhí zǒu xiàqu, zǒu wǒ xiǎng zǒu de lù.','Tôi sẽ cứ đi mãi, đi con đường tôi muốn.','走下去'),why:'走下去 gợi hình ảnh con đường dài và sự bền bỉ; 继续 trung tính, ít gợi hình ảnh đó.'},
   {ctx:'Khi không có khó khăn, chỉ là tiếp tục',kind:'nuance',bad:c('今天的会议很顺利，我们坚持下去吧。','Jīntiān de huìyì hěn shùnlì, wǒmen jiānchí xiàqu ba.','Cuộc họp hôm nay rất suôn sẻ, chúng ta kiên trì đi tiếp nhé.','坚持下去'),good:c('今天的会议很顺利，我们继续吧。','Jīntiān de huìyì hěn shùnlì, wǒmen jìxù ba.','Cuộc họp hôm nay rất suôn sẻ, chúng ta tiếp tục nhé.','继续'),why:'坚持 gợi khó khăn; trong bối cảnh thuận lợi, câu nghe lạc nghĩa.'}],
  notes:['Có khó khăn cần vượt qua: 坚持下去. Trung tính: 继续. Đường đi, cuộc đời theo hướng nhất định: 走下去.']},
-
 {id:'cmp-wulun-bulun',type:'vocab',updated:'2026-12-08',summary:'Bất kể thế nào',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'无论如何',p:'wúlùn rúhé',vi:'dù thế nào; bằng mọi giá',hv:'vô luận như hà',explain:'Phó từ, thường kết hợp với 都, 也, 要. Nhấn mạnh kết quả không đổi bất kể điều kiện.'},
@@ -424,7 +385,6 @@ window.HSK_CMP=[
   {ctx:'Đặt cùng 无论 / 不论 trong câu hỏi',kind:'grammar',bad:c('无论如何你要去吗？','Wúlùn rúhé nǐ yào qù ma?','Dù thế nào bạn có đi không? (không tự nhiên)','无论如何'),good:c('无论你去不去，我都会去。','Wúlùn nǐ qù bú qù, wǒ dōu huì qù.','Dù bạn đi hay không, tôi cũng sẽ đi.','无论'),why:'无论如何 là phó từ nhấn mạnh kết quả; để nêu điều kiện, dùng 无论 + câu điều kiện.'},
 ],
  notes:['Phần lớn trường hợp có thể đổi. 无论 thường gặp hơn trong khẩu ngữ hiện đại. Không dùng để nêu điều kiện trong câu hỏi.']},
-
 {id:'cmp-chabuduo-jihu',type:'vocab',updated:'2026-12-08',summary:'Gần như và xấp xỉ',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'差不多',p:'chàbuduō',vi:'gần như; xấp xỉ; tạm được',hv:'sai bất đa',explain:'Phó từ hoặc tính từ. Chỉ mức độ gần đúng, sấp sỉ, hoặc "tàm tạm". Dùng cho thời gian, số lượng, mức độ.'},
@@ -444,7 +404,6 @@ window.HSK_CMP=[
   {ctx:'Thời gian ước chừng',kind:'unnatural',bad:c('我们几乎八点到。','Wǒmen jīhū bā diǎn dào.','Chúng tôi gần tám giờ mới đến. (không tự nhiên)','几乎'),good:c('我们差不多八点到。','Wǒmen chàbuduō bā diǎn dào.','Chúng tôi khoảng tám giờ sẽ đến.','差不多'),why:'几乎 nhấn mạnh gần như hoàn toàn; giờ giấc ước chừng dùng 差不多.'},
   {ctx:'Mức độ hoàn toàn trong câu',kind:'nuance',bad:c('我差不多每天都练习。','Wǒ chàbuduō měitiān dōu liànxí.','Tôi khoảng ngày nào cũng luyện tập.','差不多'),good:c('我几乎每天都练习。','Wǒ jīhū měitiān dōu liànxí.','Tôi gần như ngày nào cũng luyện tập.','几乎'),why:'差不多 đi với 每天 làm câu nghe lỏng; 几乎 đúng nghĩa nhấn mạnh tần suất.'}],
  notes:['Giờ giấc, số lượng ước chừng: 差不多. Gần như tuyệt đối, đi với 每天, 都, 没有: 几乎.']},
-
 {id:'cmp-zuobuxia-zuobuzhu',type:'struct',updated:'2026-12-08',summary:'Không đủ chỗ ngồi và không ngồi yên được',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'坐不下',p:'zuò bu xià',vi:'không đủ chỗ ngồi',hv:'tọa bất hạ',form:'坐 + 不 + 下 (không đủ chỗ)',explain:'Cấu trúc khả năng phủ định (V 不下): chỉ không đủ chỗ để chứa, để ngồi. Hay dùng khi nói về không gian.'},
@@ -462,7 +421,6 @@ window.HSK_CMP=[
   {ctx:'Nói về không gian',kind:'grammar',bad:c('这间教室坐不住这么多学生。','Zhè jiān jiàoshì zuò bu zhù zhème duō xuésheng.','Lớp học này không ngồi yên nổi nhiều học sinh như vậy. (sai nghĩa)','坐不住'),good:c('这间教室坐不下这么多学生。','Zhè jiān jiàoshì zuò bu xià zhème duō xuésheng.','Lớp học này không đủ chỗ cho nhiều học sinh như vậy.','坐不下'),why:'坐不住 nói về trạng thái người; không gian chật dùng 坐不下.'},
   {ctx:'Nói về trạng thái người',kind:'nuance',bad:c('他太紧张了，坐不下，一直在看表。','Tā tài jǐnzhāng le, zuò bu xià, yìzhí zài kàn biǎo.','Anh ấy quá căng thẳng, không đủ chỗ ngồi, cứ nhìn đồng hồ.','坐不下'),good:c('他太紧张了，坐不住，一直在看表。','Tā tài jǐnzhāng le, zuò bu zhù, yìzhí zài kàn biǎo.','Anh ấy quá căng thẳng, không ngồi yên được, cứ nhìn đồng hồ.','坐不住'),why:'Trạng thái bồn chồn dùng 坐不住; 坐不下 làm câu lạc nghĩa.'}],
  notes:['Không gian không đủ chỗ: 坐不下. Người không ngồi yên được vì sốt ruột: 坐不住.']},
-
 {id:'cmp-cong-dao-zi-dao',type:'struct',updated:'2026-12-08',summary:'从……到…… và 自……到……: điểm đầu và điểm cuối',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'从……到……',p:'cóng…dào…',vi:'từ … đến …',hv:'tòng · đáo',form:'从 + điểm bắt đầu + 到 + điểm kết thúc',explain:'Cấu trúc hai đầu, chỉ phạm vi từ điểm này đến điểm kia: không gian, thời gian, số lượng, mức độ. Dùng phổ biến trong khẩu ngữ và văn viết.'},
@@ -482,7 +440,6 @@ window.HSK_CMP=[
   {ctx:'Cụm cố định không đổi được',kind:'unnatural',bad:c('他自头到尾都没有说话。','Tā zì tóu dào wěi dōu méiyǒu shuōhuà.','Anh ấy từ đầu đến cuối không nói gì.','自'),good:c('他从头到尾都没有说话。','Tā cóng tóu dào wěi dōu méiyǒu shuōhuà.','Anh ấy từ đầu đến cuối không nói gì.','从'),why:'从头到尾 là cụm cố định; 自头到尾 không tồn tại trong cách dùng này. Lưu ý 自始至终 là một cụm khác.'},
   {ctx:'Nguồn tin, nguồn kiến thức',kind:'nuance',bad:c('我自朋友那儿听说了这件事。','Wǒ zì péngyou nàr tīngshuō le zhè jiàn shì.','Tôi nghe chuyện này từ bạn (nghe gượng).','自'),good:c('我从朋友那儿听说了这件事。','Wǒ cóng péngyou nàr tīngshuō le zhè jiàn shì.','Tôi nghe chuyện này từ bạn.','从'),why:'从 dùng được để nêu nguồn (从…那儿听说, 从书上学). Câu với 自 không tự nhiên trong khẩu ngữ.'}],
  notes:['Khẩu ngữ, cụm cố định: 从. Văn viết, khoảng không gian hay thời gian trang trọng: 自 cũng được. Cụm 从头到尾, 从来, 从小到大 giữ nguyên 从.','Khi đối chiếu, đặt 从 và 自 cạnh nhau: 从北京到上海 (đời thường) / 自北京到上海 (văn bản).']},
-
 {id:'cmp-cong-yilai-zi-yilai',type:'struct',updated:'2026-12-08',summary:'从……以来 và 自……以来: kể từ khi',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'从……以来',p:'cóng…yǐlái',vi:'kể từ khi … đến nay',hv:'tòng · dĩ lai',form:'从 + mốc thời gian quá khứ + 以来',explain:'Nêu mốc thời gian trong quá khứ và kéo dài đến hiện tại. Dùng phổ biến trong khẩu ngữ lẫn văn viết.'},
@@ -502,7 +459,6 @@ window.HSK_CMP=[
   {ctx:'Mốc thời gian tương lai',kind:'grammar',bad:c('从明天以来，我每天都早起。','Cóng míngtiān yǐlái, wǒ měitiān dōu zǎoqǐ.','Từ ngày mai trở đi (sai)','从'),good:c('从明天开始，我每天都早起。','Cóng míngtiān kāishǐ, wǒ měitiān dōu zǎoqǐ.','Từ ngày mai, tôi mỗi ngày đều dậy sớm.','从'),why:'以来 chỉ quá khứ đến hiện tại; tương lai dùng 从…开始.'},
   {ctx:'Khẩu ngữ đời thường',kind:'unnatural',bad:c('自上次见面以来，他瘦了很多。','Zì shàng cì jiànmiàn yǐlái, tā shòu le hěn duō.','Kể từ lần gặp trước anh ấy gầy đi nhiều (nghe như văn bản).','自'),good:c('从上次见面以来，他瘦了很多。','Cóng shàng cì jiànmiàn yǐlái, tā shòu le hěn duō.','Kể từ lần gặp trước anh ấy gầy đi nhiều.','从'),why:'Mốc cá nhân trong khẩu ngữ dùng 从 tự nhiên hơn.'}],
  notes:['Mốc cá nhân, khẩu ngữ: 从…以来. Sự kiện lớn, văn bản trang trọng: 自…以来 cũng được. Không dùng với mốc tương lai.']},
-
 {id:'cmp-yinwei-youyu',type:'struct',updated:'2026-12-08',summary:'因为……和由于……: nguyên nhân',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'因为……',p:'yīnwèi…',vi:'vì … (nguyên nhân)',hv:'nhân vi',form:'因为 + nguyên nhân，(所以/就/才) + kết quả',explain:'Liên từ nêu nguyên nhân. Dùng được trong mọi tình huống, kể cả trả lời câu hỏi "为什么".'},
@@ -522,7 +478,6 @@ window.HSK_CMP=[
   {ctx:'Trả lời câu hỏi "为什么"',kind:'grammar',bad:c('为什么迟到？由于堵车。','Wèishénme chídào? Yóuyú dǔchē.','Tại sao đến muộn? Do kẹt xe. (cụt, không tự nhiên)','由于'),good:c('为什么迟到？因为堵车。','Wèishénme chídào? Yīnwèi dǔchē.','Tại sao đến muộn? Vì kẹt xe.','因为'),why:'由于 thường cần vế kết quả đi kèm; khi trả lời ngắn, dùng 因为.'},
   {ctx:'Lý do chủ quan, cảm xúc cá nhân',kind:'unnatural',bad:c('由于我很喜欢这本书，所以读了三遍。','Yóuyú wǒ hěn xǐhuan zhè běn shū, suǒyǐ dú le sān biàn.','Do tôi rất thích cuốn sách này nên đọc ba lần (nghe gượng).','由于'),good:c('因为我很喜欢这本书，所以读了三遍。','Yīnwèi wǒ hěn xǐhuan zhè běn shū, suǒyǐ dú le sān biàn.','Vì tôi rất thích cuốn sách này nên đọc ba lần.','因为'),why:'由于 hợp với nguyên nhân khách quan; cảm xúc cá nhân dùng 因为 tự nhiên hơn.'}],
  notes:['Khẩu ngữ, trả lời "为什么", cảm xúc: 因为. Văn bản, báo cáo, nguyên nhân khách quan: 由于. Cặp kết quả: 因为…所以…, 由于…因此….']},
-
 {id:'cmp-suiran-jinguan',type:'struct',updated:'2026-12-08',summary:'虽然……但是…… và 尽管……还是……: nhượng bộ',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'虽然……但是……',p:'suīrán…dànshì…',vi:'tuy … nhưng …',hv:'tuy nhiên · đãn thị',form:'虽然 + vế nhượng bộ，但是 + vế chính',explain:'Nêu điều đúng hoặc có thật ở vế trước rồi đối lập ở vế sau. Thường dùng khi sự việc đã rõ, khách quan.'},
@@ -542,7 +497,6 @@ window.HSK_CMP=[
   {ctx:'Sự việc hiển nhiên, không có khó khăn',kind:'nuance',bad:c('尽管是夏天，早上还是挺凉快的。','Jǐnguǎn shì xiàtiān, zǎoshang háishi tǐng liángkuai de.','Dù là mùa hè, buổi sáng vẫn khá mát (nghe như có khó khăn lớn).','尽管'),good:c('虽然是夏天，早上还是挺凉快的。','Suīrán shì xiàtiān, zǎoshang háishi tǐng liángkuai de.','Tuy là mùa hè, buổi sáng vẫn khá mát.','虽然'),why:'尽管 nhấn trở ngại lớn; mô tả điều hiển nhiên nhẹ nhàng thì 虽然 tự nhiên hơn.'},
   {ctx:'Vế sau không có 还是 hay 仍然',kind:'unnatural',bad:c('尽管很累，他完成了任务，但是很开心。','Jǐnguǎn hěn lèi, tā wánchéng le rènwu, dànshì hěn kāixīn.','Dù mệt, anh ấy hoàn thành nhiệm vụ nhưng rất vui (cấu trúc lạ).','尽管'),good:c('虽然很累，但是他完成了任务，还很开心。','Suīrán hěn lèi, dànshì tā wánchéng le rènwu, hái hěn kāixīn.','Tuy mệt, nhưng anh ấy hoàn thành nhiệm vụ và còn rất vui.','虽然'),why:'尽管 thường đi với 还是/仍然/依然 ở vế sau; khi không có các từ này, 虽然 hợp hơn.'}],
  notes:['Điều hiển nhiên, nhẹ nhàng: 虽然…，但是…. Khó khăn đáng kể và quyết tâm: 尽管…，还是…. Cả hai đều không dùng để nêu nguyên nhân.']},
-
 {id:'cmp-jishi-napa',type:'struct',updated:'2026-12-08',summary:'即使……也…… và 哪怕……也……: giả định nhượng bộ',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'即使……也……',p:'jíshǐ…yě…',vi:'dù cho … cũng …',hv:'tức sử · dã',form:'即使 + điều kiện，也/都/还是 + kết quả',explain:'Giả định nhượng bộ: dù điều kiện có xảy ra thì kết quả vẫn không đổi. Dùng trong cả khẩu ngữ và văn viết.'},
@@ -562,7 +516,6 @@ window.HSK_CMP=[
   {ctx:'Điều kiện là một ví dụ nhỏ, số lượng tối thiểu',kind:'nuance',bad:c('即使只有一个人来，我也会开门。','Jíshǐ zhǐ yǒu yí ge rén lái, wǒ yě huì kāimén.','Dù chỉ có một người đến, tôi cũng sẽ mở cửa (nghe ít nhấn mạnh hơn).','即使'),good:c('哪怕只有一个人来，我也会开门。','Nǎpà zhǐ yǒu yí ge rén lái, wǒ yě huì kāimén.','Dù chỉ có một người đến, tôi cũng sẽ mở cửa.','哪怕'),why:'哪怕 nhấn mạnh điều kiện tối thiểu; 即使 không làm nổi bật được sự tối thiểu này.'},
   {ctx:'Điều kiện chưa biết, giả định chung',kind:'unnatural',bad:c('哪怕明天天气好，我们也去不了。','Nǎpà míngtiān tiānqì hǎo, wǒmen yě qù bù liǎo.','Dù ngày mai trời đẹp, chúng ta cũng không đi được (nghe gượng).','哪怕'),good:c('即使明天天气好，我们也去不了。','Jíshǐ míngtiān tiānqì hǎo, wǒmen yě qù bù liǎo.','Dù ngày mai trời đẹp, chúng ta cũng không đi được.','即使'),why:'Giả định trung tính, không nhấn mạnh gì, dùng 即使 tự nhiên hơn.'}],
  notes:['Giả định thông thường, trung tính: 即使. Nhấn một điều nhỏ hoặc tối thiểu để thể hiện quyết tâm: 哪怕.']},
-
 {id:'cmp-zhiyao-zhiyou',type:'struct',updated:'2026-12-08',summary:'只要……就…… và 只有……才……: điều kiện đủ và điều kiện cần',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'只要……就……',p:'zhǐyào…jiù…',vi:'chỉ cần … thì …',hv:'chỉ yếu · tựu',form:'只要 + điều kiện đủ，就 + kết quả',explain:'Nêu điều kiện đủ: có điều kiện này là đủ để có kết quả. Không nói điều kiện là duy nhất.'},
@@ -581,47 +534,6 @@ window.HSK_CMP=[
   {ctx:'Nhận định cần / đủ, đổi nghĩa',kind:'nuance',bad:c('只有努力，就能有好成绩。','Zhǐyǒu nǔlì, jiù néng yǒu hǎo chéngjì.','Chỉ khi cố gắng thì có kết quả tốt (nghe lạ, không dùng 只有 với 就).','只有'),good:c('只有努力，才能有好成绩。','Zhǐyǒu nǔlì, cái néng yǒu hǎo chéngjì.','Chỉ khi cố gắng mới có kết quả tốt.','只有'),why:'只有 đi với 才 để nhấn điều kiện cần; 只有…就… không phải cặp chuẩn.'},
   {ctx:'Đổi 只要 thành 只有 trong câu quy định',kind:'grammar',bad:c('只有你符合条件，就可以申请。','Zhǐyǒu nǐ fúhé tiáojiàn, jiù kěyǐ shēnqǐng.','Chỉ có bạn đủ điều kiện thì mới được nộp (đổi nghĩa thành duy nhất).','只有'),good:c('只要你符合条件，就可以申请。','Zhǐyào nǐ fúhé tiáojiàn, jiù kěyǐ shēnqǐng.','Chỉ cần bạn đủ điều kiện là có thể nộp đơn.','只要'),why:'只要 chỉ điều kiện đủ, không loại trừ người khác; 只有 nói là duy nhất, đổi nghĩa câu.'}],
  notes:['Đủ là được: 只要…就…. Phải có thì mới được: 只有…才…. Hai cấu trúc không đổi cho nhau được.']},
-
-{id:'cmp-budan-bujin',type:'struct',updated:'2026-12-08',summary:'不但……而且…… và 不仅……还……: không những … mà còn …',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
- items:[
-  {w:'不但……而且……',p:'bùdàn…érqiě…',vi:'không những … mà còn …',hv:'bất đãn · nhi thả',form:'不但 + A，而且 + B',explain:'Liên từ nối hai ý tăng tiến. Dùng phổ biến trong khẩu ngữ và văn viết.'},
-  {w:'不仅……还……',p:'bùjǐn…hái…',vi:'không chỉ … mà còn …',hv:'bất cận · hoàn',form:'不仅 + A，还/也 + B',explain:'Liên từ nối hai ý tăng tiến, văn phong trang trọng hơn. Vế sau thường dùng 还 hoặc 也.'}],
- deep:[
-  {core:'Nối hai ý theo mức độ tăng dần, ý sau mạnh hơn ý trước.',pos:'Liên từ nối hai vế.',patterns:['不但…而且…','不但…还…','不但…也…'],collocs:['不但好看，而且便宜','不但会说，而且会写'],style:'Trung tính, dùng rất phổ biến.',errors:['Đặt 不但 sau chủ ngữ thứ hai, làm vế sau lệch.']},
-  {core:'Cùng chức năng, văn phong trang trọng hơn; hay gặp trong văn viết, báo chí.',pos:'Liên từ nối hai vế.',patterns:['不仅…还…','不仅…也…','不仅…而且…'],collocs:['不仅如此','不仅是…还是…'],style:'Trang trọng, văn viết.',errors:['Dùng 不仅 trong câu thân mật thì nghe hơi cứng, không sai.']}],
- same:['Cùng nghĩa, cùng cấu trúc hai vế.','Cả hai đều đi được với 还, 也, 而且.'],
- scenes:[
-  {sit:'Đánh giá sản phẩm',cells:[c('这个手机不但好看，而且便宜。','Zhège shǒujī bùdàn hǎokàn, érqiě piányi.','Chiếc điện thoại này không những đẹp mà còn rẻ.','不但'),c('这个手机不仅好看，还很耐用。','Zhège shǒujī bùjǐn hǎokàn, hái hěn nàiyòng.','Chiếc điện thoại này không chỉ đẹp mà còn bền.','不仅')]},
-  {sit:'Năng lực của người',cells:[c('她不但会说英语，而且会说法语。','Tā bùdàn huì shuō Yīngyǔ, érqiě huì shuō Fǎyǔ.','Cô ấy không những nói tiếng Anh mà còn nói tiếng Pháp.','不但'),c('她不仅会说英语，还会说法语。','Tā bùjǐn huì shuō Yīngyǔ, hái huì shuō Fǎyǔ.','Cô ấy không chỉ nói tiếng Anh mà còn nói tiếng Pháp.','不仅')]},
-  {sit:'Báo cáo, thông tin khách quan',cells:[null,c('该公司不仅扩大了规模，还提高了效率。','Gāi gōngsī bùjǐn kuòdà le guīmó, hái tígāo le xiàolǜ.','Công ty này không chỉ mở rộng quy mô mà còn nâng cao hiệu suất.','不仅')]},
-  {sit:'Khẩu ngữ thân mật',cells:[c('你不但要学，还要练。','Nǐ bùdàn yào xué, hái yào liàn.','Bạn không những phải học mà còn phải luyện.','不但'),null]}],
- replace:[
-  {ctx:'Nối hai ý tăng tiến trong câu thông thường',words:'不但 / 不仅',level:'full',explain:'Trong phần lớn câu thông thường, hai cặp có thể đổi cho nhau mà nghĩa không đổi. 不仅 hợp văn viết hơn.',before:c('他不但聪明，而且很努力。','Tā bùdàn cōngming, érqiě hěn nǔlì.','Anh ấy không những thông minh mà còn chăm chỉ.','不但'),after:c('他不仅聪明，还很努力。','Tā bùjǐn cōngming, hái hěn nǔlì.','Anh ấy không chỉ thông minh mà còn chăm chỉ.','不仅')}],
- nonreplace:[
-  {ctx:'Vế sau phải là ý tăng tiến, không phải đối lập',kind:'nuance',bad:c('不但很贵，而且质量很差，所以我买了。','Bùdàn hěn guì, érqiě zhìliàng hěn chà, suǒyǐ wǒ mǎi le.','Không những đắt mà còn chất lượng kém, nên tôi mua (lạc ý).','不但'),good:c('虽然很贵，但是质量很好，所以我买了。','Suīrán hěn guì, dànshì zhìliàng hěn hǎo, suǒyǐ wǒ mǎi le.','Tuy đắt, nhưng chất lượng tốt nên tôi mua.','虽然'),why:'不但…而且 nối hai ý cùng chiều; ý đối lập dùng 虽然…但是. Câu gốc đổi ý nên không hợp.'},
-  {ctx:'Chủ ngữ ở hai vế khác nhau',kind:'grammar',bad:c('他不但我会说汉语。','Tā bùdàn wǒ huì shuō Hànyǔ.','Anh ấy không những tôi biết nói tiếng Trung. (sai)','不但'),good:c('不但他会说汉语，我也会。','Bùdàn tā huì shuō Hànyǔ, wǒ yě huì.','Không những anh ấy biết tiếng Trung, tôi cũng biết.','不但'),why:'不但 đứng ngay trước vế có chủ ngữ hoặc đứng trước chủ ngữ; đặt sai vị trí làm câu lỗi.'}],
- notes:['Hai cặp gần như đổi cho nhau được. 不仅 trang trọng hơn; 不但 thân mật hơn. Chú ý vị trí đặt của 不但/不仅 ở trước chủ ngữ hoặc trước động từ.']},
-
-{id:'cmp-chule-zhiwai',type:'struct',updated:'2026-12-08',summary:'除了……以外…… và 除……之外……: ngoài … ra',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
- items:[
-  {w:'除了……以外……',p:'chúle…yǐwài…',vi:'ngoài … ra …',hv:'trừ liễu · dĩ ngoại',form:'除了 + A (以外)，B 都/还/也 …',explain:'Nêu một trường hợp được tách ra; vế sau nói về phần còn lại hoặc thêm vào.'},
-  {w:'除……之外……',p:'chú…zhī wài…',vi:'ngoài … ra (văn viết)',hv:'trừ · chi ngoại',form:'除 + A + 之外，B 都/还/也 …',explain:'Cùng nghĩa, văn phong trang trọng; 之外 thường bỏ 了 và đi với 除.'}],
- deep:[
-  {core:'Loại trừ hoặc bổ sung: ngoài A ra thì còn gì khác.',pos:'Giới từ / cụm giới từ.',patterns:['除了…以外，都…','除了…以外，还…','除了…，也…'],collocs:['除了他以外','除了英语以外'],style:'Khẩu ngữ và văn viết đều dùng.',errors:['Dùng sai với 都 khi ý là bổ sung: nên dùng 还 hoặc 也.']},
-  {core:'Văn viết của 除了…以外.',pos:'Giới từ.',patterns:['除…之外，都…','除…之外，还…'],collocs:['除此之外','除…之外别无他法'],style:'Trang trọng.',errors:['Dùng 除…之外 trong khẩu ngữ hằng ngày, nghe cứng.']}],
- same:['Cùng nghĩa, cùng cấu trúc hai vế.'],
- scenes:[
-  {sit:'Loại trừ: ai đó không đến',cells:[c('除了他以外，大家都来了。','Chúle tā yǐwài, dàjiā dōu lái le.','Ngoài anh ấy ra, mọi người đều đến.','除了'),c('除他之外，大家都来了。','Chú tā zhī wài, dàjiā dōu lái le.','Ngoài anh ấy ra, mọi người đều đến (văn viết).','之外')]},
-  {sit:'Bổ sung: biết thêm một ngôn ngữ',cells:[c('除了英语以外，他还会法语。','Chúle Yīngyǔ yǐwài, tā hái huì Fǎyǔ.','Ngoài tiếng Anh, anh ấy còn biết tiếng Pháp.','除了'),c('除英语之外，他还会法语。','Chú Yīngyǔ zhī wài, tā hái huì Fǎyǔ.','Ngoài tiếng Anh ra, anh ấy còn biết tiếng Pháp.','之外')]},
-  {sit:'Phương án khác',cells:[c('除了这个办法以外，没有别的选择。','Chúle zhège bànfǎ yǐwài, méiyǒu bié de xuǎnzé.','Ngoài cách này ra không còn lựa chọn nào khác.','除了'),null]},
-  {sit:'Văn bản trang trọng',cells:[null,c('除此之外，我们还需要准备其他材料。','Chú cǐ zhī wài, wǒmen hái xūyào zhǔnbèi qítā cáiliào.','Ngoài ra, chúng tôi còn cần chuẩn bị các tài liệu khác.','之外')]}],
- replace:[
-  {ctx:'Loại trừ hoặc bổ sung trong câu thường',words:'除了……以外 / 除……之外',level:'full',explain:'Trong phần lớn câu, hai cấu trúc đổi được cho nhau. 以外 dùng nhiều hơn trong khẩu ngữ; 之外 trang trọng.',before:c('除了周末以外，我每天都上班。','Chúle zhōumò yǐwài, wǒ měitiān dōu shàngbān.','Ngoài cuối tuần ra, ngày nào tôi cũng đi làm.','除了'),after:c('除周末之外，我每天都上班。','Chú zhōumò zhī wài, wǒ měitiān dōu shàngbān.','Ngoài cuối tuần ra, ngày nào tôi cũng đi làm.','之外')}],
- nonreplace:[
-  {ctx:'Bổ sung thì không dùng 都',kind:'grammar',bad:c('除了英语以外，他都会法语。','Chúle Yīngyǔ yǐwài, tā dōu huì Fǎyǔ.','Ngoài tiếng Anh, anh ấy đều biết tiếng Pháp (sai logic).','除了'),good:c('除了英语以外，他还会法语。','Chúle Yīngyǔ yǐwài, tā hái huì Fǎyǔ.','Ngoài tiếng Anh, anh ấy còn biết tiếng Pháp.','除了'),why:'Khi là bổ sung thêm, vế sau dùng 还 hoặc 也; 都 dùng khi nói phần còn lại đều như nhau.'},
-],
- notes:['Khẩu ngữ: 除了…以外. Văn viết: 除…之外. Muốn nói phần còn lại đều như nhau, dùng 都; muốn nói thêm, dùng 还 hoặc 也.']},
-
 {id:'cmp-guanyu-duiyu',type:'struct',updated:'2026-12-08',summary:'关于 và 对于: về … và đối với …',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'关于',p:'guānyú',vi:'về (chủ đề, nội dung)',hv:'quan vu',form:'关于 + chủ đề / nội dung',explain:'Giới từ chỉ chủ đề được bàn đến. Dùng được trong tiêu đề, thông báo, nội dung nghiên cứu.'},
@@ -641,7 +553,6 @@ window.HSK_CMP=[
   {ctx:'Đối tượng cụ thể, "đối với tôi"',kind:'unnatural',bad:c('关于我来说，家庭最重要。','Guānyú wǒ láishuō, jiātíng zuì zhòngyào.','Về tôi mà nói, gia đình quan trọng nhất (không tự nhiên).','关于'),good:c('对于我来说，家庭最重要。','Duìyú wǒ láishuō, jiātíng zuì zhòngyào.','Đối với tôi, gia đình là quan trọng nhất.','对于'),why:'对于…来说 là cụm cố định nêu quan điểm; 关于 không dùng trong cụm này.'},
   {ctx:'Tiêu đề, thông báo',kind:'grammar',bad:c('对于开会的通知','Duìyú kāihuì de tōngzhī','Đối với thông báo về cuộc họp (không dùng làm tiêu đề)','对于'),good:c('关于开会的通知','Guānyú kāihuì de tōngzhī','Thông báo về cuộc họp','关于'),why:'Tiêu đề văn bản thường dùng 关于; 对于 không dùng kiểu này.'}],
  notes:['Chủ đề, nội dung, tiêu đề: 关于. Đối tượng, quan điểm, "đối với ... thì": 对于.']},
-
 {id:'cmp-anzhao-genju',type:'struct',updated:'2026-12-08',summary:'按照 và 根据: theo, dựa vào',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'按照',p:'ànzhào',vi:'theo (quy định, kế hoạch, thói quen)',hv:'án chiếu',form:'按照 + quy định / kế hoạch / thói quen',explain:'Giới từ nêu chuẩn mực phải theo đúng. Đi với quy định, kế hoạch, lịch trình, cách làm đã định.'},
@@ -661,7 +572,6 @@ window.HSK_CMP=[
   {ctx:'Căn cứ là thông tin, số liệu',kind:'unnatural',bad:c('按照调查，大多数人支持这个方案。','Ànzhào diàochá, dàduōshù rén zhīchí zhège fāng\'àn.','Theo khảo sát, phần lớn người ủng hộ phương án này (không tự nhiên).','按照'),good:c('根据调查，大多数人支持这个方案。','Gēnjù diàochá, dàduōshù rén zhīchí zhège fāng\'àn.','Dựa vào khảo sát, phần lớn người ủng hộ phương án này.','根据'),why:'按照 chỉ chuẩn mực để làm theo; số liệu, khảo sát là căn cứ để suy ra, dùng 根据.'},
   {ctx:'Việc phải làm theo đúng quy tắc',kind:'nuance',bad:c('根据时间表准备，不能迟到。','Gēnjù shíjiānbiǎo zhǔnbèi, bùnéng chídào.','Dựa vào lịch trình chuẩn bị, không được đến muộn.','根据'),good:c('按照时间表准备，不能迟到。','Ànzhào shíjiānbiǎo zhǔnbèi, bùnéng chídào.','Theo đúng lịch trình chuẩn bị, không được đến muộn.','按照'),why:'Lịch trình phải làm đúng theo, nên dùng 按照; 根据 nghe như chỉ tham khảo.'}],
  notes:['Làm đúng quy định, kế hoạch, thói quen: 按照. Căn cứ vào thông tin, số liệu, tình hình: 根据.']},
-
 {id:'cmp-tongguo-jingguo',type:'struct',updated:'2026-12-08',summary:'通过 và 经过: thông qua, trải qua',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'通过',p:'tōngguò',vi:'thông qua; bằng cách; được duyệt',hv:'thông quá',form:'通过 + phương tiện / cách thức / quy trình',explain:'Động từ hoặc giới từ. Chỉ phương tiện, cách thức, hoặc việc được duyệt, đậu qua một quy trình.'},
@@ -681,7 +591,6 @@ window.HSK_CMP=[
   {ctx:'Khoảng thời gian',kind:'unnatural',bad:c('通过三个小时，我们才到达。','Tōngguò sān ge xiǎoshí, wǒmen cái dàodá.','Thông qua ba tiếng, chúng tôi mới đến (không tự nhiên).','通过'),good:c('经过三个小时，我们才到达。','Jīngguò sān ge xiǎoshí, wǒmen cái dàodá.','Sau ba tiếng, chúng tôi mới đến.','经过'),why:'Thời gian trôi qua dùng 经过; 通过 không chỉ thời gian.'},
   {ctx:'Phương tiện, cách làm',kind:'nuance',bad:c('我经过网络买到了票。','Wǒ jīngguò wǎngluò mǎi dào le piào.','Tôi trải qua mạng mua được vé (lạc nghĩa).','经过'),good:c('我通过网络买到了票。','Wǒ tōngguò wǎngluò mǎi dào le piào.','Tôi mua được vé qua mạng.','通过'),why:'Phương tiện, cách thức dùng 通过; 经过 nhấn quá trình, không nói phương tiện.'}],
  notes:['Phương tiện, cách thức, vượt qua kiểm tra: 通过. Quá trình, thời gian đã trải qua: 经过.']},
-
 {id:'cmp-yiwei-renwei',type:'struct',updated:'2026-12-08',summary:'以为 và 认为: tưởng rằng và cho rằng',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'以为',p:'yǐwéi',vi:'tưởng rằng (nhưng thực tế không phải)',hv:'dĩ vi',form:'以为 + mệnh đề (thường là điều sai)',explain:'Động từ. Diễn đạt điều người ta đã nghĩ, rồi sau đó phát hiện không đúng; thường mang sắc thái bất ngờ.'},
@@ -700,7 +609,6 @@ window.HSK_CMP=[
   {ctx:'Kể điều đã nghĩ nhầm',kind:'grammar',bad:c('我认为你不来了，结果你来了。','Wǒ rènwéi nǐ bù lái le, jiéguǒ nǐ lái le.','Tôi cho rằng bạn không đến, kết quả bạn đến (lạc nghĩa).','认为'),good:c('我以为你不来了，结果你来了。','Wǒ yǐwéi nǐ bù lái le, jiéguǒ nǐ lái le.','Tôi tưởng bạn không đến, ai ngờ bạn lại đến.','以为'),why:'认为 là ý kiến; không dùng để kể điều đã sai. Đổi thành 以为 mới đúng nghĩa.'},
   {ctx:'Nêu quan điểm trang trọng',kind:'nuance',bad:c('我以为这个方案可行。','Wǒ yǐwéi zhège fāng\'àn kěxíng.','Tôi tưởng phương án này khả thi (nghe như đoán nhầm).','以为'),good:c('我认为这个方案可行。','Wǒ rènwéi zhège fāng\'àn kěxíng.','Tôi cho rằng phương án này khả thi.','认为'),why:'Nhận định có căn cứ dùng 认为; 以为 gợi ý người nói có thể đang nhầm.'}],
  notes:['Đã nghĩ nhầm, sau đó biết khác: 以为. Nêu ý kiến, nhận định: 认为.']},
-
 {id:'cmp-yushi-yiner',type:'struct',updated:'2026-12-08',summary:'于是 và 因而: nên đó, do đó',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'于是',p:'yúshì',vi:'thế là; rồi thì; bèn',hv:'vu thị',form:'…，于是 + hành động / sự việc tiếp theo',explain:'Liên từ chỉ trình tự: một việc xảy ra, rồi sau đó xuất hiện hành động hay sự việc kế tiếp. Thường dùng trong kể chuyện.'},
@@ -720,7 +628,104 @@ window.HSK_CMP=[
   {ctx:'Kể chuyện, hành động kế tiếp',kind:'nuance',bad:c('他听到了敲门声，因而去开门了。','Tā tīngdào le qiāomén shēng, yīn\'ér qù kāimén le.','Anh ấy nghe tiếng gõ cửa, do đó đi mở cửa (nghe văn viết).','因而'),good:c('他听到了敲门声，于是去开门了。','Tā tīngdào le qiāomén shēng, yúshì qù kāimén le.','Anh ấy nghe tiếng gõ cửa, thế là đi mở cửa.','于是'),why:'Kể chuyện nhỏ với hành động kế tiếp dùng 于是 tự nhiên; 因而 nghe như báo cáo nguyên nhân.'},
   {ctx:'Nguyên nhân khách quan, văn bản',kind:'unnatural',bad:c('由于政策调整，市场于是发生了变化。','Yóuyú zhèngcè tiáozhěng, shìchǎng yúshì fāshēng le biànhuà.','Do điều chỉnh chính sách, thị trường thế là có biến đổi (lạ, không tự nhiên).','于是'),good:c('由于政策调整，市场因而发生了变化。','Yóuyú zhèngcè tiáozhěng, shìchǎng yīn\'ér fāshēng le biànhuà.','Do điều chỉnh chính sách, thị trường vì thế có biến đổi.','因而'),why:'Quan hệ nguyên nhân – kết quả trong văn bản thường dùng 因而 hoặc 因此; 于是 thiên về trình tự.'}],
  notes:['Trình tự kể chuyện: 于是. Kết quả từ nguyên nhân, văn viết: 因而.']},
-
+{id:'cmp-yibian-youyou',type:'struct',updated:'2026-12-08',summary:'一边……一边…… và 又……又……: vừa … vừa …',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
+ items:[
+  {w:'一边……一边……',p:'yìbiān…yìbiān…',vi:'vừa … vừa … (hai hành động cùng lúc)',hv:'nhất biên · nhất biên',form:'一边 + động từ 1，一边 + động từ 2',explain:'Hai hành động diễn ra cùng lúc. Cả hai vế đều là động từ.'},
+  {w:'又……又……',p:'yòu…yòu…',vi:'vừa … vừa … (hai tính chất, trạng thái)',hv:'hựu · hựu',form:'又 + tính từ 1 / động từ 1，又 + tính từ 2 / động từ 2',explain:'Hai tính chất hoặc trạng thái cùng tồn tại. Thường dùng với tính từ hoặc động từ chỉ trạng thái.'}],
+ deep:[
+  {core:'Hai hành động làm song song.',pos:'Cụm liên từ hai vế.',patterns:['一边…一边…','一边…，一边…'],collocs:['一边吃一边说','一边走一边聊'],style:'Trung tính, khẩu ngữ và văn viết.',errors:['Dùng 一边 với tính từ, như "一边好吃一边便宜", câu sai.']},
+  {core:'Hai tính chất cùng tồn tại; thường mô tả sự vật, con người.',pos:'Cụm phó từ hai vế.',patterns:['又…又…','又…又…（形容词）'],collocs:['又好吃又便宜','又大又亮','又累又饿'],style:'Khẩu ngữ, miêu tả.',errors:['Dùng 又…又 với hai hành động song song, cần 一边.']}],
+ same:['Đều diễn đạt hai ý cùng xảy ra hoặc cùng tồn tại.','Cả hai đều lặp hai vế cùng cấu trúc.'],
+ scenes:[
+  {sit:'Hai việc làm cùng lúc',cells:[c('他一边吃饭，一边看电视。','Tā yìbiān chīfàn, yìbiān kàn diànshì.','Anh ấy vừa ăn cơm vừa xem ti vi.','一边'),null]},
+  {sit:'Món ăn có hai đặc điểm',cells:[null,c('这家店的菜又好吃又便宜。','Zhè jiā diàn de cài yòu hǎochī yòu piányi.','Món ăn ở quán này vừa ngon vừa rẻ.','又')]},
+  {sit:'Đi lại vừa làm việc khác',cells:[c('她一边走路，一边打电话。','Tā yìbiān zǒulù, yìbiān dǎ diànhuà.','Cô ấy vừa đi vừa gọi điện thoại.','一边'),null]},
+  {sit:'Mô tả người, vật có hai tính chất',cells:[null,c('房间又大又亮。','Fángjiān yòu dà yòu liàng.','Căn phòng vừa rộng vừa sáng.','又')]}],
+ replace:[],
+ nonreplace:[
+  {ctx:'Hai tính chất không dùng 一边',kind:'grammar',bad:c('这家店的菜一边好吃一边便宜。','Zhè jiā diàn de cài yìbiān hǎochī yìbiān piányi.','Món ăn quán này vừa ngon vừa rẻ (sai cấu trúc).','一边'),good:c('这家店的菜又好吃又便宜。','Zhè jiā diàn de cài yòu hǎochī yòu piányi.','Món ăn ở quán này vừa ngon vừa rẻ.','又'),why:'一边 chỉ hành động song song; tính chất cùng tồn tại dùng 又…又.'},
+  {ctx:'Hai hành động song song',kind:'unnatural',bad:c('他又吃饭又看电视。','Tā yòu chīfàn yòu kàn diànshì.','Anh ấy vừa ăn cơm vừa xem ti vi (không tự nhiên).','又'),good:c('他一边吃饭，一边看电视。','Tā yìbiān chīfàn, yìbiān kàn diànshì.','Anh ấy vừa ăn cơm vừa xem ti vi.','一边'),why:'Hai hành động làm cùng lúc dùng 一边…一边; 又…又 thường dành cho tính chất.'}],
+ notes:['Hai hành động song song: 一边…一边…. Hai tính chất, trạng thái: 又…又….']},
+{id:'cmp-yueyue-yuefa',type:'struct',updated:'2026-12-08',summary:'越来越 và 越发: ngày càng … hơn',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
+ items:[
+  {w:'越来越',p:'yuèláiyuè',vi:'ngày càng',hv:'việt lai việt',form:'越来越 + tính từ / động từ (xu hướng theo thời gian)',explain:'Phó từ chỉ xu hướng tăng dần theo thời gian. Dùng rất phổ biến trong khẩu ngữ.'},
+  {w:'越发',p:'yuèfā',vi:'càng thêm; càng … hơn',hv:'việt phát',form:'越发 + tính từ / động từ (nhấn mạnh mức độ)',explain:'Phó từ, văn viết, nhấn mạnh mức độ càng thêm do hoàn cảnh; thường gắn với cảm xúc.'}],
+ deep:[
+  {core:'Tăng dần theo thời gian, mô tả xu hướng.',pos:'Phó từ.',patterns:['越来越 + 形容词','越来越 + 动词','越来越…了'],collocs:['越来越好','越来越多','越来越忙'],style:'Khẩu ngữ, rất phổ biến.',errors:['Dùng 越来越 với mốc hay một lần, không phải xu hướng.']},
+  {core:'Càng thêm, nhấn mạnh mức độ do một hoàn cảnh hoặc cảm xúc; văn viết.',pos:'Phó từ.',patterns:['越发 + 形容词','越发 + 动词'],collocs:['越发动人','越发明显','越发想念'],style:'Văn viết, cảm xúc.',errors:['Dùng 越发 trong câu hỏi về xu hướng đời thường, nghe văn chương.']}],
+ same:['Đều chỉ mức độ tăng dần.','Đều đi với tính từ hoặc động từ chỉ trạng thái.'],
+ scenes:[
+  {sit:'Xu hướng thời tiết',cells:[c('天气越来越冷了。','Tiānqì yuèláiyuè lěng le.','Thời tiết ngày càng lạnh.','越来越'),null]},
+  {sit:'Cảm xúc tăng dần trong văn viết',cells:[null,c('月色下，她的容颜越发动人。','Yuè sè xià, tā de róngyán yuèfā dòngrén.','Dưới ánh trăng, dung nhan cô ấy càng thêm xúc động.','越发')]},
+  {sit:'Khả năng tăng dần',cells:[c('他的汉语越来越好。','Tā de Hànyǔ yuèláiyuè hǎo.','Tiếng Trung của anh ấy ngày càng tốt.','越来越'),null]},
+  {sit:'Nhớ nhung càng nhiều hơn',cells:[null,c('离家越久，我越发想念家乡。','Lí jiā yuè jiǔ, wǒ yuèfā xiǎngniàn jiāxiāng.','Càng xa nhà lâu, tôi càng nhớ quê hương hơn.','越发')]}],
+ replace:[
+  {ctx:'Mức độ tăng, có sắc thái cảm xúc',words:'越来越 / 越发',level:'partial',explain:'Khi nói về cảm xúc, hai từ có thể thay nhau; 越发 nghe văn chương và nhấn mức độ hơn. Với xu hướng thời gian, dùng 越来越.',before:c('她越来越想家了。','Tā yuèláiyuè xiǎng jiā le.','Cô ấy ngày càng nhớ nhà.','越来越'),after:c('她越发想家了。','Tā yuèfā xiǎng jiā le.','Cô ấy càng thêm nhớ nhà.','越发')}],
+ nonreplace:[
+  {ctx:'Xu hướng theo thời gian trong khẩu ngữ',kind:'unnatural',bad:c('天气越发冷了。','Tiānqì yuèfā lěng le.','Thời tiết càng thêm lạnh (nghe văn chương, không tự nhiên trong khẩu ngữ).','越发'),good:c('天气越来越冷了。','Tiānqì yuèláiyuè lěng le.','Thời tiết ngày càng lạnh.','越来越'),why:'Xu hướng thời gian đời thường dùng 越来越; 越发 nghe như miêu tả cảm xúc.'},
+  {ctx:'Cấu trúc 越…越…',kind:'grammar',bad:c('越发努力，越发进步。','Yuèfā nǔlì, yuèfā jìnbù.','Càng cố gắng, càng tiến bộ (sai cấu trúc ở đây).','越发'),good:c('越努力，越进步。','Yuè nǔlì, yuè jìnbù.','Càng cố gắng càng tiến bộ.','越'),why:'Cấu trúc 越…越… dùng riêng, không dùng 越发 trong vế đầu.'}],
+ notes:['Xu hướng theo thời gian, khẩu ngữ: 越来越. Mức độ tăng, văn viết, cảm xúc: 越发.']}
+];
+window.HSK_SYN=[
+{id:'cmp-kongtiao-lengqi-nuanqi',type:'vocab',updated:'2026-12-08',summary:'Điều hòa, hơi lạnh và sưởi ấm',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
+ items:[
+  {w:'空调',p:'kōngtiáo',vi:'điều hòa',hv:'không điều',explain:'Danh từ. Thiết bị điều hòa không khí nói chung, có thể làm mát hoặc sưởi tùy máy.'},
+  {w:'冷气',p:'lěngqì',vi:'hơi lạnh; máy lạnh (khẩu ngữ)',hv:'lãnh khí',explain:'Danh từ. Chỉ không khí lạnh hoặc việc làm mát; thường đi với 开, 关 khi nói về bật máy làm mát.'},
+  {w:'暖气',p:'nuǎnqì',vi:'hệ thống sưởi; hơi ấm',hv:'noãn khí',explain:'Danh từ. Chỉ thiết bị hoặc hệ thống sưởi ấm, thường là hệ thống sưởi trung tâm hoặc lò sưởi.'}],
+ deep:[
+  {core:'Thiết bị điều hòa không khí, có thể làm mát và làm ấm.',pos:'Danh từ.',patterns:['开空调 / 关空调','空调 + 温度','空调 + 取暖'],collocs:['开空调','空调房','空调机'],style:'Trung tính, dùng rộng rãi trong mọi tình huống.',errors:['Nói "空调" khi chỉ muốn nói làm mát bằng quạt, không đúng cho quạt.']},
+  {core:'Không khí lạnh hoặc việc làm mát, nghiêng về khẩu ngữ.',pos:'Danh từ.',patterns:['开冷气 / 关冷气','冷气很足','有冷气'],collocs:['开冷气','有冷气的房间','冷气很强'],style:'Thân mật, khẩu ngữ, thường gặp ở miền Nam Trung Quốc và các cửa hàng.',errors:['Dùng 冷气 khi muốn sưởi ấm, câu sai nghĩa.']},
+  {core:'Hệ thống hoặc thiết bị làm ấm, thường cố định trong nhà.',pos:'Danh từ.',patterns:['开暖气','暖气片','供暖'],collocs:['开暖气','暖气片','暖气费'],style:'Trung tính; hay gặp ở miền Bắc Trung Quốc trong mùa lạnh.',errors:['Dùng 暖气 để nói về máy lạnh, nghe ngược.']}],
+ same:['Đều liên quan đến việc điều chỉnh nhiệt độ trong phòng.','空调 có thể dùng để làm mát lẫn sưởi ấm.'],
+ scenes:[
+  {sit:'Bật máy để làm mát vào mùa hè',cells:[c('天太热了，我们开空调吧。','Tiān tài rè le, wǒmen kāi kōngtiáo ba.','Trời nóng quá, mình bật điều hòa đi.','空调'),c('天太热了，我们开冷气吧。','Tiān tài rè le, wǒmen kāi lěngqì ba.','Trời nóng quá, mình bật máy lạnh đi.','冷气'),null]},
+  {sit:'Sưởi ấm vào mùa đông',cells:[c('冬天晚上开空调取暖也可以。','Dōngtiān wǎnshang kāi kōngtiáo qǔnuǎn yě kěyǐ.','Mùa đông buổi tối bật điều hòa để sưởi cũng được.','空调'),null,c('冬天家里要开暖气。','Dōngtiān jiālǐ yào kāi nuǎnqì.','Mùa đông trong nhà phải bật hệ thống sưởi.','暖气')]},
+  {sit:'Phòng có hệ thống sưởi trung tâm',cells:[null,null,c('这栋楼有集中供暖，还有暖气片。','Zhè dòng lóu yǒu jízhōng gōngnuǎn, hái yǒu nuǎnqìpiàn.','Tòa nhà này có sưởi trung tâm và có cả lò sưởi.','暖气')]},
+  {sit:'Cửa hàng, quán ăn quảng cáo',cells:[null,c('店里有冷气，很舒服。','Diàn lǐ yǒu lěngqì, hěn shūfu.','Trong quán có máy lạnh, rất dễ chịu.','冷气'),null]}],
+ replace:[
+  {ctx:'Làm mát mùa hè',words:'空调 / 冷气',level:'full',explain:'Trong khẩu ngữ, khi nói về làm mát, hai từ thường thay được cho nhau. 冷气 thân mật hơn; 空调 là tên thiết bị đầy đủ.',before:c('房间里开空调很凉快。','Fángjiān lǐ kāi kōngtiáo hěn liángkuai.','Bật điều hòa trong phòng rất mát.','空调'),after:c('房间里开冷气很凉快。','Fángjiān lǐ kāi lěngqì hěn liángkuai.','Bật máy lạnh trong phòng rất mát.','冷气')}],
+ nonreplace:[
+  {ctx:'Sưởi ấm mùa đông',kind:'grammar',bad:c('冬天要开冷气取暖。','Dōngtiān yào kāi lěngqì qǔnuǎn.','Mùa đông phải bật hơi lạnh để sưởi. (sai)','冷气'),good:c('冬天要开暖气取暖。','Dōngtiān yào kāi nuǎnqì qǔnuǎn.','Mùa đông phải bật hệ thống sưởi.','暖气'),why:'冷气 chỉ làm mát; sưởi ấm không dùng 冷气.'},
+  {ctx:'Máy điều hòa có cả chức năng sưởi',kind:'nuance',bad:c('这台暖气可以用来降温。','Zhè tái nuǎnqì kěyǐ yòng lái jiàngwēn.','Chiếc hệ thống sưởi này có thể dùng để hạ nhiệt.','暖气'),good:c('这台空调可以用来降温，也可以取暖。','Zhè tái kōngtiáo kěyǐ yòng lái jiàngwēn, yě kěyǐ qǔnuǎn.','Chiếc điều hòa này dùng để hạ nhiệt, cũng dùng để sưởi.','空调'),why:'暖气 chỉ hệ thống sưởi; máy điều hòa đa chức năng dùng 空调 mới đúng nghĩa.'}],
+ notes:['Thiết bị chung hai chiều: 空调. Làm mát, khẩu ngữ: 冷气. Sưởi ấm: 暖气.']},
+{id:'cmp-budan-bujin',type:'struct',updated:'2026-12-08',summary:'不但……而且…… và 不仅……还……: không những … mà còn …',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
+ items:[
+  {w:'不但……而且……',p:'bùdàn…érqiě…',vi:'không những … mà còn …',hv:'bất đãn · nhi thả',form:'不但 + A，而且 + B',explain:'Liên từ nối hai ý tăng tiến. Dùng phổ biến trong khẩu ngữ và văn viết.'},
+  {w:'不仅……还……',p:'bùjǐn…hái…',vi:'không chỉ … mà còn …',hv:'bất cận · hoàn',form:'不仅 + A，还/也 + B',explain:'Liên từ nối hai ý tăng tiến, văn phong trang trọng hơn. Vế sau thường dùng 还 hoặc 也.'}],
+ deep:[
+  {core:'Nối hai ý theo mức độ tăng dần, ý sau mạnh hơn ý trước.',pos:'Liên từ nối hai vế.',patterns:['不但…而且…','不但…还…','不但…也…'],collocs:['不但好看，而且便宜','不但会说，而且会写'],style:'Trung tính, dùng rất phổ biến.',errors:['Đặt 不但 sau chủ ngữ thứ hai, làm vế sau lệch.']},
+  {core:'Cùng chức năng, văn phong trang trọng hơn; hay gặp trong văn viết, báo chí.',pos:'Liên từ nối hai vế.',patterns:['不仅…还…','不仅…也…','不仅…而且…'],collocs:['不仅如此','不仅是…还是…'],style:'Trang trọng, văn viết.',errors:['Dùng 不仅 trong câu thân mật thì nghe hơi cứng, không sai.']}],
+ same:['Cùng nghĩa, cùng cấu trúc hai vế.','Cả hai đều đi được với 还, 也, 而且.'],
+ scenes:[
+  {sit:'Đánh giá sản phẩm',cells:[c('这个手机不但好看，而且便宜。','Zhège shǒujī bùdàn hǎokàn, érqiě piányi.','Chiếc điện thoại này không những đẹp mà còn rẻ.','不但'),c('这个手机不仅好看，还很耐用。','Zhège shǒujī bùjǐn hǎokàn, hái hěn nàiyòng.','Chiếc điện thoại này không chỉ đẹp mà còn bền.','不仅')]},
+  {sit:'Năng lực của người',cells:[c('她不但会说英语，而且会说法语。','Tā bùdàn huì shuō Yīngyǔ, érqiě huì shuō Fǎyǔ.','Cô ấy không những nói tiếng Anh mà còn nói tiếng Pháp.','不但'),c('她不仅会说英语，还会说法语。','Tā bùjǐn huì shuō Yīngyǔ, hái huì shuō Fǎyǔ.','Cô ấy không chỉ nói tiếng Anh mà còn nói tiếng Pháp.','不仅')]},
+  {sit:'Báo cáo, thông tin khách quan',cells:[null,c('该公司不仅扩大了规模，还提高了效率。','Gāi gōngsī bùjǐn kuòdà le guīmó, hái tígāo le xiàolǜ.','Công ty này không chỉ mở rộng quy mô mà còn nâng cao hiệu suất.','不仅')]},
+  {sit:'Khẩu ngữ thân mật',cells:[c('你不但要学，还要练。','Nǐ bùdàn yào xué, hái yào liàn.','Bạn không những phải học mà còn phải luyện.','不但'),null]}],
+ replace:[
+  {ctx:'Nối hai ý tăng tiến trong câu thông thường',words:'不但 / 不仅',level:'full',explain:'Trong phần lớn câu thông thường, hai cặp có thể đổi cho nhau mà nghĩa không đổi. 不仅 hợp văn viết hơn.',before:c('他不但聪明，而且很努力。','Tā bùdàn cōngming, érqiě hěn nǔlì.','Anh ấy không những thông minh mà còn chăm chỉ.','不但'),after:c('他不仅聪明，还很努力。','Tā bùjǐn cōngming, hái hěn nǔlì.','Anh ấy không chỉ thông minh mà còn chăm chỉ.','不仅')}],
+ nonreplace:[
+  {ctx:'Vế sau phải là ý tăng tiến, không phải đối lập',kind:'nuance',bad:c('不但很贵，而且质量很差，所以我买了。','Bùdàn hěn guì, érqiě zhìliàng hěn chà, suǒyǐ wǒ mǎi le.','Không những đắt mà còn chất lượng kém, nên tôi mua (lạc ý).','不但'),good:c('虽然很贵，但是质量很好，所以我买了。','Suīrán hěn guì, dànshì zhìliàng hěn hǎo, suǒyǐ wǒ mǎi le.','Tuy đắt, nhưng chất lượng tốt nên tôi mua.','虽然'),why:'不但…而且 nối hai ý cùng chiều; ý đối lập dùng 虽然…但是. Câu gốc đổi ý nên không hợp.'},
+  {ctx:'Chủ ngữ ở hai vế khác nhau',kind:'grammar',bad:c('他不但我会说汉语。','Tā bùdàn wǒ huì shuō Hànyǔ.','Anh ấy không những tôi biết nói tiếng Trung. (sai)','不但'),good:c('不但他会说汉语，我也会。','Bùdàn tā huì shuō Hànyǔ, wǒ yě huì.','Không những anh ấy biết tiếng Trung, tôi cũng biết.','不但'),why:'不但 đứng ngay trước vế có chủ ngữ hoặc đứng trước chủ ngữ; đặt sai vị trí làm câu lỗi.'}],
+ notes:['Hai cặp gần như đổi cho nhau được. 不仅 trang trọng hơn; 不但 thân mật hơn. Chú ý vị trí đặt của 不但/不仅 ở trước chủ ngữ hoặc trước động từ.']},
+{id:'cmp-chule-zhiwai',type:'struct',updated:'2026-12-08',summary:'除了……以外…… và 除……之外……: ngoài … ra',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
+ items:[
+  {w:'除了……以外……',p:'chúle…yǐwài…',vi:'ngoài … ra …',hv:'trừ liễu · dĩ ngoại',form:'除了 + A (以外)，B 都/还/也 …',explain:'Nêu một trường hợp được tách ra; vế sau nói về phần còn lại hoặc thêm vào.'},
+  {w:'除……之外……',p:'chú…zhī wài…',vi:'ngoài … ra (văn viết)',hv:'trừ · chi ngoại',form:'除 + A + 之外，B 都/还/也 …',explain:'Cùng nghĩa, văn phong trang trọng; 之外 thường bỏ 了 và đi với 除.'}],
+ deep:[
+  {core:'Loại trừ hoặc bổ sung: ngoài A ra thì còn gì khác.',pos:'Giới từ / cụm giới từ.',patterns:['除了…以外，都…','除了…以外，还…','除了…，也…'],collocs:['除了他以外','除了英语以外'],style:'Khẩu ngữ và văn viết đều dùng.',errors:['Dùng sai với 都 khi ý là bổ sung: nên dùng 还 hoặc 也.']},
+  {core:'Văn viết của 除了…以外.',pos:'Giới từ.',patterns:['除…之外，都…','除…之外，还…'],collocs:['除此之外','除…之外别无他法'],style:'Trang trọng.',errors:['Dùng 除…之外 trong khẩu ngữ hằng ngày, nghe cứng.']}],
+ same:['Cùng nghĩa, cùng cấu trúc hai vế.'],
+ scenes:[
+  {sit:'Loại trừ: ai đó không đến',cells:[c('除了他以外，大家都来了。','Chúle tā yǐwài, dàjiā dōu lái le.','Ngoài anh ấy ra, mọi người đều đến.','除了'),c('除他之外，大家都来了。','Chú tā zhī wài, dàjiā dōu lái le.','Ngoài anh ấy ra, mọi người đều đến (văn viết).','之外')]},
+  {sit:'Bổ sung: biết thêm một ngôn ngữ',cells:[c('除了英语以外，他还会法语。','Chúle Yīngyǔ yǐwài, tā hái huì Fǎyǔ.','Ngoài tiếng Anh, anh ấy còn biết tiếng Pháp.','除了'),c('除英语之外，他还会法语。','Chú Yīngyǔ zhī wài, tā hái huì Fǎyǔ.','Ngoài tiếng Anh ra, anh ấy còn biết tiếng Pháp.','之外')]},
+  {sit:'Phương án khác',cells:[c('除了这个办法以外，没有别的选择。','Chúle zhège bànfǎ yǐwài, méiyǒu bié de xuǎnzé.','Ngoài cách này ra không còn lựa chọn nào khác.','除了'),null]},
+  {sit:'Văn bản trang trọng',cells:[null,c('除此之外，我们还需要准备其他材料。','Chú cǐ zhī wài, wǒmen hái xūyào zhǔnbèi qítā cáiliào.','Ngoài ra, chúng tôi còn cần chuẩn bị các tài liệu khác.','之外')]}],
+ replace:[
+  {ctx:'Loại trừ hoặc bổ sung trong câu thường',words:'除了……以外 / 除……之外',level:'full',explain:'Trong phần lớn câu, hai cấu trúc đổi được cho nhau. 以外 dùng nhiều hơn trong khẩu ngữ; 之外 trang trọng.',before:c('除了周末以外，我每天都上班。','Chúle zhōumò yǐwài, wǒ měitiān dōu shàngbān.','Ngoài cuối tuần ra, ngày nào tôi cũng đi làm.','除了'),after:c('除周末之外，我每天都上班。','Chú zhōumò zhī wài, wǒ měitiān dōu shàngbān.','Ngoài cuối tuần ra, ngày nào tôi cũng đi làm.','之外')}],
+ nonreplace:[
+  {ctx:'Bổ sung thì không dùng 都',kind:'grammar',bad:c('除了英语以外，他都会法语。','Chúle Yīngyǔ yǐwài, tā dōu huì Fǎyǔ.','Ngoài tiếng Anh, anh ấy đều biết tiếng Pháp (sai logic).','除了'),good:c('除了英语以外，他还会法语。','Chúle Yīngyǔ yǐwài, tā hái huì Fǎyǔ.','Ngoài tiếng Anh, anh ấy còn biết tiếng Pháp.','除了'),why:'Khi là bổ sung thêm, vế sau dùng 还 hoặc 也; 都 dùng khi nói phần còn lại đều như nhau.'},
+],
+ notes:['Khẩu ngữ: 除了…以外. Văn viết: 除…之外. Muốn nói phần còn lại đều như nhau, dùng 都; muốn nói thêm, dùng 还 hoặc 也.']},
 {id:'cmp-rengran-yiran-haishi',type:'struct',updated:'2026-12-08',summary:'仍然, 依然 và 还是: vẫn',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
  items:[
   {w:'仍然',p:'réngrán',vi:'vẫn (trung tính)',hv:'nhưng nhiên',form:'仍然 + động từ / tính từ',explain:'Phó từ chỉ trạng thái không đổi so với trước. Dùng được trong khẩu ngữ và văn viết.'},
@@ -741,45 +746,6 @@ window.HSK_CMP=[
  nonreplace:[
   {ctx:'Lời khuyên "nên là"',kind:'grammar',bad:c('这么晚了，仍然明天再去吧。','Zhème wǎn le, réngrán míngtiān zài qù ba.','Muộn thế này, vẫn mai hãy đi (không tự nhiên, sai cấu trúc).','仍然'),good:c('这么晚了，还是明天再去吧。','Zhème wǎn le, háishi míngtiān zài qù ba.','Muộn thế này, hay là mai hãy đi.','还是'),why:'还是…吧 là cấu trúc khuyên; 仍然 không dùng cho nghĩa này.'},
   {ctx:'Miêu tả văn chương',kind:'nuance',bad:c('他依然在努力工作。','Tā yīrán zài nǔlì gōngzuò.','Anh ấy vẫn đang nỗ lực làm việc (nghe văn chương hơn bình thường).','依然'),good:c('他仍然在努力工作。','Tā réngrán zài nǔlì gōngzuò.','Anh ấy vẫn đang nỗ lực làm việc.','仍然'),why:'Trong khẩu ngữ, 仍然 tự nhiên hơn; 依然 dùng khi muốn sắc thái văn chương.'}],
- notes:['Vẫn trung tính: 仍然. Văn chương, miêu tả: 依然. Lời khuyên "nên là", hoặc chọn lựa: 还是.']},
-
-{id:'cmp-yibian-youyou',type:'struct',updated:'2026-12-08',summary:'一边……一边…… và 又……又……: vừa … vừa …',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
- items:[
-  {w:'一边……一边……',p:'yìbiān…yìbiān…',vi:'vừa … vừa … (hai hành động cùng lúc)',hv:'nhất biên · nhất biên',form:'一边 + động từ 1，一边 + động từ 2',explain:'Hai hành động diễn ra cùng lúc. Cả hai vế đều là động từ.'},
-  {w:'又……又……',p:'yòu…yòu…',vi:'vừa … vừa … (hai tính chất, trạng thái)',hv:'hựu · hựu',form:'又 + tính từ 1 / động từ 1，又 + tính từ 2 / động từ 2',explain:'Hai tính chất hoặc trạng thái cùng tồn tại. Thường dùng với tính từ hoặc động từ chỉ trạng thái.'}],
- deep:[
-  {core:'Hai hành động làm song song.',pos:'Cụm liên từ hai vế.',patterns:['一边…一边…','一边…，一边…'],collocs:['一边吃一边说','一边走一边聊'],style:'Trung tính, khẩu ngữ và văn viết.',errors:['Dùng 一边 với tính từ, như "一边好吃一边便宜", câu sai.']},
-  {core:'Hai tính chất cùng tồn tại; thường mô tả sự vật, con người.',pos:'Cụm phó từ hai vế.',patterns:['又…又…','又…又…（形容词）'],collocs:['又好吃又便宜','又大又亮','又累又饿'],style:'Khẩu ngữ, miêu tả.',errors:['Dùng 又…又 với hai hành động song song, cần 一边.']}],
- same:['Đều diễn đạt hai ý cùng xảy ra hoặc cùng tồn tại.','Cả hai đều lặp hai vế cùng cấu trúc.'],
- scenes:[
-  {sit:'Hai việc làm cùng lúc',cells:[c('他一边吃饭，一边看电视。','Tā yìbiān chīfàn, yìbiān kàn diànshì.','Anh ấy vừa ăn cơm vừa xem ti vi.','一边'),null]},
-  {sit:'Món ăn có hai đặc điểm',cells:[null,c('这家店的菜又好吃又便宜。','Zhè jiā diàn de cài yòu hǎochī yòu piányi.','Món ăn ở quán này vừa ngon vừa rẻ.','又')]},
-  {sit:'Đi lại vừa làm việc khác',cells:[c('她一边走路，一边打电话。','Tā yìbiān zǒulù, yìbiān dǎ diànhuà.','Cô ấy vừa đi vừa gọi điện thoại.','一边'),null]},
-  {sit:'Mô tả người, vật có hai tính chất',cells:[null,c('房间又大又亮。','Fángjiān yòu dà yòu liàng.','Căn phòng vừa rộng vừa sáng.','又')]}],
- replace:[],
- nonreplace:[
-  {ctx:'Hai tính chất không dùng 一边',kind:'grammar',bad:c('这家店的菜一边好吃一边便宜。','Zhè jiā diàn de cài yìbiān hǎochī yìbiān piányi.','Món ăn quán này vừa ngon vừa rẻ (sai cấu trúc).','一边'),good:c('这家店的菜又好吃又便宜。','Zhè jiā diàn de cài yòu hǎochī yòu piányi.','Món ăn ở quán này vừa ngon vừa rẻ.','又'),why:'一边 chỉ hành động song song; tính chất cùng tồn tại dùng 又…又.'},
-  {ctx:'Hai hành động song song',kind:'unnatural',bad:c('他又吃饭又看电视。','Tā yòu chīfàn yòu kàn diànshì.','Anh ấy vừa ăn cơm vừa xem ti vi (không tự nhiên).','又'),good:c('他一边吃饭，一边看电视。','Tā yìbiān chīfàn, yìbiān kàn diànshì.','Anh ấy vừa ăn cơm vừa xem ti vi.','一边'),why:'Hai hành động làm cùng lúc dùng 一边…一边; 又…又 thường dành cho tính chất.'}],
- notes:['Hai hành động song song: 一边…一边…. Hai tính chất, trạng thái: 又…又….']},
-
-{id:'cmp-yueyue-yuefa',type:'struct',updated:'2026-12-08',summary:'越来越 và 越发: ngày càng … hơn',source:'Claude biên soạn – chưa xác minh bởi giáo viên',
- items:[
-  {w:'越来越',p:'yuèláiyuè',vi:'ngày càng',hv:'việt lai việt',form:'越来越 + tính từ / động từ (xu hướng theo thời gian)',explain:'Phó từ chỉ xu hướng tăng dần theo thời gian. Dùng rất phổ biến trong khẩu ngữ.'},
-  {w:'越发',p:'yuèfā',vi:'càng thêm; càng … hơn',hv:'việt phát',form:'越发 + tính từ / động từ (nhấn mạnh mức độ)',explain:'Phó từ, văn viết, nhấn mạnh mức độ càng thêm do hoàn cảnh; thường gắn với cảm xúc.'}],
- deep:[
-  {core:'Tăng dần theo thời gian, mô tả xu hướng.',pos:'Phó từ.',patterns:['越来越 + 形容词','越来越 + 动词','越来越…了'],collocs:['越来越好','越来越多','越来越忙'],style:'Khẩu ngữ, rất phổ biến.',errors:['Dùng 越来越 với mốc hay một lần, không phải xu hướng.']},
-  {core:'Càng thêm, nhấn mạnh mức độ do một hoàn cảnh hoặc cảm xúc; văn viết.',pos:'Phó từ.',patterns:['越发 + 形容词','越发 + 动词'],collocs:['越发动人','越发明显','越发想念'],style:'Văn viết, cảm xúc.',errors:['Dùng 越发 trong câu hỏi về xu hướng đời thường, nghe văn chương.']}],
- same:['Đều chỉ mức độ tăng dần.','Đều đi với tính từ hoặc động từ chỉ trạng thái.'],
- scenes:[
-  {sit:'Xu hướng thời tiết',cells:[c('天气越来越冷了。','Tiānqì yuèláiyuè lěng le.','Thời tiết ngày càng lạnh.','越来越'),null]},
-  {sit:'Cảm xúc tăng dần trong văn viết',cells:[null,c('月色下，她的容颜越发动人。','Yuè sè xià, tā de róngyán yuèfā dòngrén.','Dưới ánh trăng, dung nhan cô ấy càng thêm xúc động.','越发')]},
-  {sit:'Khả năng tăng dần',cells:[c('他的汉语越来越好。','Tā de Hànyǔ yuèláiyuè hǎo.','Tiếng Trung của anh ấy ngày càng tốt.','越来越'),null]},
-  {sit:'Nhớ nhung càng nhiều hơn',cells:[null,c('离家越久，我越发想念家乡。','Lí jiā yuè jiǔ, wǒ yuèfā xiǎngniàn jiāxiāng.','Càng xa nhà lâu, tôi càng nhớ quê hương hơn.','越发')]}],
- replace:[
-  {ctx:'Mức độ tăng, có sắc thái cảm xúc',words:'越来越 / 越发',level:'partial',explain:'Khi nói về cảm xúc, hai từ có thể thay nhau; 越发 nghe văn chương và nhấn mức độ hơn. Với xu hướng thời gian, dùng 越来越.',before:c('她越来越想家了。','Tā yuèláiyuè xiǎng jiā le.','Cô ấy ngày càng nhớ nhà.','越来越'),after:c('她越发想家了。','Tā yuèfā xiǎng jiā le.','Cô ấy càng thêm nhớ nhà.','越发')}],
- nonreplace:[
-  {ctx:'Xu hướng theo thời gian trong khẩu ngữ',kind:'unnatural',bad:c('天气越发冷了。','Tiānqì yuèfā lěng le.','Thời tiết càng thêm lạnh (nghe văn chương, không tự nhiên trong khẩu ngữ).','越发'),good:c('天气越来越冷了。','Tiānqì yuèláiyuè lěng le.','Thời tiết ngày càng lạnh.','越来越'),why:'Xu hướng thời gian đời thường dùng 越来越; 越发 nghe như miêu tả cảm xúc.'},
-  {ctx:'Cấu trúc 越…越…',kind:'grammar',bad:c('越发努力，越发进步。','Yuèfā nǔlì, yuèfā jìnbù.','Càng cố gắng, càng tiến bộ (sai cấu trúc ở đây).','越发'),good:c('越努力，越进步。','Yuè nǔlì, yuè jìnbù.','Càng cố gắng càng tiến bộ.','越'),why:'Cấu trúc 越…越… dùng riêng, không dùng 越发 trong vế đầu.'}],
- notes:['Xu hướng theo thời gian, khẩu ngữ: 越来越. Mức độ tăng, văn viết, cảm xúc: 越发.']}
+ notes:['Vẫn trung tính: 仍然. Văn chương, miêu tả: 依然. Lời khuyên "nên là", hoặc chọn lựa: 还是.']}
 ];
 })();
