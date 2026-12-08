@@ -2265,7 +2265,8 @@ function aiVi(o,ced){if(!o)return '';
  const segs=vi.split(/\s*;\s*/).filter(Boolean).length;
  if(senses>=2&&segs<2)return '';
  return vi}
-async function awCheck(edit){if(AW.busy)return;const raw=$('#awin').value.split(/[\n,，、;；\s]+/).map(s=>s.trim()).filter(Boolean);
+/* Mỗi lần tra/sửa có một mã lượt; lượt cũ dừng sau lần gọi AI hiện tại, không ghi đè lượt mới. Không còn bỏ qua khi đang bận. */
+async function awCheck(edit){const my=AW.run=(AW.run||0)+1;const raw=$('#awin').value.split(/[\n,，、;；\s]+/).map(s=>s.trim()).filter(Boolean);
  if(!raw.length){toast('Hãy nhập ít nhất một từ.');return}
  const uniq=[...new Set(raw)].slice(0,30);AW.busy=true;$('#awgo').disabled=true;$('#awst').textContent='Đang tải từ điển CC-CEDICT…';
  const ok=await new Promise(r=>cedLoad(r));
@@ -2286,12 +2287,12 @@ async function awCheck(edit){if(AW.busy)return;const raw=$('#awin').value.split(
   it.d=d;it.sel=it.state!=='none';return it});
  awRender();
  const use=$('#awai').checked,todo=AW.items.filter(it=>['new','miss','edit','none'].includes(it.state)&&it.d&&aiNeeds(it.d));
- if(use&&todo.length){for(let k=0;k<todo.length;k++){const it=todo[k];$('#awst').textContent='AI đang soạn '+(k+1)+'/'+todo.length+': '+it.h+'…';it.ai='run';awRender();
+ if(use&&todo.length){for(let k=0;k<todo.length&&AW.run===my;k++){const it=todo[k];$('#awst').textContent='AI đang soạn '+(k+1)+'/'+todo.length+': '+it.h+'…';it.ai='run';awRender();
    const r=await aiFill(it.h,it.d,it.ced);if(r.err){it.ai='err';it.aierr=r.err;awRender();if(/kết nối/.test(r.err)){todo.slice(k+1).forEach(x=>{x.ai='err';x.aierr=r.err});break}continue}
    it.aiProp=await aiWithFallback(it,r.o);applyAI(it,it.aiProp);
    if(r.cryp&&!/crypto/i.test(it.d.topic||'')){it.d.topic=(it.d.topic?it.d.topic+', ':'')+'Crypto & Trading'}
    it.ai='ok';if(!Object.keys(it.aiProp).length)it.aierr='AI chưa đề xuất được nội dung hợp lệ: '+(it.aiWhyTxt||aiWhy(r.o))+'. Người học tự điền nếu cần.';awRender()}}
- $('#awst').textContent=AW.items.length+' từ đã kiểm tra.'+(use?'':' (Đang tắt AI: nghĩa tiếng Việt và ví dụ của từ mới cần tự điền.)');AW.busy=false;$('#awgo').disabled=false;awRender()}
+ if(AW.run===my){$('#awst').textContent=AW.items.length+' từ đã kiểm tra.'+(use?'':' (Đang tắt AI: nghĩa tiếng Việt và ví dụ của từ mới cần tự điền.)');AW.busy=false;$('#awgo').disabled=false}awRender()}
 const STN={edit:['Đang sửa / bổ sung','st-learning'],have:['Đã có trong kho','st-known'],miss:['Thiếu thông tin','st-learning'],new:['Từ mới đã tra cứu','st-new'],none:['Không tìm thấy dữ liệu đáng tin cậy','st-hard'],trad:['Cần nhập chữ giản thể','st-hard'],bad:['Không hợp lệ','st-hard'],saved:['Đã lưu','st-known'],skip:['Đã bỏ qua','']};
 /* Nhãn độ tin cậy cho từng trường: dict = nguồn từ điển cụ thể; int = kho nội bộ chưa rõ nguồn; ai = AI tạo, chưa xác minh; unk = chưa xác định nguồn */
 function tierOf(s){if(!s)return null;
