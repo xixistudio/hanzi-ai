@@ -1186,7 +1186,7 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
   <div class="gseg" id="gseg" role="tablist" aria-label="Mục Ngữ pháp">
     <button role="tab" data-g="hsk" aria-selected="true" aria-controls="gHSK"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>Ngữ pháp HSK</button>
     <button role="tab" data-g="cmp" aria-selected="false" aria-controls="gCmp"><img src="assets/phan-biet/icon_balance_scale.png" width="24" height="24" alt="">Phân biệt</button>
-    <button role="tab" data-g="syn" aria-selected="false" aria-controls="gCmp">Dùng thay nhau</button>
+    <button role="tab" data-g="syn" aria-selected="false" aria-controls="gCmp">Gần nghĩa</button>
   </div>
   <div id="gHSK" role="tabpanel">
   <div class="card">
@@ -3586,7 +3586,7 @@ function setTab(t){const cmp=t==='cmp'||t==='syn',ds=t==='syn'?'syn':'cmp';
  q('#gHSK').hidden=t!=='hsk';q('#gCmp').hidden=!cmp;
  document.querySelectorAll('#gseg button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.g===t)));
  if(cmp){const h=q('#cmpHome h2'),pp=q('#cmpHome .cmp-head p');
-  if(h)h.textContent=ds==='syn'?'Dùng thay nhau':'Phân biệt từ & cấu trúc';
+  if(h)h.textContent=ds==='syn'?'Gần nghĩa':'Phân biệt từ & cấu trúc';
   if(pp)pp.textContent=ds==='syn'?'Các từ và cấu trúc gần như thay được cho nhau. Ghi chú những chỗ vẫn khác biệt.':'Hiểu rõ điểm giống, khác nhau và cách dùng trong từng ngữ cảnh.';
   C.open?view():list()}}
 
