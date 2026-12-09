@@ -2718,6 +2718,25 @@ main>section,body.wide main>section{max-width:none!important}
  #speak .spktoc b{display:none}#speak .spktoc a{flex:none;white-space:nowrap;border:1px solid var(--sLn);border-radius:99px;padding:6px 12px}
  #speak .spktoc a.on{border-color:var(--sAc)}}
 @media(max-width:760px){#speak .spkban2{padding:8px 16px}#speak .spkban2 h2{font-size:1.5rem}#speak .spkbp{width:76px;height:76px}#speak .spkgrid{grid-template-columns:1fr}#speak .spkdet{padding:12px}#speak .spkhi{display:none}#speak .spkhp{width:72px;height:72px}#speak .spkh{font-size:1.25rem}#speak .spkfoot img{display:none}#speak .spkpn{max-width:none}}
+/* Luyện nói: bảng xanh lớp học */
+#speak .spkban2{position:relative;overflow:visible;background:linear-gradient(135deg,#3b6357,#2f5148);border:10px solid #c8a27a;border-radius:18px;padding:16px 26px 18px;margin:0 0 30px;color:#f4f7f2;box-shadow:0 10px 24px rgba(80,60,40,.22),inset 0 0 40px rgba(0,0,0,.18);min-height:118px}
+#speak .spkbk{color:#ffe9a8}
+#speak .spkban2 h2{color:#fff;font-family:"Segoe Print","Comic Sans MS",system-ui,cursive;letter-spacing:.01em}
+#speak .spkban2 p{color:#e4efe8!important;font-weight:400}
+#speak .spkbp{position:relative;z-index:2;width:170px;height:170px;margin:-38px 0 -44px}
+#speak .spkledge{position:absolute;left:-10px;right:-10px;bottom:-24px;height:12px;background:#b98f66;border-radius:0 0 8px 8px;box-shadow:0 4px 8px rgba(80,60,40,.18)}
+#speak .spkch{position:absolute;font:700 2.4rem/1 serif;color:rgba(255,255,255,.18);pointer-events:none}
+#speak .spkch.c1{right:300px;top:10px}#speak .spkch.c2{right:240px;top:66px;font-size:1.8rem}#speak .spkch.c3{right:370px;top:74px;font-size:1.7rem}
+#speak .spknote{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;padding:10px 14px;border-left:4px solid #f0b429;background:#fff6dc;border-radius:0 12px 12px 0;font-size:.9rem;color:#5b4a1e}
+#speak .spknote svg{flex:none;width:22px;height:22px;fill:#ffd45c;stroke:#b9770e;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;margin-top:1px}
+#speak .spknote mark{background:linear-gradient(transparent 55%,#ffd45c 55%);color:inherit;font-weight:700;padding:0 2px}
+:root[data-theme=dark] #speak .spkban2{background:linear-gradient(135deg,#2c4a41,#243d36);border-color:#8a6c4b}
+:root[data-theme=dark] #speak .spkledge{background:#7a5d40}
+:root[data-theme=dark] #speak .spknote{background:#3a3220;color:#f0e2b8;border-left-color:#d9a21f}
+:root[data-theme=dark] #speak .spknote svg{fill:#7a5f14;stroke:#ffd45c}
+:root[data-theme=dark] #speak .spknote mark{background:linear-gradient(transparent 55%,#8a6a12 55%)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #speak .spkban2{background:linear-gradient(135deg,#2c4a41,#243d36);border-color:#8a6c4b}:root:not([data-theme=light]) #speak .spkledge{background:#7a5d40}:root:not([data-theme=light]) #speak .spknote{background:#3a3220;color:#f0e2b8;border-left-color:#d9a21f}:root:not([data-theme=light]) #speak .spknote svg{fill:#7a5f14;stroke:#ffd45c}:root:not([data-theme=light]) #speak .spknote mark{background:linear-gradient(transparent 55%,#8a6a12 55%)}}
+@media(max-width:760px){#speak .spkban2{padding:12px 14px 14px;border-width:7px;min-height:0}#speak .spkban2 h2{font-size:1.45rem}#speak .spkbp{width:96px;height:96px;margin:-20px -4px -22px 0}#speak .spkch{display:none}#speak .spknote{font-size:.84rem}}
 @media(prefers-reduced-motion:reduce){#speak *{transition:none!important;scroll-behavior:auto!important}}
 /* Luyện nghe: mascot gấu */
 #dict .lnartb,#dict img.lnart{width:130px;height:130px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(124,100,190,.2))}
@@ -5481,8 +5500,8 @@ function home(){
  const chips=['all',3,4,5,6].map(v=>'<button class="spkchip" data-lv="'+v+'" aria-pressed="'+(String(v)===String(spkLv))+'">'+(v==='all'?'Tất cả':'HSK '+v)+'</button>').join('');
  let n=0,stg=STAGES.map(S=>{const items=L.map((l,k)=>[l,k]).filter(([l])=>S.ord.includes(l.order)&&(spkLv==='all'||(l.levels||[]).includes(+spkLv)));n+=items.length;
   return items.length?'<section class="spkst-'+S.k+' spkstage"><h3 class="spkstg"><b>'+S.t+'</b><span>'+E(S.n)+'</span></h3><div class="spkgrid">'+items.map(([l,k])=>'<button class="spkcard" data-i="'+k+'"><img class="spkic" src="'+AS+(ICON[l.order]||'decor-star-sparkles')+'.png" alt="" width="52" height="52"><span class="spkn">BÀI '+l.order+'</span><span class="spkt">'+E(l.title.replace(/^Bài\s*\d+\.\s*/,''))+'</span><span class="spkg">'+E(blurb(l))+'</span><span class="spktags"><span class="tag spklv">'+E(lvTxt(l))+'</span><span class="spkrv" title="'+E(l.reviewStatus||'')+'">'+E(reviewShort(l.reviewStatus))+'</span></span></button>').join('')+'</div></section>':''}).join('');
- q('#spkhome').innerHTML='<header class="spkban2"><div class="spkbt"><span class="spkbk">HANZI AI · Luyện nói 口语</span><h2>Speaking Classroom</h2><p class="slg">Từng câu cất tiếng, từng chút tự tin.</p></div><img class="spkbp" src="'+AS+'panda-welcome.png" alt="" width="124" height="124"></header>'
-  +'<p class="spknote">Lý thuyết thi nói HSK 3.0 qua 10 bài: cấu trúc đề, kỹ năng nói nền và cách làm từng dạng bài. Bài nháp do Hanzi AI biên soạn, chưa phải tài liệu chính thức; mục có nhãn 🔎 cần người có chuyên môn xác nhận.</p>'
+ q('#spkhome').innerHTML='<header class="spkban2"><div class="spkbt"><span class="spkbk">Luyện nói · 口语</span><h2>Chạm ngõ thanh âm</h2><p class="slg">Từng câu cất tiếng, từng chút tự tin.</p></div><span class="spkch c1" aria-hidden="true">说</span><span class="spkch c2" aria-hidden="true">听</span><span class="spkch c3" aria-hidden="true">问</span><img class="spkbp" src="'+AS+'panda-welcome.png" alt="" width="170" height="170"><i class="spkledge" aria-hidden="true"></i></header>'
+  +'<p class="spknote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg><span>Lý thuyết thi nói HSK 3.0 qua 10 bài: cấu trúc đề, kỹ năng nói nền và cách làm từng dạng bài. Bài nháp do Hanzi AI biên soạn, <mark>chưa phải tài liệu chính thức</mark>; mục có nhãn 🔎 cần người có chuyên môn xác nhận.</span></p>'
   +'<div class="spkflt" role="group" aria-label="Lọc theo cấp HSK">'+chips+'<span class="spkcnt">'+n+' / '+L.length+' bài</span></div>'+(n?stg:'<p class="spkempty">Không có bài nào cho cấp này.</p>');
  q('#spkhome').querySelectorAll('.spkcard').forEach(b=>b.onclick=()=>open(+b.dataset.i));
  q('#spkhome').querySelectorAll('.spkchip').forEach(b=>b.onclick=()=>{spkLv=b.dataset.lv;home()})}
