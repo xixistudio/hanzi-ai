@@ -2619,6 +2619,22 @@ main>section,body.wide main>section{max-width:none!important}
 #grammar .grtop+#gHSK{margin-top:0}
 @media(max-width:760px){#grammar .grtop{padding:12px 12px 30px 30px;border-radius:18px}#grammar .grtop:before{left:20px}#grammar .grh{min-height:0;gap:8px}#grammar .grh-i{width:52px;height:52px}#grammar .grh h2{font-size:1.45rem}#grammar .grh-p{width:112px;height:112px;margin:-14px -6px -20px 0}#grammar .gseg{display:grid;width:100%;grid-template-columns:repeat(3,1fr);gap:6px}#grammar .gseg button{flex-direction:column;justify-content:center;gap:2px;min-width:0;min-height:0;padding:8px 4px;text-align:center;font-size:.8rem;border-radius:14px}#grammar .gseg button img{display:block;width:34px;height:34px}#grammar .gseg button span{display:none}#gHSK .gh-bar{margin:-20px 8px 12px}}
 @media(prefers-reduced-motion:reduce){#grammar *{transition:none!important}}
+/* Chiết tự: đầu trang tím nhạt + ô tập viết */
+#hz .hztop{--zl:#d8cdf6;position:relative;overflow:hidden;background:linear-gradient(135deg,#f1eafc 0%,#f6effb 60%,#fbeaf2 100%);border-radius:22px;padding:22px 26px 20px;margin:0 0 14px;box-shadow:0 8px 22px rgba(111,82,207,.1)}
+#hz .hztop:before{content:"字";position:absolute;right:-8px;top:-30px;width:170px;height:170px;border:3px solid var(--zl);border-radius:14px;background:linear-gradient(var(--zl),var(--zl)) center/100% 2px no-repeat,linear-gradient(var(--zl),var(--zl)) center/2px 100% no-repeat;opacity:.75;display:flex;align-items:center;justify-content:center;font:700 120px/1 serif;color:var(--zl);pointer-events:none}
+:root[data-theme=dark] #hz .hztop{--zl:#4a4170;background:linear-gradient(135deg,#2c2845 0%,#322b4a 60%,#41293f 100%)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #hz .hztop{--zl:#4a4170;background:linear-gradient(135deg,#2c2845 0%,#322b4a 60%,#41293f 100%)}}
+#hz .hztop .hah{position:relative;z-index:1;padding:0;margin:0 0 16px;gap:20px}
+#hz .hztop .hah-k{color:var(--lav)}
+#hz .hztop .hah h2{font-size:2.2rem}
+#hz .hztop .hah-m{background:var(--card);box-shadow:0 4px 12px rgba(80,60,140,.12)}
+#hz .hah-pw{position:relative;width:170px;height:150px;margin:-22px 0 -20px}
+#hz .hah-pw .hah-p{width:170px;height:170px;position:absolute;left:0;top:-6px}
+#hz .hah-pw .hah-lp{position:absolute;right:-6px;bottom:18px;width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 3px 4px rgba(64,59,80,.18))}
+#hz .hztop .gs{position:relative;z-index:1;margin:0;background:var(--card);border:1.5px solid color-mix(in srgb,var(--lav) 25%,var(--line));padding:5px 6px 5px 20px;min-height:56px}
+#hz .hztop .gs .btn{background:var(--lav);color:var(--on);padding:12px 26px}
+#hz .hztop .gs .btn:hover{background:color-mix(in srgb,var(--lav) 88%,#000)}
+@media(max-width:900px){#hz .hztop{padding:14px 14px 14px;border-radius:18px}#hz .hztop:before{width:110px;height:110px;font-size:76px;right:-10px;top:-20px}#hz .hztop .hah h2{font-size:1.55rem}#hz .hah-pw{width:92px;height:84px;margin:-8px 0 -8px}#hz .hah-pw .hah-p{width:92px;height:92px;top:-4px}#hz .hah-pw .hah-lp{width:36px;height:36px;bottom:6px;right:-4px}}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -3050,8 +3066,8 @@ main>section,body.wide main>section{max-width:none!important}
 
 
 <section id="hz" hidden>
-  <header class="hah"><div class="hah-t"><span class="hah-k">Góc khám phá chữ Hán · 汉字</span><h2>Little Hanzi Explorer</h2><p class="slg">Trong một con chữ, ẩn ngàn câu chuyện.</p></div><div class="hah-m" id="hzmeta" aria-live="polite"></div><img class="hah-p" src="assets/writing-atelier/panda-welcome.png" alt="" width="104" height="104"></header>
-  <form class="gs" id="gs" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gsq" class="zh" placeholder="Tra chữ Hán…" aria-label="Tra chữ Hán (Chiết tự)" autocomplete="off"><button class="btn" type="submit">Tra cứu</button></form>
+  <div class="hztop"><header class="hah"><div class="hah-t"><span class="hah-k">Góc khám phá chữ Hán · 汉字</span><h2>Bảo tàng chữ Hán</h2><p class="slg">Trong một con chữ, ẩn ngàn câu chuyện.</p></div><div class="hah-m" id="hzmeta" aria-live="polite"></div><div class="hah-pw"><img class="hah-p" src="assets/grammar/pandas-256/panda-thinking.png" alt="" width="170" height="170"><img class="hah-lp" src="assets/phan-biet/icon_magnifier.png" alt="" width="64" height="64"></div></header>
+  <form class="gs" id="gs" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gsq" class="zh" placeholder="Tra chữ Hán…" aria-label="Tra chữ Hán (Chiết tự)" autocomplete="off"><button class="btn" type="submit">Tra cứu</button></form></div>
   <div id="hzbody"></div>
 </section>
 <section id="speak" hidden>
