@@ -2635,6 +2635,32 @@ main>section,body.wide main>section{max-width:none!important}
 #hz .hztop .gs .btn{background:var(--lav);color:var(--on);padding:12px 26px}
 #hz .hztop .gs .btn:hover{background:color-mix(in srgb,var(--lav) 88%,#000)}
 @media(max-width:900px){#hz .hztop{padding:14px 14px 14px;border-radius:18px}#hz .hztop:before{width:110px;height:110px;font-size:76px;right:-10px;top:-20px}#hz .hztop .hah h2{font-size:1.55rem}#hz .hah-pw{width:92px;height:84px;margin:-8px 0 -8px}#hz .hah-pw .hah-p{width:92px;height:92px;top:-4px}#hz .hah-pw .hah-lp{width:36px;height:36px;bottom:6px;right:-4px}}
+/* Luyện nghe: Đài phát thanh tí hon (cassette) */
+#dict .lnban{position:relative;overflow:hidden;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;padding:18px 28px!important;background:linear-gradient(135deg,#ffe9c9,#ffd9e6);border:0;box-shadow:0 8px 22px rgba(200,120,100,.18)}
+:root[data-theme=dark] #dict .lnban{background:linear-gradient(135deg,#3b3040,#3a2a3e)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #dict .lnban{background:linear-gradient(135deg,#3b3040,#3a2a3e)}}
+#dict .lnban .lnov{position:relative;display:block;width:300px;height:112px;padding:0;border-radius:14px;background:#fff;border:3px solid #6b4f8f;box-shadow:0 5px 0 #d9b8c8}
+#dict .lnban .lnov .lnring{display:none}
+#dict .lnban .lnov:before,#dict .lnban .lnov:after{content:"";position:absolute;bottom:12px;width:62px;height:62px;border-radius:50%;background:#6b4f8f;border:6px dotted #fff;box-sizing:border-box;box-shadow:inset 0 0 0 18px #fff}
+#dict .lnban .lnov:before{left:26px}#dict .lnban .lnov:after{right:26px}
+#dict .lnban .lncm{position:static}
+#dict .lnban .lnov span#lnovs{position:absolute;left:18px;right:18px;top:12px;height:26px;display:flex;align-items:center;padding:0 12px;background:#ffe3ec;border-radius:6px;font-size:.8rem;font-weight:700;color:#8a4a68}
+#dict .lnban .lnov b#lnovt{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);background:#2a2540;color:#9bf0c4;font:700 1.05rem/1 ui-monospace,Menlo,monospace;padding:5px 10px;border-radius:6px;white-space:nowrap}
+:root[data-theme=dark] #dict .lnban .lnov{background:#2a2650;border-color:#b7a5e6;box-shadow:0 5px 0 #5a3f58}
+:root[data-theme=dark] #dict .lnban .lnov:before,:root[data-theme=dark] #dict .lnban .lnov:after{background:#b7a5e6;border-color:#2a2650;box-shadow:inset 0 0 0 18px #2a2650}
+:root[data-theme=dark] #dict .lnban .lnov span#lnovs{background:#4a3350;color:#f2a8bf}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #dict .lnban .lnov{background:#2a2650;border-color:#b7a5e6;box-shadow:0 5px 0 #5a3f58}:root:not([data-theme=light]) #dict .lnban .lnov:before,:root:not([data-theme=light]) #dict .lnban .lnov:after{background:#b7a5e6;border-color:#2a2650;box-shadow:inset 0 0 0 18px #2a2650}:root:not([data-theme=light]) #dict .lnban .lnov span#lnovs{background:#4a3350;color:#f2a8bf}}
+#dict .lnban .lnbk{display:block;font:800 .74rem/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#b04a7a}
+:root[data-theme=dark] #dict .lnban .lnbk{color:#f2a8bf}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #dict .lnban .lnbk{color:#f2a8bf}}
+#dict .lnbt h2{margin:6px 0 2px;font-size:2.1rem;font-weight:800;line-height:1.15;color:var(--lX)}
+#dict .lnbt .slg{margin:4px 0 0}
+#dict .lnban .lnart{width:170px;height:170px;max-height:none;margin:-24px 0 -26px;object-fit:contain}
+#dict .lnban .lnant{position:absolute;right:196px;top:-6px;width:3px;height:70px;background:#6b4f8f;transform:rotate(28deg);transform-origin:bottom;border-radius:2px;pointer-events:none}
+#dict .lnban .lnant:after{content:"";position:absolute;top:-6px;left:-4px;width:11px;height:11px;border-radius:50%;background:#ff7aa8}
+#dict .lnban .lnsw{position:absolute;right:232px;top:22px;color:#e0698f;font:700 1.4rem/1 serif;letter-spacing:-1px;pointer-events:none}
+@media(max-width:1100px){#dict .lnban{grid-template-columns:auto minmax(0,1fr) auto}#dict .lnban .lnart{display:block}}
+@media(max-width:760px){#dict .lnban{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"t a" "c c";gap:8px 10px;padding:12px 14px!important}#dict .lnban .lnbt{grid-area:t}#dict .lnban .lnart{grid-area:a;width:84px;height:84px;margin:-6px 0}#dict .lnban .lnov{grid-area:c;width:130px;height:62px;border-width:2px;box-shadow:0 3px 0 #d9b8c8}#dict .lnban .lnov:before,#dict .lnban .lnov:after{display:none}#dict .lnban .lnov span#lnovs{left:6px;right:6px;top:6px;height:18px;font-size:.62rem;padding:0 6px}#dict .lnban .lnov b#lnovt{bottom:8px;font-size:.8rem}#dict .lnbt h2{font-size:1.5rem}#dict .lnban .lnant,#dict .lnban .lnsw{display:none}}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -3025,9 +3051,10 @@ main>section,body.wide main>section{max-width:none!important}
 <section id="dict" hidden>
  <div id="lnhome">
   <div class="card lnban">
-    <img class="lnart" src="assets/listening/bear-256/bear-welcome.png" alt="Gấu trúc đeo tai nghe chào bạn" width="130" height="130">
-    <div class="lnbt"><h2>Luyện nghe <span class="zh">听力</span></h2><p class="slg">Một lời vừa đến, vạn ý dần thông.</p><p class="lnnote">Giọng người thật từ nguồn có giấy phép mở</p></div>
-    <div class="lnov"><div class="lnring" id="lnring"><span id="lnpct">0%</span></div><div><b id="lnovt">0/0 bài</b><span id="lnovs">đã hoàn thành</span></div></div>
+    <div class="lnov"><div class="lnring" id="lnring"><span id="lnpct">0%</span></div><div class="lncm"><span id="lnovs">đã hoàn thành</span><b id="lnovt">0/0 bài</b></div></div>
+    <div class="lnbt"><span class="lnbk">Luyện nghe · 听力</span><h2>Đài phát thanh tí hon</h2><p class="slg">Một lời vừa đến, vạn ý dần thông.</p><p class="lnnote">Giọng người thật từ nguồn có giấy phép mở</p></div>
+    <span class="lnant" aria-hidden="true"></span><span class="lnsw" aria-hidden="true">)))</span>
+    <img class="lnart" src="assets/listening/bear-256/bear-clap.png" alt="Gấu trúc đeo tai nghe vỗ tay" width="170" height="170">
   </div>
   <h3 class="lnh3">Chủ đề luyện nghe</h3>
   <div class="lngrid" id="lngrid"></div>
