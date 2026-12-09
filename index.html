@@ -2132,6 +2132,34 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 #dict #lnpx .lndone a{color:var(--lAd)}
 #dict .lncrumb .btn{padding:5px 12px}
 @media(max-width:1100px){#dict .lngrid{grid-template-columns:repeat(2,minmax(0,1fr))}#dict #lnpx .lnwrap,#dict #lnpx .lnwrap.hasyt{grid-template-columns:minmax(0,1fr)}#dict .hasyt .lndk-grid{grid-template-columns:minmax(0,1fr)}#dict .lnban{grid-template-columns:minmax(0,1fr) auto}#dict .lnart{display:none}}
+/* Luyện nghe: bố cục rộng, một trang */
+main>section#dict{max-width:none}
+.app:has(#dict:not([hidden])){grid-template-columns:minmax(0,1fr);max-width:1720px;padding-top:6px}
+.app:has(#dict:not([hidden])) .sb,.app:has(#dict:not([hidden])) .hero{display:none}
+#dict .lngrid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+#dict .lnlist{grid-template-columns:repeat(auto-fill,minmax(400px,1fr))}
+#dict #lnplay>.card{padding:0}
+#dict #lnplay .vback{margin-bottom:6px}
+#dict .lncrumb{margin:0 0 10px;padding:4px 6px 4px 16px}
+@media(min-width:1281px){
+#dict #lnpx .lnwrap,#dict #lnpx .lnwrap.hasyt{grid-template-columns:minmax(360px,.9fr) minmax(0,1.35fr) minmax(300px,.8fr);gap:14px;align-items:start}
+#dict #lnpx.noR .lnwrap{grid-template-columns:minmax(360px,.9fr) minmax(0,1.6fr)}
+#dict #lnpx .lnDeck{grid-column:auto;position:sticky;top:84px}
+#dict #lnpx .lnR{position:sticky;top:84px}
+#dict #lnpx .lncards{max-height:calc(100vh - 310px)}
+#dict .hasyt .lndk-grid{grid-template-columns:minmax(0,1fr)}
+#dict .lndk-main{gap:14px}
+#dict #lnpx .lndk-main .lnstart{width:80px;height:80px}#dict #lnpx .lndk-main .lnstart svg{width:34px;height:34px}
+#dict .lnwave{height:54px}
+#dict .lndk-grid{gap:12px}
+#dict #lnpx .lnDeck{padding:14px 16px 14px}
+#dict .lndk-top{margin-bottom:10px}
+#dict .lndk-act{margin-top:10px}
+#dict #lnpx .lndk-act .lnbig{padding:9px 14px;font-size:.86rem}
+#dict #lnpx .lndiff button{padding:8px 10px}
+#dict #lnpx .lndiff{gap:8px}
+#dict #lnpx .lnM{padding:14px 16px 16px}
+}
 /* Luyện nghe: mascot gấu */
 #dict .lnartb,#dict img.lnart{width:130px;height:130px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(124,100,190,.2))}
 #dict #lnpx .lnbearbar{display:flex;align-items:center;gap:14px;margin:-4px 0 14px;padding:6px 16px 6px 8px;border-radius:99px;background:var(--lL);min-height:64px}
