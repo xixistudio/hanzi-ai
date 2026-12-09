@@ -1465,6 +1465,227 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 .cmp-pn .cmp-edit{max-width:48%;text-align:left}
 .cmp-pn .cmp-edit span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cmp-blk .cmp-sb .cmp-zh{font-size:1.02rem}
+/* ===== Phân biệt: Kawaii Study Journal. Chỉ áp cho tab Phân biệt (data-ds=cmp); tab Gần nghĩa giữ nguyên. Asset: assets/phan-biet ===== */
+.pj-only,.pj-tape{display:none}
+#gCmp[data-ds=cmp]{--j-cream:#FFF9F0;--j-lav:#EDE4FA;--j-pur:#9272CC;--j-pt:#6C55AE;--j-pink:#FBE5ED;--j-mint:#E2F2E8;--j-but:#FFF0C9;--j-blue:#E5F0FC;--j-ink:#494151;--j-mute:#7D7788;--j-line:#E7DCF4;--j-paper:#FFFEFA;--j-mintt:#2F7455;--j-dot:rgba(146,114,204,.16);--j-ring:#E3D6F6;--j-ringb:#C9B6EA;--j-on:#fff;--j-sh:0 1px 0 rgba(146,114,204,.12),0 8px 16px -10px rgba(146,114,204,.45);--j-stk:0 0 0 2px #fff,0 2px 6px rgba(73,65,81,.22);
+ --w0:#EDE4FA;--w1:#E2F2E8;--w2:#FBE5ED;--w3:#FFF0C9;--w4:#E5F0FC;--wb0:#CDBDF0;--wb1:#B0DAC3;--wb2:#F4BCD0;--wb3:#F3D78C;--wb4:#B3D2F4;--wt0:#6C55AE;--wt1:#2F7455;--wt2:#B0456F;--wt3:#8A6417;--wt4:#2F66B5}
+:root[data-theme=dark] #gCmp[data-ds=cmp]{--j-cream:#27243d;--j-lav:#3b3566;--j-pur:#b79fee;--j-pt:#d0c3f7;--j-pink:#4b3649;--j-mint:#27443c;--j-but:#4c432a;--j-blue:#2a3b5d;--j-ink:#f0ebf8;--j-mute:#b3aec7;--j-line:#443f6e;--j-paper:#302d4d;--j-mintt:#93e0ba;--j-dot:rgba(190,170,240,.14);--j-ring:#3d3868;--j-ringb:#6a60a8;--j-on:#1d1838;--j-sh:0 1px 0 rgba(0,0,0,.25),0 8px 16px -10px rgba(0,0,0,.6);--j-stk:0 0 0 2px #4a4570,0 2px 6px rgba(0,0,0,.45);
+ --w0:#3b3566;--w1:#27443c;--w2:#4b3649;--w3:#4c432a;--w4:#2a3b5d;--wb0:#6b5fb0;--wb1:#3f7d66;--wb2:#a8607f;--wb3:#a58a3c;--wb4:#4a76b5;--wt0:#d0c3f7;--wt1:#93e0ba;--wt2:#f3a9c6;--wt3:#f0d58a;--wt4:#9cc4f5}
+#gCmp[data-ds=cmp] .cmp-wi0{--wf:var(--w0);--wbd:var(--wb0);--wt:var(--wt0)}
+#gCmp[data-ds=cmp] .cmp-wi1{--wf:var(--w1);--wbd:var(--wb1);--wt:var(--wt1)}
+#gCmp[data-ds=cmp] .cmp-wi2{--wf:var(--w2);--wbd:var(--wb2);--wt:var(--wt2)}
+#gCmp[data-ds=cmp] .cmp-wi3{--wf:var(--w3);--wbd:var(--wb3);--wt:var(--wt3)}
+#gCmp[data-ds=cmp] .cmp-wi4{--wf:var(--w4);--wbd:var(--wb4);--wt:var(--wt4)}
+#gCmp[data-ds=cmp] .cmp-cg1{--gc:var(--j-mint);--gt:var(--j-mintt);--tp:var(--wb1)}
+#gCmp[data-ds=cmp] .cmp-cg2{--gc:var(--j-but);--gt:var(--wt3);--tp:var(--wb3)}
+#gCmp[data-ds=cmp] .cmp-cg3{--gc:var(--j-lav);--gt:var(--j-pt);--tp:var(--wb0)}
+/* trang sổ tay */
+#gCmp[data-ds=cmp] #cmpHome.card,#gCmp[data-ds=cmp] #cmpView>.card{position:relative;color:var(--j-ink);background-color:var(--j-cream);background-image:radial-gradient(var(--j-dot) 1.1px,transparent 1.4px);background-size:20px 20px;border:1px solid var(--j-line);border-radius:22px;padding:24px 26px 28px 46px;overflow:visible;box-shadow:none}
+#gCmp[data-ds=cmp] #cmpHome.card::before,#gCmp[data-ds=cmp] #cmpView>.card::before{content:"";position:absolute;left:12px;top:22px;bottom:22px;width:14px;background:radial-gradient(circle at 7px 7px,var(--j-cream) 0 3px,var(--j-ringb) 3.4px 4.6px,var(--j-ring) 5px 6.6px,transparent 7px) 0 0/14px 30px repeat-y;pointer-events:none}
+#gCmp[data-ds=cmp] .pj-tape{display:block;position:absolute;top:-10px;left:50%;width:76px;height:20px;margin-left:-38px;transform:rotate(-3deg);background:repeating-linear-gradient(135deg,rgba(255,255,255,.42) 0 6px,transparent 6px 12px),var(--tp,var(--wb0));border-radius:3px;box-shadow:0 1px 2px rgba(73,65,81,.22);pointer-events:none;z-index:1}
+#gCmp[data-ds=cmp] .cmp-ovc .pj-tape{--tp:var(--wbd)}
+#gCmp[data-ds=cmp] .cmp-img{max-width:none}
+/* header danh sách */
+#gCmp[data-ds=cmp] .pj-only{display:block}
+#gCmp[data-ds=cmp] .cmp-head{gap:18px;min-height:132px;padding-right:140px;margin-bottom:8px}
+#gCmp[data-ds=cmp] .cmp-head .cmp-pand{width:112px;height:128px;margin-top:-4px}
+#gCmp[data-ds=cmp] .cmp-head h2{display:inline-block;margin:0 0 4px -6px;padding:0 8px;font-size:clamp(1.6rem,1.3rem + 1vw,2.05rem);line-height:1.35;color:var(--j-ink);font-weight:800;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--j-pink) 95%,transparent) 62% 92%,transparent 92%)}
+#gCmp[data-ds=cmp] .cmp-head p{margin:4px 0 0;color:var(--j-mute);max-width:46ch}
+#gCmp[data-ds=cmp] .pj-cheer{display:inline-flex;align-items:center;margin-top:10px;padding:4px 14px;border-radius:999px;background:var(--j-but);color:var(--j-ink);font-size:.86rem;font-weight:700;box-shadow:var(--j-stk);transform:rotate(-1deg)}
+#gCmp[data-ds=cmp] .cmp-head .cmp-spark{right:150px;top:8px;width:96px;height:auto}
+#gCmp[data-ds=cmp] .pj-cloud{position:absolute;right:0;top:-6px;width:128px;height:auto;pointer-events:none}
+#gCmp[data-ds=cmp] .cmp-stats{gap:10px;margin:14px 0 6px}
+#gCmp[data-ds=cmp] .cmp-stat{border:0;background:var(--j-paper);box-shadow:var(--j-stk);color:var(--j-ink);font-weight:700;transform:rotate(-.7deg)}
+#gCmp[data-ds=cmp] .cmp-stat:nth-child(2n){transform:rotate(.7deg)}
+#gCmp[data-ds=cmp] .cmp-stat b{color:var(--j-pt)}
+#gCmp[data-ds=cmp] .cmp-stat.cmp-cg1{background:var(--j-mint);color:var(--j-mintt)}
+#gCmp[data-ds=cmp] .cmp-stat.cmp-cg2{background:var(--j-but);color:var(--wt3)}
+#gCmp[data-ds=cmp] .cmp-stat.cmp-cg3{background:var(--j-lav);color:var(--j-pt)}
+#gCmp[data-ds=cmp] .cmp-stat.cmp-cg1 b,#gCmp[data-ds=cmp] .cmp-stat.cmp-cg2 b,#gCmp[data-ds=cmp] .cmp-stat.cmp-cg3 b{color:inherit}
+#gCmp[data-ds=cmp] .cmp-search{margin:16px 0 14px}
+#gCmp[data-ds=cmp] .cmp-search input{border:2px dashed var(--j-ringb);background:var(--j-paper);color:var(--j-ink);border-radius:999px;padding:13px 20px 13px 56px;font-size:1rem}
+#gCmp[data-ds=cmp] .cmp-search input:focus{outline:0;border:2px solid var(--j-pur);box-shadow:0 0 0 4px color-mix(in srgb,var(--j-pur) 22%,transparent)}
+#gCmp[data-ds=cmp] .cmp-search img{left:18px;width:30px;height:30px}
+#gCmp[data-ds=cmp] .cmp-seg{gap:6px;align-items:flex-end}
+#gCmp[data-ds=cmp] .cmp-f{border:0;border-radius:14px 14px 4px 4px;padding:9px 18px;min-height:40px;font-weight:800;color:var(--j-ink);background:var(--j-lav);box-shadow:var(--j-stk)}
+#gCmp[data-ds=cmp] .cmp-f:nth-child(2){background:var(--j-mint)}
+#gCmp[data-ds=cmp] .cmp-f:nth-child(3){background:var(--j-but)}
+#gCmp[data-ds=cmp] .cmp-f:nth-child(4){background:var(--j-pink)}
+#gCmp[data-ds=cmp] .cmp-f small{color:inherit;opacity:.7}
+#gCmp[data-ds=cmp] .cmp-f[aria-pressed=true]{background:var(--j-pur);color:var(--j-on);transform:translateY(-3px);padding-bottom:12px}
+#gCmp[data-ds=cmp] .cmp-f[aria-pressed=true] small{opacity:.9}
+#gCmp[data-ds=cmp] .cmp-sel{background:var(--j-paper);border-radius:16px;padding:10px 12px;box-shadow:var(--j-sh)}
+#gCmp[data-ds=cmp] .cmp-sel label{color:var(--j-mute);font-weight:700}
+#gCmp[data-ds=cmp] .cmp-sel select,#gCmp[data-ds=cmp] .cmp-form select,#gCmp[data-ds=cmp] .cmp-form input,#gCmp[data-ds=cmp] .cmp-form textarea{background:var(--j-cream);border:1.5px solid var(--j-line);border-radius:10px;color:var(--j-ink)}
+#gCmp[data-ds=cmp] .cmp-clear{color:var(--j-pt);font-weight:700}
+/* nhóm = chương mục */
+#gCmp[data-ds=cmp] .cmp-list{gap:34px;margin-top:24px}
+#gCmp[data-ds=cmp] .cmp-grp{border:0;background:transparent;border-radius:0;overflow:visible}
+#gCmp[data-ds=cmp] .cmp-gh{border-radius:20px 20px 20px 6px;background:var(--gc);padding:12px 18px 12px 12px;border:2px dashed color-mix(in srgb,var(--gt) 38%,transparent);box-shadow:var(--j-sh)}
+#gCmp[data-ds=cmp] .cmp-gi{width:52px;height:52px;background:transparent;border-radius:0}
+#gCmp[data-ds=cmp] .cmp-gi .cmp-img{width:50px;height:50px;margin:-4px 0}
+#gCmp[data-ds=cmp] .cmp-gt b{color:var(--gt);font-size:1.18rem;font-weight:800}
+#gCmp[data-ds=cmp] .cmp-gt small{color:var(--j-ink);opacity:.85}
+#gCmp[data-ds=cmp] .cmp-gc{background:var(--j-paper);border-radius:999px;padding:3px 14px;font-weight:800;color:var(--gt);box-shadow:var(--j-stk)}
+#gCmp[data-ds=cmp] .cmp-chev{color:var(--gt)}
+#gCmp[data-ds=cmp] .cmp-grid{padding:24px 4px 6px;gap:26px 20px}
+#gCmp[data-ds=cmp] .cmp-none{color:var(--j-mute)}
+/* thẻ bài = tờ ghi chú */
+#gCmp[data-ds=cmp] .cmp-card{background:var(--j-paper);border:0;border-radius:6px 22px 22px 22px;padding:24px 16px 16px;gap:12px;box-shadow:var(--j-sh);transition:transform .15s}
+#gCmp[data-ds=cmp] .cmp-grid>.cmp-card:nth-child(5n+1){background:var(--j-lav);transform:rotate(-.5deg)}
+#gCmp[data-ds=cmp] .cmp-grid>.cmp-card:nth-child(5n+2){background:var(--j-pink);transform:rotate(.5deg)}
+#gCmp[data-ds=cmp] .cmp-grid>.cmp-card:nth-child(5n+3){background:var(--j-blue);transform:rotate(-.3deg)}
+#gCmp[data-ds=cmp] .cmp-grid>.cmp-card:nth-child(5n+4){background:var(--j-but);transform:rotate(.4deg)}
+#gCmp[data-ds=cmp] .cmp-grid>.cmp-card:nth-child(5n){background:var(--j-mint);transform:rotate(-.4deg)}
+#gCmp[data-ds=cmp] .cmp-card:hover{transform:rotate(0) translateY(-3px);border:0}
+#gCmp[data-ds=cmp] .cmp-words{gap:8px 10px;padding-right:40px}
+#gCmp[data-ds=cmp] .cmp-w{background:var(--j-paper);border-left:5px solid var(--wbd);border-radius:6px 14px 14px 6px;padding:6px 14px 7px 10px;box-shadow:var(--j-stk)}
+#gCmp[data-ds=cmp] .cmp-w b{font-family:inherit;font-weight:800;font-size:1.65rem;color:var(--wt)}
+#gCmp[data-ds=cmp] .cmp-words.many .cmp-w b{font-size:1.25rem}
+#gCmp[data-ds=cmp] .cmp-wp{color:var(--j-pt)}
+#gCmp[data-ds=cmp] .cmp-wv{color:var(--j-mute)}
+#gCmp[data-ds=cmp] .cmp-card .cmp-s{color:var(--j-ink);font-weight:600}
+#gCmp[data-ds=cmp] .cmp-chip{background:var(--j-paper);color:var(--j-pt);font-weight:800;border-radius:8px;box-shadow:var(--j-stk);padding:2px 9px;transform:rotate(1deg)}
+#gCmp[data-ds=cmp] .cmp-chip.v{background:var(--j-mint);color:var(--j-mintt)}
+#gCmp[data-ds=cmp] .cmp-chip.done{background:var(--j-mint);color:var(--j-mintt);transform:rotate(-3deg)}
+#gCmp[data-ds=cmp] .cmp-chip.grp{background:var(--gc);border:0;color:var(--gt);transform:rotate(-1.5deg)}
+#gCmp[data-ds=cmp] .cmp-fav{top:10px;right:10px;background:var(--j-paper);box-shadow:var(--j-stk);color:var(--j-mute)}
+#gCmp[data-ds=cmp] .cmp-fav:hover{background:var(--j-pink)}
+#gCmp[data-ds=cmp] .cmp-fav[aria-pressed=true]{color:#d64d7d}
+#gCmp[data-ds=cmp] .cmp-open{border:0;background:var(--j-pt);color:var(--j-on);border-radius:999px;padding:7px 16px;font-weight:800;box-shadow:var(--j-stk)}
+#gCmp[data-ds=cmp] .cmp-open:hover{background:var(--j-pur)}
+#gCmp[data-ds=cmp] .cmp-empty{color:var(--j-mute)}
+#gCmp[data-ds=cmp] .cmp-land{opacity:.95}
+/* trang chi tiết */
+#gCmp[data-ds=cmp] .cmp-top{margin-bottom:16px}
+#gCmp[data-ds=cmp] .cmp-top>.cmp-edit{background:var(--j-blue);border:0;border-radius:14px 14px 4px 4px;padding:8px 16px;font-weight:800;color:var(--j-pt);box-shadow:var(--j-stk)}
+#gCmp[data-ds=cmp] .cmp-top>.cmp-edit:hover{background:var(--j-lav)}
+#gCmp[data-ds=cmp] .cmp-ic{border:0;border-radius:999px;background:var(--j-paper);color:var(--j-pt);font-weight:800;padding:6px 14px;box-shadow:var(--j-stk);transform:rotate(-1.5deg)}
+#gCmp[data-ds=cmp] .cmp-ic:nth-child(2){transform:rotate(1.5deg);background:var(--j-but);color:var(--j-ink)}
+#gCmp[data-ds=cmp] .cmp-ic:nth-child(3){transform:rotate(-1deg);background:var(--j-lav)}
+#gCmp[data-ds=cmp] .cmp-ic:hover{transform:rotate(0) scale(1.04)}
+#gCmp[data-ds=cmp] .cmp-ic[aria-pressed=true]{background:var(--j-mint);color:var(--j-mintt);border:0}
+#gCmp[data-ds=cmp] .cmp-ic.fav[aria-pressed=true]{background:var(--j-pink);color:#d64d7d;border:0}
+#gCmp[data-ds=cmp] .cmp-hero{position:relative;border:0;border-radius:8px 26px 26px 26px;background:var(--gc);padding:20px 160px 22px 26px;box-shadow:var(--j-sh);margin:24px 0 6px}
+#gCmp[data-ds=cmp] .cmp-hero::before{content:"";position:absolute;top:-10px;left:36px;width:84px;height:20px;transform:rotate(-2deg);background:repeating-linear-gradient(135deg,rgba(255,255,255,.42) 0 6px,transparent 6px 12px),var(--tp);border-radius:3px;box-shadow:0 1px 2px rgba(73,65,81,.22)}
+#gCmp[data-ds=cmp] .pj-hp{position:absolute;right:20px;bottom:-10px;width:116px;height:auto}
+#gCmp[data-ds=cmp] .cmp-hero h2{font-family:inherit;font-weight:800;font-size:clamp(1.9rem,1.5rem + 1.4vw,2.45rem);line-height:1.45;color:var(--j-ink);margin:12px 0 6px}
+#gCmp[data-ds=cmp] .cmp-hero h2 span{color:var(--j-ink);background:linear-gradient(transparent 60%,var(--wbd) 60% 92%,transparent 92%);padding:0 5px;margin:0 -1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#gCmp[data-ds=cmp] .cmp-vs{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--j-paper);box-shadow:var(--j-stk);font-size:1rem;color:var(--j-pur);vertical-align:middle;margin:0 .45em}
+#gCmp[data-ds=cmp] .cmp-sum{color:var(--j-ink);font-size:1.03rem;font-weight:600}
+#gCmp[data-ds=cmp] .cmp-sec{margin-top:34px}
+#gCmp[data-ds=cmp] .cmp-sec>h3{display:flex;width:max-content;max-width:100%;align-items:center;gap:8px;margin:0 0 16px;padding:3px 18px 3px 8px;border-radius:999px;background:var(--hb,var(--j-but));box-shadow:var(--j-stk);transform:rotate(-1.2deg);font-size:1rem;font-weight:800;color:var(--j-ink)}
+#gCmp[data-ds=cmp] .cmp-sec:nth-of-type(4n+2)>h3{--hb:var(--j-blue)}
+#gCmp[data-ds=cmp] .cmp-sec:nth-of-type(4n+3)>h3{--hb:var(--j-pink)}
+#gCmp[data-ds=cmp] .cmp-sec:nth-of-type(4n+4)>h3{--hb:var(--j-mint)}
+#gCmp[data-ds=cmp] .cmp-sec:nth-of-type(4n+1)>h3{--hb:var(--j-lav)}
+#gCmp[data-ds=cmp] .cmp-sec>h3 img{width:40px;height:40px;margin:-8px 0 -8px -4px}
+#gCmp[data-ds=cmp] .cmp-ov{gap:22px 18px}
+#gCmp[data-ds=cmp] .cmp-ovc{position:relative;background:var(--wf);border:0;border-radius:6px 22px 22px 22px;padding:22px 16px 16px;box-shadow:var(--j-sh);gap:4px}
+#gCmp[data-ds=cmp] .cmp-ov.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+#gCmp[data-ds=cmp] .cmp-ov.n5{grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 12px}
+#gCmp[data-ds=cmp] .cmp-ov.n5 .cmp-ovc b{font-size:2.1rem}
+#gCmp[data-ds=cmp] .cmp-ovc:nth-child(2n){transform:rotate(.5deg)}
+#gCmp[data-ds=cmp] .cmp-ovc:nth-child(2n+1){transform:rotate(-.5deg)}
+#gCmp[data-ds=cmp] .cmp-ovc b{font-family:inherit;font-weight:800;font-size:2.5rem;line-height:1.2;color:var(--wt)}
+#gCmp[data-ds=cmp] .cmp-ovp{color:var(--wt);font-size:1.02rem;font-weight:700}
+#gCmp[data-ds=cmp] .cmp-ovh{color:var(--j-mute)}
+#gCmp[data-ds=cmp] .cmp-ovv{color:var(--j-ink);font-weight:600}
+#gCmp[data-ds=cmp] .cmp-pos em{background:var(--j-paper);border:0;box-shadow:var(--j-stk);color:var(--j-mute);font-weight:700}
+#gCmp[data-ds=cmp] .cmp-callout{border:0;color:var(--j-ink)}
+#gCmp[data-ds=cmp] .cmp-callout.same{margin:0;background:var(--j-blue);border-radius:8px 22px 22px 22px;padding:16px 22px 14px;box-shadow:var(--j-sh)}
+#gCmp[data-ds=cmp] .cmp-callout ul{list-style:none;padding:0;margin:0}
+#gCmp[data-ds=cmp] .cmp-callout li{position:relative;padding-left:26px;margin:8px 0;line-height:1.65}
+#gCmp[data-ds=cmp] .cmp-callout li::before{content:"✦";position:absolute;left:3px;top:.05em;color:var(--j-pur)}
+#gCmp[data-ds=cmp] .cmp-callout.tip,#gCmp[data-ds=cmp] .cmp-callout.note{position:relative;margin:6px 0 0;border-radius:4px 4px 4px 24px;padding:24px 24px 18px;box-shadow:var(--j-sh);transform:rotate(-.5deg);background:var(--j-but)}
+#gCmp[data-ds=cmp] .cmp-callout.note{background:var(--j-pink);transform:rotate(.4deg)}
+#gCmp[data-ds=cmp] .cmp-callout.tip::before,#gCmp[data-ds=cmp] .cmp-callout.note::before{content:"";position:absolute;top:-10px;left:44px;width:82px;height:20px;transform:rotate(-3deg);background:repeating-linear-gradient(135deg,rgba(255,255,255,.42) 0 6px,transparent 6px 12px),var(--wb2);border-radius:3px;box-shadow:0 1px 2px rgba(73,65,81,.22)}
+#gCmp[data-ds=cmp] .cmp-callout.tip::before{background:repeating-linear-gradient(135deg,rgba(255,255,255,.42) 0 6px,transparent 6px 12px),var(--wb0)}
+#gCmp[data-ds=cmp] .cmp-callout.tip li::before,#gCmp[data-ds=cmp] .cmp-callout.note li::before{content:"★"}
+#gCmp[data-ds=cmp] .cmp-tipt{font-weight:700}
+/* khả năng thay thế */
+#gCmp[data-ds=cmp] .pj-rep{display:flex;flex-wrap:wrap;gap:16px}
+#gCmp[data-ds=cmp] .pj-rs{max-width:290px;text-align:left;justify-items:start;flex:0 1 auto;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:0 12px;padding:10px 22px 10px 12px;border-radius:20px;box-shadow:var(--j-sh);min-width:210px;background:var(--j-mint)}
+#gCmp[data-ds=cmp] .pj-rs.mid{background:var(--j-but);transform:rotate(.6deg)}
+#gCmp[data-ds=cmp] .pj-rs.no{background:var(--j-pink);transform:rotate(-.6deg)}
+#gCmp[data-ds=cmp] .pj-rs.ok{transform:rotate(-.5deg)}
+#gCmp[data-ds=cmp] .pj-rs img{grid-row:1/3;width:52px;height:52px}
+#gCmp[data-ds=cmp] .pj-rs b{font-size:1.75rem;line-height:1.1;font-weight:800}
+#gCmp[data-ds=cmp] .pj-rs.ok b{color:var(--j-mintt)}#gCmp[data-ds=cmp] .pj-rs.mid b{color:var(--wt3)}#gCmp[data-ds=cmp] .pj-rs.no b{color:var(--wt2)}
+#gCmp[data-ds=cmp] .pj-rs span{font-size:.88rem;font-weight:700;line-height:1.3;color:var(--j-ink)}
+/* bảng so sánh */
+#gCmp[data-ds=cmp] .cmp-tw{border:0;border-radius:18px;background:var(--j-paper);box-shadow:var(--j-sh)}
+#gCmp[data-ds=cmp] .cmp-tw table{border-collapse:separate;border-spacing:0}
+#gCmp[data-ds=cmp] .cmp-tw thead th{background:var(--wf);color:var(--wt);font-family:inherit;font-weight:800;font-size:1.5rem;padding:12px 14px;border-bottom:4px solid var(--wbd);white-space:nowrap}
+#gCmp[data-ds=cmp] .cmp-tw thead th:first-child{background:transparent;border-bottom-color:transparent}
+#gCmp[data-ds=cmp] .cmp-tw tbody th{background:var(--j-paper);color:var(--j-pt);font-weight:800;font-size:.84rem;border-bottom:2px dotted var(--j-line)}
+#gCmp[data-ds=cmp] .cmp-tw td{background:color-mix(in srgb,var(--wf) 42%,var(--j-paper));color:var(--j-ink);border-bottom:2px dotted var(--j-line);line-height:1.55}
+#gCmp[data-ds=cmp] .cmp-tw tr:last-child td,#gCmp[data-ds=cmp] .cmp-tw tr:last-child th{border-bottom:0}
+/* ví dụ đối chiếu */
+#gCmp[data-ds=cmp] .cmp-scn{margin:22px 0}
+#gCmp[data-ds=cmp] .cmp-scn h4{display:inline-flex;margin:0 0 14px;padding:3px 14px;border-radius:8px;background:var(--j-but);color:var(--j-ink);box-shadow:var(--j-stk);transform:rotate(-1deg);font-size:.95rem;font-weight:800}
+#gCmp[data-ds=cmp] .cmp-cols{gap:14px}
+#gCmp[data-ds=cmp] .cmp-sb{background:var(--j-paper);border:0;border-top:5px solid var(--wbd);border-radius:4px 16px 16px 16px;padding:12px 14px;box-shadow:var(--j-sh)}
+#gCmp[data-ds=cmp] .cmp-sb.bad{--wf:var(--w2);--wbd:var(--wb2);--wt:var(--wt2)}
+#gCmp[data-ds=cmp] .cmp-sb.warn{--wf:var(--w3);--wbd:var(--wb3);--wt:var(--wt3)}
+#gCmp[data-ds=cmp] .cmp-sb.good{--wf:var(--w1);--wbd:var(--wb1);--wt:var(--wt1)}
+#gCmp[data-ds=cmp] .cmp-wtag,#gCmp[data-ds=cmp] .cmp-vd{background:var(--wf);color:var(--wt);font-weight:800;border-radius:8px;font-size:.9rem;padding:2px 10px;margin-bottom:6px}
+#gCmp[data-ds=cmp] .cmp-zh{font-size:1.22rem;font-weight:700;color:var(--j-ink);line-height:1.6}
+#gCmp[data-ds=cmp] .cmp-py{color:var(--j-pt)}
+#gCmp[data-ds=cmp] .cmp-vi{color:var(--j-mute)}
+#gCmp[data-ds=cmp] .cmp-hl{background:color-mix(in srgb,var(--wbd,var(--j-pur)) 70%,transparent);color:var(--wt,var(--j-pt));font-weight:800;border-radius:6px;padding:0 3px}
+#gCmp[data-ds=cmp] .cmp-na{color:var(--j-mute)}
+#gCmp[data-ds=cmp] .cmp-sb:has(>.cmp-na){background:transparent;border:2px dashed var(--j-line);border-radius:14px;box-shadow:none;opacity:.85}
+#gCmp[data-ds=cmp] .cmp-blk{position:relative;background:color-mix(in srgb,var(--j-lav) 40%,var(--j-paper));border:0;border-radius:8px 22px 22px 22px;box-shadow:var(--j-sh);padding:16px 18px;margin:18px 0}
+#gCmp[data-ds=cmp] .cmp-bh b{font-size:1.02rem}
+#gCmp[data-ds=cmp] .cmp-lvl,#gCmp[data-ds=cmp] .cmp-kind{font-weight:800;box-shadow:var(--j-stk);border-radius:8px;transform:rotate(1.5deg)}
+#gCmp[data-ds=cmp] .cmp-lvl.lv-full{background:var(--j-mint);color:var(--j-mintt)}
+#gCmp[data-ds=cmp] .cmp-lvl.lv-partial{background:var(--j-but);color:var(--wt3)}
+#gCmp[data-ds=cmp] .cmp-lvl.lv-context{background:var(--j-lav);color:var(--j-pt)}
+#gCmp[data-ds=cmp] .cmp-kind,#gCmp[data-ds=cmp] .cmp-kind.k-unnatural,#gCmp[data-ds=cmp] .cmp-kind.k-nuance,#gCmp[data-ds=cmp] .cmp-kind.k-context{background:var(--j-but);color:var(--wt3)}
+#gCmp[data-ds=cmp] .cmp-kind.k-grammar{background:var(--j-pink);color:var(--wt2)}
+#gCmp[data-ds=cmp] .cmp-eq{width:36px;height:36px;border-radius:50%;background:var(--j-lav);color:var(--j-pt);align-self:center;box-shadow:var(--j-stk)}
+#gCmp[data-ds=cmp] .cmp-blk>p{border-top:2px dotted var(--j-line);padding-top:10px;color:var(--j-ink);line-height:1.65}
+#gCmp[data-ds=cmp] .cmp-hint{color:var(--j-mute)}
+#gCmp[data-ds=cmp] .cmp-sec ul{color:var(--j-ink)}
+/* cuối bài */
+#gCmp[data-ds=cmp] .cmp-foot{position:relative;gap:16px;background:var(--j-lav);border-radius:8px 24px 24px 24px;padding:18px 22px;box-shadow:var(--j-sh);margin-top:38px;overflow:visible}
+#gCmp[data-ds=cmp] .cmp-foot>.cmp-img{width:92px;height:auto;margin:-34px 0 -6px}
+#gCmp[data-ds=cmp] .cmp-foot .pj-pag{width:84px;margin:-26px 0 -8px auto;order:3}
+#gCmp[data-ds=cmp] .cmp-foot p{color:var(--j-ink);font-weight:700}
+#gCmp[data-ds=cmp] .cmp-foot .btn{border:2px dashed var(--j-pur);background:var(--j-but);color:var(--j-ink);border-radius:999px;font-weight:800;transform:rotate(-2deg);box-shadow:none}
+#gCmp[data-ds=cmp] .cmp-foot .btn.ghost{background:var(--j-mint);border:2px solid var(--j-mintt);color:var(--j-mintt);transform:rotate(1.5deg)}
+#gCmp[data-ds=cmp] .cmp-pn{margin-top:22px}
+#gCmp[data-ds=cmp] .cmp-pn .cmp-edit{background:var(--j-blue);border:0;border-radius:16px 16px 4px 4px;padding:10px 18px;font-weight:800;color:var(--j-pt);box-shadow:var(--j-stk);font-size:.95rem}
+#gCmp[data-ds=cmp] .cmp-pn .cmp-edit:last-child{background:var(--j-lav);border:2px dashed var(--j-pur)}
+#gCmp[data-ds=cmp] .cmp-pn .cmp-edit:hover{transform:translateY(-2px)}
+#gCmp[data-ds=cmp] .cmp-src{color:var(--j-mute)}
+/* form sửa */
+#gCmp[data-ds=cmp] .pj-fh{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+#gCmp[data-ds=cmp] .pj-fh img{width:76px;height:auto}
+#gCmp[data-ds=cmp] .pj-fh b{font-size:1.2rem}
+#gCmp[data-ds=cmp] .cmp-form{background:transparent;padding:0;font-size:.95rem}
+#gCmp[data-ds=cmp] .cmp-form label{color:var(--j-mute);font-weight:700}
+#gCmp[data-ds=cmp] .pj-fs{position:relative;border-radius:8px 20px 20px 20px;padding:16px 16px 14px;margin:18px 0;background:var(--wf,var(--j-paper));box-shadow:var(--j-sh)}
+#gCmp[data-ds=cmp] .pj-fs>h4{display:inline-flex;margin:-30px 0 10px;padding:2px 14px;border-radius:8px;background:var(--j-paper);color:var(--j-pt);font-size:.9rem;font-weight:800;box-shadow:var(--j-stk);transform:rotate(-1.5deg)}
+#gCmp[data-ds=cmp] .pj-g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px 10px}
+#gCmp[data-ds=cmp] .pj-f{display:grid;gap:2px;min-width:0}
+#gCmp[data-ds=cmp] .pj-f>span{font-size:.78rem;color:var(--j-mute);font-weight:700}
+#gCmp[data-ds=cmp] .pj-f.w2{grid-column:1/-1}
+#gCmp[data-ds=cmp] .pj-f textarea{min-height:46px}
+#gCmp[data-ds=cmp] .pj-sub{border:2px dashed var(--j-ringb);border-radius:14px;padding:12px;margin:12px 0;background:color-mix(in srgb,var(--j-paper) 70%,transparent)}
+#gCmp[data-ds=cmp] .pj-sub>.pj-cap{font-weight:800;color:var(--j-pt);margin:0 0 8px;font-size:.9rem}
+#gCmp[data-ds=cmp] .pj-ws{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:8px}
+#gCmp[data-ds=cmp] .pj-cell{background:var(--j-paper);border-radius:12px;padding:10px;border-top:4px solid var(--wbd,var(--j-ringb));display:grid;gap:6px}
+#gCmp[data-ds=cmp] .pj-cell>.pj-cap{font-weight:800;color:var(--wt,var(--j-pt));font-size:.86rem}
+#gCmp[data-ds=cmp] .pj-adv{margin-top:18px;border:2px dashed var(--j-ringb);border-radius:14px;padding:10px 14px}
+#gCmp[data-ds=cmp] .pj-adv summary{cursor:pointer;font-weight:800;color:var(--j-pt)}
+#gCmp[data-ds=cmp] .cmp-add{border:2px dashed var(--j-pur);color:var(--j-pt);font-weight:800;background:var(--j-paper);border-radius:999px;padding:6px 16px}
+#gCmp[data-ds=cmp] .cmp-rm{color:var(--wt2);font-weight:700}
+#gCmp[data-ds=cmp] .cmp-acts{background:var(--j-cream);border-top:2px dotted var(--j-line);gap:10px}
+#gCmp[data-ds=cmp] .cmp-acts .btn{border-radius:999px;font-weight:800;border:0;background:var(--j-pt);color:var(--j-on);box-shadow:var(--j-stk)}
+#gCmp[data-ds=cmp] .cmp-acts .btn.ghost{background:var(--j-paper);color:var(--j-pt)}
+@media(max-width:760px){#gCmp[data-ds=cmp] .cmp-hero{padding-right:24px}#gCmp[data-ds=cmp] .pj-hp,#gCmp[data-ds=cmp] .cmp-foot .pj-pag,#gCmp[data-ds=cmp] .pj-cloud{display:none}#gCmp[data-ds=cmp] .cmp-head{padding-right:0}}
 </style>
 </head>
 <body>
@@ -1608,9 +1829,9 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
     <article class="gh-main" id="ghMain" aria-live="polite"></article>
   </div>
   </div>
-  <div id="gCmp" role="tabpanel" hidden>
+  <div id="gCmp" role="tabpanel" data-ds="cmp" hidden>
     <div id="cmpHome" class="card">
-      <div class="cmp-head"><img src="assets/phan-biet/panda-reading-hd.webp" width="76" height="76" alt="" class="cmp-img cmp-pand"><div><h2>Từ điển phân biệt</h2><p>Hiểu đúng sắc thái, cách dùng và sự khác biệt giữa các từ tiếng Trung.</p></div><img src="assets/phan-biet/decor_sparkles.png" width="110" height="50" alt="" class="cmp-img cmp-spark" loading="lazy"></div>
+      <div class="cmp-head"><img src="assets/phan-biet/panda-reading-hd.webp" width="76" height="76" alt="" class="cmp-img cmp-pand"><div><h2>Từ điển phân biệt</h2><p>Hiểu đúng sắc thái, cách dùng và sự khác biệt giữa các từ tiếng Trung.</p><span class="pj-only pj-cheer">Mỗi ngày phân biệt rõ một nhóm từ, bạn sẽ nói tự nhiên hơn nhé!</span></div><img src="assets/phan-biet/decor_sparkles.png" width="110" height="50" alt="" class="cmp-img cmp-spark" loading="lazy"><img src="assets/phan-biet/decor_clouds.png" width="128" height="77" alt="" class="cmp-img pj-only pj-cloud" loading="lazy"></div>
       <div class="cmp-stats" id="cmpStats" aria-live="polite"></div>
       <div class="cmp-search"><img src="assets/phan-biet/icon_magnifier.png" width="24" height="24" alt="" class="cmp-img"><input id="cmpQ" type="search" placeholder="Tìm theo chữ Hán, pinyin hoặc nghĩa tiếng Việt" aria-label="Tìm bài phân biệt"></div>
       <div class="cmp-filters" id="cmpBar">
@@ -4136,6 +4357,7 @@ const GROUPS=[
  {id:1,name:'Có thể thay thế',ic:'swap',desc:'Hai từ hoặc cấu trúc có thể dùng thay nhau trong một số ngữ cảnh. Vẫn còn khác biệt nhỏ về sắc thái.'},
  {id:2,name:'Khác cách dùng',ic:'diff',desc:'Gần nghĩa nhưng khác cấu trúc, ngữ cảnh, đối tượng hoặc điều kiện sử dụng.'},
  {id:3,name:'Khác văn phong',ic:'talk',desc:'Khác nhau về khẩu ngữ, văn viết, trang trọng, cổ văn hoặc sắc thái biểu đạt.'}];
+const GIMG={1:'icon-correct-hd.webp',2:'icon_balance_scale',3:'icon_scroll_brush'};
 const LEVEL={full:'Thay thế hoàn toàn',partial:'Thay thế một phần',context:'Chỉ trong ngữ cảnh nhất định'};
 const KIND={grammar:'Sai ngữ pháp',unnatural:'Đúng ngữ pháp nhưng không tự nhiên',nuance:'Đúng nhưng đổi sắc thái hoặc ý nghĩa',context:'Phụ thuộc ngữ cảnh'};
 /* kho lưu: bản sửa (ov), đã học (learned), yêu thích (fav), nhóm đang thu gọn (col). Trường nào không có thì giữ nguyên rỗng, không làm mất dữ liệu cũ */
@@ -4164,10 +4386,11 @@ const today=()=>new Date().toISOString().slice(0,10);
 
 function setTab(t){const cmp=t==='cmp'||t==='syn',ds=t==='syn'?'syn':'cmp';
  if(ds!==C.ds){C.ds=ds;C.open=null;C.draft=null;C.order=[]}
+ q('#gCmp').dataset.ds=ds;
  q('#gHSK').hidden=t!=='hsk';q('#gCmp').hidden=!cmp;
  document.querySelectorAll('#gseg button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.g===t)));
  if(cmp){const h=q('#cmpHome h2'),pp=q('#cmpHome .cmp-head p');
-  if(h)h.textContent=ds==='syn'?'Gần nghĩa':'Từ điển phân biệt';
+  if(h)h.textContent=ds==='syn'?'Gần nghĩa':'Sổ tay phân biệt từ vựng';
   if(pp)pp.textContent=ds==='syn'?'Các từ và cấu trúc có thể dùng thay nhau trong một số ngữ cảnh, kèm ghi chú những chỗ vẫn khác biệt.':'Hiểu đúng sắc thái, cách dùng và sự khác biệt giữa các từ tiếng Trung.';
   C.open?view():list()}}
 
@@ -4192,8 +4415,8 @@ function stats(A_){const d=A_.filter(l=>l._done).length,f=A_.filter(l=>l._fav).l
  q('#cmpStats').innerHTML=`<span class="cmp-stat"><b>${A_.length}</b> bài học</span>`+groupsShown().map(g=>`<span class="cmp-stat cmp-cg${g.id}">${ico(g.ic)}<b>${A_.filter(l=>l._g===g.id).length}</b> ${esc(g.name)}</span>`).join('')+`<span class="cmp-stat"><b>${d}</b>/${A_.length} đã học</span><span class="cmp-stat"><b>${f}</b> yêu thích</span>`}
 function cardHTML(l){const W=l.items||[],ps=l._pos.slice(0,2).join(' · '),id=esc(l.id),t=esc(title(l));
  return `<article class="cmp-card cmp-cg${l._g}">
-  <button class="cmp-fav" data-fav="${id}" aria-pressed="${l._fav}" aria-label="Yêu thích: ${t}">${ico('heart')}</button>
-  <div class="cmp-words${W.length>3?' many':''}">${W.map(w=>`<div class="cmp-w"><b lang="zh">${esc(w.w)}</b><span class="cmp-wp">${esc(w.p||'')}</span><span class="cmp-wv">${esc(w.vi||'')}</span></div>`).join('')}</div>
+  <i class="pj-tape" aria-hidden="true"></i><button class="cmp-fav" data-fav="${id}" aria-pressed="${l._fav}" aria-label="Yêu thích: ${t}">${ico('heart')}</button>
+  <div class="cmp-words${W.length>3?' many':''}">${W.map((w,i)=>`<div class="cmp-w cmp-wi${i}"><b lang="zh">${esc(w.w)}</b><span class="cmp-wp">${esc(w.p||'')}</span><span class="cmp-wv">${esc(w.vi||'')}</span></div>`).join('')}</div>
   ${l.summary?`<p class="cmp-s">${esc(l.summary)}</p>`:''}
   <div class="cmp-meta"><span class="cmp-chip grp">${esc(GROUPS[l._g-1].name)}</span><span class="cmp-chip ${l.type==='vocab'?'v':''}">${typeLbl(l.type)}</span>${ps?`<span class="cmp-chip">${esc(ps)}</span>`:''}${l._hsk?`<span class="cmp-chip">${hskLbl(l._hsk)}</span>`:''}${l._done?'<span class="cmp-chip done">✓ Đã học</span>':''}</div>
   <button class="cmp-open" data-open="${id}" aria-label="Xem chi tiết ${t}">Xem chi tiết ${ico('right')}</button></article>`}
@@ -4207,7 +4430,7 @@ function list(){C.open=null;C.draft=null;q('#cmpHome').hidden=false;q('#cmpView'
  if(!A_.length){el.innerHTML=`<div class="cmp-empty">${img('mascot_panda_reading',120,116)}<p>Chưa có dữ liệu Phân biệt. Hãy tải file grammar-compare.js lên cùng chỗ với index.html.</p></div>`;return}
  if(!L.length){el.innerHTML=`<div class="cmp-empty">${img('mascot_panda_reading',120,116)}<p>Chưa có bài phù hợp. Thử từ khóa hoặc bộ lọc khác nhé.</p></div>`;return}
  el.innerHTML=groupsShown().map(g=>{const tot=A_.filter(l=>l._g===g.id).length,items=L.filter(l=>l._g===g.id),open=!col[g.id];
-  return `<section class="cmp-grp cmp-cg${g.id}" aria-label="${esc(g.name)}"><button class="cmp-gh" data-col="${g.id}" aria-expanded="${open}"><span class="cmp-gi">${ico(g.ic)}</span><span class="cmp-gt"><b>${esc(g.name)}</b><small>${esc(g.desc)}</small></span><span class="cmp-gc">${act?items.length+' / '+tot:tot} bài</span>${ico('chev','cmp-chev')}</button>
+  return `<section class="cmp-grp cmp-cg${g.id}" aria-label="${esc(g.name)}"><button class="cmp-gh" data-col="${g.id}" aria-expanded="${open}"><span class="cmp-gi">${C.ds==='cmp'?img(GIMG[g.id],50,50):ico(g.ic)}</span><span class="cmp-gt"><b>${esc(g.name)}</b><small>${esc(g.desc)}</small></span><span class="cmp-gc">${act?items.length+' / '+tot:tot} bài</span>${ico('chev','cmp-chev')}</button>
   <div class="cmp-grid" ${open?'':'hidden'}>${items.length?items.map(cardHTML).join(''):'<p class="cmp-none">Không có bài nào trong nhóm này với bộ lọc hiện tại.</p>'}</div></section>`}).join('');
  const done=A_.filter(l=>l._done).length;
  if(C.s==='done'&&done&&done===A_.length)el.insertAdjacentHTML('beforeend',`<div class="cmp-empty">${img('mascot_panda_graduate',100,114)}<p>Bạn đã học hết các bài Phân biệt hiện có. Giỏi lắm!</p></div>`)}
@@ -4222,39 +4445,50 @@ function sec(icon,ttl,body){return body?`<section class="cmp-sec"><h3>${icon[0]=
 const sbox=(tag,cell,i,cls)=>`<div class="cmp-sb cmp-wi${i} ${cls||''}"><span class="cmp-wtag" lang="zh">${esc(tag)}</span>${cellHTML(cell)}</div>`;
 
 function view(focus){const l=all().find(x=>x.id===C.open);if(!l){list();return}
+ const J=C.ds==='cmp';
  q('#cmpHome').hidden=true;const el=q('#cmpView');el.hidden=false;
  const W=l.items||[],D=l.deep||[],SC=l.scenes||[],R=l.replace||[],N=l.nonreplace||[],G=GROUPS[l._g-1],id=esc(l.id);
  if(!C.order.includes(l.id))C.order=orderOf(visible(all()));
  const k=C.order.indexOf(l.id),prev=k>0?all().find(x=>x.id===C.order[k-1]):null,next=k>=0&&k<C.order.length-1?all().find(x=>x.id===C.order[k+1]):null;
  const wi=s=>{const j=W.findIndex(x=>x.w===s);return j<0?0:j};
  let h=`<div class="cmp-top"><button class="cmp-edit" data-act="back">${ico('left')} Danh mục</button><div class="cmp-tools"><button class="cmp-ic fav" data-fav="${id}" aria-pressed="${l._fav}">${ico('heart')} Yêu thích</button><button class="cmp-ic" data-act="learn" aria-pressed="${l._done}">${ico('check')} ${l._done?'Đã học':'Đánh dấu đã học'}</button><button class="cmp-ic" data-act="edit">${ico('pen')} Sửa</button></div></div>
- <div class="cmp-hero cmp-cg${l._g}"><div class="cmp-meta"><span class="cmp-chip grp">${ico(G.ic)} ${esc(G.name)}</span><span class="cmp-chip ${l.type==='vocab'?'v':''}">${typeLbl(l.type)}</span>${l._hsk?`<span class="cmp-chip">${hskLbl(l._hsk)}</span>`:''}${l._ov?'<span class="tier t-int">Người dùng nhập/thay đổi</span>':''}</div>
+ <div class="cmp-hero cmp-cg${l._g}">${J?img('mascot_panda_open_book',116,116,'pj-hp'):''}<div class="cmp-meta"><span class="cmp-chip grp">${ico(G.ic)} ${esc(G.name)}</span><span class="cmp-chip ${l.type==='vocab'?'v':''}">${typeLbl(l.type)}</span>${l._hsk?`<span class="cmp-chip">${hskLbl(l._hsk)}</span>`:''}${l._ov?'<span class="tier t-int">Người dùng nhập/thay đổi</span>':''}</div>
  <h2 lang="zh">${W.map((w,i)=>`<span class="cmp-wi${i}">${esc(w.w)}</span>`).join('<i class="cmp-vs">·</i>')}</h2>${l.summary?`<p class="cmp-sum">${esc(l.summary)}</p>`:''}</div>`;
  /* A. Tổng quan */
- const OV=W.map((w,i)=>{const ps=posOfWord(D[i]);return `<div class="cmp-ovc cmp-wi${i}"><b lang="zh">${esc(w.w)}</b><span class="cmp-ovp">${esc(w.p||'')}</span>${w.hv?`<span class="cmp-ovh">Hán Việt: ${esc(w.hv)}</span>`:''}<span class="cmp-ovv">${esc(w.vi||'')}</span>${ps.length?`<span class="cmp-pos">${ps.map(p=>`<em>${p}</em>`).join('')}</span>`:''}</div>`}).join('');
- h+=sec('icon_book_stack','Tổng quan',`<div class="cmp-ov">${OV}</div>`+(Array.isArray(l.same)&&l.same.length?`<div class="cmp-callout"><b>Điểm giống nhau</b>${ul(l.same)}</div>`:''));
+ const OV=W.map((w,i)=>{const ps=posOfWord(D[i]);return `<div class="cmp-ovc cmp-wi${i}">${J?'<i class="pj-tape" aria-hidden="true"></i>':''}<b lang="zh">${esc(w.w)}</b><span class="cmp-ovp">${esc(w.p||'')}</span>${w.hv?`<span class="cmp-ovh">Hán Việt: ${esc(w.hv)}</span>`:''}<span class="cmp-ovv">${esc(w.vi||'')}</span>${ps.length?`<span class="cmp-pos">${ps.map(p=>`<em>${p}</em>`).join('')}</span>`:''}</div>`}).join('');
+ const SAME=Array.isArray(l.same)&&l.same.length;
+ if(J){h+=sec('icon-book-hd.webp','Tổng quan',`<div class="cmp-ov n${W.length}">${OV}</div>`);if(SAME)h+=sec('icon_book_stack','Điểm giống nhau',`<div class="cmp-callout same">${ul(l.same)}</div>`)}
+ else h+=sec('icon_book_stack','Tổng quan',`<div class="cmp-ov">${OV}</div>`+(SAME?`<div class="cmp-callout"><b>Điểm giống nhau</b>${ul(l.same)}</div>`:''));
  /* B. Bảng so sánh: chỉ hiện tiêu chí mà bài có dữ liệu */
  const RW=[['Điểm chính',i=>W[i].explain?esc(W[i].explain):''],['Nghĩa cốt lõi',i=>(D[i]||{}).core?esc(D[i].core):''],['Cấu trúc',i=>W[i].form?`<b>${esc(W[i].form)}</b>`:''],['Từ loại và chức năng',i=>(D[i]||{}).pos?esc(D[i].pos):''],['Cấu trúc thường đi kèm',i=>ul((D[i]||{}).patterns)],['Kết hợp thường gặp',i=>ul((D[i]||{}).collocs)],['Sắc thái và ngữ cảnh',i=>(D[i]||{}).style?esc(D[i].style):''],['Lỗi người Việt thường mắc',i=>ul((D[i]||{}).errors)]]
   .map(([lb,fn])=>({lb,c:W.map((_,i)=>fn(i))})).filter(r=>r.c.some(Boolean));
  const cnt={};R.forEach(r=>{const k2=LEVEL[r.level]?r.level:'partial';cnt[k2]=(cnt[k2]||0)+1});
  const sw=Object.keys(LEVEL).filter(k2=>cnt[k2]).map(k2=>`<span class="cmp-lvl lv-${k2}">${LEVEL[k2]}: ${cnt[k2]}</span>`).concat(N.length?[`<span class="cmp-kind">Không thay được: ${N.length} trường hợp</span>`]:[]);
- if(RW.length||sw.length)h+=sec('icon_balance_scale','Bảng so sánh',`<div class="cmp-tw" tabindex="0" role="region" aria-label="Bảng so sánh"><table><thead><tr><th scope="col"></th>${W.map((w,i)=>`<th scope="col" class="cmp-wi${i}" lang="zh">${esc(w.w)}</th>`).join('')}</tr></thead><tbody>${RW.map(r=>`<tr><th scope="row">${r.lb}</th>${r.c.map(c=>`<td>${c||'<span class="cmp-na">—</span>'}</td>`).join('')}</tr>`).join('')}${sw.length?`<tr><th scope="row">Khả năng thay thế</th><td colspan="${W.length}"><div class="cmp-sw2">${sw.join('')}</div></td></tr>`:''}</tbody></table></div>`);
+ if(J&&(R.length||N.length)){const nu=N.filter(n=>n.kind==='nuance').length,nb=N.length-nu,bd=[];
+  if(cnt.full)bd.push(['ok','icon-correct-hd.webp',cnt.full,LEVEL.full]);
+  if(cnt.partial)bd.push(['mid','icon-unsure-hd.webp',cnt.partial,LEVEL.partial]);
+  if(cnt.context)bd.push(['mid','icon-unsure-hd.webp',cnt.context,LEVEL.context]);
+  if(nu)bd.push(['mid','icon-unsure-hd.webp',nu,KIND.nuance]);
+  if(nb)bd.push(['no','icon-wrong-hd.webp',nb,'Không thay thế được']);
+  h+=sec('icon-correct-hd.webp','Khả năng thay thế',`<div class="pj-rep">${bd.map(b=>`<div class="pj-rs ${b[0]}">${img(b[1],52,52)}<b>${b[2]}</b><span>${esc(b[3])}</span></div>`).join('')}</div>`)}
+ if(RW.length||(sw.length&&!J))h+=sec('icon_balance_scale','Bảng so sánh',`<div class="cmp-tw" tabindex="0" role="region" aria-label="Bảng so sánh"><table><thead><tr><th scope="col"></th>${W.map((w,i)=>`<th scope="col" class="cmp-wi${i}" lang="zh">${esc(w.w)}</th>`).join('')}</tr></thead><tbody>${RW.map(r=>`<tr><th scope="row">${r.lb}</th>${r.c.map((c,ci)=>`<td class="cmp-wi${ci}">${c||'<span class="cmp-na">—</span>'}</td>`).join('')}</tr>`).join('')}${sw.length&&!J?`<tr><th scope="row">Khả năng thay thế</th><td colspan="${W.length}"><div class="cmp-sw2">${sw.join('')}</div></td></tr>`:''}</tbody></table></div>`);
  /* C. Ví dụ đối chiếu: mỗi tình huống một khối, các từ đặt cạnh nhau */
  if(SC.length)h+=sec('icon_open_book','Ví dụ đối chiếu',SC.map(s=>`<div class="cmp-scn"><h4>${esc(s.sit||'')}</h4><div class="cmp-cols">${W.map((w,i)=>sbox(w.w,(s.cells||[])[i],i)).join('')}</div></div>`).join(''));
  /* D. Có thể thay thế / E. Không thể thay thế */
  const RB=r=>{const ws=String(r.words||'').split(/\s*\/\s*/);return `<div class="cmp-blk"><div class="cmp-bh"><b>${esc(r.ctx||'')}</b><span class="cmp-lvl lv-${esc(r.level||'partial')}">${LEVEL[r.level]||LEVEL.partial}</span></div><div class="cmp-pair">${sbox(ws[0]||'Câu 1',r.before,wi(ws[0]))}<span class="cmp-eq" aria-hidden="true">${ico('both')}</span>${sbox(ws[1]||'Câu 2',r.after,wi(ws[1]))}</div>${r.explain?`<p>${esc(r.explain)}</p>`:''}</div>`};
  const NB=n=>{const nu=n.kind==='nuance';return `<div class="cmp-blk"><div class="cmp-bh"><b>${esc(n.ctx||'')}</b><span class="cmp-kind k-${esc(n.kind||'grammar')}">${KIND[n.kind]||KIND.grammar}</span></div><div class="cmp-pair"><div class="cmp-sb ${nu?'warn':'bad'}"><span class="cmp-vd">${nu?'Khác sắc thái':'Không phù hợp'}</span>${cellHTML(n.bad)}</div><span class="cmp-eq" aria-hidden="true">${ico('right')}</span><div class="cmp-sb good"><span class="cmp-vd">Đúng</span>${cellHTML(n.good)}</div></div><p><b>Vì sao:</b> ${esc(n.why||'')}</p></div>`};
  const RS=[...R.filter(r=>r.level==='full'),...R.filter(r=>r.level!=='full')];
- const secD=RS.length?sec('@ok',l._g===1?'Trường hợp có thể thay thế':'Trường hợp vẫn thay được',(l._g===1?'<p class="cmp-hint">Thay được không có nghĩa là giống hệt nhau. Đọc phần giải thích để biết sắc thái còn lại.</p>':'')+RS.map(RB).join('')):(N.length?sec('icon_balance_scale','Trường hợp có thể thay thế',`<p class="c">Trong các ngữ cảnh đã nêu, hai bên không thay thế được cho nhau hoàn toàn. Xem mục dưới để biết lý do.</p>`):'');
- const secE=N.length?sec('@no','Trường hợp không thể thay thế',N.map(NB).join('')):'';
+ const secD=RS.length?sec(J?'icon-correct-hd.webp':'@ok',l._g===1?'Trường hợp có thể thay thế':'Trường hợp vẫn thay được',(l._g===1?'<p class="cmp-hint">Thay được không có nghĩa là giống hệt nhau. Đọc phần giải thích để biết sắc thái còn lại.</p>':'')+RS.map(RB).join('')):(N.length?sec('icon_balance_scale','Trường hợp có thể thay thế',`<p class="c">Trong các ngữ cảnh đã nêu, hai bên không thay thế được cho nhau hoàn toàn. Xem mục dưới để biết lý do.</p>`):'');
+ const secE=N.length?sec(J?'icon-wrong-hd.webp':'@no','Trường hợp không thể thay thế',N.map(NB).join('')):'';
  h+=l._g===1?secD+secE:secE+secD;
  /* dữ liệu cũ do người học đã lưu trước khi có bảng đối chiếu: vẫn hiện, không bị mất */
  if((l.examples||[]).length)h+=sec('icon_open_book','Ví dụ (bản đã lưu trước đó)',l.examples.map(e=>`<div class="cmp-ex"><div class="cmp-zh" lang="zh">${esc(e.zh||'')}</div><div class="cmp-py">${esc(e.py||'')}</div><div class="cmp-vi">${esc(e.vi||'')}</div></div>`).join(''));
  if((l.swap||[]).length)h+=sec('icon_scroll_brush','Thay thế được hay không (bản đã lưu trước đó)',`<ul>${l.swap.map(s=>`<li>${s.ok?'✓':'✗'} ${esc(s.text||'')}</li>`).join('')}</ul>`);
  /* F. Mẹo ghi nhớ: tip do người học nhập, kèm các ghi chú sẵn có */
  const tip=String(l.tip||'').trim();
- if(tip||(l.notes||[]).length)h+=sec('icon_lightbulb_flower','Mẹo ghi nhớ',`<div class="cmp-callout tip">${tip?`<p class="cmp-tipt">${esc(tip)}</p>`:''}${(l.notes||[]).length?`${tip?'<b>Lưu ý và lỗi thường gặp</b>':''}${ul(l.notes)}`:''}</div>`);
- h+=`<div class="cmp-foot">${img(l._done?'mascot_panda_graduate':'mascot_panda_heart',64,64)}<p>${l._done?'Bạn đã học bài này. Thỉnh thoảng xem lại để nhớ lâu nhé!':'Đọc kỹ phần đối chiếu rồi đánh dấu đã học nhé!'}</p><button class="btn ${l._done?'ghost':''} sm" data-act="learn">${l._done?'Bỏ đánh dấu đã học':'Đánh dấu đã học'}</button></div>`;
+ if(J){if(tip)h+=sec('icon_lightbulb_flower','Mẹo ghi nhớ',`<div class="cmp-callout tip"><p class="cmp-tipt">${esc(tip)}</p></div>`);if((l.notes||[]).length)h+=sec('icon-unsure-hd.webp','Lưu ý và lỗi thường gặp',`<div class="cmp-callout note">${ul(l.notes)}</div>`)}
+ else if(tip||(l.notes||[]).length)h+=sec('icon_lightbulb_flower','Mẹo ghi nhớ',`<div class="cmp-callout tip">${tip?`<p class="cmp-tipt">${esc(tip)}</p>`:''}${(l.notes||[]).length?`${tip?'<b>Lưu ý và lỗi thường gặp</b>':''}${ul(l.notes)}`:''}</div>`);
+ h+=`<div class="cmp-foot">${img(l._done?'mascot_panda_graduate':'mascot_panda_heart',64,64)}<p>${l._done?'Bạn đã học bài này. Thỉnh thoảng xem lại để nhớ lâu nhé!':'Đọc kỹ phần đối chiếu rồi đánh dấu đã học nhé!'}</p><button class="btn ${l._done?'ghost':''} sm" data-act="learn">${l._done?'Bỏ đánh dấu đã học':'Đánh dấu đã học'}</button>${J?img('illustration_pagoda',84,86,'pj-pag'):''}</div>`;
  h+=`<nav class="cmp-pn" aria-label="Chuyển bài">${prev?`<button class="cmp-edit" data-go="${esc(prev.id)}">${ico('left')} <span lang="zh">${esc(title(prev))}</span></button>`:'<span></span>'}${next?`<button class="cmp-edit" data-go="${esc(next.id)}"><span lang="zh">${esc(title(next))}</span> ${ico('right')}</button>`:'<span></span>'}</nav>`;
  if(l.source)h+=`<p class="cmp-src">Nguồn: ${esc(l.source)}${l._ov?' · Người dùng nhập/thay đổi':''}</p>`;
  el.innerHTML=`<div class="card">${h}</div>`;
@@ -4263,7 +4497,7 @@ function view(focus){const l=all().find(x=>x.id===C.open);if(!l){list();return}
 /* ---- sửa ---- */
 const inp=(path,v,ph,big)=>big?`<textarea data-p="${path}" placeholder="${esc(ph||'')}">${esc(v||'')}</textarea>`:`<input data-p="${path}" value="${esc(v||'')}" placeholder="${esc(ph||'')}">`;
 function advPayload(d){const o={scenes:d.scenes||[],replace:d.replace||[],nonreplace:d.nonreplace||[],deep:d.deep||[]};if((d.examples||[]).length)o.examples=d.examples;if((d.swap||[]).length)o.swap=d.swap;return o}
-function form(){const d=C.draft;
+function form(){if(C.ds==='cmp'){formJ();return}const d=C.draft;
  let h=`<div class="cmp-top"><b>Sửa bài: <span lang="zh">${esc(title(d))}</span></b></div><div class="cmp-form">
  <label>Loại bài</label><select data-p="type"><option value="vocab" ${d.type==='vocab'?'selected':''}>Từ vựng</option><option value="struct" ${d.type!=='vocab'?'selected':''}>Ngữ pháp / Cấu trúc</option></select>
  <label>Mô tả ngắn</label>${inp('summary',d.summary)}
@@ -4276,20 +4510,56 @@ function form(){const d=C.draft;
  <label>Lưu ý và lỗi thường gặp (mỗi dòng một ý)</label><textarea data-lines="notes">${esc((d.notes||[]).join('\n'))}</textarea>
  <div class="cmp-acts"><button class="btn sm" data-act="save">Lưu</button><button class="btn ghost sm" data-act="cancel">Hủy</button>${st().ov[d.id]?'<button class="btn ghost sm" data-act="reset">Khôi phục bản gốc</button>':''}</div></div>`;
  q('#cmpView').innerHTML=`<div class="card">${h}</div>`}
+
+/* ---- form sửa có cấu trúc (tab Phân biệt). Cùng cơ chế lưu với form cũ; ô JSON nâng cao vẫn còn ---- */
+const cellN=c=>Object.assign({zh:'',py:'',vi:'',hl:''},c&&typeof c==='object'?c:{});
+function normJ(d){d.items=d.items||[];d.deep=Array.isArray(d.deep)?d.deep:[];d.scenes=d.scenes||[];d.replace=d.replace||[];d.nonreplace=d.nonreplace||[];
+ d.items.forEach((_,i)=>{if(!d.deep[i]||typeof d.deep[i]!=='object')d.deep[i]={}});
+ d.scenes.forEach(s=>{s.cells=Array.isArray(s.cells)?s.cells:[];for(let i=0;i<d.items.length;i++)s.cells[i]=cellN(s.cells[i]);s.cells.length=d.items.length});
+ d.replace.forEach(r=>{r.before=cellN(r.before);r.after=cellN(r.after)});
+ d.nonreplace.forEach(n=>{n.bad=cellN(n.bad);n.good=cellN(n.good)})}
+const fld=(lb,path,v,big,cls)=>`<label class="pj-f ${cls||''}"><span>${lb}</span>${inp(path,v,'',big)}</label>`;
+const fldL=(lb,path,arr)=>`<label class="pj-f w2"><span>${lb}</span><textarea data-lp="${path}">${esc((arr||[]).join('\n'))}</textarea></label>`;
+const cellF=(path,c,cap)=>`<div class="pj-cell"><div class="pj-cap">${esc(cap)}</div>${fld('Câu tiếng Trung',path+'.zh',c.zh)}${fld('Pinyin',path+'.py',c.py)}${fld('Nghĩa tiếng Việt',path+'.vi',c.vi)}${fld('Từ tô nổi trong câu (tuỳ chọn)',path+'.hl',c.hl)}</div>`;
+const selF=(lb,path,v,o)=>`<label class="pj-f"><span>${lb}</span><select data-p="${path}">${o.map(x=>`<option value="${x[0]}" ${x[0]===v?'selected':''}>${esc(x[1])}</option>`).join('')}</select></label>`;
+function formJ(){const d=C.draft;normJ(d);const y=window.scrollY;
+ const W=d.items;
+ let h=`<div class="pj-fh">${img('mascot_panda_pencil',76,88)}<b>Sửa bài: <span lang="zh">${esc(title(d))}</span></b></div><p class="cmp-hint">Mọi thay đổi chỉ lưu trên trình duyệt này, bản gốc vẫn còn và có nút khôi phục. Để trống ô nào thì ô đó không hiện trong bài.</p><div class="cmp-form">
+ <div class="pj-g2">${selF('Loại bài','type',d.type==='vocab'?'vocab':'struct',[['vocab','Từ vựng'],['struct','Ngữ pháp / Cấu trúc']])}${fld('Mô tả ngắn','summary',d.summary)}</div>
+ ${fldL('Điểm giống nhau (mỗi dòng một ý)','same',d.same)}`.replace('data-lp="same"','data-lines="same"');
+ h+=W.map((w,i)=>{const e=d.deep[i];return `<fieldset class="pj-fs cmp-wi${i}" style="border:0;min-width:0"><h4>Từ ${i+1}</h4><div class="pj-g2">${fld('Chữ Hán',`items.${i}.w`,w.w)}${fld('Pinyin',`items.${i}.p`,w.p)}${fld('Âm Hán-Việt',`items.${i}.hv`,w.hv)}${fld('Nghĩa tiếng Việt',`items.${i}.vi`,w.vi)}${fld('Cấu trúc (tuỳ chọn)',`items.${i}.form`,w.form)}${fld('Từ loại và chức năng',`deep.${i}.pos`,e.pos,0,'w2')}
+  ${fld('Điểm chính',`items.${i}.explain`,w.explain,1,'w2')}${fld('Nghĩa cốt lõi',`deep.${i}.core`,e.core,1,'w2')}${fld('Sắc thái và ngữ cảnh',`deep.${i}.style`,e.style,1,'w2')}
+  ${fldL('Cấu trúc thường đi kèm (mỗi dòng một ý)',`deep.${i}.patterns`,e.patterns)}${fldL('Kết hợp thường gặp (mỗi dòng một ý)',`deep.${i}.collocs`,e.collocs)}${fldL('Lỗi người Việt thường mắc (mỗi dòng một ý)',`deep.${i}.errors`,e.errors)}</div>${W.length>2?`<button class="cmp-rm" data-rm="items.${i}">Xóa từ này</button>`:''}</fieldset>`}).join('')+`<button class="cmp-add" data-add="items">+ Thêm từ</button>`;
+ h+=`<fieldset class="pj-fs" style="border:0;min-width:0"><h4>Ví dụ đối chiếu theo tình huống</h4>${d.scenes.map((sc,si)=>`<div class="pj-sub">${fld('Tình huống',`scenes.${si}.sit`,sc.sit)}<div class="pj-ws">${W.map((w,i)=>`<div class="cmp-wi${i}">${cellF(`scenes.${si}.cells.${i}`,sc.cells[i],w.w||'Từ '+(i+1))}</div>`).join('')}</div><button class="cmp-rm" data-rm="scenes.${si}">Xóa tình huống này</button></div>`).join('')}<button class="cmp-add" data-add="scenes">+ Thêm tình huống</button></fieldset>`;
+ h+=`<fieldset class="pj-fs" style="border:0;min-width:0"><h4>Có thể thay thế</h4>${d.replace.map((r,ri)=>`<div class="pj-sub"><div class="pj-g2">${fld('Ngữ cảnh',`replace.${ri}.ctx`,r.ctx)}${fld('Hai từ (viết A / B)',`replace.${ri}.words`,r.words)}${selF('Mức thay thế',`replace.${ri}.level`,LEVEL[r.level]?r.level:'partial',Object.keys(LEVEL).map(k=>[k,LEVEL[k]]))}</div>${fld('Giải thích',`replace.${ri}.explain`,r.explain,1)}<div class="pj-ws">${cellF(`replace.${ri}.before`,r.before,'Câu 1')}${cellF(`replace.${ri}.after`,r.after,'Câu 2')}</div><button class="cmp-rm" data-rm="replace.${ri}">Xóa trường hợp này</button></div>`).join('')}<button class="cmp-add" data-add="replace">+ Thêm trường hợp thay thế được</button></fieldset>`;
+ h+=`<fieldset class="pj-fs" style="border:0;min-width:0"><h4>Không thể thay thế</h4>${d.nonreplace.map((n,ni)=>`<div class="pj-sub"><div class="pj-g2">${fld('Ngữ cảnh',`nonreplace.${ni}.ctx`,n.ctx)}${selF('Loại',`nonreplace.${ni}.kind`,KIND[n.kind]?n.kind:'grammar',Object.keys(KIND).map(k=>[k,KIND[k]]))}</div>${fld('Vì sao',`nonreplace.${ni}.why`,n.why,1)}<div class="pj-ws">${cellF(`nonreplace.${ni}.bad`,n.bad,'Câu không phù hợp')}${cellF(`nonreplace.${ni}.good`,n.good,'Câu đúng')}</div><button class="cmp-rm" data-rm="nonreplace.${ni}">Xóa trường hợp này</button></div>`).join('')}<button class="cmp-add" data-add="nonreplace">+ Thêm trường hợp không thay thế được</button></fieldset>`;
+ h+=`<fieldset class="pj-fs" style="border:0;min-width:0"><h4>Mẹo và lưu ý</h4>${fld('Mẹo ghi nhớ (tuỳ chọn, một câu ngắn)','tip',d.tip,1)}<label class="pj-f w2"><span>Lưu ý và lỗi thường gặp (mỗi dòng một ý)</span><textarea data-lines="notes">${esc((d.notes||[]).join('\n'))}</textarea></label></fieldset>
+ <details class="pj-adv"><summary>Nâng cao: sửa bằng JSON</summary><p class="cmp-hint">Chỉ dùng khi cần. Nếu bạn sửa ô này thì nội dung trong ô sẽ được dùng thay cho các ô nhập ở trên (ví dụ đối chiếu, thay thế, không thay thế, giải thích sâu, bản đã lưu trước đó). Mỗi câu ví dụ là {"zh":"","py":"","vi":"","hl":""}.</p><textarea id="cmpJson" class="cmp-json" spellcheck="false" aria-label="Nội dung nâng cao">${esc(JSON.stringify(advPayload(d),null,1))}</textarea></details>
+ <div class="cmp-acts"><button class="btn sm" data-act="save">Lưu</button><button class="btn ghost sm" data-act="cancel">Hủy</button>${st().ov[d.id]?'<button class="btn ghost sm" data-act="reset">Khôi phục bản gốc</button>':''}</div></div>`;
+ q('#cmpView').innerHTML=`<div class="card">${h}</div>`;window.scrollTo(0,y)}
 function getP(o,p){return p.split('.').reduce((a,k)=>a&&a[k],o)}
 function setP(o,p,v){const ks=p.split('.'),last=ks.pop();const t=ks.reduce((a,k)=>(a[k]=a[k]??(/^\d+$/.test(k)?[]:{}),a[k]),o);t[last]=v}
 function edit(){const l=all().find(x=>x.id===C.open);if(!l)return;const d=clone(l);delete d._i;delete d._ov;delete d._done;
  d.items=d.items||[];d.deep=d.deep||[];d.scenes=d.scenes||[];d.replace=d.replace||[];d.nonreplace=d.nonreplace||[];d.same=d.same||[];d.notes=d.notes||[];
- C.draft=d;form();window.scrollTo(0,0)}
+ C.draft=d;C.jsonDirty=false;form();window.scrollTo(0,0)}
 function save(){const d=C.draft;
- d.items=d.items.filter(x=>String(x.w||'').trim()||String(x.p||'').trim()||String(x.vi||'').trim()||String(x.explain||'').trim());
+ const J=C.ds==='cmp';
+ if(J){const keep=d.items.map(x=>!!(String(x.w||'').trim()||String(x.p||'').trim()||String(x.vi||'').trim()||String(x.explain||'').trim()));
+  d.items=d.items.filter((_,i)=>keep[i]);d.deep=(d.deep||[]).filter((_,i)=>keep[i]);d.scenes.forEach(s=>{s.cells=(s.cells||[]).filter((_,i)=>keep[i])});
+  d.items.forEach(x=>{['hv','form','explain'].forEach(k=>{if(!String(x[k]||'').trim())delete x[k]})})}
+ else d.items=d.items.filter(x=>String(x.w||'').trim()||String(x.p||'').trim()||String(x.vi||'').trim()||String(x.explain||'').trim());
  if(d.items.filter(x=>String(x.w||'').trim()).length<2){toast('Cần ít nhất 2 từ hoặc cấu trúc để so sánh.');return}
- let j;try{j=JSON.parse(q('#cmpJson').value||'{}')}catch(e){toast('Phần JSON chưa đúng định dạng. Kiểm tra dấu phẩy, dấu nháy kép và dấu ngoặc.');return}
- if(!j||typeof j!=='object'||Array.isArray(j)){toast('Phần JSON phải là một object { }.');return}
+ let j;if(J&&!C.jsonDirty)j=null;else try{j=JSON.parse(q('#cmpJson').value||'{}')}catch(e){toast('Phần JSON chưa đúng định dạng. Kiểm tra dấu phẩy, dấu nháy kép và dấu ngoặc.');return}
+ if(j){if(typeof j!=='object'||Array.isArray(j)){toast('Phần JSON phải là một object { }.');return}
  for(const k of ['scenes','replace','nonreplace','deep']){if(k in j&&!Array.isArray(j[k])){toast('Mục "'+k+'" phải nằm trong dấu [ ].');return}}
  d.scenes=j.scenes||[];d.replace=j.replace||[];d.nonreplace=j.nonreplace||[];d.deep=j.deep||[];
  if(Array.isArray(j.examples)&&j.examples.length)d.examples=j.examples;else delete d.examples;
- if(Array.isArray(j.swap)&&j.swap.length)d.swap=j.swap;else delete d.swap;
+ if(Array.isArray(j.swap)&&j.swap.length)d.swap=j.swap;else delete d.swap}
+ else{const nc=c=>{if(!c||!String(c.zh||'').trim())return null;const o=Object.assign({},c);if(!String(o.hl||'').trim())delete o.hl;return o},tr=v=>typeof v==='string'?v.trim():v;
+  d.scenes=d.scenes.map(sc=>({...sc,sit:tr(sc.sit)||'',cells:(sc.cells||[]).map(nc)})).filter(sc=>sc.sit||sc.cells.some(Boolean));
+  d.replace=d.replace.map(r=>({...r,before:nc(r.before),after:nc(r.after)})).filter(r=>String(r.ctx||'').trim()||r.before||r.after);
+  d.nonreplace=d.nonreplace.map(n=>({...n,bad:nc(n.bad),good:nc(n.good)})).filter(n=>String(n.ctx||'').trim()||n.bad||n.good);
+  d.deep=d.deep.map(e=>{const o=Object.assign({},e);['core','pos','style'].forEach(k=>{o[k]=String(o[k]||'').trim()});['patterns','collocs','errors'].forEach(k=>{o[k]=Array.isArray(o[k])?o[k].map(x=>String(x).trim()).filter(Boolean):[]});return o})}
  if(!String(d.tip||'').trim())delete d.tip;
  delete d.table;
  d.updated=today();const s=st();s.ov[d.id]=d;if(put(s)){C.draft=null;toast('Đã lưu chỉnh sửa');view()}}
@@ -4310,6 +4580,9 @@ q('#cmpView').addEventListener('click',e=>{const b=e.target.closest('[data-act],
  if(b.dataset.go){C.open=b.dataset.go;view();window.scrollTo(0,0);return}
  if(b.dataset.fav){if(toggleFav(b.dataset.fav))view('[data-fav]');return}
  if(b.dataset.add){if(b.dataset.add==='items'){d.items.push({w:'',p:'',vi:'',explain:''});d.scenes.forEach(s=>{s.cells=s.cells||[];s.cells.length=d.items.length})}
+  else if(b.dataset.add==='scenes')d.scenes.push({sit:'',cells:d.items.map(()=>cellN())});
+  else if(b.dataset.add==='replace')d.replace.push({ctx:'',words:d.items.slice(0,2).map(x=>x.w).join(' / '),level:'partial',explain:'',before:cellN(),after:cellN()});
+  else if(b.dataset.add==='nonreplace')d.nonreplace.push({ctx:'',kind:'grammar',why:'',bad:cellN(),good:cellN()});
   form();return}
  if(b.dataset.rm){const ks=b.dataset.rm.split('.'),i=+ks.pop(),arr=getP(d,ks.join('.'));arr.splice(i,1);if(ks[0]==='items'){d.scenes.forEach(s=>(s.cells||[]).splice(i,1));d.deep.splice(i,1)}form();return}
  const a=b.dataset.act;
@@ -4320,7 +4593,9 @@ q('#cmpView').addEventListener('click',e=>{const b=e.target.closest('[data-act],
  else if(a==='reset'){if(!confirm('Xóa bản chỉnh sửa cá nhân của bài này và quay về nội dung gốc?'))return;const s=st();delete s.ov[C.open];if(put(s)){C.draft=null;toast('Đã khôi phục bản gốc');view()}}
  else if(a==='learn'){const s=st();if(s.learned[C.open])delete s.learned[C.open];else s.learned[C.open]=today();if(put(s))view('[data-act=learn]')}});
 q('#cmpView').addEventListener('input',e=>{const t=e.target,d=C.draft;if(!d||!t.dataset)return;
- if(t.dataset.lines)d[t.dataset.lines]=t.value.split('\n').map(x=>x.trim()).filter(Boolean);
+ if(t.id==='cmpJson')C.jsonDirty=true;
+ if(t.dataset.lp)setP(d,t.dataset.lp,t.value.split('\n').map(x=>x.trim()).filter(Boolean));
+ else if(t.dataset.lines)d[t.dataset.lines]=t.value.split('\n').map(x=>x.trim()).filter(Boolean);
  else if(t.dataset.p&&t.tagName!=='SELECT'){setP(d,t.dataset.p,t.value)}});
 q('#cmpView').addEventListener('change',e=>{const t=e.target;if(C.draft&&t.tagName==='SELECT'&&t.dataset.p)setP(C.draft,t.dataset.p,t.value)});
 window.cmpTab=setTab;
