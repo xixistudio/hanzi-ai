@@ -2695,6 +2695,25 @@ main>section,body.wide main>section{max-width:none!important}
 #trans .trh-pd{position:relative;flex:none;width:140px;height:140px;object-fit:contain;margin:46px 40px -34px 0;filter:drop-shadow(0 4px 6px rgba(64,59,80,.14))}
 @media(max-width:1100px){#trans .trh-bb{display:none}#trans .trh-pm{right:120px}}
 @media(max-width:760px){#trans #trbody .trh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;padding:16px 14px 12px}#trans #trbody .trh h2{font-size:1.5rem}#trans .trh-pd{grid-column:2;grid-row:1/4;align-self:start;width:84px;height:84px;margin:0}#trans .trh-t{display:contents}#trans .trh-k,#trans #trbody .trh h2,#trans #trbody .trh p.slg{grid-column:1}#trans .trn{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:6px 0;margin-top:6px}#trans .trn .n:nth-child(3){padding-left:0;border:0}#trans .trh-pm,#trans .trh-stamp{display:none}}
+/* Luyện chép: giao diện vẽ */
+#copy .wrh{--gl:#e3eaf8;overflow:visible;background:var(--wa-cream);background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:24px 24px;border:2px solid var(--wa-ln);border-radius:22px;padding:14px 26px 18px;box-shadow:0 8px 22px rgba(111,82,207,.1);min-height:150px}
+:root[data-theme=dark] #copy .wrh{--gl:#2f2c55;background-color:#1f1c3d}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #copy .wrh{--gl:#2f2c55;background-color:#1f1c3d}}
+#copy .wrh-tb{display:flex;width:max-content;max-width:100%;align-items:center;gap:10px;background:var(--card);border-radius:999px;padding:6px 14px;box-shadow:0 4px 12px rgba(80,60,140,.12);margin:0 0 12px}
+#copy .wrh-tb .ic{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--lav-s)}
+#copy .wrh-tb .ic svg{width:17px;height:17px;fill:none;stroke:var(--lav);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#copy .wrh-tb i{width:22px;height:22px;border-radius:50%;display:block}
+#copy .wrh-tb .c1{background:#2a2540}#copy .wrh-tb .c2{background:#7257d6}#copy .wrh-tb .c3{background:#e0698f}#copy .wrh-tb .c4{background:#3aa877}
+#copy .wrh-tb .on{outline:3px solid #7257d6;outline-offset:2px}
+:root[data-theme=dark] #copy .wrh-tb .c1{background:#ece9f7}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #copy .wrh-tb .c1{background:#ece9f7}}
+#copy .wrh h2{margin:4px 0 2px}
+#copy .wrh-b{background:#2a2540;border:0;color:#fff;border-radius:12px;padding:10px 16px;max-width:290px;box-shadow:0 6px 14px rgba(42,37,64,.25)}
+#copy .wrh-b::after{background:#2a2540;border:0}
+:root[data-theme=dark] #copy .wrh-b,:root[data-theme=dark] #copy .wrh-b::after{background:#3d3770}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #copy .wrh-b,:root:not([data-theme=light]) #copy .wrh-b::after{background:#3d3770}}
+#copy .wrh-p img{width:160px;height:160px;margin:-18px 0 -22px}
+@media(max-width:760px){#copy .wrh{padding:10px 14px 12px;min-height:0}#copy .wrh-tb{padding:4px 10px;gap:7px;margin-bottom:8px}#copy .wrh-tb .ic{width:24px;height:24px}#copy .wrh-tb i{width:17px;height:17px}#copy .wrh-p img{width:84px;height:84px;margin:0}}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -3110,9 +3129,9 @@ main>section,body.wide main>section{max-width:none!important}
 </section>
 
 <section id="copy" hidden data-d="mid">
-  <header class="wrh"><img class="wdc wdc-st" src="assets/writing-atelier/decor-stars.png" alt="" width="64" height="64"><img class="wdc wdc-pp" src="assets/writing-atelier/decor-writing-paper.png" alt="" width="72" height="72">
-    <div class="wrh-t"><span class="wrh-k">Luyện chép · 练字</span><h2>Góc luyện chữ Hán</h2><p class="slg">Mực chạm trang giấy, chữ đọng trong tâm.</p></div>
-    <div class="wrh-p"><div class="wrh-b" id="cbub" role="status">Nhập một câu tiếng Trung rồi bấm “Tách chữ và hiện nét” để bắt đầu.</div><img id="cpanda" src="assets/writing-atelier/panda-writing.png" alt="" width="132" height="132"></div></header>
+  <header class="wrh">
+    <div class="wrh-t"><div class="wrh-tb" aria-hidden="true"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg></span><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 15l8-9 8 8-5 5H8z"/><path d="M8 20h12"/></svg></span><i class="c1 on"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i></div><span class="wrh-k">Luyện chép · 练字</span><h2>Góc luyện chữ Hán</h2><p class="slg">Mực chạm trang giấy, chữ đọng trong tâm.</p></div>
+    <div class="wrh-p"><div class="wrh-b" id="cbub" role="status">Nhập một câu tiếng Trung rồi bấm “Tách chữ và hiện nét” để bắt đầu.</div><img id="cpanda" src="assets/writing-atelier/panda-practicing.png" alt="" width="132" height="132"></div></header>
   <div class="wrc">
     <div class="wrc-in"><h3 class="wrt"><img src="assets/writing-atelier/decor-pencil.png" alt="" width="28" height="28">Nội dung luyện chép</h3><label class="wrl sr" for="ctext">Nội dung cần luyện chép</label>
       <textarea id="ctext" class="zh" rows="3" placeholder="Nhập hoặc dán câu, đoạn văn tiếng Trung…" aria-label="Nội dung luyện chép"></textarea>
@@ -4905,7 +4924,7 @@ let cfg={text:'我喜欢学中文，也喜欢写汉字。',size:10,dens:'mid',py
 try{Object.assign(cfg,JSON.parse(localStorage.getItem(CK)||'{}'))}catch(e){}
 const store=()=>{try{localStorage.setItem(CK,JSON.stringify(cfg))}catch(e){}};
 const msg=t=>{$('#cmsg').textContent=t||''};
-let PT=0;const PIMG={welcome:'writing',practice:'practicing',success:'welcome',thinking:'thinking'};const PANDA={welcome:'Nhập một câu tiếng Trung rồi bấm “Tách chữ và hiện nét” để bắt đầu.',practice:'Rê chuột hoặc chạm vào một ô để xem thứ tự nét.',success:'Đã tách xong! Cùng luyện từng nét nào.',thinking:'Mình chưa thấy chữ Hán nào trong nội dung này.'};
+let PT=0;const PIMG={welcome:'practicing',practice:'practicing',success:'practicing',thinking:'thinking'};const PANDA={welcome:'Nhập một câu tiếng Trung rồi bấm “Tách chữ và hiện nét” để bắt đầu.',practice:'Rê chuột hoặc chạm vào một ô để xem thứ tự nét.',success:'Đã tách xong! Cùng luyện từng nét nào.',thinking:'Mình chưa thấy chữ Hán nào trong nội dung này.'};
 function panda(k,back){const im=$('#cpanda'),b=$('#cbub');if(!im)return;im.src='assets/writing-atelier/panda-'+PIMG[k]+'.png';b.textContent=PANDA[k];clearTimeout(PT);if(back)PT=setTimeout(()=>panda(back),2600)}
 
 /* ---- Chỉ mục từ kho HSK (không tạo kho mới) ---- */
@@ -5561,7 +5580,7 @@ function home(){
  const chips=['all',3,4,5,6].map(v=>'<button class="spkchip" data-lv="'+v+'" aria-pressed="'+(String(v)===String(spkLv))+'">'+(v==='all'?'Tất cả':'HSK '+v)+'</button>').join('');
  let n=0,stg=STAGES.map(S=>{const items=L.map((l,k)=>[l,k]).filter(([l])=>S.ord.includes(l.order)&&(spkLv==='all'||(l.levels||[]).includes(+spkLv)));n+=items.length;
   return items.length?'<section class="spkst-'+S.k+' spkstage"><h3 class="spkstg"><b>'+S.t+'</b><span>'+E(S.n)+'</span></h3><div class="spkgrid">'+items.map(([l,k])=>'<button class="spkcard" data-i="'+k+'"><img class="spkic" src="'+AS+(ICON[l.order]||'decor-star-sparkles')+'.png" alt="" width="52" height="52"><span class="spkn">BÀI '+l.order+'</span><span class="spkt">'+E(l.title.replace(/^Bài\s*\d+\.\s*/,''))+'</span><span class="spkg">'+E(blurb(l))+'</span><span class="spktags"><span class="tag spklv">'+E(lvTxt(l))+'</span><span class="spkrv" title="'+E(l.reviewStatus||'')+'">'+E(reviewShort(l.reviewStatus))+'</span></span></button>').join('')+'</div></section>':''}).join('');
- q('#spkhome').innerHTML='<header class="spkban2"><div class="spkbt"><span class="spkbk">Luyện nói · 口语</span><h2>Chạm ngõ thanh âm</h2><p class="slg">Từng câu cất tiếng, từng chút tự tin.</p></div><span class="spkch c1" aria-hidden="true">说</span><span class="spkch c2" aria-hidden="true">听</span><span class="spkch c3" aria-hidden="true">问</span><img class="spkbp" src="'+AS+'panda-welcome.png" alt="" width="170" height="170"><i class="spkledge" aria-hidden="true"></i></header>'
+ q('#spkhome').innerHTML='<header class="spkban2"><div class="spkbt"><span class="spkbk">Luyện nói · 口语</span><h2>Chạm ngõ thanh âm</h2><p class="slg">Từng câu cất tiếng, từng chút tự tin.</p></div><span class="spkch c1" aria-hidden="true">说</span><span class="spkch c2" aria-hidden="true">听</span><span class="spkch c3" aria-hidden="true">问</span><img class="spkbp" src="'+AS+'panda-speaking.png" alt="" width="170" height="170"><i class="spkledge" aria-hidden="true"></i></header>'
   +'<p class="spknote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg><span>Lý thuyết thi nói HSK 3.0 qua 10 bài: cấu trúc đề, kỹ năng nói nền và cách làm từng dạng bài. Bài nháp do Hanzi AI biên soạn, <mark>chưa phải tài liệu chính thức</mark>; mục có nhãn 🔎 cần người có chuyên môn xác nhận.</span></p>'
   +'<div class="spkflt" role="group" aria-label="Lọc theo cấp HSK">'+chips+'<span class="spkcnt">'+n+' / '+L.length+' bài</span></div>'+(n?stg:'<p class="spkempty">Không có bài nào cho cấp này.</p>');
  q('#spkhome').querySelectorAll('.spkcard').forEach(b=>b.onclick=()=>open(+b.dataset.i));
