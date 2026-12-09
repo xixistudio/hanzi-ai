@@ -2581,6 +2581,44 @@ main>section,body.wide main>section{max-width:none!important}
 #vocab #vsearch .vq{margin:10px 160px 0 0}
 #vocab #vsearch .chips{margin-top:10px}
 @media(max-width:760px){#vocab #vsearch{padding:12px 14px 14px!important}#vocab #vsearch .mgt{gap:10px;padding-right:76px}#vocab #vsearch .mgt img{width:60px;height:60px}#vocab #vsearch .mgt h2{font-size:1.5rem}#vocab #vsearch .vpd{top:8px!important;bottom:auto;right:8px;width:70px!important}#vocab #vsearch .nbh{gap:8px;flex-direction:column;align-items:flex-start}#vocab #vsearch .mgt{width:100%;flex:none}#vocab #vsearch .vq{margin-right:0}}
+/* Ngữ pháp: đầu trang mới (không nền mây) */
+.app:has(#grammar:not([hidden])) #hero{display:none}
+#grammar .grtop{--pp:#fffaf0;--pl:#ece3cf;position:relative;overflow:hidden;background:repeating-linear-gradient(transparent 0 31px,var(--pl) 31px 32px),var(--pp);border-radius:22px;padding:18px 26px 36px 84px;margin:0;box-shadow:0 8px 22px rgba(111,82,207,.1)}
+#grammar .grtop:before{content:"";position:absolute;left:60px;top:0;bottom:0;width:2px;background:#f2b8c6}
+#grammar .grtop:after{content:"";position:absolute;top:-6px;left:44%;width:120px;height:28px;background:#cfeedd;opacity:.85;transform:rotate(-3deg);border-radius:3px}
+:root[data-theme=dark] #grammar .grtop{--pp:#2d2a3f;--pl:#3a3652}
+:root[data-theme=dark] #grammar .grtop:before{background:#8a4a68}
+:root[data-theme=dark] #grammar .grtop:after{background:#3f6b57}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #grammar .grtop{--pp:#2d2a3f;--pl:#3a3652}:root:not([data-theme=light]) #grammar .grtop:before{background:#8a4a68}:root:not([data-theme=light]) #grammar .grtop:after{background:#3f6b57}}
+#grammar .grh{position:relative;z-index:1;display:flex;align-items:center;gap:16px;min-height:110px}
+#grammar .grh-i{width:88px;height:88px;object-fit:contain;flex:none}
+#grammar .grh-t{flex:1;min-width:0}
+#grammar .grh h2{margin:0;font-size:2rem;font-weight:800;line-height:1.15}
+#grammar .grh p.slg{margin:3px 0 0}
+#grammar .grh-p{width:200px;height:200px;object-fit:contain;flex:none;margin:-34px 0 -44px;filter:drop-shadow(0 4px 6px rgba(64,59,80,.16))}
+#grammar .gseg{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px;margin:10px 0 0;padding:0;background:none;border:0;box-shadow:none;border-radius:0}
+#grammar .gseg button{display:flex;align-items:center;gap:12px;min-width:230px;min-height:64px;padding:8px 22px 8px 12px;text-align:left;border-radius:18px;background:var(--card);border:2px solid #ffc2da;box-shadow:0 5px 14px rgba(80,60,140,.12);font-weight:800;font-size:1.05rem;color:var(--tx);transition:transform .12s,box-shadow .12s}
+#grammar .gseg button[data-g=cmp]{border-color:#ffc2da}
+#grammar .gseg button[data-g=syn]{border-color:#a9e6c4}
+#grammar .gseg button[data-g=hsk]{border-color:#c9bcf3}
+#grammar .gseg button img{display:block;width:46px;height:46px;flex:none;object-fit:contain}
+#grammar .gseg button em{font-style:normal;display:block;line-height:1.25}
+#grammar .gseg button span{display:block;font-size:.76rem;font-weight:500;color:var(--mute);margin-top:2px}
+#grammar .gseg button:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(80,60,140,.18);background:var(--card)}
+#grammar .gseg button[aria-selected=true]{background:linear-gradient(135deg,var(--lav-s),var(--card));color:var(--tx);box-shadow:0 6px 16px color-mix(in srgb,var(--lav) 28%,transparent)}
+#grammar .gseg button[data-g=hsk][aria-selected=true]{border-color:var(--lav)}
+#grammar .gseg button[data-g=cmp][aria-selected=true]{border-color:#f08ab4}
+#grammar .gseg button[data-g=syn][aria-selected=true]{border-color:#4fc08a}
+#gHSK .gh-bar{position:relative;background:var(--card);border-radius:18px;padding:10px 12px;margin:-22px 14px 12px;box-shadow:0 6px 18px rgba(111,82,207,.14)}
+#gHSK .gh-search{border:1.5px solid var(--line);border-radius:999px;padding:0 16px}
+#gHSK #gp{border-radius:999px;padding:0 16px}
+#gHSK .gh-pill{border:0;border-radius:999px;background:var(--lav-s);color:var(--lav);padding:0 14px;transition:transform .12s,background .12s}
+#gHSK .gh-pill:hover{background:var(--lav-m);transform:translateY(-1px)}
+#gHSK .gh-pill[aria-pressed=true]{background:var(--lav);color:var(--on);box-shadow:0 3px 8px color-mix(in srgb,var(--lav) 30%,transparent)}
+#grammar #gHSK,#grammar #gCMP,#grammar #gSYN{margin-top:12px}
+#grammar .grtop+#gHSK{margin-top:0}
+@media(max-width:760px){#grammar .grtop{padding:12px 12px 30px 30px;border-radius:18px}#grammar .grtop:before{left:20px}#grammar .grh{min-height:0;gap:8px}#grammar .grh-i{width:52px;height:52px}#grammar .grh h2{font-size:1.45rem}#grammar .grh-p{width:112px;height:112px;margin:-14px -6px -20px 0}#grammar .gseg{display:grid;width:100%;grid-template-columns:repeat(3,1fr);gap:6px}#grammar .gseg button{flex-direction:column;justify-content:center;gap:2px;min-width:0;min-height:0;padding:8px 4px;text-align:center;font-size:.8rem;border-radius:14px}#grammar .gseg button img{display:block;width:34px;height:34px}#grammar .gseg button span{display:none}#gHSK .gh-bar{margin:-20px 8px 12px}}
+@media(prefers-reduced-motion:reduce){#grammar *{transition:none!important}}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -2806,11 +2844,12 @@ main>section,body.wide main>section{max-width:none!important}
 </section>
 
 <section id="grammar" hidden>
+  <div class="grtop"><div class="grh"><img class="grh-i" src="tab-grammar.webp" alt="" width="88" height="88"><div class="grh-t"><h2>Ngữ pháp</h2><p class="slg">Sắp chữ thành câu, ghép câu thành ý.</p></div><img class="grh-p" src="assets/grammar/pandas-256/panda-writing.png" alt="" width="200" height="200"></div>
   <div class="gseg" id="gseg" role="tablist" aria-label="Mục Ngữ pháp">
-    <button role="tab" data-g="hsk" aria-selected="true" aria-controls="gHSK"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>Ngữ pháp HSK</button>
-    <button role="tab" data-g="cmp" aria-selected="false" aria-controls="gCmp"><img src="assets/phan-biet/icon_balance_scale.png" width="24" height="24" alt="">Phân biệt</button>
-    <button role="tab" data-g="syn" aria-selected="false" aria-controls="gCmp">Gần nghĩa</button>
-  </div>
+    <button role="tab" data-g="hsk" aria-selected="true" aria-controls="gHSK"><img src="assets/grammar/icons/icon-grammar.png" width="46" height="46" alt=""><em>Ngữ pháp HSK<span>Theo cấp độ HSK</span></em></button>
+    <button role="tab" data-g="cmp" aria-selected="false" aria-controls="gCmp"><img src="assets/phan-biet/icon_balance_scale.png" width="46" height="46" alt=""><em>Phân biệt<span>So sánh từ dễ nhầm</span></em></button>
+    <button role="tab" data-g="syn" aria-selected="false" aria-controls="gCmp"><img src="assets/phan-biet/icon_lightbulb_flower.png" width="46" height="46" alt=""><em>Gần nghĩa<span>Nhóm từ cùng nghĩa</span></em></button>
+  </div></div>
   <div id="gHSK" role="tabpanel">
   <div class="gh-bar" id="ghBar">
     <label class="gh-search"><svg class="gh-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="gq" type="search" placeholder="Hán, pinyin, nghĩa" aria-label="Tìm ngữ pháp theo chữ Hán, pinyin hoặc tiếng Việt"></label>
