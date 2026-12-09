@@ -2474,6 +2474,15 @@ main>section,body.wide main>section{max-width:none!important}
 #copy .wrg .tb label{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex-wrap:nowrap}
 #copy .wrg .tb label select{min-width:0;max-width:150px;width:auto}
 #copy .wrg .tb{align-items:center}
+/* Slogan 8 tab + Luyện dịch: gộp banner */
+.slg{font-style:italic!important;font-weight:400!important;font-size:.98rem!important;line-height:1.4!important;color:var(--mute)!important;opacity:1!important;letter-spacing:.01em;margin-top:2px!important}
+#trans #trbody .trh{background:linear-gradient(90deg,var(--hero) 0%,color-mix(in srgb,var(--hero) 90%,transparent) 20%,color-mix(in srgb,var(--hero) 15%,transparent) 42%,transparent 55%),url(hz-banner.jpg) center 62%/cover no-repeat,var(--hero);border:1px solid var(--line);box-shadow:none;border-radius:15px;padding:10px 24px;gap:16px;min-height:112px}
+:root[data-theme=dark] #trans #trbody .trh{background:linear-gradient(90deg,var(--hero) 0%,var(--hero) 22%,color-mix(in srgb,var(--hero) 40%,transparent) 50%,color-mix(in srgb,var(--hero) 20%,transparent) 100%),url(hz-banner.jpg) center 62%/cover no-repeat}
+#trans .trh-ic{flex:none;width:84px;height:84px;object-fit:contain}
+#trans .trh h2{font-size:1.85rem;margin:0 0 2px}
+#trans .trh p.slg{margin:0 0 8px!important}
+.app:has(#trans:not([hidden]) .trh) #hero{display:none}
+@media(max-width:760px){#trans #trbody .trh{background:linear-gradient(90deg,color-mix(in srgb,var(--hero) 92%,transparent) 0%,color-mix(in srgb,var(--hero) 80%,transparent) 60%,color-mix(in srgb,var(--hero) 55%,transparent) 100%),url(hz-banner.jpg) right center/cover no-repeat,var(--hero)}#trans .trh-ic{align-self:center}#trans .trh h2{align-self:end}#trans .trh p.slg{align-self:start}#trans .trh{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:0;padding:10px 14px}#trans .trh-t{display:contents}#trans .trh-ic{grid-row:1/3;width:52px;height:52px}#trans .trh h2{grid-column:2}#trans .trh p.slg{grid-column:2;margin-bottom:6px!important}#trans .trh-p{grid-column:3;grid-row:1/3}#trans .trst{grid-column:1/-1}#trans .trst span{padding:4px 10px;font-size:.82rem}#trans .trh h2{font-size:1.45rem}#trans .trh-p{width:64px!important;height:64px!important}.slg{font-size:.9rem!important}}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -2610,7 +2619,7 @@ main>section,body.wide main>section{max-width:none!important}
   </div>
 </aside>
 <div class="mw">
-<div class="hero" id="hero"><span class="hico" id="heroIco" aria-hidden="true"></span><div><h2 id="heroT">Từ vựng</h2><p id="heroP"></p></div></div>
+<div class="hero" id="hero"><span class="hico" id="heroIco" aria-hidden="true"></span><div><h2 id="heroT">Từ vựng</h2><p id="heroP" class="slg"></p></div></div>
 <main>
 
 <section id="vocab">
@@ -2845,7 +2854,7 @@ main>section,body.wide main>section{max-width:none!important}
  <div id="lnhome">
   <div class="card lnban">
     <img class="lnart" src="assets/listening/bear-256/bear-welcome.png" alt="Gấu trúc đeo tai nghe chào bạn" width="130" height="130">
-    <div class="lnbt"><h2>Luyện nghe <span class="zh">听力</span></h2><p>Nghe trọn một đoạn, gõ lại từng chữ. Mỗi chữ bạn nghe ra là một bước tai quen với tiếng Trung.</p><p class="lnnote">Giọng người thật từ nguồn có giấy phép mở</p></div>
+    <div class="lnbt"><h2>Luyện nghe <span class="zh">听力</span></h2><p class="slg">Một lời vừa đến, vạn ý dần thông.</p><p class="lnnote">Giọng người thật từ nguồn có giấy phép mở</p></div>
     <div class="lnov"><div class="lnring" id="lnring"><span id="lnpct">0%</span></div><div><b id="lnovt">0/0 bài</b><span id="lnovs">đã hoàn thành</span></div></div>
   </div>
   <h3 class="lnh3">Chủ đề luyện nghe</h3>
@@ -2869,7 +2878,7 @@ main>section,body.wide main>section{max-width:none!important}
 
 <section id="copy" hidden data-d="mid">
   <header class="wrh"><img class="wdc wdc-st" src="assets/writing-atelier/decor-stars.png" alt="" width="64" height="64"><img class="wdc wdc-pp" src="assets/writing-atelier/decor-writing-paper.png" alt="" width="72" height="72">
-    <div class="wrh-t"><span class="wrh-k">Luyện chép · 练字</span><h2>Góc luyện chữ Hán</h2><p>Viết từng nét, nhớ từng chữ.</p></div>
+    <div class="wrh-t"><span class="wrh-k">Luyện chép · 练字</span><h2>Góc luyện chữ Hán</h2><p class="slg">Mực chạm trang giấy, chữ đọng trong tâm.</p></div>
     <div class="wrh-p"><div class="wrh-b" id="cbub" role="status">Nhập một câu tiếng Trung rồi bấm “Tách chữ và hiện nét” để bắt đầu.</div><img id="cpanda" src="assets/writing-atelier/panda-writing.png" alt="" width="132" height="132"></div></header>
   <div class="wrc">
     <div class="wrc-in"><h3 class="wrt"><img src="assets/writing-atelier/decor-pencil.png" alt="" width="28" height="28">Nội dung luyện chép</h3><label class="wrl sr" for="ctext">Nội dung cần luyện chép</label>
@@ -2904,7 +2913,7 @@ main>section,body.wide main>section{max-width:none!important}
 
 
 <section id="hz" hidden>
-  <header class="hah"><div class="hah-t"><span class="hah-k">Chinese Character Research Library</span><h2>HANZI ARCHIVE</h2><div class="hah-zh zh">汉字研究档案馆</div><p>Khám phá cấu tạo và lịch sử chữ Hán.</p></div><div class="hah-m" id="hzmeta" aria-live="polite"></div></header>
+  <header class="hah"><div class="hah-t"><span class="hah-k">Chinese Character Research Library</span><h2>HANZI ARCHIVE</h2><div class="hah-zh zh">汉字研究档案馆</div><p class="slg">Trong một con chữ, ẩn ngàn câu chuyện.</p></div><div class="hah-m" id="hzmeta" aria-live="polite"></div></header>
   <form class="gs" id="gs" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gsq" class="zh" placeholder="Tra chữ Hán…" aria-label="Tra chữ Hán (Chiết tự)" autocomplete="off"><button class="btn" type="submit">Tra cứu</button></form>
   <div id="hzbody"></div>
 </section>
@@ -2988,7 +2997,7 @@ const th=localStorage.getItem('hanziai.theme');if(th)document.documentElement.da
 $('#theme').onclick=()=>{const dark=document.documentElement.dataset.theme?document.documentElement.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;const n=dark?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('hanziai.theme',n)}catch(e){}};
 
 /* Tabs */
-const HERO={vocab:['Từ vựng','Học chữ như trồng cây: gieo hôm nay, hái quả ngày sau'],hsk:['Kho HSK','Duyệt từ vựng HSK theo từng cấp và thêm vào sổ ôn'],grammar:['Ngữ pháp','Học cấu trúc, xem ví dụ và luyện cách dùng.'],trans:['Luyện dịch','Luyện dịch theo chủ đề và cấp độ HSK'],hz:['Chiết tự','Khám phá cấu tạo, ý nghĩa và cách ghi nhớ chữ Hán'],copy:['Luyện chép','Tập viết chữ Hán theo thứ tự nét và in trang luyện viết'],dict:['Luyện nghe','Nghe trọn đoạn hội thoại, đoạn văn và gõ lại từng chữ'],speak:['Luyện nói','Lý thuyết thi nói HSK 3.0: 10 bài hướng dẫn từng dạng bài'],review:['Ôn tập','Ôn lại từ vựng đúng lúc với phương pháp lặp lại ngắt quãng'],data:['Dữ liệu','Sao lưu và khôi phục dữ liệu học tập của bạn']};
+const HERO={vocab:['Từ vựng','Một chữ trong tay, ngàn lời muốn nói.'],hsk:['Kho HSK','Duyệt từ vựng HSK theo từng cấp và thêm vào sổ ôn'],grammar:['Ngữ pháp','Sắp chữ thành câu, ghép câu thành ý.'],trans:['Luyện dịch','Qua một ngôn ngữ, chạm một tâm tình.'],hz:['Chiết tự','Trong một con chữ, ẩn ngàn câu chuyện.'],copy:['Luyện chép','Mực chạm trang giấy, chữ đọng trong tâm.'],dict:['Luyện nghe','Một lời vừa đến, vạn ý dần thông.'],speak:['Luyện nói','Từng câu cất tiếng, từng chút tự tin.'],review:['Ôn tập','Ôn điều đã nhớ, nhớ điều từng quên.'],data:['Dữ liệu','Sao lưu và khôi phục dữ liệu học tập của bạn']};
 function setHero(t){const h=HERO[t]||HERO.vocab;$('#heroT').textContent=h[0];$('#heroP').textContent=h[1];
   const I={vocab:'vocabulary',hsk:'hsk-library',grammar:'grammar',trans:'translation',hz:'character-analysis',copy:'copywriting',dict:'dictation',review:'review'}[t];
   $('#heroIco').hidden=!I;$('#heroIco').innerHTML=I?'<img src="tab-'+I+'.webp" alt="" width="96" height="96">':''}
@@ -5148,7 +5157,7 @@ function thome(){
  const all=txAll(),tops=(window.TR_TOPICS||{}).topics||[];
  const sel=all.filter(e=>txPass(e,F)),dn=sel.filter(txDone).length;
  const nTop=tops.filter(tp=>all.some(e=>e.t===tp.id)).length,aDone=all.filter(txDone).length;
- let h='<div class="card trh"><div class="trh-t"><h2>Luyện dịch tiếng Trung</h2><p>Luyện dịch từng câu, nâng cao khả năng diễn đạt.</p><div class="trst"><span><b>'+nTop+'</b> chủ đề</span><span><b>'+all.length+'</b> bài tập</span><span class="ok"><b>'+aDone+'</b> đã hoàn thành</span><span><b>'+(all.length-aDone)+'</b> chưa hoàn thành</span></div></div><img class="trh-p" src="assets/grammar/pandas-256/panda-happy.png" alt="" width="128" height="128"></div>'+
+ let h='<div class="card trh"><img class="trh-ic" src="tab-translation.webp" alt="" width="84" height="84"><div class="trh-t"><h2>Luyện dịch</h2><p class="slg">Qua một ngôn ngữ, chạm một tâm tình.</p><div class="trst"><span><b>'+nTop+'</b> chủ đề</span><span><b>'+all.length+'</b> bài tập</span><span class="ok"><b>'+aDone+'</b> đã hoàn thành</span><span><b>'+(all.length-aDone)+'</b> chưa hoàn thành</span></div></div></div>'+
   '<div class="card trfc"><div class="trsec"><img src="assets/phan-biet/mascot_panda_pencil.png" alt="" width="52" height="60"><div><h3>Chọn chủ đề</h3><p class="un" style="margin:0">Lọc theo cấp HSK, dạng bài và chiều dịch. Đã làm <b>'+dn+'</b>/'+sel.length+' bài theo bộ lọc.</p></div></div>'+txFilters(F)+'<p class="un" style="margin:6px 0 0">⚠ Bài trong kho do AI soạn, đã kiểm tra tự động (pinyin, cấp từ vựng) nhưng chưa được giáo viên hoặc người bản ngữ duyệt. Riêng bài <b>có nguồn</b> (Tatoeba, FLORES-200) giữ nguyên văn câu và bản dịch của nguồn.</p></div>';
  const cards=tops.map((tp,ti)=>{const es=sel.filter(e=>e.t===tp.id);if(!es.length)return '';const d=es.filter(txDone).length,pc=Math.round(100*d/es.length);
   const BN=((window.TR_TOPICS||{}).levels||{}).bands||[],bs=BN.filter(b=>es.some(e=>e.b===b.id)),lo=bs.length?bs[0].name.match(/\d+/)[0]:'',hi=bs.length?bs[bs.length-1].name.match(/(\d+)\D*$/)[1]:'',lvl=bs.length?'HSK '+(lo===hi?lo:lo+'–'+hi):'',ds=(tp.sub||[]).slice(0,3).map(x=>x.name).join(' · ');
@@ -5319,7 +5328,7 @@ function home(){
  const chips=['all',3,4,5,6].map(v=>'<button class="spkchip" data-lv="'+v+'" aria-pressed="'+(String(v)===String(spkLv))+'">'+(v==='all'?'Tất cả':'HSK '+v)+'</button>').join('');
  let n=0,stg=STAGES.map(S=>{const items=L.map((l,k)=>[l,k]).filter(([l])=>S.ord.includes(l.order)&&(spkLv==='all'||(l.levels||[]).includes(+spkLv)));n+=items.length;
   return items.length?'<section class="spkst-'+S.k+' spkstage"><h3 class="spkstg"><b>'+S.t+'</b><span>'+E(S.n)+'</span></h3><div class="spkgrid">'+items.map(([l,k])=>'<button class="spkcard" data-i="'+k+'"><img class="spkic" src="'+AS+(ICON[l.order]||'decor-star-sparkles')+'.png" alt="" width="52" height="52"><span class="spkn">BÀI '+l.order+'</span><span class="spkt">'+E(l.title.replace(/^Bài\s*\d+\.\s*/,''))+'</span><span class="spkg">'+E(blurb(l))+'</span><span class="spktags"><span class="tag spklv">'+E(lvTxt(l))+'</span><span class="spkrv" title="'+E(l.reviewStatus||'')+'">'+E(reviewShort(l.reviewStatus))+'</span></span></button>').join('')+'</div></section>':''}).join('');
- q('#spkhome').innerHTML='<header class="spkban2"><div class="spkbt"><span class="spkbk">HANZI AI · Luyện nói 口语</span><h2>Speaking Classroom</h2><p>Nghe thật kỹ, nói thật tự tin!</p></div><img class="spkbp" src="'+AS+'panda-welcome.png" alt="" width="124" height="124"></header>'
+ q('#spkhome').innerHTML='<header class="spkban2"><div class="spkbt"><span class="spkbk">HANZI AI · Luyện nói 口语</span><h2>Speaking Classroom</h2><p class="slg">Từng câu cất tiếng, từng chút tự tin.</p></div><img class="spkbp" src="'+AS+'panda-welcome.png" alt="" width="124" height="124"></header>'
   +'<p class="spknote">Lý thuyết thi nói HSK 3.0 qua 10 bài: cấu trúc đề, kỹ năng nói nền và cách làm từng dạng bài. Bài nháp do Hanzi AI biên soạn, chưa phải tài liệu chính thức; mục có nhãn 🔎 cần người có chuyên môn xác nhận.</p>'
   +'<div class="spkflt" role="group" aria-label="Lọc theo cấp HSK">'+chips+'<span class="spkcnt">'+n+' / '+L.length+' bài</span></div>'+(n?stg:'<p class="spkempty">Không có bài nào cho cấp này.</p>');
  q('#spkhome').querySelectorAll('.spkcard').forEach(b=>b.onclick=()=>open(+b.dataset.i));
