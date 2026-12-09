@@ -2806,7 +2806,7 @@ main>section,body.wide main>section{max-width:none!important}
 :root[data-theme=dark] #hz .hzt-pg,:root[data-theme=dark] #hz .hzt-cl{opacity:.2}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) #hz .hztop{background:linear-gradient(180deg,#4a2e63 0%,#2f2a4d 75%);border-color:rgba(255,255,255,.12)}:root:not([data-theme=light]) #hz .hztop .hah-k{color:#d9cbff}:root:not([data-theme=light]) #hz .hztop .hah-m{background:var(--card);border-color:#8a4a72}:root:not([data-theme=light]) #hz .hzex button{background:var(--card);border-color:rgba(255,255,255,.14)}}
 @media(max-width:1100px){#hz .hztop{grid-template-columns:170px minmax(0,1fr) 150px}#hz .hztop .hah-pw{width:170px}#hz .hztop .hah-pw .hah-p{width:120px;height:120px;left:10px}#hz .hzt-cl,#hz .hzt-pg{display:none}#hz .hzt-ln.l3{right:180px}#hz .hzt-ln.l4{right:110px}}
-@media(max-width:900px){#hz .hztop{display:block;min-height:0;padding:118px 16px 16px;position:relative}#hz .hztop .hah{display:block}#hz .hztop .hah-m{display:none}#hz .hztop .hah-pw{position:absolute;right:8px;top:80px;width:84px;height:80px;margin:0}#hz .hztop .hah-pw .hah-p{width:80px;height:80px;left:0;top:0}#hz .hztop .hah-pw .hah-lp{width:30px;height:30px;right:-2px;bottom:0}#hz .hztop .hah-t{text-align:left;padding-right:80px}#hz .hztop .hah h2{font-size:1.7rem}#hz .hzt-ln.l3,#hz .hzt-ln.l4{display:none}#hz .hzt-ln.l1{left:12px}#hz .hzt-ln.l2{left:72px}#hz .hzt-ln i{width:44px;height:52px;font-size:20px}#hz .hzex{justify-content:flex-start}#hz .hzex{gap:6px}#hz .hzex button{width:38px;height:38px;font-size:1.3rem}}
+@media(max-width:900px){#hz .hztop{display:block;min-height:0;padding:118px 16px 16px;position:relative}#hz .hztop .hah{display:block}#hz .hztop .hah-m{display:none}#hz .hztop .hah-pw{position:absolute;right:8px;top:62px;width:84px;height:80px;margin:0}#hz .hztop .hah-pw .hah-p{width:80px;height:80px;left:0;top:0}#hz .hztop .hah-pw .hah-lp{width:30px;height:30px;right:-2px;bottom:0}#hz .hztop .hah-t{text-align:left;padding-right:80px}#hz .hztop .hah h2{font-size:1.7rem}#hz .hzt-ln.l3,#hz .hzt-ln.l4{display:none}#hz .hzt-ln.l1{left:12px}#hz .hzt-ln.l2{left:72px}#hz .hzt-ln i{width:44px;height:52px;font-size:20px}#hz .hzex{justify-content:flex-start}#hz .hzex{gap:6px}#hz .hzex button{width:38px;height:38px;font-size:1.3rem}}
 /* Chiết tự: khung ô chi tiết kiểu "trang sổ tay" (giấy kẻ mờ, lề hồng, lỗ gáy) */
 #hz .hzmain .hzc,#hz details.hzc.sec,#hz .hzc.hrel,#hz .hzc{position:relative;padding-left:46px;border:2px solid color-mix(in srgb,#c9b8f2 40%,transparent);border-radius:10px 22px 22px 10px;box-shadow:0 5px 0 rgba(114,87,214,.12);background-image:repeating-linear-gradient(180deg,transparent 0 27px,rgba(111,82,207,.065) 27px 28px)}
 #hz .hzc::before{content:"";position:absolute;left:13px;top:14px;bottom:14px;width:12px;background:radial-gradient(circle,rgba(150,125,215,.5) 4px,transparent 5px) 0 0/12px 34px repeat-y;pointer-events:none}
@@ -2818,6 +2818,21 @@ main>section,body.wide main>section{max-width:none!important}
 :root[data-theme=dark] #hz details.sec .mrow{background:#4a3f1f;color:#ffe9a8}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) #hz .hzc .hzh,:root:not([data-theme=light]) #hz .hzc .vh h3,:root:not([data-theme=light]) #hz details.sec>summary{color:#ffb3d1}:root:not([data-theme=light]) #hz details.sec .mrow{background:#4a3f1f;color:#ffe9a8}}
 @media(max-width:700px){#hz .hzmain .hzc,#hz details.hzc.sec,#hz .hzc{padding-left:24px;padding-right:12px}#hz .hzc::before{left:6px;width:10px;background-size:10px 34px}#hz .hzc::after{left:20px}}
+/* Chiết tự: thu gọn đầu trang cho ngang các tab khác (≥901px) */
+@media(min-width:901px){
+#hz .hztop{min-height:0!important;padding:66px 28px 16px!important;column-gap:18px!important;grid-template-columns:170px minmax(0,1fr) 180px!important}
+#hz .hzt-fl,#hz .hzt-fl rect{height:30px}
+#hz .hzt-ln{top:20px}#hz .hzt-ln i{width:44px;height:52px;font-size:21px;border-radius:22px/26px}
+#hz .hztop .hah h2{font-size:2.1rem}
+#hz .hztop .hah-pw{width:170px!important;height:140px!important}
+#hz .hztop .hah-pw .hah-p{width:118px!important;height:118px!important;left:20px!important;top:12px!important}
+#hz .hztop .hah-pw .hah-lp{width:48px!important;height:48px!important;right:22px!important}
+#hz .hztop .gs{margin-top:10px!important;min-height:50px}
+#hz .hzex{margin-top:8px!important}#hz .hzex button{width:38px;height:38px;font-size:1.3rem;border-radius:13px}
+#hz .hztop .hah-m{padding:10px!important}#hz .hztop .hah-m b{font-size:1.8rem!important}
+#hz .hzt-cl{top:30px;width:150px}#hz .hzt-pg{height:150px}
+#hz .hzt-ln.l3{right:230px}#hz .hzt-ln.l4{right:170px}
+}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
