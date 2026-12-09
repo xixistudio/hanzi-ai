@@ -2483,6 +2483,91 @@ main>section,body.wide main>section{max-width:none!important}
 #trans .trh p.slg{margin:0 0 8px!important}
 .app:has(#trans:not([hidden]) .trh) #hero{display:none}
 @media(max-width:760px){#trans #trbody .trh{background:linear-gradient(90deg,color-mix(in srgb,var(--hero) 92%,transparent) 0%,color-mix(in srgb,var(--hero) 80%,transparent) 60%,color-mix(in srgb,var(--hero) 55%,transparent) 100%),url(hz-banner.jpg) right center/cover no-repeat,var(--hero)}#trans .trh-ic{align-self:center}#trans .trh h2{align-self:end}#trans .trh p.slg{align-self:start}#trans .trh{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:0;padding:10px 14px}#trans .trh-t{display:contents}#trans .trh-ic{grid-row:1/3;width:52px;height:52px}#trans .trh h2{grid-column:2}#trans .trh p.slg{grid-column:2;margin-bottom:6px!important}#trans .trh-p{grid-column:3;grid-row:1/3}#trans .trst{grid-column:1/-1}#trans .trst span{padding:4px 10px;font-size:.82rem}#trans .trh h2{font-size:1.45rem}#trans .trh-p{width:64px!important;height:64px!important}.slg{font-size:.9rem!important}}
+/* Chiết tự: Little Hanzi Explorer */
+#hz{--hB:#f7f3fe;--hB2:#efe8fb;--hP:#ffffff;--hT:#403b50;--hM:#6c6786;--hG:#6f52cf;--hL:#e4dcf6;--hc1:#e9e1fb;--hc2:#d9f0e5;--hc3:#f8dfe8;--hc4:#fff0cc;--hsh:0 1px 2px rgba(64,59,80,.05),0 8px 22px rgba(111,82,207,.07);--stv-b:#d9f0e5;--stv-t:#1d6a49;--stp-b:#ebe5fb;--stp-t:#5a41b5;--stu-b:#fff0cc;--stu-t:#845400;--stm-b:#eceaf3;--stm-t:#6c6786}
+:root[data-theme=dark] #hz{--hB:#1b1933;--hB2:#2b2744;--hP:#221f3d;--hT:#ece8f7;--hM:#aaa5c8;--hG:#b9a4e8;--hL:#3b3662;--hc1:#3b3469;--hc2:#1f4a40;--hc3:#52304a;--hc4:#4d4222;--hsh:0 8px 22px rgba(0,0,0,.25);--stv-b:#1f4a40;--stv-t:#a9e8cb;--stp-b:#3b3469;--stp-t:#d3c6fa;--stu-b:#4d4222;--stu-t:#ffdc8a;--stm-b:#34314f;--stm-t:#aaa5c8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #hz{--hB:#1b1933;--hB2:#2b2744;--hP:#221f3d;--hT:#ece8f7;--hM:#aaa5c8;--hG:#b9a4e8;--hL:#3b3662;--hc1:#3b3469;--hc2:#1f4a40;--hc3:#52304a;--hc4:#4d4222;--hsh:0 8px 22px rgba(0,0,0,.25);--stv-b:#1f4a40;--stv-t:#a9e8cb;--stp-b:#3b3469;--stp-t:#d3c6fa;--stu-b:#4d4222;--stu-t:#ffdc8a;--stm-b:#34314f;--stm-t:#aaa5c8}}
+#hz{background:linear-gradient(180deg,var(--hB) 0,var(--hP) 260px);border:0;border-radius:24px;padding:18px 24px 26px}
+#hz .hah{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:18px;border:0;padding:0 0 6px;margin:0 0 12px}
+#hz .hah-k{font:700 .74rem/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--hG)}
+#hz .hah h2{margin:6px 0 2px;font:800 2.1rem/1.1 system-ui,sans-serif;letter-spacing:0;color:var(--hT)}
+#hz .hah p.slg{margin:0!important;color:var(--hM)!important}
+#hz .hah-m{display:flex;flex-direction:column;align-items:flex-end;background:var(--hP);border-radius:16px;padding:8px 16px;box-shadow:var(--hsh)}
+#hz .hah-m:empty{display:none}
+#hz .hah-m .k{font:700 .62rem/1.3 system-ui,sans-serif;letter-spacing:.1em;color:var(--hM);text-transform:uppercase}
+#hz .hah-m b{font:800 1.6rem/1.1 system-ui,sans-serif;color:var(--hG)}
+#hz .hah-p{width:104px;height:104px;object-fit:contain;filter:drop-shadow(0 4px 6px rgba(64,59,80,.12))}
+#hz .gs{background:var(--hP);border:1.5px solid var(--hL);border-radius:999px;box-shadow:var(--hsh);padding:3px 4px 3px 16px;margin:0 0 14px}
+#hz .gs .btn{background:#b9a4e8;color:#2e2547;font-weight:800;border-radius:999px;padding:9px 22px}
+#hz .gs .btn:hover{background:#a994de}
+#hz .gs:focus-within{border-color:var(--hG);outline:0;box-shadow:0 0 0 4px color-mix(in srgb,var(--hG) 22%,transparent)}
+#hz .hsh{border:0;padding:0;margin:4px 0 12px;align-items:center}
+#hz .hsh b{font:800 1.05rem/1.2 system-ui,sans-serif;letter-spacing:0;color:var(--hT)}
+#hz .hsh i{color:var(--hM);font-size:.85rem}
+#hz .hix .hsh .n{display:none}
+#hz .dsh .n{background:var(--hB2);color:var(--hG);border-radius:999px;padding:4px 10px;font:700 .75rem/1 system-ui,sans-serif}
+#hz .seal{border-radius:10px;background:var(--hc3);color:var(--hT);transform:none;opacity:1}
+#hz .hnav{gap:8px;margin:0 0 14px}
+#hz .hnav button{background:var(--hB2);border:0;border-radius:999px;padding:7px 14px;font:700 .8rem/1 system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--hG);transition:transform .12s,background .12s}
+#hz .hnav button:hover,#hz .hnav button:focus-visible{background:var(--hG);color:var(--hP);border:0;transform:translateY(-1px)}
+#hz .hfl{gap:8px;margin-bottom:12px}
+#hz .hfl button{background:var(--hP);border:1.5px solid var(--hL);border-radius:999px;padding:7px 14px;font:700 .82rem/1 system-ui,sans-serif;color:var(--hM);transition:transform .12s}
+#hz .hfl button:hover{border-color:var(--hG);color:var(--hG);transform:translateY(-1px)}
+#hz .hfl button[aria-pressed=true]{background:#b9a4e8;border-color:#b9a4e8;color:#2e2547}
+/* lưới chữ */
+#hz .hig{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;border:0}
+#hz .hit{border:0;border-radius:18px;background:var(--hP);box-shadow:var(--hsh);padding:14px 8px 12px;gap:3px;transition:transform .15s,box-shadow .15s}
+#hz .hit:hover,#hz .hit:focus-visible{transform:translateY(-3px);background:var(--hB);box-shadow:0 10px 24px rgba(111,82,207,.16);outline:0}
+#hz .hit:focus-visible{box-shadow:0 0 0 3px var(--hG)}
+#hz .hit b{font-size:2.7rem;font-weight:500}
+#hz .hit .py{color:var(--hG);font-weight:600}
+#hz .hit small{background:var(--stp-b);color:var(--stp-t);border-radius:999px;padding:3px 9px;letter-spacing:.04em;margin-top:5px;font-weight:700}
+#hz .hch{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:3px}
+#hz .hch i{font:normal 700 .66rem/1 system-ui,sans-serif;border-radius:999px;padding:3px 8px}
+#hz .hch .r{background:var(--stv-b);color:var(--stv-t)}#hz .hch .n{background:var(--stu-b);color:var(--stu-t)}
+#hz .hzempty p{color:var(--hM)}
+#hz .hzq button,#hz .hzback{background:var(--hP);border:0;border-radius:14px;box-shadow:var(--hsh);color:var(--hT);transition:transform .12s}
+#hz .hzq button:hover,#hz .hzq button[aria-current=true]{background:var(--hB2);border:0;transform:translateY(-1px)}
+#hz .hzback:hover{background:var(--hB2);border:0}
+#hz .hznf{display:flex;align-items:center;gap:12px;background:var(--hc4);color:var(--hT);border-radius:16px;padding:10px 16px;margin:0 0 12px}
+#hz .hznf img{width:56px;height:56px;object-fit:contain}#hz .hznf p{margin:0}
+/* hồ sơ chi tiết */
+#hz .hzc,#hz .legend,#hz details.sec{background:var(--hP);border:0;border-radius:20px;box-shadow:var(--hsh)}
+#hz .hzl{border:0!important;gap:18px}
+#hz .hzbox{background:var(--hB);border:0;border-radius:22px}
+#hz .hzbig .an{border:1.5px solid var(--hL);border-radius:999px;background:var(--hP)}
+#hz .hzpy b{font-weight:800}
+#hz .tile{border:0;border-radius:16px;box-shadow:none;background:var(--hc1)}
+#hz .tile:nth-child(2){background:var(--hc2)}#hz .tile:nth-child(3){background:var(--hc4)}#hz .tile:nth-child(4){background:var(--hc3)}
+#hz .tile .k{letter-spacing:.08em;color:var(--hM)}
+#hz .hzh,#hz .vh h3,#hz details.sec>summary{font:800 .95rem/1.3 system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--hT)}
+#hz .hzr{position:relative}
+#hz .hzpd{position:absolute;right:16px;top:8px;width:64px;height:64px;object-fit:contain;pointer-events:none;z-index:1}
+#hz .dg{background:var(--hB);border-radius:18px}
+#hz .dg .kid{border:0;border-radius:16px;box-shadow:none;animation:hzpop .35s ease-out both}
+#hz .dg .kid:nth-child(2){animation-delay:.08s}#hz .dg .kid:nth-child(3){animation-delay:.16s}#hz .dg .kid:nth-child(n+4){animation-delay:.24s}
+#hz .dg .whole{border:2px dashed var(--hL);border-radius:16px;background:var(--hP);animation:hzpop .4s .3s ease-out both}
+#hz .dg .kid.sem{box-shadow:inset 0 -3px 0 var(--hG)}#hz .dg .kid.pho{box-shadow:inset 0 -3px 0 #e58aa6}
+#hz .dg button.kid:hover{transform:translateY(-2px)}
+@keyframes hzpop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+#hz .side .lt,#hz .inbox,#hz .srcd,#hz .tcd,#hz .vc,#hz .mrow{border:0;border-radius:16px;background:var(--hB)}
+#hz .vc:hover{background:var(--hB2);transform:translateY(-2px)}
+#hz .side[data-sec]::before{letter-spacing:.1em;border:0;padding:0}
+#hz .side .lt b{letter-spacing:.04em;text-transform:none;font-size:.82rem}
+/* nhãn xác minh */
+#hz .vt{border:0;border-radius:999px;padding:2px 9px;font-weight:700;font-size:.7rem;background:var(--stm-b);color:var(--stm-t)}
+#hz .vt.v{background:var(--stv-b);color:var(--stv-t)}#hz .vt.p{background:var(--stp-b);color:var(--stp-t)}#hz .vt.u{background:var(--stu-b);color:var(--stu-t)}
+#hz .bdg{border:0;border-radius:999px;font-weight:700;background:var(--stm-b);color:var(--stm-t)}
+#hz .bdg.v{background:var(--stv-b);color:var(--stv-t)}#hz .bdg.p{background:var(--stp-b);color:var(--stp-t)}#hz .bdg.u{background:var(--stu-b);color:var(--stu-t)}
+#hz .hzlvl span{border:0;border-radius:999px;background:var(--stm-b);color:var(--stm-t)}#hz .hzlvl span.on{background:var(--stp-b);color:var(--stp-t)}
+#hz .hrc{border:0;border-radius:14px;background:var(--hB);transition:transform .12s}#hz .hrc:hover,#hz .hrc:focus-visible{background:var(--hB2);transform:translateY(-1px)}
+#hz .more{border-radius:999px}
+@media(max-width:900px){#hz{padding:14px 14px 20px;border-radius:18px}#hz .hah{grid-template-columns:minmax(0,1fr) auto}#hz .hah-m{display:none}#hz .hah-p{width:72px;height:72px}#hz .hah h2{font-size:1.55rem}#hz .hig{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}#hz .hit b{font-size:2.2rem}#hz .hzpd{width:48px;height:48px}}
+@media(prefers-reduced-motion:reduce){#hz *{animation:none!important;transition:none!important}}
+#hz .side .lt b{color:var(--hG)}
+#hz .side[data-sec]::before{font-size:.74rem;letter-spacing:.04em;text-transform:none}
+#hz .side{border-left-color:var(--hL)!important}
+#hz .dg .kid .r{color:var(--hT)!important;opacity:.82}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -2913,7 +2998,7 @@ main>section,body.wide main>section{max-width:none!important}
 
 
 <section id="hz" hidden>
-  <header class="hah"><div class="hah-t"><span class="hah-k">Chinese Character Research Library</span><h2>HANZI ARCHIVE</h2><div class="hah-zh zh">汉字研究档案馆</div><p class="slg">Trong một con chữ, ẩn ngàn câu chuyện.</p></div><div class="hah-m" id="hzmeta" aria-live="polite"></div></header>
+  <header class="hah"><div class="hah-t"><span class="hah-k">Góc khám phá chữ Hán · 汉字</span><h2>Little Hanzi Explorer</h2><p class="slg">Trong một con chữ, ẩn ngàn câu chuyện.</p></div><div class="hah-m" id="hzmeta" aria-live="polite"></div><img class="hah-p" src="assets/writing-atelier/panda-welcome.png" alt="" width="104" height="104"></header>
   <form class="gs" id="gs" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gsq" class="zh" placeholder="Tra chữ Hán…" aria-label="Tra chữ Hán (Chiết tự)" autocomplete="off"><button class="btn" type="submit">Tra cứu</button></form>
   <div id="hzbody"></div>
 </section>
@@ -4333,10 +4418,10 @@ function hzMissNote(){const m=window.HZ_MISSING||[];if(!m.length)return '';
 let HZIX={lv:'1',n:60};
 function hzIndexList(){const L=window.HSK||{},VI=window.HSK_VI||{},lvs=Object.keys(L).sort((a,b)=>a-b),seen=new Set(),out=[];
   for(const lv of lvs){if(HZIX.lv!=='all'&&HZIX.lv!==lv)continue;for(const r of L[lv]){if([...r[0]].length!==1||seen.has(r[0]))continue;seen.add(r[0]);out.push([r[0],r[1],lv,VI[r[0]]?String(VI[r[0]]).split(/\s*[;,]\s*/)[0].replace(/^\((?!khẩu ngữ)[^)]*\)\s*/,''):''])}}return {out,lvs}}
-function hzIndexHTML(){const {out,lvs}=hzIndexList(),shown=out.slice(0,HZIX.n);
-  return `<div class="hix"><div class="hsh"><span class="n">00</span><b>CHARACTER INDEX</b><i>Mục lục chữ · từ kho HSK</i></div><div class="hfl" role="group" aria-label="Lọc theo cấp HSK">${['all',...lvs].map(l=>`<button data-ixlv="${l}" aria-pressed="${l===HZIX.lv}">${l==='all'?'Tất cả':'HSK '+LVN(l)}</button>`).join('')}<span class="hfc">${out.length} chữ đơn</span></div><div class="hig">${shown.map(r=>`<button class="hit" data-hz="${esc(r[0])}" aria-label="Xem chữ ${esc(r[0])}"><b class="zh">${esc(r[0])}</b><span class="py">${esc(r[1])}</span>${r[3]?`<em>${esc(r[3])}</em>`:''}<small>HSK ${esc(LVN(r[2]))}</small></button>`).join('')}</div>${out.length>shown.length?`<div class="hmore"><button class="hzback" id="ixmore">Xem thêm ${Math.min(60,out.length-shown.length)} chữ</button></div>`:''}<p class="fine">Mục lục chỉ gồm các chữ đứng riêng một chữ trong kho từ vựng HSK của Hanzi AI. Muốn tra chữ khác, hãy nhập vào ô tra cứu.</p></div>`}
+function hzIndexHTML(){const {out,lvs}=hzIndexList(),shown=out.slice(0,HZIX.n),ZC=(window.HZ&&window.HZ.c)||{};const hch=c=>{const d=ZC[c];return d?'<span class="hch">'+(d.r?'<i class="r">bộ <span class="zh">'+esc(d.r)+'</span></i>':'')+(d.sn?'<i class="n">'+d.sn+' nét</i>':'')+'</span>':''};
+  return `<div class="hix"><div class="hsh"><span class="n">00</span><b>Danh sách chữ</b><i>Mục lục chữ · từ kho HSK</i></div><div class="hfl" role="group" aria-label="Lọc theo cấp HSK">${['all',...lvs].map(l=>`<button data-ixlv="${l}" aria-pressed="${l===HZIX.lv}">${l==='all'?'Tất cả':'HSK '+LVN(l)}</button>`).join('')}<span class="hfc">${out.length} chữ đơn</span></div><div class="hig">${shown.map(r=>`<button class="hit" data-hz="${esc(r[0])}" aria-label="Xem chữ ${esc(r[0])}"><b class="zh">${esc(r[0])}</b><span class="py">${esc(r[1])}</span>${r[3]?`<em>${esc(r[3])}</em>`:''}<small>HSK ${esc(LVN(r[2]))}</small>${hch(r[0])}</button>`).join('')}</div>${out.length>shown.length?`<div class="hmore"><button class="hzback" id="ixmore">Xem thêm ${Math.min(60,out.length-shown.length)} chữ</button></div>`:''}<p class="fine">Mục lục chỉ gồm các chữ đứng riêng một chữ trong kho từ vựng HSK của Hanzi AI. Muốn tra chữ khác, hãy nhập vào ô tra cứu.</p></div>`}
 function hzMeta(){const el=$('#hzmeta');if(!el)return;const n=window.HZ&&window.HZ.c?Object.keys(window.HZ.c).length:0;el.innerHTML=n?`<span class="k">Số hồ sơ chữ trong dữ liệu</span><b>${n.toLocaleString('vi-VN')}</b>`:''}
-function hzEmpty(){$('#hzbody').innerHTML=hzMissNote()+'<div class="hzempty"><p>Nhập một chữ Hán vào ô tra cứu để mở hồ sơ cấu tạo, nguồn gốc và cách ghi nhớ, hoặc chọn từ mục lục bên dưới.</p><div class="hzq">'+[...'森明好学休'].map(c=>`<button class="zh" data-hz="${c}" aria-label="Xem chữ ${c}">${c}</button>`).join('')+'</div></div>'+hzIndexHTML();loadHz(hzMeta)}
+function hzEmpty(){const had=!!window.HZ;$('#hzbody').innerHTML=hzMissNote()+'<div class="hzempty"><p>Nhập một chữ Hán vào ô tra cứu để mở hồ sơ cấu tạo, nguồn gốc và cách ghi nhớ, hoặc chọn từ mục lục bên dưới.</p><div class="hzq">'+[...'森明好学休'].map(c=>`<button class="zh" data-hz="${c}" aria-label="Xem chữ ${c}">${c}</button>`).join('')+'</div></div>'+hzIndexHTML();loadHz(()=>{hzMeta();if(!had){const ix=$('#hzbody .hix');if(ix)ix.outerHTML=hzIndexHTML()}})}
 /* IDS → cây thành phần (chỉ dùng để vẽ sơ đồ; chuỗi IDS gốc không đổi) */
 const HZAR={'⿰':2,'⿱':2,'⿴':2,'⿵':2,'⿶':2,'⿷':2,'⿸':2,'⿹':2,'⿺':2,'⿻':2,'⿲':3,'⿳':3};
 function hzParse(s){const a=[...s];let i=0;function node(){const c=a[i++];if(c===undefined)return null;if(HZAR[c]){const k=[];for(let j=0;j<HZAR[c];j++){const n=node();if(n)k.push(n)}return {op:c,kids:k}}return c}
@@ -4350,8 +4435,8 @@ function showHz(ch,from){const XX=(window.HZ_EXTRA||{})[ch]||null;
   if(from)h+=`<button class="hzback" data-hzw="${esc(from)}">← Về từ <span class="zh">${esc(from)}</span></button>`;
   if(HZQ&&HZQ.length>1)h+='<div class="hzq" aria-label="Các chữ trong ô tìm kiếm">'+HZQ.map(c=>`<button class="zh" data-hz="${esc(c)}" aria-current="${c===ch}" aria-label="Xem chữ ${esc(c)}">${esc(c)}</button>`).join('')+'</div>';
   {const keys=Object.keys(Z.c),ix=keys.indexOf(ch),cp=ch.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');
-   h+=`<div class="hsh dsh"><span class="n">${ix>=0?String(ix+1).padStart(4,'0'):'····'}</span><b>ARCHIVE No. ${ix>=0?String(ix+1).padStart(4,'0'):'—'}</b><i>U+${cp}${ix>=0?' · hồ sơ thứ '+(ix+1)+' / '+keys.length:' · chưa có hồ sơ riêng'}</i><span class="seal" aria-hidden="true">档</span></div>`;
-   h+='<nav class="hnav" aria-label="Mục trong hồ sơ"><button data-goto="hz-s1">01 Specimen</button><button data-goto="hz-s2">02 Structure</button><button data-goto="hz-s3">03 Components</button><button data-goto="hz-s4">04 Etymology</button><button data-goto="hz-s5">05 Related</button></nav>'}
+   h+=`<div class="hsh dsh"><span class="n">${ix>=0?String(ix+1).padStart(4,'0'):'····'}</span><b>Hồ sơ chữ</b><i>U+${cp}${ix>=0?' · hồ sơ thứ '+(ix+1)+' / '+keys.length:' · chưa có hồ sơ riêng'}</i><span class="seal" aria-hidden="true">档</span></div>`;
+   h+='<nav class="hnav" aria-label="Mục trong hồ sơ"><button data-goto="hz-s1">Chữ</button><button data-goto="hz-s2">Cấu tạo</button><button data-goto="hz-s3">Thành phần</button><button data-goto="hz-s4">Nguồn gốc</button><button data-goto="hz-s5">Liên quan</button></nav>'}
   /* ---- 1. Thông tin chữ (trái) ---- */
   const pyS=d.p?tag(d.pk==='s'?'partially_verified':'unverified',d.pk==='s'?'Lấy từ mục chữ đơn trong từ điển của Hanzi AI':'Suy ra từ cách đọc trong các từ ghép; chưa đối chiếu'):(XX&&XX.p?tag('unverified','Cấu thành từ tiếng Trung (CC0): chưa đối chiếu nguồn thứ hai'):tag('missing'));
   const TCe=(window.HZ_TC||{})[ch]||(XX&&XX.tc)||null,mm=hzMean(ch),vi=VI[ch]?String(VI[ch]):(TCe?TCe.d.join(' · '):''),viShort=mm?mm.t:'';
@@ -4384,7 +4469,7 @@ function showHz(ch,from){const XX=(window.HZ_EXTRA||{})[ch]||null;
   const role=c=>E&&E.semantic===c?['sem','Gợi nghĩa']:E&&E.phonetic===c?['pho','Gợi âm']:E&&E.type==='ideographic'?['','Góp nghĩa']:['','Thành phần'];
   const gloss=c=>hzGloss(c);
   let NT='';const idsT=ids?(idsX?tag('unverified','Cấu thành từ tiếng Trung (CC0), cây cấp một; chưa đối chiếu nguồn thứ hai'):idsAI?tag('unverified','Do AI hỗ trợ ghi, chưa đối chiếu với Make Me a Hanzi/Unihan'):tag('partially_verified',idsE?'cjkvi-ids (dựa trên CHISE)':'Make Me a Hanzi')):tag('missing','Chưa nhập từ Make Me a Hanzi');
-  let R='<div class="hzc hzr"><h3 class="hzh">'+IC.cube+'Cấu tạo chữ <span class="q" title="Sơ đồ dựng từ chuỗi IDS (Ideographic Description Sequence) của nguồn dữ liệu. Vai trò gợi nghĩa / gợi âm chỉ hiện khi nguồn có ghi.">?</span> '+idsT+'</h3><div class="dg"><div class="dgm">';
+  let R='<div class="hzc hzr"><img class="hzpd" src="assets/writing-atelier/panda-thinking.png" alt="" width="64" height="64"><h3 class="hzh">'+IC.cube+'Cấu tạo chữ <span class="q" title="Sơ đồ dựng từ chuỗi IDS (Ideographic Description Sequence) của nguồn dữ liệu. Vai trò gợi nghĩa / gợi âm chỉ hiện khi nguồn có ghi.">?</span> '+idsT+'</h3><div class="dg"><div class="dgm">';
   if(ids){
     const tree=atom?null:hzParse(ids);
     if(tree&&typeof tree!=='string'&&tree.kids.length>1){const n=tree.kids.length;
@@ -4457,7 +4542,7 @@ function showHz(ch,from){const XX=(window.HZ_EXTRA||{})[ch]||null;
   $('#hzbody').innerHTML=h;
   {const b=$('#hzbody'),q=(sel)=>b.querySelector(sel),set=(el,id)=>{if(el)el.id=id};set(q('.hzmain'),'hz-s1');set(q('.hzr'),'hz-s2');set(q('.hzr .side'),'hz-s3');
    const secs=b.querySelectorAll('details.sec');set(secs[1],'hz-s4');set(q('.hrel'),'hz-s5');
-   const sd=q('.hzr .side');if(sd)sd.dataset.sec='Component records · Etymology note'}
+   const sd=q('.hzr .side');if(sd)sd.dataset.sec='Thành phần và ghi chú cấu tạo'}
   /* Hanzi Writer trong ô chữ lớn */
   WR=[];const hw=$('#hzw');
   if(window.HanziWriter&&hw){const cs=getComputedStyle(document.documentElement),ink=cs.getPropertyValue('--ink').trim(),ln=cs.getPropertyValue('--line').trim(),sz=Math.max(150,Math.min(268,hw.clientWidth||240));
@@ -4474,7 +4559,7 @@ $('#hzbody').addEventListener('click',e=>{const s=e.target.closest('[data-say]')
   const w=e.target.closest('[data-hzw]');if(w){openDetail(w.dataset.hzw);return}
   if(e.target.closest('#hzmore')){HZMORE+=12;const y=window.scrollY;showHz(HZCUR.ch,HZCUR.from);window.scrollTo(0,y)}});
 $('#gs').addEventListener('submit',e=>{e.preventDefault();const v=$('#gsq').value,hs=[...new Set([...v].filter(HZH))];
-  if(!hs.length){toast('Hãy nhập ít nhất một chữ Hán.');$('#gsq').focus();return}
+  if(!hs.length){toast('Hãy nhập ít nhất một chữ Hán.');{const b=$('#hzbody');if(b){const o=b.querySelector('.hznf');if(o)o.remove();b.insertAdjacentHTML('afterbegin','<div class="hznf" role="status"><img src="assets/writing-atelier/panda-encourage.png" alt="" width="64" height="64"><p>Chưa thấy chữ Hán nào trong ô tìm kiếm. Hãy thử nhập một chữ, ví dụ 好 hoặc 学.</p></div>')}}$('#gsq').focus();return}
   HZQ=hs.length>1?hs.slice(0,16):null;openHz(hs[0],'')});
 const mclose=()=>{$('#modal').hidden=true;WR=[];$('#mbody').innerHTML='';VNAV=null;$('#modal .sheet').classList.remove('vg')};
 $('#mclose').onclick=mclose;$('#modal').onclick=e=>{if(e.target.id==='modal')mclose()};
