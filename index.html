@@ -2833,6 +2833,36 @@ main>section,body.wide main>section{max-width:none!important}
 #hz .hzt-cl{top:30px;width:150px}#hz .hzt-pg{height:150px}
 #hz .hzt-ln.l3{right:230px}#hz .hzt-ln.l4{right:170px}
 }
+/* Từ vựng: ô đầu "Quầy thủ thư" (đèn thả, quầy gỗ, ba ngăn kéo mục lục) */
+#vocab #vsearch{position:relative;overflow:hidden;padding:16px 28px 0!important;background:linear-gradient(180deg,#fff4dc,#ffe9cf)!important;border:3px solid #fff!important;border-radius:28px;box-shadow:0 8px 22px rgba(160,110,60,.12)}
+#vocab #vsearch::before{content:"";position:absolute;left:46%;top:0;width:2px;height:22px;background:#b98d5f;pointer-events:none}
+#vocab #vsearch::after{content:"";position:absolute;left:calc(46% - 28px);top:20px;width:58px;height:28px;border-radius:30px 30px 4px 4px;background:#ffd37a;box-shadow:0 16px 40px 10px rgba(255,220,130,.4);pointer-events:none}
+#vocab #vsearch .nbh{position:relative;z-index:1;flex-wrap:nowrap;padding-right:110px}
+#vocab #vsearch .mgt img{width:70px;height:70px}
+#vocab #vsearch .mgt h2{font-size:2.1rem;color:#2a2540}
+#vocab #vsearch .mgt p.slg{color:#8a6a5a!important}
+#vocab #vsearch .nbh>.btn{background:linear-gradient(135deg,#ff9a3c,#ff6b4a);color:#fff;border:0;border-radius:999px;padding:9px 18px;font-weight:800;box-shadow:0 4px 0 #d9532f;flex:none}
+#vocab #vsearch .vpd{top:12px!important;bottom:auto!important;right:24px!important;width:100px!important;z-index:1}
+#vocab #vsearch .vcnt{position:relative;z-index:1;margin:12px 0 0;background:#c79c6e;border-radius:18px 18px 0 0;padding:12px 16px 14px;box-shadow:inset 0 6px 0 #b98d5f}
+#vocab #vsearch .vq{margin:0}
+#vocab #vsearch .vq svg{stroke:#8a6a5a;left:16px}
+#vocab #vsearch .vq input{padding:11px 18px 11px 46px;border-radius:12px;background:#fffdf5;border:2px solid #fffdf5;color:#2a2540;font-size:1.02rem;box-shadow:inset 0 3px 0 rgba(0,0,0,.08)}
+#vocab #vsearch .vq input:focus{border-color:#ffd37a;outline:0}
+#vocab #vsearch #vflt{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0 0}
+#vocab #vsearch #vflt button{position:relative;padding:8px 8px 22px;border-radius:10px;border:3px solid #c79c6e;background:#e8c79b;color:#5a3d1f;font-weight:800;font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;box-shadow:inset 0 -4px 0 rgba(0,0,0,.08)}
+#vocab #vsearch #vflt button::after{content:"";position:absolute;left:50%;bottom:7px;width:22px;height:8px;margin-left:-11px;border-radius:4px;background:#b98d5f}
+#vocab #vsearch #vflt button[aria-selected=true]{background:#fff0c9;border-color:#ffd37a;color:#5a3d1f;box-shadow:inset 0 -4px 0 rgba(0,0,0,.06),0 0 0 3px rgba(255,211,122,.55)}
+#vocab #vsearch #vflt button:focus-visible{outline:3px solid #7257d6;outline-offset:2px}
+#vocab #vsearch #vres:not([hidden]){position:relative;z-index:1;padding:14px 0 16px}
+:root[data-theme=dark] #vocab #vsearch{background:linear-gradient(180deg,#3d3223,#33291f)!important;border-color:rgba(255,255,255,.1)!important}
+:root[data-theme=dark] #vocab #vsearch .mgt h2{color:#f6eddc}
+:root[data-theme=dark] #vocab #vsearch .mgt p.slg{color:#d9c3a5!important}
+:root[data-theme=dark] #vocab #vsearch .vcnt{background:#6b4e30;box-shadow:inset 0 6px 0 #5a4026}
+:root[data-theme=dark] #vocab #vsearch .vq input{background:#2b241c;border-color:#2b241c;color:#f6eddc}
+:root[data-theme=dark] #vocab #vsearch #vflt button{background:#8a6a43;border-color:#6b4e30;color:#fff4dc}
+:root[data-theme=dark] #vocab #vsearch #vflt button[aria-selected=true]{background:#4a3b1f;border-color:#ffd37a;color:#ffe9a8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #vocab #vsearch{background:linear-gradient(180deg,#3d3223,#33291f)!important;border-color:rgba(255,255,255,.1)!important}:root:not([data-theme=light]) #vocab #vsearch .mgt h2{color:#f6eddc}:root:not([data-theme=light]) #vocab #vsearch .mgt p.slg{color:#d9c3a5!important}:root:not([data-theme=light]) #vocab #vsearch .vcnt{background:#6b4e30;box-shadow:inset 0 6px 0 #5a4026}:root:not([data-theme=light]) #vocab #vsearch .vq input{background:#2b241c;border-color:#2b241c;color:#f6eddc}:root:not([data-theme=light]) #vocab #vsearch #vflt button{background:#8a6a43;border-color:#6b4e30;color:#fff4dc}:root:not([data-theme=light]) #vocab #vsearch #vflt button[aria-selected=true]{background:#4a3b1f;border-color:#ffd37a;color:#ffe9a8}}
+@media(max-width:760px){#vocab #vsearch::before,#vocab #vsearch::after{display:none}#vocab #vsearch .vq input{font-size:.88rem;padding-left:40px}#vocab #vsearch{padding:14px 14px 0!important}#vocab #vsearch .nbh{padding-right:0;flex-direction:column;align-items:flex-start;gap:8px}#vocab #vsearch .mgt{padding-right:80px;width:100%}#vocab #vsearch .mgt img{width:52px;height:52px}#vocab #vsearch .mgt h2{font-size:1.5rem}#vocab #vsearch .vpd{top:10px!important;right:10px!important;width:66px!important}#vocab #vsearch .vcnt{padding:10px 10px 12px}#vocab #vsearch #vflt{gap:6px}#vocab #vsearch #vflt button{font-size:.62rem;padding:7px 4px 20px;letter-spacing:0}}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -2996,8 +3026,8 @@ main>section,body.wide main>section{max-width:none!important}
   <!-- 1. Tra cứu -->
   <div class="card vsec" id="vsearch">
     <img class="vpd" src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="130" height="137"><div class="nbh"><div class="mgt"><img src="tab-vocabulary.webp" alt="" width="92" height="92"><div><h2>Từ vựng</h2><p class="slg">Một chữ trong tay, ngàn lời muốn nói.</p></div></div><div class="vold"><h2 class="vh2">Tra cứu từ vựng</h2><p class="vsub" style="margin:0">Tìm theo chữ Hán, pinyin hoặc nghĩa tiếng Việt.</p></div><button class="btn sm" id="vaddbtn">+ Thêm từ vựng</button></div>
-    <div class="vq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="vq" type="search" class="zh" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa tiếng Việt…" aria-label="Tra cứu từ vựng" autocomplete="off"></div>
-    <div class="chips" id="vflt" role="tablist" aria-label="Lọc kết quả"><button data-vf="all" aria-selected="true">Tất cả từ vựng</button><button data-vf="hsk" aria-selected="false">Từ HSK</button><button data-vf="own" aria-selected="false">Từ tự thêm</button></div>
+    <div class="vcnt"><div class="vq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="vq" type="search" class="zh" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa tiếng Việt…" aria-label="Tra cứu từ vựng" autocomplete="off"></div>
+    <div class="chips" id="vflt" role="tablist" aria-label="Lọc kết quả"><button data-vf="all" aria-selected="true">Tất cả từ vựng</button><button data-vf="hsk" aria-selected="false">Từ HSK</button><button data-vf="own" aria-selected="false">Từ tự thêm</button></div></div>
     <div class="vres" id="vres" hidden><div class="vlist" id="vrl" role="listbox" aria-label="Kết quả tra cứu"></div><div class="vdet" id="vdet" aria-live="polite"></div></div>
   </div>
   <!-- 2. Kho HSK -->
