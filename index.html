@@ -1052,6 +1052,318 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
 .cmp-form{margin:4px 0 2px;font-size:.93rem;background:var(--tile);border-radius:8px;padding:6px 10px}
 /* ===== Từ điển phân biệt (giao diện mới). Màu nhóm lấy từ biến --ga, nền và viền pha bằng color-mix nên tự hợp sáng/tối ===== */
 @media(max-width:760px){.cmp-head .cmp-spark{display:none}}
+/* ===== Ngữ pháp HSK: giao diện 2 cột (màu dùng biến theme nên tự hợp sáng/tối) ===== */
+.gseg{max-width:none;margin:0 0 14px}
+.gseg button{min-height:46px;font-size:1rem;white-space:nowrap}
+@media(max-width:600px){.gseg button{font-size:.88rem;padding:0 4px}}
+.gseg button svg,.gseg button img{display:none}
+.gseg button[aria-selected=true]{background:var(--lav);border-color:var(--lav);color:var(--on)}
+.gh-i{width:1.15em;height:1.15em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.gh-mute{color:var(--mute);font-size:.88rem}
+#gHSK .gh-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
+.gh-search{flex:1 1 150px;min-width:0;display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 10px;min-height:46px;color:var(--mute)}
+.gh-search:focus-within{border-color:var(--lav);box-shadow:0 0 0 2px var(--lav-m)}
+.gh-search input{flex:1;min-width:0;width:auto!important;margin:0!important;border:0!important;background:transparent!important;box-shadow:none!important;outline:0;font:inherit;font-size:.95rem;color:var(--ink);padding:10px 0!important}
+#gHSK #gp{flex:0 0 auto;width:118px;max-width:100%;text-overflow:ellipsis;min-height:46px;border-radius:14px;margin:0;padding:0 12px}
+.gh-pills{display:flex;flex-wrap:wrap;gap:5px}
+.gh-pill{flex:none;min-height:44px;min-width:44px;padding:0 8px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+.gh-pill:hover{border-color:var(--lav-m);background:var(--lav-s)}
+.gh-pill[aria-pressed=true]{background:var(--lav);border-color:var(--lav);color:var(--on)}
+.gh-pill:focus-visible,.gh-gh:focus-visible,.gh-it:focus-visible,.gh-done:focus-visible,.gh-next:focus-visible,.gh-say:focus-visible,.gh-navbtn:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
+@media(max-width:900px){.gh-pills{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;-webkit-overflow-scrolling:touch}.gh-search{flex-basis:100%}}
+.gh-note{margin:0 0 12px;color:var(--mute);font-size:.86rem}
+.gh-note summary{cursor:pointer;min-height:28px}
+.gh-note p{margin:6px 0 0;line-height:1.45}
+.gh-cols{display:grid;grid-template-columns:minmax(0,30%) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:1079px){.gh-cols{grid-template-columns:minmax(0,1fr);gap:12px}}
+.gh-nav,.gh-main{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);min-width:0}
+.gh-nav{padding:14px;position:sticky;top:12px;max-height:calc(100vh - 24px);display:flex;flex-direction:column}
+.gh-navhead{margin:0 0 10px}
+.gh-navhead h3{margin:0;font-size:1.15rem;color:var(--brand)}
+.gh-navhead p{margin:2px 0 8px;color:var(--mute);font-size:.9rem}
+.gh-prog{height:7px;border-radius:99px;background:var(--lav-s);overflow:hidden}
+.gh-prog i{display:block;height:100%;width:0;background:var(--ok2,#38a97a);border-radius:99px;transition:width .25s}
+.gh-navbtn{display:none;align-items:center;gap:8px;width:100%;box-sizing:border-box;min-height:48px;border:0;background:transparent;color:var(--ink);font:inherit;font-weight:700;text-align:left;cursor:pointer;padding:0}
+.gh-navbtn .gh-chev{margin-left:auto;transition:transform .15s}
+.gh-navbtn[aria-expanded=true] .gh-chev{transform:rotate(180deg)}
+.gh-navlist{overflow:auto;min-height:0;display:grid;gap:8px;align-content:start;margin-right:-4px;padding-right:4px}
+.gh-grp{display:grid;gap:2px}
+.gh-gh{display:flex;align-items:center;gap:8px;width:100%;box-sizing:border-box;min-height:44px;border:1px solid var(--line);background:var(--tile);color:var(--ink);border-radius:12px;padding:6px 12px;font:inherit;cursor:pointer;text-align:left}
+.gh-gh:hover{border-color:var(--lav-m)}
+.gh-gn{flex:1;min-width:0;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.gh-gn b{font-size:1rem}.gh-gn small{color:var(--mute);font-size:.8rem}
+.gh-gcn{color:var(--mute);font-size:.8rem;white-space:nowrap}
+.gh-chev{transition:transform .15s;color:var(--mute)}
+.gh-gh[aria-expanded=false] .gh-chev{transform:rotate(-90deg)}
+.gh-its{display:grid;gap:2px;padding:2px 0 4px}
+.gh-its[hidden]{display:none}
+.gh-it{display:flex;align-items:flex-start;gap:10px;width:100%;box-sizing:border-box;min-height:44px;border:0;border-left:3px solid transparent;background:transparent;color:var(--ink);border-radius:10px;padding:8px 10px;font:inherit;font-size:.95rem;cursor:pointer;text-align:left;line-height:1.35}
+.gh-it .gh-i{margin-top:.2em;color:var(--mute)}
+.gh-it .gh-i.ok{color:var(--ok2,#38a97a)}
+.gh-it span{min-width:0;overflow-wrap:anywhere}
+.gh-it:hover{background:var(--tile)}
+.gh-it[aria-current=true]{background:var(--lav-s);border-left-color:var(--lav);font-weight:700}
+.gh-it[aria-current=true] .gh-i{color:var(--lav)}
+.gh-unx{margin-top:6px;border-top:1px solid var(--line);padding-top:8px;font-size:.88rem}
+.gh-unx summary{cursor:pointer;min-height:32px}.gh-unx p{margin:4px 0}
+.gh-empty{margin:8px 0;color:var(--mute);text-align:center}
+.gh-main{padding:18px 20px;scroll-margin-top:72px}
+@media(max-width:600px){.gh-main{padding:14px}}
+.gh-toc{display:none;align-items:center;gap:8px;min-height:44px;margin:0 0 10px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--tile);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+@media(max-width:1079px){.gh-toc{display:inline-flex}.gh-nav{scroll-margin-top:72px}}
+.gh-mh{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin:0 0 14px}
+.gh-mt{flex:1 1 240px;min-width:0}
+.gh-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+.gh-mt h3{margin:0;font-size:1.65rem;line-height:1.3;color:var(--brand);overflow-wrap:anywhere}
+.gh-py{margin:2px 0 0;color:var(--lav);font-size:1.02rem}
+.gh-done{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--lav-m);background:var(--card);color:var(--lav);font:inherit;font-weight:700;cursor:pointer}
+.gh-done:hover{background:var(--lav-s)}
+.gh-done[aria-pressed=true]{background:var(--okb);border-color:var(--ok2);color:var(--okt)}
+.gh-sec{margin:0 0 16px}
+.gh-sec h4{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:1.05rem;color:var(--brand)}
+.gh-sec h4 .gh-i{color:var(--lav)}
+.gh-struct{background:var(--lav-s);border-radius:16px;padding:12px 14px}
+.gh-use p{margin:0 0 8px;line-height:1.55;overflow-wrap:anywhere}.gh-use p:last-child{margin:0}
+.gh-use b{color:var(--brand)}
+.gh-exs{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gh-ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:6px 16px;align-items:center;padding:12px 14px;border-top:1px solid var(--line)}
+.gh-ex:first-child{border-top:0}
+.gh-exzh{font-size:1.35rem;line-height:1.45;overflow-wrap:anywhere}
+.gh-exvi{display:grid;gap:2px;line-height:1.45;min-width:0;overflow-wrap:anywhere}
+.gh-expy{color:var(--mute);font-size:.92rem}
+.gh-say{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--lav-m);background:var(--card);color:var(--lav);font:inherit;font-weight:600;cursor:pointer}
+.gh-say:hover{background:var(--lav-s)}
+@media(max-width:700px){.gh-ex{grid-template-columns:minmax(0,1fr) auto}.gh-exvi{grid-column:1/2}.gh-exzh{grid-column:1/-1}.gh-say{grid-row:2;grid-column:2}}
+.gh-src{margin:0 0 12px;color:var(--mute);font-size:.84rem}
+.gh-src summary{cursor:pointer;min-height:32px}.gh-src p{margin:4px 0;line-height:1.45}
+.gh-next{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;border:0;background:var(--lav);color:var(--on);font:inherit;font-weight:700;cursor:pointer}
+.gh-next:hover{filter:brightness(1.07)}
+@media(max-width:1079px){
+ .gh-nav{position:static;max-height:none;padding:6px 14px}
+ .gh-navbtn{display:flex}
+ .gh-navhead{display:none}
+ .gh-nav.open .gh-navhead{display:block;margin:2px 0 8px}.gh-nav.open .gh-navhead h3,.gh-nav.open .gh-navhead p{display:none}
+ .gh-navlist{display:none}
+ .gh-nav.open .gh-navlist{display:grid;max-height:60vh;padding-bottom:8px}}
+@media(min-width:1080px){.gh-navbtn{display:none!important}}
+@media(max-width:600px){.gh-next{width:100%;justify-content:center}.gh-foot{justify-content:stretch}.gh-done{width:100%;justify-content:center}}
+/* ---- màn bài học (chi tiết) ---- */
+.gh-cat{display:inline-block;font-size:.76rem;font-weight:700;border-radius:99px;padding:1px 10px;background:var(--lav-s);color:var(--lav);border:1px solid var(--lav-m)}
+.gh-cat.k{background:var(--sun);color:var(--ink);border-color:var(--sun-b,var(--line))}
+.gh-hl{background:color-mix(in srgb,var(--lav) 22%,transparent);color:var(--lav);font-weight:800;border-radius:6px;padding:0 3px}
+.gh-hl.soft{background:color-mix(in srgb,var(--lav) 12%,transparent);font-weight:700}
+.gh-open .gh-ocard,.gh-qx{display:grid;gap:3px;position:relative}
+.gh-ocard{background:var(--tile);border:1px solid var(--line);border-radius:16px;padding:14px 16px;padding-right:112px}
+.gh-ozh{font-size:1.9rem;line-height:1.4;overflow-wrap:anywhere}
+.gh-opy{color:var(--mute);font-size:.98rem}
+.gh-ovi{font-size:1.02rem;line-height:1.45}
+.gh-ocard .gh-say{position:absolute;top:12px;right:12px}
+@media(max-width:600px){.gh-ocard{padding-right:16px;padding-top:58px}.gh-ozh{font-size:1.65rem}}
+.gh-fm{background:var(--card);border-radius:12px;padding:12px 14px;display:grid;gap:10px;font-size:inherit;font-weight:400;color:inherit}
+.gh-fl{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.gh-plus{font-style:normal;color:var(--mute);font-weight:700}
+.gh-chip2{display:inline-block;border-radius:10px;padding:6px 12px;font-size:1.05rem;font-weight:700;line-height:1.35;border:1.5px solid var(--lav-m);overflow-wrap:anywhere}
+.gh-chip2.w{background:var(--lav);color:var(--on);border-color:var(--lav);font-size:1.3rem}
+.gh-chip2.s{background:var(--lav-s);color:var(--brand);font-weight:600}
+.gh-chip2.opt{border-style:dashed;background:transparent;color:var(--mute)}
+.gh-chip2.w.opt{background:transparent;color:var(--lav);border-color:var(--lav)}
+.gh-more{margin-top:4px}.gh-more summary{cursor:pointer;color:var(--lav);font-weight:600;min-height:36px;display:flex;align-items:center}
+.gh-more[open] summary{margin-bottom:6px}
+.gh-morebtn{margin-top:10px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--lav-m);background:var(--card);color:var(--lav);font:inherit;font-weight:600;cursor:pointer}
+.gh-morebtn:hover{background:var(--lav-s)}
+.gh-exmore{border-top:1px solid var(--line)}.gh-exmore[hidden]{display:none}
+.gh-exmore .gh-ex:first-child{border-top:0}
+.gh-err{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;margin:0 0 10px}
+.gh-bad,.gh-good{flex:1 1 180px;display:grid;gap:4px;border-radius:14px;padding:10px 14px}
+.gh-bad{background:color-mix(in srgb,var(--seal) 12%,var(--card));border:1px solid color-mix(in srgb,var(--seal) 35%,var(--line))}
+.gh-good{background:var(--okb);border:1px solid var(--ok2)}
+.gh-lab{font-size:.76rem;font-weight:700}
+.gh-bad .gh-lab{color:var(--seal)}.gh-good .gh-lab{color:var(--okt)}
+.gh-bad b,.gh-good b{font-size:1.25rem;overflow-wrap:anywhere}
+.gh-bad b{text-decoration:line-through;text-decoration-color:var(--seal);text-decoration-thickness:2px}
+.gh-arr{display:grid;place-items:center;color:var(--mute);font-style:normal}
+@media(max-width:600px){.gh-arr{flex-basis:100%;transform:rotate(90deg);height:20px}}
+.gh-quick{background:transparent}
+.gh-qg,.gh-par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:10px}
+.gh-par{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){.gh-par{grid-template-columns:1fr}}
+.gh-qc{display:grid;gap:8px;align-content:start;border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:var(--tile);min-width:0}
+.gh-qw{font-size:1.9rem;font-weight:800;color:var(--lav);line-height:1.2}
+.gh-qs{margin:0;line-height:1.45;font-weight:600;color:var(--brand)}
+.gh-qx{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.gh-qx .gh-ozh{font-size:1.35rem}
+.gh-qx .gh-say{justify-self:start;margin-top:4px;min-height:40px;grid-row:auto;grid-column:auto}
+.gh-ocard .gh-say{grid-row:auto;grid-column:auto}
+.gh-foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:10px}
+.gh-pn{display:grid;gap:2px;align-content:center;min-height:56px;padding:8px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;text-align:left}
+.gh-pn small{color:var(--mute);font-size:.78rem}
+.gh-pn span{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gh-pn:hover{background:var(--lav-s);border-color:var(--lav-m)}
+.gh-pn.next{text-align:right;background:var(--lav);border-color:var(--lav);color:var(--on)}
+.gh-pn.next small{color:inherit;opacity:.85}
+.gh-pn.next:hover{filter:brightness(1.07);background:var(--lav)}
+.gh-pn:focus-visible,.gh-morebtn:focus-visible,.gh-more summary:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
+@media(max-width:600px){.gh-foot{grid-template-columns:1fr}.gh-pn.next{order:-1}}
+/* ---- Kawaii Study Journal: màn chi tiết bài học (chỉ trong .gh-main; bộ asset: assets/grammar) ---- */
+.gh-main{--j-cream:#FFF9F0;--j-lav:#EDE4FA;--j-pur:#9272CC;--j-pt:#6C55AE;--j-pink:#FBE5ED;--j-mint:#E2F2E8;--j-but:#FFF0C9;--j-blue:#E5F0FC;--j-ink:#494151;--j-mute:#7D7788;--j-line:#E7DCF4;--j-paper:#FFFEFA;--j-mintt:#2F7455;--j-dot:rgba(146,114,204,.16);--j-ring:#E3D6F6;--j-ringb:#C9B6EA;--j-sh:0 1px 0 rgba(146,114,204,.12),0 8px 16px -10px rgba(146,114,204,.45);--j-stk:0 0 0 2px #fff,0 2px 6px rgba(73,65,81,.22);
+ position:relative;color:var(--j-ink);background-color:var(--j-cream);background-image:radial-gradient(var(--j-dot) 1.1px,transparent 1.4px);background-size:20px 20px;border:1px solid var(--j-line);border-radius:22px;padding:24px 26px 26px 46px;overflow:visible}
+:root[data-theme=dark] .gh-main{--j-cream:#27243d;--j-lav:#3b3566;--j-pur:#b79fee;--j-pt:#d0c3f7;--j-pink:#4b3649;--j-mint:#27443c;--j-but:#4c432a;--j-blue:#2a3b5d;--j-ink:#f0ebf8;--j-mute:#b3aec7;--j-line:#443f6e;--j-paper:#302d4d;--j-mintt:#93e0ba;--j-dot:rgba(190,170,240,.14);--j-ring:#3d3868;--j-ringb:#6a60a8;--j-sh:0 1px 0 rgba(0,0,0,.25),0 8px 16px -10px rgba(0,0,0,.6);--j-stk:0 0 0 2px #4a4570,0 2px 6px rgba(0,0,0,.45)}
+/* gáy sổ lò xo */
+.gh-main::before{content:"";position:absolute;left:12px;top:22px;bottom:22px;width:14px;background:radial-gradient(circle at 7px 7px,var(--j-cream) 0 3px,var(--j-ringb) 3.4px 4.6px,var(--j-ring) 5px 6.6px,transparent 7px) 0 0/14px 30px repeat-y;pointer-events:none;opacity:.95}
+.gh-main .gh-a{display:block;object-fit:contain;flex:none;max-width:none}
+.gh-main .zh{font-family:inherit}
+/* nhãn dán tiêu đề từng phần */
+.gh-main .gh-sec{margin:0 0 26px;position:relative}
+.gh-main .gh-sec h4{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:3px 14px 3px 6px;min-height:32px;border-radius:999px;background:var(--j-but);color:var(--j-ink);font-size:.92rem;font-weight:800;box-shadow:var(--j-stk);transform:rotate(-1.5deg)}
+.gh-main .gh-struct h4{background:var(--j-pink)}
+.gh-main .gh-expl h4{background:var(--j-lav)}
+.gh-main .gh-sec.gh-ex-s h4{background:var(--j-mint)}
+.gh-main .gh-quick h4{background:var(--j-blue)}
+.gh-main .gh-hi{width:24px;height:24px}
+.gh-main .gh-sec h4 .gh-i{color:var(--j-pt)}
+.gh-main .gh-ico{width:20px;height:20px}
+.gh-main .gh-catimg{width:16px;height:16px}
+.gh-main .gh-tape{position:absolute;width:76px;height:76px;pointer-events:none;z-index:2}
+/* A. header */
+.gh-main .gh-toc{border-radius:999px;background:var(--j-lav);border:2px solid #fff;box-shadow:var(--j-stk);color:var(--j-pt)}
+.gh-main .gh-mh{position:relative;gap:14px;margin:0 0 26px;align-items:flex-start}
+.gh-crumb{display:flex;align-items:center;gap:6px;margin:0 0 10px;font-size:.78rem;color:var(--j-mute)}
+.gh-crumb i{font-style:normal;opacity:.6}
+.gh-main .gh-tags{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.gh-main .gh-tags .c{background:var(--j-paper);color:var(--j-pt)!important;border:0!important;border-radius:8px!important;padding:2px 8px!important;font-size:.74rem!important;font-weight:800!important;box-shadow:var(--j-stk);transform:rotate(1.5deg)}
+.gh-main .gh-tags .c:nth-of-type(odd){transform:rotate(-1.5deg)}
+.gh-main .gh-cat{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px 3px 8px;background:var(--j-lav);color:var(--j-pt);box-shadow:var(--j-stk);transform:rotate(-2deg)}
+.gh-main .gh-cat.k{background:var(--j-pink);color:var(--j-ink);transform:rotate(2deg);padding-left:12px}
+.gh-main .gh-mt h3{margin:0;font-size:clamp(1.7rem,1.3rem + 1.3vw,2.25rem);line-height:1.4;color:var(--j-ink);font-weight:700;letter-spacing:.01em}
+.gh-main .gh-mt h3 span{background:linear-gradient(transparent 64%,color-mix(in srgb,var(--j-pink) 95%,transparent) 64% 92%,transparent 92%);padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.gh-main .gh-mt h3.gh-long{font-size:1.3rem;line-height:1.5}
+.gh-main .gh-py{margin:8px 0 0;font-size:1.02rem;color:var(--j-pt)}
+.gh-main .gh-hr{display:flex;flex-direction:column;align-items:flex-end;gap:0;flex:none;padding-top:34px}
+.gh-main .gh-hflower{position:absolute;right:-8px;top:-12px;width:96px;height:96px;pointer-events:none}
+.gh-main .gh-done{min-height:40px;padding:0 16px 0 12px;border-radius:999px;border:2px dashed var(--j-pur);background:var(--j-but);color:var(--j-ink);font-weight:800;box-shadow:none;transform:rotate(-2deg);white-space:nowrap;transition:transform .15s}
+.gh-main .gh-done:hover{transform:rotate(0) scale(1.03);background:var(--j-but)}
+.gh-main .gh-done[aria-pressed=true]{background:var(--j-mint);border:2px solid var(--j-mintt);color:var(--j-mintt);transform:rotate(1.5deg)}
+:root[data-theme=dark] .gh-main .gh-done{color:#fff2cf}
+.gh-main .gh-mhl{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:start}
+.gh-main .gh-mhl .gh-mt{display:contents}
+.gh-main .gh-mhl .gh-crumb{grid-column:1;grid-row:1}
+.gh-main .gh-mhl .gh-tags{grid-column:1;grid-row:2}
+.gh-main .gh-mhl .gh-hr{grid-column:2;grid-row:1/3}
+.gh-main .gh-mhl h3{grid-column:1/-1;grid-row:3}
+.gh-main .gh-mhl .gh-py{grid-column:1/-1;grid-row:4}
+/* B. câu mẫu: giấy ghi chú lavender */
+.gh-main .gh-open{margin-bottom:34px}
+.gh-main .gh-ocard{position:relative;display:grid;gap:4px;min-height:150px;padding:22px 150px 22px 24px;border-radius:8px 22px 22px 22px;background:var(--j-lav);box-shadow:var(--j-sh)}
+.gh-olab{justify-self:start;font-size:.7rem;font-weight:800;letter-spacing:.14em;color:var(--j-pt);background:var(--j-paper);border-radius:6px;padding:2px 10px;margin-bottom:8px;box-shadow:var(--j-stk);transform:rotate(-2deg)}
+.gh-main .gh-ozh{font-size:clamp(1.9rem,1.5rem + 1.6vw,2.55rem);line-height:1.4;color:var(--j-ink)}
+.gh-main .gh-opy{color:var(--j-pt);font-size:1.02rem;margin-top:2px}
+.gh-main .gh-ovi{color:var(--j-ink);font-size:1.04rem;line-height:1.5}
+.gh-main .gh-ocard .gh-say{position:absolute;top:16px;right:18px}
+.gh-main .gh-tape.o{top:-34px;left:50%;margin-left:-38px;transform:rotate(-4deg)}
+.gh-main .gh-omas{position:absolute;right:10px;bottom:-16px;width:118px;height:118px;pointer-events:none;z-index:1}
+.gh-main .gh-hl{background:color-mix(in srgb,var(--j-pur) 32%,transparent);color:var(--j-pt);font-weight:800;border-radius:7px;padding:0 3px}
+.gh-main .gh-hl.soft{background:color-mix(in srgb,var(--j-pur) 18%,transparent)}
+.gh-main .gh-say{min-height:38px;padding:0 14px 0 10px;border-radius:999px;border:0;background:var(--j-paper);color:var(--j-pt);font-size:.86rem;font-weight:800;box-shadow:var(--j-stk);transform:rotate(-3deg);transition:transform .15s}
+.gh-main .gh-say:hover{transform:rotate(0) scale(1.05);background:var(--j-paper)}
+.gh-main .gh-say .gh-ico{width:18px;height:18px}
+/* bài không có ví dụ: mảnh giấy chức năng + nghĩa */
+.gh-main .gh-feat{padding:22px 150px 22px 24px;border-radius:8px 22px 22px 22px;background:var(--j-lav);box-shadow:var(--j-sh);margin:34px 0 34px;min-height:140px}
+.gh-main .gh-fb{display:grid;gap:12px}
+.gh-main .gh-fb p{margin:0;line-height:1.55;overflow-wrap:anywhere}
+.gh-main .gh-ff b{font-size:1.2rem;font-weight:800}
+.gh-main .gh-fd{font-size:1.1rem}
+.gh-lab2{display:block;justify-self:start;width:max-content;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--j-pt);background:var(--j-paper);border-radius:6px;padding:1px 9px;margin-bottom:5px;box-shadow:var(--j-stk);transform:rotate(-1.5deg)}
+/* C. công thức: các mảnh giấy nhỏ */
+.gh-main .gh-struct{background:transparent;padding:0;border-radius:0}
+.gh-main .gh-fm{background:transparent;border:0;box-shadow:none;padding:2px 0 0;gap:14px;display:grid;font-size:inherit;font-weight:400;color:inherit}
+.gh-main .gh-fl{display:flex;flex-wrap:wrap;align-items:center;gap:12px 10px}
+.gh-main .gh-pr{display:inline-flex;align-items:center;gap:10px;max-width:100%}
+.gh-main .gh-plus{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--j-paper);color:var(--j-pur);font-size:1rem;font-weight:800;line-height:1;box-shadow:var(--j-stk);font-style:normal}
+.gh-main .gh-chip2{display:inline-block;border-radius:6px 12px 12px 12px;padding:7px 14px;font-size:1rem;font-weight:700;line-height:1.35;color:var(--j-ink);border:0;box-shadow:var(--j-sh);overflow-wrap:anywhere;background:var(--j-pink);transform:rotate(-1deg)}
+.gh-main .gh-pr:nth-child(4n+2) .gh-chip2{background:var(--j-mint);transform:rotate(1deg)}
+.gh-main .gh-pr:nth-child(4n+3) .gh-chip2{background:var(--j-blue);transform:rotate(-.6deg)}
+.gh-main .gh-pr:nth-child(4n) .gh-chip2{background:var(--j-but);transform:rotate(1.2deg)}
+.gh-main .gh-pr .gh-chip2.w{background:var(--j-lav);color:var(--j-pt);font-size:1.3rem;font-weight:800;box-shadow:0 0 0 2px var(--j-pur),var(--j-sh);transform:rotate(-1deg)}
+.gh-main .gh-pr .gh-chip2.opt{background:transparent;border:2px dashed var(--j-pur);box-shadow:none;color:var(--j-mute)}
+.gh-main .gh-pr .gh-chip2.w.opt{color:var(--j-pt)}
+/* D. cách dùng: trang giấy có lề hồng */
+.gh-main .gh-use{position:relative;background-color:var(--j-paper);background-image:linear-gradient(90deg,transparent 30px,color-mix(in srgb,var(--j-pink) 100%,#f0a9c1 40%) 30px 32px,transparent 32px);border:0;border-radius:6px 20px 20px 6px;padding:18px 22px 16px 46px;box-shadow:var(--j-sh)}
+.gh-main .gh-use p{margin:0 0 12px;line-height:1.7;color:var(--j-ink)}
+.gh-main .gh-use p:last-child{margin-bottom:0}
+.gh-main .gh-use b{color:var(--j-pt)}
+.gh-main .gh-more{margin-top:12px;padding-top:10px;border-top:2px dotted var(--j-line)}
+.gh-main .gh-more summary{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;background:var(--j-lav);color:var(--j-pt);font-weight:800;font-size:.88rem;list-style:none;box-shadow:var(--j-stk);cursor:pointer}
+.gh-main .gh-more summary::-webkit-details-marker{display:none}
+.gh-more .gh-s2{display:none}.gh-more[open] .gh-s1{display:none}.gh-more[open] .gh-s2{display:inline}
+.gh-main .gh-more[open] summary{margin-bottom:12px}
+.gh-main .gh-expl .gh-emas{position:absolute;right:10px;top:-32px;width:84px;height:84px;pointer-events:none;z-index:1}
+.gh-main .gh-expl .gh-use{margin-top:0}
+/* E. thẻ phân biệt: ba trang ghi chú nhỏ */
+.gh-main .gh-quick .gh-qg{grid-template-columns:repeat(auto-fit,minmax(min(100%,156px),1fr));gap:22px 14px;margin-top:22px}
+.gh-main .gh-qc{position:relative;display:grid;gap:10px;align-content:start;min-width:0;padding:20px 14px 16px;border:0;border-radius:6px 20px 20px 20px;background:var(--j-lav);box-shadow:var(--j-sh);transform:rotate(-.5deg)}
+.gh-main .gh-qc:nth-child(2n){background:var(--j-mint);transform:rotate(.5deg)}
+.gh-main .gh-qc:nth-child(3n){background:var(--j-pink);transform:rotate(-.3deg)}
+.gh-main .gh-qc .gh-tape{top:-30px;left:14px;right:auto;margin:0;transform:rotate(-6deg)}
+.gh-main .gh-qc:nth-child(2n) .gh-tape{left:auto;right:10px;transform:rotate(5deg)}
+.gh-main .gh-qh{display:grid;gap:0}
+.gh-main .gh-qw{font-size:2.3rem;font-weight:800;line-height:1.15;color:var(--j-ink)}
+.gh-main .gh-qp{color:var(--j-pt);font-size:.95rem}
+:root[data-theme=dark] .gh-main .gh-qc:nth-child(2n) .gh-qp{color:var(--j-mintt)}
+.gh-main .gh-qs{margin:0;font-weight:700;line-height:1.5;font-size:.95rem;color:var(--j-ink)}
+.gh-main .gh-qx{display:grid;gap:3px;background:var(--j-paper);border:2px dotted var(--j-line);border-radius:12px;padding:10px 12px;position:relative}
+.gh-main .gh-qx .gh-ozh{font-size:1.4rem}
+.gh-main .gh-qx .gh-opy{font-size:.88rem;color:var(--j-mute)}
+.gh-main .gh-qx .gh-ovi{font-size:.95rem}
+.gh-main .gh-qx .gh-say{position:static;justify-self:start;margin-top:6px;min-height:34px}
+/* G. ví dụ: mẩu giấy nhỏ */
+.gh-main .gh-exs{display:grid;gap:12px;border:0;border-radius:0;overflow:visible}
+.gh-main .gh-exmore{display:grid;gap:12px;border:0}
+.gh-main .gh-exmore[hidden]{display:none}
+.gh-main .gh-ex{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:6px 18px;align-items:center;padding:14px 16px 14px 20px;border:0;border-radius:6px 16px 16px 6px;background:var(--j-paper);box-shadow:var(--j-sh);position:relative}
+.gh-main .gh-ex::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:6px;border-radius:0 6px 6px 0;background:var(--j-pink)}
+.gh-main .gh-ex.c1::before{background:var(--j-mint)}.gh-main .gh-ex.c2::before{background:var(--j-blue)}
+:root[data-theme=dark] .gh-main .gh-ex::before{filter:brightness(1.5)}
+.gh-main .gh-exmore .gh-ex:first-child{border-top:0}
+.gh-main .gh-exzh{font-size:1.55rem;line-height:1.45;color:var(--j-ink)}
+.gh-main .gh-expy{color:var(--j-pt);font-size:.9rem}
+.gh-main .gh-exvi span:last-child{color:var(--j-ink)}
+.gh-main .gh-morebtn{margin-top:14px;min-height:38px;padding:0 18px;border-radius:999px;border:2px dashed var(--j-pur);background:var(--j-lav);color:var(--j-pt);font-weight:800;cursor:pointer}
+.gh-main .gh-morebtn:hover{background:var(--j-paper)}
+/* F. lưu ý: giấy dán vàng */
+.gh-main .gh-notes{position:relative;background:var(--j-but);border:0;border-radius:6px 6px 22px 0;padding:24px 22px 20px 24px;box-shadow:var(--j-sh)}
+.gh-main .gh-notes::after{content:"";position:absolute;left:0;bottom:0;width:24px;height:24px;background:linear-gradient(45deg,var(--j-cream) 50%,rgba(146,114,204,.28) 50%);border-radius:0 10px 0 0;box-shadow:2px -2px 4px rgba(73,65,81,.12)}
+.gh-main .gh-notes h4{background:var(--j-paper);margin-bottom:12px}
+.gh-main .gh-tape.n{top:-30px;left:50%;margin-left:-38px;transform:rotate(-3deg)}
+.gh-main .gh-nl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gh-main .gh-nl li{position:relative;padding-left:22px;line-height:1.65;color:var(--j-ink);overflow-wrap:anywhere}
+.gh-main .gh-nl li::before{content:"✦";position:absolute;left:0;top:0;color:var(--j-pur);font-size:.85rem}
+.gh-main .gh-n1{margin:0;line-height:1.65;color:var(--j-ink);overflow-wrap:anywhere}
+.gh-main .gh-err{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;margin:0 0 14px}
+.gh-main .gh-bad,.gh-main .gh-good{flex:1 1 180px;display:grid;gap:4px;border-radius:12px;padding:10px 14px;border:0;box-shadow:var(--j-stk)}
+.gh-main .gh-bad{background:var(--j-pink)}.gh-main .gh-good{background:var(--j-mint)}
+.gh-main .gh-lab{font-size:.74rem;font-weight:800}
+.gh-main .gh-bad .gh-lab{color:#B0495F}.gh-main .gh-good .gh-lab{color:var(--j-mintt)}
+:root[data-theme=dark] .gh-main .gh-bad .gh-lab{color:#f6a3b9}
+.gh-main .gh-bad b,.gh-main .gh-good b{color:var(--j-ink);font-size:1.25rem}
+.gh-main .gh-bad b{text-decoration:line-through;text-decoration-color:#C65B74;text-decoration-thickness:2px}
+.gh-main .gh-arr{display:grid;place-items:center;color:var(--j-mute);font-style:normal}
+/* H. điều hướng: hai tab giấy */
+.gh-main .gh-src{margin:0 0 20px;color:var(--j-mute)}
+.gh-main .gh-foot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.gh-main .gh-pn{position:relative;display:grid;gap:2px;align-content:center;min-height:62px;padding:10px 18px;border:0;border-radius:6px 18px 18px 6px;background:var(--j-blue);color:var(--j-ink);box-shadow:var(--j-sh);cursor:pointer;text-align:left;font:inherit;transition:transform .15s}
+.gh-main .gh-pn small{color:var(--j-mute);font-size:.78rem;font-weight:700}
+.gh-main .gh-pn span{font-weight:800;font-size:1rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gh-main .gh-pn:hover{transform:translateY(-2px) rotate(-.5deg);background:var(--j-blue)}
+.gh-main .gh-pn.next{background:var(--j-lav);border:2px dashed var(--j-pur);padding-left:84px;text-align:right;color:var(--j-pt);border-radius:18px 6px 6px 18px}
+.gh-main .gh-pn.next small{color:var(--j-pt)}
+.gh-main .gh-pn.next:hover{background:var(--j-lav)}
+.gh-main .gh-panda{position:absolute;left:12px;bottom:-4px;width:68px;height:68px;pointer-events:none}
+.gh-main .gh-pn:focus-visible,.gh-main .gh-done:focus-visible,.gh-main .gh-say:focus-visible,.gh-main .gh-morebtn:focus-visible,.gh-main .gh-more summary:focus-visible{outline:3px solid var(--j-pur);outline-offset:2px}
+/* dark: sticker nhìn rõ trên nền tối */
+:root[data-theme=dark] .gh-main .gh-panda,:root[data-theme=dark] .gh-main .gh-omas,:root[data-theme=dark] .gh-main .gh-emas,:root[data-theme=dark] .gh-main .gh-hflower{filter:drop-shadow(0 0 1.5px rgba(255,253,248,.9))}
+:root[data-theme=dark] .gh-main .gh-hi,:root[data-theme=dark] .gh-main .gh-ico,:root[data-theme=dark] .gh-main .gh-catimg{filter:drop-shadow(0 0 1px rgba(255,253,248,.7))}
+/* mobile: chỉ giữ cho khỏi vỡ, chưa tối ưu */
+@media(max-width:600px){.gh-main{padding:16px 14px 16px 30px}.gh-main::before{left:6px;width:12px}.gh-main .gh-hflower,.gh-main .gh-tape,.gh-main .gh-omas,.gh-main .gh-emas{display:none}.gh-main .gh-ocard,.gh-main .gh-feat{padding:16px}.gh-main .gh-ocard .gh-say{position:static;justify-self:start;margin-top:8px}.gh-main .gh-hr{padding-top:0;align-items:stretch}.gh-main .gh-mh{flex-direction:column}.gh-main .gh-foot{grid-template-columns:1fr}.gh-main .gh-qg{grid-template-columns:1fr}.gh-main .gh-ex{grid-template-columns:minmax(0,1fr) auto}}
 .cmp-cg1{--ga:#2fa76a}.cmp-cg2{--ga:#e8892b}.cmp-cg3{--ga:var(--lav)}
 .cmp-wi0{--wc:var(--lav)}.cmp-wi1{--wc:#2fa76a}.cmp-wi2{--wc:#e8892b}.cmp-wi3{--wc:#d65c8e}.cmp-wi4{--wc:#3a6cf0}
 .cmp-ico{width:1.1em;height:1.1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.17em}
@@ -1279,14 +1591,21 @@ body.t-review .app{grid-template-columns:minmax(0,1fr)}
     <button role="tab" data-g="syn" aria-selected="false" aria-controls="gCmp">Gần nghĩa</button>
   </div>
   <div id="gHSK" role="tabpanel">
-  <div class="card">
-    <h2>Ngữ pháp theo cấp HSK</h2>
+  <div class="gh-bar" id="ghBar">
+    <label class="gh-search"><svg class="gh-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="gq" type="search" placeholder="Hán, pinyin, nghĩa" aria-label="Tìm ngữ pháp theo chữ Hán, pinyin hoặc tiếng Việt"></label>
     <select id="gp" aria-label="Chương trình"><option value="all">Tất cả</option><option value="20">HSK 2.0</option><option value="30" selected>HSK 3.0</option><option value="both">Cả hai chương trình</option><option value="supp">Kiến thức bổ trợ</option></select>
-    <select id="gl" aria-label="Chọn cấp HSK"><option value="">Tất cả cấp</option><option value="1" selected>HSK 1</option><option value="2">HSK 2</option><option value="3">HSK 3</option><option value="4">HSK 4</option><option value="5">HSK 5</option><option value="6">HSK 6</option><option value="7-9">HSK 7–9</option></select>
-    <input id="gq" type="search" placeholder="Tìm điểm ngữ pháp (chữ Hán, pinyin hoặc tiếng Việt)" aria-label="Tìm ngữ pháp" style="width:100%;margin:8px 0 0;box-sizing:border-box">
-    <p class="c" id="ginfo" style="text-align:left;margin:8px 0 0"></p>
-    <p class="c" style="text-align:left;margin:4px 0 0;font-size:.85rem">Cấp và thứ tự theo 《HSK 考试大纲》2025 (HSK 3.0, 593 điểm). Mặc định hiện HSK 3.0; thẻ “HSK 2.0” cho biết bài cũng thuộc danh sách HSK 2.0 cũ (cấp 2.0 lưu riêng); “Bổ trợ” là bài chưa thuộc danh mục chính thức. Giải thích và ví dụ do Hanzi AI soạn.</p>
-    <div id="glist"></div>
+    <select id="gl" hidden aria-label="Chọn cấp HSK"><option value="">Tất cả cấp</option><option value="1" selected>HSK 1</option><option value="2">HSK 2</option><option value="3">HSK 3</option><option value="4">HSK 4</option><option value="5">HSK 5</option><option value="6">HSK 6</option><option value="7-9">HSK 7–9</option></select>
+    <div class="gh-pills" id="ghPills" role="group" aria-label="Chọn cấp HSK"><button class="gh-pill" data-l="" aria-pressed="false">Tất cả</button><button class="gh-pill" data-l="1" aria-pressed="false">HSK 1</button><button class="gh-pill" data-l="2" aria-pressed="false">HSK 2</button><button class="gh-pill" data-l="3" aria-pressed="false">HSK 3</button><button class="gh-pill" data-l="4" aria-pressed="false">HSK 4</button><button class="gh-pill" data-l="5" aria-pressed="false">HSK 5</button><button class="gh-pill" data-l="6" aria-pressed="false">HSK 6</button><button class="gh-pill" data-l="7-9" aria-pressed="false">HSK 7–9</button></div>
+  </div>
+  <p class="c" id="ghQres" style="text-align:left;margin:0 0 8px" aria-live="polite"></p>
+  <details class="gh-note"><summary>Về nguồn dữ liệu và các nhãn</summary><p>Cấp và thứ tự theo 《HSK 考试大纲》2025 (HSK 3.0, 593 điểm). Mặc định hiện HSK 3.0; thẻ “HSK 2.0” cho biết bài cũng thuộc danh sách HSK 2.0 cũ (cấp 2.0 lưu riêng); “Bổ trợ” là bài chưa thuộc danh mục chính thức. Giải thích và ví dụ do Hanzi AI soạn.</p></details>
+  <div class="gh-cols">
+    <aside class="gh-nav" id="ghNav" aria-label="Danh mục bài học">
+      <button class="gh-navbtn" id="ghNavBtn" type="button" aria-expanded="false" aria-controls="ghNavList"><svg class="gh-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Danh mục bài học<small class="gh-mute" id="ghNavCnt" style="display:block;font-weight:400"></small></span><svg class="gh-i gh-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="gh-navhead"><h3>Danh mục bài học</h3><p id="ginfo"></p><div class="gh-prog" aria-hidden="true"><i id="ghBar2"></i></div></div>
+      <div class="gh-navlist" id="ghNavList"></div>
+    </aside>
+    <article class="gh-main" id="ghMain" aria-live="polite"></article>
   </div>
   </div>
   <div id="gCmp" role="tabpanel" hidden>
@@ -1554,7 +1873,7 @@ const th=localStorage.getItem('hanziai.theme');if(th)document.documentElement.da
 $('#theme').onclick=()=>{const dark=document.documentElement.dataset.theme?document.documentElement.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;const n=dark?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('hanziai.theme',n)}catch(e){}};
 
 /* Tabs */
-const HERO={vocab:['Từ vựng','Học chữ như trồng cây: gieo hôm nay, hái quả ngày sau'],hsk:['Kho HSK','Duyệt từ vựng HSK theo từng cấp và thêm vào sổ ôn'],grammar:['Ngữ pháp','Học các điểm ngữ pháp HSK kèm ví dụ và cách dùng'],trans:['Luyện dịch','Luyện dịch theo chủ đề và cấp độ HSK'],hz:['Chiết tự','Khám phá cấu tạo, ý nghĩa và cách ghi nhớ chữ Hán'],copy:['Luyện chép','Tập viết chữ Hán theo thứ tự nét và in trang luyện viết'],dict:['Luyện nghe','Nghe trọn đoạn hội thoại, đoạn văn và gõ lại từng chữ'],speak:['Luyện nói','Lý thuyết thi nói HSK 3.0: 10 bài hướng dẫn từng dạng bài'],review:['Ôn tập','Ôn lại từ vựng đúng lúc với phương pháp lặp lại ngắt quãng'],data:['Dữ liệu','Sao lưu và khôi phục dữ liệu học tập của bạn']};
+const HERO={vocab:['Từ vựng','Học chữ như trồng cây: gieo hôm nay, hái quả ngày sau'],hsk:['Kho HSK','Duyệt từ vựng HSK theo từng cấp và thêm vào sổ ôn'],grammar:['Ngữ pháp','Học cấu trúc, xem ví dụ và luyện cách dùng.'],trans:['Luyện dịch','Luyện dịch theo chủ đề và cấp độ HSK'],hz:['Chiết tự','Khám phá cấu tạo, ý nghĩa và cách ghi nhớ chữ Hán'],copy:['Luyện chép','Tập viết chữ Hán theo thứ tự nét và in trang luyện viết'],dict:['Luyện nghe','Nghe trọn đoạn hội thoại, đoạn văn và gõ lại từng chữ'],speak:['Luyện nói','Lý thuyết thi nói HSK 3.0: 10 bài hướng dẫn từng dạng bài'],review:['Ôn tập','Ôn lại từ vựng đúng lúc với phương pháp lặp lại ngắt quãng'],data:['Dữ liệu','Sao lưu và khôi phục dữ liệu học tập của bạn']};
 function setHero(t){const h=HERO[t]||HERO.vocab;$('#heroT').textContent=h[0];$('#heroP').textContent=h[1];
   const I={vocab:'vocabulary',hsk:'hsk-library',grammar:'grammar',trans:'translation',hz:'character-analysis',copy:'copywriting',dict:'dictation',review:'review'}[t];
   $('#heroIco').hidden=!I;$('#heroIco').innerHTML=I?'<img src="tab-'+I+'.webp" alt="" width="96" height="96">':''}
@@ -2970,33 +3289,166 @@ function gview(pg,lvl,all){const r=gitems().filter(e=>gprog(e,pg)&&(all||!lvl||g
 function gunexp(pg,lvl){const O=window.HSK_GO;if(!O||pg==='20'||pg==='supp')return[];const used={};
   gitems().forEach(e=>e.ids.forEach(id=>used[id]=1));
   return O.official.filter(r=>(!lvl||r.level===lvl)&&!used[r.id])}
-function ginfo(){if(!window.HSK_G)return;S.g=S.g||{};const pg=$('#gp').value,lvl=$('#gl').value,a=gview(pg,lvl),u=gunexp(pg,lvl);
-  $('#ginfo').textContent='Đã học '+a.filter(e=>S.g[e.key]).length+' / '+a.length+' bài'+(u.length?' · '+u.length+' điểm chính thức chưa có bài':'')}
 const gfold=t=>String(t==null?'':t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
 function gtags(e){const has=x=>e.tags.indexOf(x)>=0;return (has('hsk30')?'<span class="c" title="Thuộc HSK 3.0, cấp '+e.l30+'" style="font-size:.72rem;border:1px solid currentColor;border-radius:4px;padding:0 3px;font-weight:700">HSK 3.0·'+GLN(e.l30)+'</span> ':'')+(has('hsk20')?'<span class="c" title="Thuộc HSK 2.0 cũ, cấp '+e.l20+'" style="font-size:.7rem;border:1px solid currentColor;border-radius:4px;padding:0 3px">HSK 2.0·'+e.l20+'</span> ':'')+(has('supplement')?'<span class="c" title="Kiến thức bổ trợ, không thuộc danh mục chính thức" style="font-size:.7rem">Bổ trợ</span> ':'')+(e.kind==='auto'?'<span class="c" style="font-size:.7rem">Tự động</span> ':'')+(e.kind==='auth'?'<span class="c" style="font-size:.7rem" title="Bài do Hanzi AI biên soạn, không phải nội dung chính thức">Hanzi AI biên soạn</span> ':'')}
 function gref(ids){return ids.slice(0,4).map(id=>{const r=grow(id);return r?'HSK '+GLN(r.level)+' · '+[r.category,r.subcategory,r.detail].filter(Boolean).join(' › ')+' (PDF tr.'+r.source.pdf_page+')':''}).filter(Boolean)}
-function gcard(e){const k=e.key,ex=a=>`<div class="ex"><div class="zh" style="font-size:1.1rem">${esc(a[0])} <button class="btn ghost" data-s="${esc(a[0])}" aria-label="Nghe">🔊</button></div><div class="c" style="text-align:left">${esc(a[1])}</div><div>${esc(a[2])}</div></div>`;
-  const refs=gref(e.ids),bm={'auto-name+level':'ghép tự động theo tên và cấp','content-reviewed':'đã đối chiếu nội dung','auto-exact-word':'trùng từ','auto-vocab':'tự động từ dữ liệu từ vựng','authored':'bài biên soạn theo điểm chính thức'};
-  const link=refs.length?'<p class="c" style="text-align:left;margin:6px 0 0;font-size:.8rem">Điểm chính thức HSK 3.0: '+refs.map(esc).join('; ')+' ('+(bm[e.basis]||e.basis)+')</p>':'';
-  const chk=`<label><input type="checkbox" data-g="${esc(k)}" ${S.g[k]?'checked':''}> Đã học điểm này</label>`;
-  if(e.kind==='auth'){const a=e.auth;return `<details class="gp"><summary>${gtags(e)}<b class="zh">${esc(a.title)}</b>${a.py?' <span class="c">'+esc(a.py)+'</span>':''}</summary><p style="margin:8px 0 4px"><b>Chức năng:</b> ${esc(a.func)}</p><p class="zh" style="margin:0 0 4px"><b>${esc(a.struct)}</b></p><p style="margin:0 0 6px"><b>Nghĩa:</b> ${esc(a.vi)}</p>${a.use?'<p style="margin:0 0 6px"><b>Cách dùng:</b> '+esc(a.use)+'</p>':''}${a.ex.map(ex).join('')}${a.note?'<p style="margin:8px 0 6px"><b>Lưu ý:</b> '+esc(a.note)+'</p>':''}<p class="c" style="text-align:left;margin:8px 0 0;font-size:.8rem">Nội dung do Hanzi AI biên soạn theo điểm ngữ pháp trong đề cương HSK 3.0; ví dụ tự viết, chưa đối chiếu với giáo trình.</p>${link}${chk}</details>`}
-  if(e.kind==='auto'){const s=e.stub;return `<details class="gp"><summary>${gtags(e)}<b class="zh">${esc(s.title)}</b>${s.py?' <span class="c">'+esc(s.py)+'</span>':''}</summary><p style="margin:8px 0 4px"><b>Chức năng:</b> ${esc(s.func)} <span class="c">· thành viên của nhóm từ loại trong danh mục chính thức, không phải điểm ngữ pháp độc lập</span></p><p class="c" style="text-align:left;margin:0 0 4px">${esc(s.formula)}</p><p style="margin:0 0 6px"><b>Nghĩa:</b> ${esc(s.vi)}${s.more&&s.more.length?' <span class="c">(các nghĩa khác trong từ điển: '+esc(s.more.join('; '))+')</span>':''}</p>${s.use?'<p style="margin:0 0 6px"><b>Cách dùng chung của nhóm:</b> '+esc(s.use)+'</p>':''}${s.ex.map(ex).join('')}${s.note?'<p style="margin:8px 0 6px"><b>Lưu ý:</b> '+esc(s.note)+'</p>':''}<p class="c" style="text-align:left;margin:8px 0 0;font-size:.8rem">Tự động từ danh mục HSK 3.0 và dữ liệu từ vựng Hanzi AI. Cách dùng riêng của từ này: cần bổ sung nguồn.</p>${link}${chk}</details>`}
-  const p=e.p,x=p[4]||{};
-  return `<details class="gp"><summary>${gtags(e)}<b class="zh">${esc(p[0])}</b>${x.py?' <span class="c">'+esc(x.py)+'</span>':''}</summary><p class="zh" style="margin:8px 0 4px"><b>${esc(p[1])}</b></p><p style="margin:0 0 6px">${esc(p[2])}</p>${x.use?'<p style="margin:0 0 6px"><b>Cách dùng:</b> '+esc(x.use)+'</p>':''}${(p[3]||[]).map(ex).join('')}${x.note?'<p style="margin:8px 0 6px"><b>Lưu ý / lỗi thường gặp:</b> '+esc(x.note)+'</p>':''}${link}${e.dup?'<p class="c" style="text-align:left;margin:6px 0 0;font-size:.8rem">Có mục liên quan trùng chủ đề (nhóm '+esc(e.dup)+'), giữ riêng để không mất tiến độ.</p>':''}${chk}</details>`}
-function grender(){
-  if(!window.HSK_G){$('#glist').innerHTML='<p class="c">Chưa có dữ liệu ngữ pháp. Hãy tải file hsk-grammar.js lên cùng chỗ với index.html.</p>';return}
-  const pg=$('#gp').value,lvl=$('#gl').value,q=gfold(($('#gq')&&$('#gq').value)||'').trim();S.g=S.g||{};ginfo();
+/* ---- Giao diện Ngữ pháp HSK: 2 cột (danh mục | bài đang học). Dữ liệu, bộ lọc, nút nghe và tiến độ S.g[key] giữ nguyên ---- */
+const GH={sel:null,col:{},nav:false};
+const GHI={
+ search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+ chev:'<path d="m6 9 6 6 6-6"/>',
+ doc:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/>',
+ check:'<path d="M20 6 9 17l-5-5"/>',
+ vol:'<path d="M11 5 6 9H3v6h3l5 4Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/>',
+ arrow:'<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
+ layers:'<path d="m12 3 9 5-9 5-9-5Z"/><path d="m3 13 9 5 9-5"/>',
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+ book:'<path d="M2 5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H2Z"/><path d="M22 5a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v15a2 2 0 0 1 2-2h8Z"/>',
+ warn:'<path d="m10.3 3.9-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3.1l-8-14a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/>',
+ list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>'};
+const ghi=(n,c)=>`<svg class="gh-i ${c||''}" viewBox="0 0 24 24" aria-hidden="true">${GHI[n]}</svg>`;
+const gtitle=e=>e.kind==='auth'?e.auth.title:e.kind==='auto'?e.stub.title:e.p[0];
+const gpy=e=>e.kind==='auth'?e.auth.py:e.kind==='auto'?e.stub.py:(e.p[4]||{}).py;
+function gstate(){const pg=$('#gp').value,lvl=$('#gl').value,q=gfold(($('#gq')&&$('#gq').value)||'').trim();
   let list=gview(pg,lvl,!!q);
   if(q)list=list.filter(e=>{const hay=e.kind==='auth'?[e.auth.title,e.auth.py,e.auth.func,e.auth.struct,e.auth.vi,e.auth.use,e.auth.note].concat(e.auth.ex.map(z=>z.join(' '))):e.kind==='auto'?[e.stub.title,e.stub.py||'',e.stub.func,e.stub.vi,e.stub.formula].concat(e.stub.ex.map(z=>z.join(' '))):((p,x)=>[p[0],p[1],p[2],x.py,x.use,x.note].concat((p[3]||[]).map(z=>z.join(' '))))(e.p,e.p[4]||{});return gfold(hay.join(' ')).indexOf(q)>=0});
-  const out=[];let cur=null;const grp=!q&&pg!=='20'&&pg!=='supp';
-  list.forEach(e=>{if(grp){const r=e.ids.length?grow(e.ids[0]):null,c=r?r.category:'(chưa gắn danh mục chính thức)';if(c!==cur){cur=c;out.push('<h3 class="c" style="text-align:left;margin:12px 0 4px">'+esc(c)+(GCAT[c]?' · '+GCAT[c]:'')+'</h3>')}}
-    out.push(gcard(e))});
-  if(!q){const u=gunexp(pg,lvl);if(u.length)out.push('<details class="gp"><summary><b>Điểm chính thức HSK 3.0 chưa có bài ('+u.length+')</b></summary><div style="font-size:.9rem">'+u.map(r=>'<p style="margin:4px 0"><span class="c">HSK '+GLN(r.level)+' · '+esc([r.category,r.subcategory,r.detail].filter(Boolean).join(' › '))+':</span> <span class="zh">'+esc(r.content||r.detail||'')+'</span> <span class="c">(PDF tr.'+r.source.pdf_page+')</span></p>').join('')+'</div></details>')}
-  $('#glist').innerHTML=out.length?(q?'<p class="c" style="text-align:left">Tìm thấy '+list.length+' điểm ngữ pháp (ở mọi cấp).</p>':'')+out.join(''):'<p class="c">'+(q?'Không tìm thấy điểm ngữ pháp phù hợp.':'Chưa có bài ở mục này.')+'</p>';
-}
+  return {pg,lvl,q,list}}
+/* Nhóm danh mục: giữ cách nhóm cũ (theo category chính thức); khi tìm kiếm hoặc xem HSK 2.0/bổ trợ thì nhóm theo kết quả/cấp */
+function ggroups(st){const m=new Map();
+  st.list.forEach(e=>{let k,zh='';
+    if(st.q)k='Kết quả tìm kiếm';
+    else if(st.pg==='20'||st.pg==='supp')k='Cấp '+e.l20;
+    else{const r=e.ids.length?grow(e.ids[0]):null,c=r?r.category:'(chưa gắn danh mục chính thức)';k=GCAT[c]||c;zh=GCAT[c]?c:''}
+    if(!m.has(k))m.set(k,{k,zh,items:[]});m.get(k).items.push(e)});
+  return [...m.values()]}
+function ginfo(){if(!window.HSK_G)return;S.g=S.g||{};const pg=$('#gp').value,lvl=$('#gl').value,a=gview(pg,lvl),u=gunexp(pg,lvl),d=a.filter(e=>S.g[e.key]).length;
+  const t='Đã học '+d+' / '+a.length+' bài';
+  if($('#ginfo'))$('#ginfo').textContent=t+(u.length?' · '+u.length+' điểm chính thức chưa có bài':'');
+  if($('#ghBar2'))$('#ghBar2').style.width=(a.length?Math.round(d*100/a.length):0)+'%';
+  if($('#ghNavCnt'))$('#ghNavCnt').textContent=t}
+function gsec(ic,ttl,body,cls){return body?`<section class="gh-sec${cls?' '+cls:''}"><h4>${GICO[ic]?GA(GICO[ic],'gh-hi'):ghi(ic)}${ttl}</h4>${body}</section>`:''}
+const HANR=/[㐀-䶿一-鿿]+/g;
+/* tô phần đang học trong câu: chỉ tô khi chuỗi đó thật sự có trong câu */
+/* Tô phần đang học: tách từ bằng kho từ HSK (khớp dài nhất); chỉ tô khi cụm cần tô trùng đúng ranh giới từ và chỉ có một chỗ như vậy trong câu, nếu không thì không tô (tránh tô nhầm 会 trong 开会) */
+let GWS=null;const gws=()=>{if(GWS)return GWS;GWS=new Set();try{Object.values(window.HSK||{}).forEach(a=>Array.isArray(a)&&a.forEach(r=>r&&r[0]&&GWS.add(String(r[0]))))}catch(e){}return GWS};
+function gbounds(zh){const W=gws(),cs=[...zh],st=new Set([0]),en=new Set();let i=0;while(i<cs.length){let L=Math.min(6,cs.length-i);for(;L>1;L--)if(W.has(cs.slice(i,i+L).join('')))break;i+=L;st.add(i);en.add(i)}return {cs,st,en}}
+function gmarks(zh,toks){zh=String(zh||'');const b=gbounds(zh),rg=[];
+  const cnt={};(toks||[]).forEach(x=>cnt[x]=(cnt[x]||0)+1);                                /* cụm lặp trong tiêu đề (又……又……) được phép tô tương ứng số lần */
+  Object.keys(cnt).sort((x,y)=>y.length-x.length).forEach(t=>{const hit=[];let p=zh.indexOf(t);while(p>=0){if(b.st.has(p)&&b.en.has(p+t.length))hit.push(p);p=zh.indexOf(t,p+1)}
+    if(hit.length>=1&&hit.length<=cnt[t]&&!hit.some(h=>rg.some(r=>h<r[1]&&h+t.length>r[0])))hit.forEach(h=>rg.push([h,h+t.length]))});
+  return rg.sort((x,y)=>x[0]-y[0])}
+const ghz=(zh,toks,soft)=>{zh=String(zh||'');const rg=gmarks(zh,toks);if(!rg.length)return esc(zh);let o='',p=0;rg.forEach(r=>{o+=esc(zh.slice(p,r[0]))+`<mark class="gh-hl${soft?' soft':''}">${esc(zh.slice(r[0],r[1]))}</mark>`;p=r[1]});return o+esc(zh.slice(p))};
+const GA=(p,c)=>`<img class="gh-a ${c||''}" src="assets/grammar/${p}" alt="" loading="lazy" decoding="async">`;
+const GICO={layers:'icons/icon-grammar.png',book:'icons/icon-example.png'};
+const gsay=a=>`<button class="gh-say" data-s="${esc(a[0])}" aria-label="Nghe: ${esc(a[0])}">${GA('icons/icon-listening.png','gh-ico')}<span>Nghe</span></button>`;
+const gex=(a,tk,n)=>`<div class="gh-ex c${(n||0)%3}"><div class="gh-exzh zh" lang="zh">${ghz(a[0],tk)}</div><div class="gh-exvi"><span class="gh-expy">${esc(a[1])}</span><span>${esc(a[2])}</span></div>${gsay(a)}</div>`;
+const gp_=(lb,tx)=>tx?`<p><b>${lb}</b> ${tx}</p>`:'';
+/* chữ Hán cần tô: lấy từ tiêu đề bài, ưu tiên chuỗi dài nhất có mặt trong câu mẫu */
+const ghtok=t=>String(t||'').match(HANR)||[];
+/* các từ được so sánh (chỉ khi tiêu đề là dạng "A / B" hoặc "A và B", mỗi vế đúng một cụm chữ Hán) */
+function gwords(t){const segs=String(t||'').split(/\s\/\s|\svà\s/);if(segs.length<2)return[];const ws=[];
+  for(const sg of segs){const r=sg.replace(/[（(][^）)]*[）)]/g,'').match(HANR)||[];if(r.length!==1)return[];ws.push(r[0])}
+  return new Set(ws).size>=2?ws:[]}
+/* đoạn mô tả tình huống của từng từ, lấy nguyên văn từ dữ liệu: "会 là biết (học được), 能 là …" */
+function gsit(text,ws){text=String(text||'');const st=[];
+  ws.forEach(w=>{const m=new RegExp('(?:^|[,;.，；]\\s*)'+w+'(?=[\\s(（,，]|$)').exec(text);if(m)st.push({w,i:m.index+m[0].length-w.length})});
+  st.sort((a,b)=>a.i-b.i);const out={};
+  st.forEach((s,n)=>{let end=n+1<st.length?st[n+1].i:text.length;const dot=text.indexOf('. ',s.i);if(dot>=0&&dot<end)end=dot;out[s.w]=text.slice(s.i,end).replace(/[\s,;.，；]+$/,'')});
+  return out}
+/* công thức thành các ô dễ quét: [第] + [số] + [lượng từ] + [(danh từ)] */
+function gchips(st){const lines=String(st||'').split(/[；;]/).map(x=>x.trim()).filter(Boolean);let any=false;
+  const html=lines.map(l=>{const parts=[];let d=0,cur='';for(const ch of l){if('（('.includes(ch))d++;if('）)'.includes(ch))d=Math.max(0,d-1);if(ch==='+'&&d===0){parts.push(cur);cur=''}else cur+=ch}parts.push(cur);
+    const ps=parts.map(x=>x.trim()).filter(Boolean);if(ps.length<2)return `<div class="gh-fl"><span class="gh-chip2 w zh" lang="zh">${esc(l)}</span></div>`;any=true;
+    return `<div class="gh-fl">${ps.map((p,i)=>{const opt=/^[（(]/.test(p),txt=p.replace(/^[（(]\s*\+?\s*/,'').replace(/[）)]\s*$/,''),han=!/[A-Za-zÀ-ỹ]/.test(txt);
+      return `<span class="gh-pr">${i?'<i class="gh-plus" aria-hidden="true">+</i>':''}<span class="gh-chip2 ${han?'w zh':'s'}${opt?' opt':''}" ${han?'lang="zh"':''}>${opt?'(':''}${esc(txt)}${opt?')':''}</span></span>`}).join('')}</div>`}).join('');
+  return {html,any}}
+/* "Không nói A; nói B" / "nói B, không nói A": chỉ tách khi đúng mẫu câu có trong ghi chú, còn lại giữ nguyên văn */
+function gerr(note){const H='([㐀-鿿][㐀-鿿，？！…]*[㐀-鿿？！])',n=String(note||'');
+  let m=new RegExp('(?:^|[.:;]\\s*)(?:[Nn]ói|[Dd]ùng) '+H+',? không (?:nói|dùng) '+H+'(?=[\\s.;,(]|$)(?!\\s+hoặc)').exec(n),r,w;
+  if(m){r=m[1];w=m[2]}else{m=new RegExp('[Kk]hông (?:nói|dùng) '+H+'[;.,] (?:chỉ )?(?:nói|dùng) '+H+'(?=[\\s.;,(]|$)(?!\\s+hoặc)').exec(n);if(m){w=m[1];r=m[2]}}
+  return w&&r&&w!==r?{w,r}:null}
+const gnotes=n=>String(n||'').split(/(?<=[.!?。])\s+(?=[A-ZÀ-ỴĐ\u3400-\u9fff“"])/).map(x=>x.trim()).filter(Boolean);
+function gsplitLong(paras){let n=0;const vis=[],more=[];let full=false;paras.forEach((p,i)=>{const len=p.replace(/<[^>]*>/g,'').length;if(!full&&(i===0||n+len<=230)){vis.push(p);n+=len}else{full=true;more.push(p)}});return {vis,more}}
+function gmain(e,next,prev){const k=e.key,done=!!S.g[k],t=gtitle(e),py=gpy(e);
+  const refs=gref(e.ids),bm={'auto-name+level':'ghép tự động theo tên và cấp','content-reviewed':'đã đối chiếu nội dung','auto-exact-word':'trùng từ','auto-vocab':'tự động từ dữ liệu từ vựng','authored':'bài biên soạn theo điểm chính thức'};
+  let struct='',desc='',use='',useNote='',exs=[],note='',src='',func='';
+  if(e.kind==='auth'){const a=e.auth;struct=a.struct;exs=a.ex||[];note=a.note;func=a.func;desc=a.vi;use=a.use;
+    src='<p>Nội dung do Hanzi AI biên soạn theo điểm ngữ pháp trong đề cương HSK 3.0; ví dụ tự viết, chưa đối chiếu với giáo trình.</p>'}
+  else if(e.kind==='auto'){const s=e.stub;struct=s.formula;exs=s.ex||[];note=s.note;func=s.func;desc=s.vi+(s.more&&s.more.length?' (các nghĩa khác trong từ điển: '+s.more.join('; ')+')':'');use=s.use;
+    useNote='group';src='<p>Tự động từ danh mục HSK 3.0 và dữ liệu từ vựng Hanzi AI. Cách dùng riêng của từ này: cần bổ sung nguồn.</p>'}
+  else{const p=e.p,x=p[4]||{};struct=p[1];exs=p[3]||[];note=x.note;desc=p[2];use=x.use;
+    if(e.dup)src='<p>Có mục liên quan trùng chủ đề (nhóm '+esc(e.dup)+'), giữ riêng để không mất tiến độ.</p>'}
+  if(refs.length)src='<p>Điểm chính thức HSK 3.0: '+refs.map(esc).join('; ')+' ('+esc(bm[e.basis]||e.basis)+')</p>'+src;
+  const r0=e.ids.length?grow(e.ids[0]):null,cat=r0&&r0.category?(GCAT[r0.category]||r0.category):'';
+  /* bài so sánh: tiêu đề dạng "A / B" hoặc "A và B" và dữ liệu có mô tả riêng cho từng từ. Dữ liệu ngữ pháp HSK không có kiểu "gần nghĩa" (nghĩa chung), nên chỉ có kiểu "phân biệt". */
+  const ws=gwords(t),isCmp=ws.length>=2;let kind='';
+  let used=new Set(),open='',quick='';
+  if(isCmp){const sit=gsit(desc,ws),sit2=gsit(use,ws);
+    const pick=w=>{const own=exs.filter(a=>String(a[0]).indexOf(w)>=0);return own.find(a=>!used.has(a)&&!ws.some(o=>o!==w&&o.length>w.length&&o.indexOf(w)>=0&&String(a[0]).indexOf(o)>=0)&&!ws.some(o=>o!==w&&o.indexOf(w)<0&&w.indexOf(o)<0&&String(a[0]).indexOf(o)>=0))||null};
+    const pys=String(py||'').split(/\s*\/\s*/),pyOk=pys.length===ws.length;
+    const cards=ws.map((w,n)=>{const ex=pick(w),s=sit[w]||sit2[w]||'';if(ex)used.add(ex);return (s||ex)?{w,s,ex,py:pyOk?pys[n]:''}:null}).filter(Boolean);
+    if(cards.length>=2&&cards.filter(c=>c.s).length>=2){kind='diff';
+      quick=gsec('layers','Khi nào dùng từ nào?',`<div class="gh-qg">${cards.map((c,n)=>`<div class="gh-qc">${GA('decorations/decor-tape-'+['lavender','mint','pink'][n%3]+'.png','gh-tape')}<div class="gh-qh"><div class="gh-qw zh" lang="zh">${esc(c.w)}</div>${c.py?`<div class="gh-qp">${esc(c.py)}</div>`:''}</div>${c.s?`<p class="gh-qs">${esc(c.s)}</p>`:''}${c.ex?`<div class="gh-qx"><div class="gh-ozh zh" lang="zh">${ghz(c.ex[0],[c.w])}</div><div class="gh-opy">${esc(c.ex[1])}</div><div class="gh-ovi">${esc(c.ex[2])}</div>${gsay(c.ex)}</div>`:''}</div>`).join('')}</div>`,'gh-quick');
+      const cov=s=>String(s).replace(/[\s,;.，；]/g,'').length,mir=(sm,tx)=>Object.keys(sm).length>=2&&Object.values(sm).every(s=>cards.some(c=>c.s===s))&&cov(Object.values(sm).join(''))>=cov(tx)*0.9;
+      if(mir(sit,desc))desc='';if(mir(sit2,use))use=''}      /* chỉ bỏ đoạn mô tả khi các thẻ đã chép đủ nội dung của nó, không lặp lại */
+    else{used=new Set()}}
+  /* câu mẫu mở bài (bài thường): ví dụ đầu tiên, tô phần đang học */
+  if(!quick&&exs.length){const a=exs[0];used.add(a);open=`<section class="gh-sec gh-open"><div class="gh-ocard"><span class="gh-olab">CÂU MẪU</span><div class="gh-ozh zh" lang="zh">${ghz(a[0],ghtok(t))}</div><div class="gh-opy">${esc(a[1])}</div><div class="gh-ovi">${esc(a[2])}</div>${gsay(a)}${GA('decorations/decor-tape-mint.png','gh-tape o')}${GA('pandas-256/panda-reading.png','gh-omas')}</div></section>`}
+  const rest=exs.filter(a=>!used.has(a));
+  /* cấu trúc */
+  const ch=struct?gchips(struct):null;
+  const sHtml=struct?`<section class="gh-sec gh-struct"><h4>${ghi('layers')}Cấu trúc</h4>${ch.any?`<div class="gh-fm">${ch.html}</div>`:`<div class="gh-fm"><div class="gh-fl"><span class="gh-chip2 w zh" lang="zh">${esc(struct)}</span></div></div>`}</section>`:'';
+  /* cách dùng: phần chính luôn hiện, giải thích dài thu gọn */
+  const paras=[];
+  if(func)paras.push(gp_('Chức năng:',esc(func)));
+  if(desc)paras.push(isCmp||e.kind!=='old'?gp_('Nghĩa:',esc(desc)):`<p>${esc(desc)}</p>`);
+  if(use)paras.push(gp_(useNote==='group'?'Cách dùng chung của nhóm:':'Cách dùng:',esc(use)));
+  let feat='';
+  if(!quick&&!exs.length&&(func||desc)){
+    feat=`<section class="gh-sec gh-feat">${GA('decorations/decor-tape-lavender.png','gh-tape o')}<div class="gh-fb">${func?`<p class="gh-ff"><span class="gh-lab2">Chức năng</span><b>${esc(func)}</b></p>`:''}${desc?`<p class="gh-fd"><span class="gh-lab2">Nghĩa</span>${esc(desc)}</p>`:''}</div>${GA('pandas-256/panda-reading.png','gh-omas')}</section>`;
+    paras.length=0;if(use)paras.push(gp_(useNote==='group'?'Cách dùng chung của nhóm:':'Cách dùng:',esc(use)))}
+  const sp=gsplitLong(paras);
+  const uHtml=gsec('info','Cách dùng',paras.length?`<div class="gh-use">${sp.vis.join('')}${sp.more.length?`<details class="gh-more"><summary><span class="gh-s1">Xem thêm giải thích</span><span class="gh-s2">Thu gọn</span></summary>${sp.more.join('')}</details>`:''}</div>${feat?'':GA('pandas-256/panda-thinking.png','gh-emas')}`:'','gh-expl');
+  /* ví dụ: hiện 3 câu đầu, còn lại sau nút */
+  const exList=rest.length?`<div class="gh-exs">${rest.slice(0,3).map((a,n)=>gex(a,ghtok(t),n)).join('')}${rest.length>3?`<div class="gh-exmore" hidden>${rest.slice(3).map((a,n)=>gex(a,ghtok(t),n+3)).join('')}</div>`:''}</div>${rest.length>3?`<button class="gh-morebtn" data-more type="button" aria-expanded="false" data-t="Xem thêm ví dụ (${rest.length-3})">Xem thêm ví dụ (${rest.length-3})</button>`:''}`:'';
+  const exHtml=gsec('book',open||quick?'Thêm ví dụ':'Ví dụ',exList,'gh-ex-s');
+  /* lỗi thường gặp: chỉ tách "dễ nhầm → đúng" khi ghi chú có đúng mẫu câu */
+  let nHtml='';if(note){const er=gerr(note);
+    const ns=gnotes(note);
+    nHtml=`<section class="gh-sec gh-notes"><h4>${GA('icons/icon-note.png','gh-hi')}Lưu ý</h4>${GA('decorations/decor-tape-pink.png','gh-tape n')}${er?`<div class="gh-err"><div class="gh-bad"><span class="gh-lab">Dễ nhầm</span><b class="zh" lang="zh">${esc(er.w)}</b></div><i class="gh-arr" aria-hidden="true">${ghi('arrow')}</i><div class="gh-good"><span class="gh-lab">Cách dùng đúng</span><b class="zh" lang="zh">${esc(er.r)}</b></div></div>`:''}${ns.length>1?`<ul class="gh-nl">${ns.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<p class="gh-n1">${esc(note)}</p>`}</section>`}
+  const p20=$('#gp').value==='20',lv=p20?e.l20:e.l30,crumb=`<nav class="gh-crumb" aria-label="Vị trí"><span>Ngữ pháp HSK</span>${lv?`<i aria-hidden="true">/</i><span>${p20?'HSK 2.0':'HSK 3.0'} · Cấp ${esc(lv)}</span>`:''}</nav>`;
+  const pn=(x,cls,lb)=>x?`<button class="gh-pn ${cls}" data-gk="${esc(x.key)}">${cls==='next'?GA(done?'pandas-256/panda-celebrate.png':'pandas-256/panda-happy.png','gh-panda'):''}<small>${lb}</small><span class="zh" lang="zh">${esc(gtitle(x))}</span></button>`:`<span></span>`;
+  return `<button class="gh-toc" data-toc type="button">${ghi('list')}<span>Danh mục bài học</span></button><header class="gh-mh${t.length>24?' gh-mhl':''}"><div class="gh-mt">${crumb}<div class="gh-tags">${cat?`<span class="gh-cat">${GA('stickers/sticker-book.png','gh-catimg')}${esc(cat)}</span>`:''}${kind?`<span class="gh-cat k">Phân biệt</span>`:''}${gtags(e)}</div><h3 class="zh${t.length>24?' gh-long':''}" lang="zh"><span>${esc(t)}</span></h3>${py?`<p class="gh-py">${esc(py)}</p>`:''}</div><div class="gh-hr">${GA('decorations/decor-corner-flower.png','gh-hflower')}<button class="gh-done" data-learn="${esc(k)}" aria-pressed="${done}">${GA(done?'icons/icon-learned.png':'icons/icon-unlearned.png','gh-ico')}<span>${done?'✓ Đã học':'Đánh dấu đã học'}</span></button></div></header>`
+   +quick+open+feat+sHtml+uHtml+exHtml+nHtml
+   +(src?`<details class="gh-src"><summary>Nguồn và đối chiếu</summary>${src}</details>`:'')
+   +`<footer class="gh-foot">${pn(prev,'prev','← Bài trước')}${pn(next,'next','Bài tiếp theo →')}</footer>`}
+function grender(){
+  if(!window.HSK_G){$('#ghMain').innerHTML='<p class="c">Chưa có dữ liệu ngữ pháp. Hãy tải file hsk-grammar.js lên cùng chỗ với index.html.</p>';$('#ghNav').innerHTML='';return}
+  S.g=S.g||{};const st=gstate(),gr=ggroups(st),order=gr.flatMap(g=>g.items);ginfo();
+  document.querySelectorAll('#ghPills [data-l]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===st.lvl)));
+  if(!order.some(e=>e.key===GH.sel))GH.sel=order.length?order[0].key:null;
+  const idx=order.findIndex(e=>e.key===GH.sel),cur=idx>=0?order[idx]:null,next=idx>=0&&idx<order.length-1?order[idx+1]:null,prev=idx>0?order[idx-1]:null;
+  const nv=$('#ghNavList'),keep=nv?nv.scrollTop:0;
+  let nh=gr.map(g=>{const dn=g.items.filter(e=>S.g[e.key]).length,isOpen=GH.col[g.k]!==true;
+    return `<section class="gh-grp"><button class="gh-gh" data-gc="${esc(g.k)}" aria-expanded="${isOpen}"><span class="gh-gn"><b>${esc(g.k)}</b>${g.zh?`<small lang="zh">${esc(g.zh)}</small>`:''}</span><span class="gh-gcn">${dn}/${g.items.length}</span>${ghi('chev','gh-chev')}</button><div class="gh-its" ${isOpen?'':'hidden'}>${g.items.map(e=>`<button class="gh-it${S.g[e.key]?' done':''}" data-gk="${esc(e.key)}" ${e.key===GH.sel?'aria-current="true"':''}>${S.g[e.key]?ghi('check','ok'):ghi('doc')}<span class="zh" lang="zh">${esc(gtitle(e))}</span></button>`).join('')}</div></section>`}).join('');
+  if(!st.list.length)nh='<p class="gh-empty">'+(st.q?'Không tìm thấy điểm ngữ pháp phù hợp.':'Chưa có bài ở mục này.')+'</p>';
+  if(!st.q){const u=gunexp(st.pg,st.lvl);if(u.length)nh+='<details class="gh-unx"><summary>Điểm chính thức HSK 3.0 chưa có bài ('+u.length+')</summary><div>'+u.map(r=>'<p><span class="gh-mute">HSK '+GLN(r.level)+' · '+esc([r.category,r.subcategory,r.detail].filter(Boolean).join(' › '))+':</span> <span class="zh">'+esc(r.content||r.detail||'')+'</span> <span class="gh-mute">(PDF tr.'+r.source.pdf_page+')</span></p>').join('')+'</div></details>'}
+  $('#ghNavList').innerHTML=nh;$('#ghNavList').scrollTop=keep;
+  $('#ghQres').textContent=st.q?'Tìm thấy '+st.list.length+' điểm ngữ pháp (ở mọi cấp).':'';
+  $('#ghMain').innerHTML=cur?gmain(cur,next,prev):'<p class="gh-empty">'+(st.q?'Không tìm thấy điểm ngữ pháp phù hợp.':'Chưa có bài ở mục này.')+'</p>';
+  $('#ghNav').classList.toggle('open',GH.nav);$('#ghNavBtn').setAttribute('aria-expanded',String(GH.nav))}
+function gpick(k,scroll){GH.sel=k;GH.nav=false;grender();
+  if(scroll){const m=$('#ghMain'),r=m.getBoundingClientRect();if(r.top<0||window.innerWidth<1080)m.scrollIntoView({block:'start',behavior:'auto'})}}
 $('#gl').onchange=grender;$('#gp').onchange=grender;if($('#gq'))$('#gq').oninput=grender;
-$('#glist').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.s)speak(b.dataset.s)};
-$('#glist').onchange=e=>{const k=e.target.dataset.g;if(k){S.g=S.g||{};if(e.target.checked)S.g[k]=1;else delete S.g[k];save();ginfo()}};
+$('#gHSK').addEventListener('click',e=>{const t=e.target;
+  const s=t.closest('[data-s]');if(s){speak(s.dataset.s);return}
+  const pl=t.closest('#ghPills [data-l]');if(pl){$('#gl').value=pl.dataset.l;grender();return}
+  const lr=t.closest('[data-learn]');if(lr){const k=lr.dataset.learn;S.g=S.g||{};if(S.g[k])delete S.g[k];else S.g[k]=1;save();grender();const b=$('#ghMain .gh-done');if(b)b.focus({preventScroll:true});return}
+  if(t.closest('[data-toc]')){GH.nav=true;grender();$('#ghNav').scrollIntoView({block:'start'});return}
+  const mb=t.closest('[data-more]');if(mb){const bx=mb.previousElementSibling.querySelector('.gh-exmore');if(bx){bx.hidden=!bx.hidden;mb.setAttribute('aria-expanded',String(!bx.hidden));mb.textContent=bx.hidden?mb.dataset.t:'Thu gọn ví dụ'}return}
+  const gk=t.closest('[data-gk]');if(gk){gpick(gk.dataset.gk,true);return}
+  const gc=t.closest('[data-gc]');if(gc){const k=gc.dataset.gc,open=gc.getAttribute('aria-expanded')==='true';if(open)GH.col[k]=true;else delete GH.col[k];gc.setAttribute('aria-expanded',String(!open));const bx=gc.nextElementSibling;if(bx)bx.hidden=open;return}
+  if(t.closest('#ghNavBtn')){GH.nav=!GH.nav;$('#ghNav').classList.toggle('open',GH.nav);$('#ghNavBtn').setAttribute('aria-expanded',String(GH.nav))}});
 
 vlist();
 </script>
