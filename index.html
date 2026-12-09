@@ -2568,6 +2568,19 @@ main>section,body.wide main>section{max-width:none!important}
 #hz .side[data-sec]::before{font-size:.74rem;letter-spacing:.04em;text-transform:none}
 #hz .side{border-left-color:var(--hL)!important}
 #hz .dg .kid .r{color:var(--hT)!important;opacity:.82}
+/* Từ vựng: gộp banner + khung tra cứu */
+.app:has(#vocab:not([hidden]) #vmain:not([hidden])) #hero{display:none}
+#vocab #vsearch{padding:14px 22px 16px!important;position:relative}
+#vocab #vsearch .vold{display:none}
+#vocab #vsearch .nbh{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#vocab #vsearch .mgt{display:flex;align-items:center;gap:16px;flex:1;min-width:0}
+#vocab #vsearch .mgt img{width:92px;height:92px;object-fit:contain;flex:none}
+#vocab #vsearch .mgt h2{margin:0;font-size:2rem;font-weight:800;line-height:1.15}
+#vocab #vsearch .mgt p{margin:2px 0 0}
+#vocab #vsearch .vpd{top:auto!important;bottom:4px;right:14px;width:130px!important;height:auto!important;max-width:none!important}
+#vocab #vsearch .vq{margin:10px 160px 0 0}
+#vocab #vsearch .chips{margin-top:10px}
+@media(max-width:760px){#vocab #vsearch{padding:12px 14px 14px!important}#vocab #vsearch .mgt{gap:10px;padding-right:76px}#vocab #vsearch .mgt img{width:60px;height:60px}#vocab #vsearch .mgt h2{font-size:1.5rem}#vocab #vsearch .vpd{top:8px!important;bottom:auto;right:8px;width:70px!important}#vocab #vsearch .nbh{gap:8px;flex-direction:column;align-items:flex-start}#vocab #vsearch .mgt{width:100%;flex:none}#vocab #vsearch .vq{margin-right:0}}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -2711,7 +2724,7 @@ main>section,body.wide main>section{max-width:none!important}
  <div id="vmain">
   <!-- 1. Tra cứu -->
   <div class="card vsec" id="vsearch">
-    <img class="vpd" src="assets/review/pandas/panda-curious.png" alt="" width="84" height="74"><div class="nbh"><div><h2 class="vh2">Tra cứu từ vựng</h2><p class="vsub" style="margin:0">Tìm theo chữ Hán, pinyin hoặc nghĩa tiếng Việt.</p></div><button class="btn sm" id="vaddbtn">+ Thêm từ vựng</button></div>
+    <img class="vpd" src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="130" height="137"><div class="nbh"><div class="mgt"><img src="tab-vocabulary.webp" alt="" width="92" height="92"><div><h2>Từ vựng</h2><p class="slg">Một chữ trong tay, ngàn lời muốn nói.</p></div></div><div class="vold"><h2 class="vh2">Tra cứu từ vựng</h2><p class="vsub" style="margin:0">Tìm theo chữ Hán, pinyin hoặc nghĩa tiếng Việt.</p></div><button class="btn sm" id="vaddbtn">+ Thêm từ vựng</button></div>
     <div class="vq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="vq" type="search" class="zh" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa tiếng Việt…" aria-label="Tra cứu từ vựng" autocomplete="off"></div>
     <div class="chips" id="vflt" role="tablist" aria-label="Lọc kết quả"><button data-vf="all" aria-selected="true">Tất cả từ vựng</button><button data-vf="hsk" aria-selected="false">Từ HSK</button><button data-vf="own" aria-selected="false">Từ tự thêm</button></div>
     <div class="vres" id="vres" hidden><div class="vlist" id="vrl" role="listbox" aria-label="Kết quả tra cứu"></div><div class="vdet" id="vdet" aria-live="polite"></div></div>
