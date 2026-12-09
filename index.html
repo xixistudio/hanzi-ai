@@ -2661,6 +2661,40 @@ main>section,body.wide main>section{max-width:none!important}
 #dict .lnban .lnsw{position:absolute;right:232px;top:22px;color:#e0698f;font:700 1.4rem/1 serif;letter-spacing:-1px;pointer-events:none}
 @media(max-width:1100px){#dict .lnban{grid-template-columns:auto minmax(0,1fr) auto}#dict .lnban .lnart{display:block}}
 @media(max-width:760px){#dict .lnban{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"t a" "c c";gap:8px 10px;padding:12px 14px!important}#dict .lnban .lnbt{grid-area:t}#dict .lnban .lnart{grid-area:a;width:84px;height:84px;margin:-6px 0}#dict .lnban .lnov{grid-area:c;width:130px;height:62px;border-width:2px;box-shadow:0 3px 0 #d9b8c8}#dict .lnban .lnov:before,#dict .lnban .lnov:after{display:none}#dict .lnban .lnov span#lnovs{left:6px;right:6px;top:6px;height:18px;font-size:.62rem;padding:0 6px}#dict .lnban .lnov b#lnovt{bottom:8px;font-size:.8rem}#dict .lnbt h2{font-size:1.5rem}#dict .lnban .lnant,#dict .lnban .lnsw{display:none}}
+/* Luyện dịch: Trạm chuyển ngữ (bưu thiếp) */
+#trans #trbody .trh{position:relative;display:flex;align-items:center;gap:22px;background:#fff7ec;border:2px solid #f0d9b8;border-radius:16px;box-shadow:0 8px 22px rgba(160,110,60,.16);padding:24px 28px 18px;overflow:hidden;color:#2a2540}
+#trans #trbody .trh:before{content:"";position:absolute;inset:8px;border:2px dashed #e8c9a0;border-radius:10px;pointer-events:none}
+:root[data-theme=dark] #trans #trbody .trh{background:#34293a;border-color:#6a5160;color:#ece9f7}
+:root[data-theme=dark] #trans #trbody .trh:before{border-color:#6a5160}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #trans #trbody .trh{background:#34293a;border-color:#6a5160;color:#ece9f7}:root:not([data-theme=light]) #trans #trbody .trh:before{border-color:#6a5160}}
+#trans .trh-env{position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(135deg,#e5604f 0 14px,#fff7ec 14px 20px,#4f86d8 20px 34px,#fff7ec 34px 40px)}
+#trans .trh-pm{position:absolute;right:190px;top:16px;width:84px;height:84px;border:3px solid rgba(190,80,80,.4);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font:800 .62rem/1.3 system-ui,sans-serif;letter-spacing:.08em;color:rgba(190,80,80,.5);transform:rotate(-14deg);pointer-events:none}
+#trans .trh-stamp{position:absolute;right:30px;top:20px;width:70px;height:84px;border:2px dashed #d9a066;padding:5px;transform:rotate(4deg);display:flex;align-items:center;justify-content:center;background:#ffe3ec;border-radius:4px;pointer-events:none}
+#trans .trh-stamp img{width:56px;height:56px;object-fit:contain}
+#trans .trh-t{position:relative;flex:1;min-width:0}
+#trans .trh-k{font:800 .74rem/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#c0703a;margin-bottom:6px}
+#trans #trbody .trh h2{margin:0;font-size:2.1rem;font-weight:800;line-height:1.15;color:inherit}
+#trans #trbody .trh p.slg{margin:4px 0 0!important;color:#8a6a4a!important}
+:root[data-theme=dark] #trans #trbody .trh p.slg{color:#d9c3a8!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #trans #trbody .trh p.slg{color:#d9c3a8!important}}
+#trans .trn{display:flex;margin-top:14px}
+#trans .trn .n{padding:0 22px;border-left:1px solid #ecd9bc}
+#trans .trn .n:first-child{padding-left:0;border:0}
+#trans .trn .n b{display:block;font-size:1.65rem;line-height:1.1;color:#6f52cf}
+#trans .trn .n.ok b{color:#2a8a5c}
+#trans .trn .n small{display:block;font-size:.78rem;color:#9a7f5e}
+:root[data-theme=dark] #trans .trn .n{border-color:#5a4654}:root[data-theme=dark] #trans .trn .n b{color:#c9bbf0}:root[data-theme=dark] #trans .trn .n.ok b{color:#8fddbe}:root[data-theme=dark] #trans .trn .n small{color:#c5ad94}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #trans .trn .n{border-color:#5a4654}:root:not([data-theme=light]) #trans .trn .n b{color:#c9bbf0}:root:not([data-theme=light]) #trans .trn .n.ok b{color:#8fddbe}:root:not([data-theme=light]) #trans .trn .n small{color:#c5ad94}}
+#trans .trh-bb{position:relative;flex:none;width:400px;height:150px}
+#trans .trh-bb .bb{position:absolute;display:inline-block;padding:10px 18px;border-radius:20px;font-size:1.15rem;box-shadow:0 4px 10px rgba(80,60,140,.1)}
+#trans .trh-bb .bb small{display:block;font-size:.68rem;color:#8d88a6}
+#trans .trh-bb .zh{left:0;top:4px;background:#ffe3ec;color:#a13b6a;border-bottom-left-radius:4px;font-family:serif}
+#trans .trh-bb .vi{left:50px;top:82px;background:#d9f3e6;color:#1f6a46;border-bottom-right-radius:4px}
+:root[data-theme=dark] #trans .trh-bb .zh{background:#4a2c40;color:#f2a8bf}:root[data-theme=dark] #trans .trh-bb .vi{background:#1e3a36;color:#8fddbe}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #trans .trh-bb .zh{background:#4a2c40;color:#f2a8bf}:root:not([data-theme=light]) #trans .trh-bb .vi{background:#1e3a36;color:#8fddbe}}
+#trans .trh-pd{position:relative;flex:none;width:140px;height:140px;object-fit:contain;margin:46px 40px -34px 0;filter:drop-shadow(0 4px 6px rgba(64,59,80,.14))}
+@media(max-width:1100px){#trans .trh-bb{display:none}#trans .trh-pm{right:120px}}
+@media(max-width:760px){#trans #trbody .trh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;padding:16px 14px 12px}#trans #trbody .trh h2{font-size:1.5rem}#trans .trh-pd{grid-column:2;grid-row:1/4;align-self:start;width:84px;height:84px;margin:0}#trans .trh-t{display:contents}#trans .trh-k,#trans #trbody .trh h2,#trans #trbody .trh p.slg{grid-column:1}#trans .trn{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:6px 0;margin-top:6px}#trans .trn .n:nth-child(3){padding-left:0;border:0}#trans .trh-pm,#trans .trh-stamp{display:none}}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -2747,7 +2781,7 @@ main>section,body.wide main>section{max-width:none!important}
 /* Luyện nói: bảng xanh lớp học */
 #speak .spkban2{position:relative;overflow:visible;background:linear-gradient(135deg,#3b6357,#2f5148);border:10px solid #c8a27a;border-radius:18px;padding:16px 26px 18px;margin:0 0 30px;color:#f4f7f2;box-shadow:0 10px 24px rgba(80,60,40,.22),inset 0 0 40px rgba(0,0,0,.18);min-height:118px}
 #speak .spkbk{color:#ffe9a8}
-#speak .spkban2 h2{color:#fff;font-family:"Segoe Print","Comic Sans MS",system-ui,cursive;letter-spacing:.01em}
+#speak .spkban2 h2{color:#fff;font-family:inherit;font-weight:800;letter-spacing:0}
 #speak .spkban2 p{color:#e4efe8!important;font-weight:400}
 #speak .spkbp{position:relative;z-index:2;width:170px;height:170px;margin:-38px 0 -44px}
 #speak .spkledge{position:absolute;left:-10px;right:-10px;bottom:-24px;height:12px;background:#b98f66;border-radius:0 0 8px 8px;box-shadow:0 4px 8px rgba(80,60,40,.18)}
@@ -5356,7 +5390,7 @@ function thome(){
  const all=txAll(),tops=(window.TR_TOPICS||{}).topics||[];
  const sel=all.filter(e=>txPass(e,F)),dn=sel.filter(txDone).length;
  const nTop=tops.filter(tp=>all.some(e=>e.t===tp.id)).length,aDone=all.filter(txDone).length;
- let h='<div class="card trh"><img class="trh-ic" src="tab-translation.webp" alt="" width="84" height="84"><div class="trh-t"><h2>Luyện dịch</h2><p class="slg">Qua một ngôn ngữ, chạm một tâm tình.</p><div class="trst"><span><b>'+nTop+'</b> chủ đề</span><span><b>'+all.length+'</b> bài tập</span><span class="ok"><b>'+aDone+'</b> đã hoàn thành</span><span><b>'+(all.length-aDone)+'</b> chưa hoàn thành</span></div></div></div>'+
+ let h='<div class="card trh"><span class="trh-env" aria-hidden="true"></span><span class="trh-pm" aria-hidden="true">HÀ NỘI<br>北京<br>✉</span><span class="trh-stamp" aria-hidden="true"><img src="tab-translation.webp" alt="" width="56" height="56"></span><div class="trh-t"><div class="trh-k">Luyện dịch · 翻译</div><h2>Trạm chuyển ngữ</h2><p class="slg">Qua một ngôn ngữ, chạm một tâm tình.</p><div class="trn"><div class="n"><b>'+nTop+'</b><small>chủ đề</small></div><div class="n"><b>'+all.length+'</b><small>bài tập</small></div><div class="n ok"><b>'+aDone+'</b><small>đã hoàn thành</small></div><div class="n"><b>'+(all.length-aDone)+'</b><small>chưa hoàn thành</small></div></div></div><div class="trh-bb" aria-hidden="true"><span class="bb zh">我爱学习中文。<small>Wǒ ài xuéxí Zhōngwén.</small></span><span class="bb vi">Tôi yêu học tiếng Trung.<small>Tiếng Việt</small></span></div><img class="trh-pd" src="assets/grammar/pandas-256/panda-happy.png" alt="" width="140" height="140"></div>'+
   '<div class="card trfc"><div class="trsec"><img src="assets/phan-biet/mascot_panda_pencil.png" alt="" width="52" height="60"><div><h3>Chọn chủ đề</h3><p class="un" style="margin:0">Lọc theo cấp HSK, dạng bài và chiều dịch. Đã làm <b>'+dn+'</b>/'+sel.length+' bài theo bộ lọc.</p></div></div>'+txFilters(F)+'<p class="un" style="margin:6px 0 0">⚠ Bài trong kho do AI soạn, đã kiểm tra tự động (pinyin, cấp từ vựng) nhưng chưa được giáo viên hoặc người bản ngữ duyệt. Riêng bài <b>có nguồn</b> (Tatoeba, FLORES-200) giữ nguyên văn câu và bản dịch của nguồn.</p></div>';
  const cards=tops.map((tp,ti)=>{const es=sel.filter(e=>e.t===tp.id);if(!es.length)return '';const d=es.filter(txDone).length,pc=Math.round(100*d/es.length);
   const BN=((window.TR_TOPICS||{}).levels||{}).bands||[],bs=BN.filter(b=>es.some(e=>e.b===b.id)),lo=bs.length?bs[0].name.match(/\d+/)[0]:'',hi=bs.length?bs[bs.length-1].name.match(/(\d+)\D*$/)[1]:'',lvl=bs.length?'HSK '+(lo===hi?lo:lo+'–'+hi):'',ds=(tp.sub||[]).slice(0,3).map(x=>x.name).join(' · ');
