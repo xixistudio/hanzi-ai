@@ -2251,6 +2251,49 @@ main>section#dict{max-width:none}
 #hz .side .lt b{color:var(--hR);font:700 .7rem/1.4 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:4px}#hz .inbox[style]{background:var(--hB2)!important}#hz .mrow{background:var(--hB);border:1px solid var(--hL);border-radius:0}#hz .inbox h4{font-family:var(--hSerif)}#hz .dg .kid .r{color:var(--hM)}#hz .dg .kid .g{color:var(--hT)}#hz .srcd summary,#hz .tcd summary{color:var(--hT)}
 @media(max-width:1100px){#hz .hig{grid-template-columns:repeat(4,1fr)}}
 @media(prefers-reduced-motion:reduce){#hz *{transition:none!important;scroll-behavior:auto!important}}
+/* Header chung: Compact Editorial */
+.topbar{position:relative;flex-wrap:wrap;align-items:center;gap:6px 16px;padding:14px 26px 0;margin-bottom:18px;border-radius:0 0 16px 16px;border-bottom:1px solid var(--line)}
+.topbar .brand{order:1;flex:1 1 auto;gap:14px;align-items:center}
+.topbar .brand img{width:58px}
+.topbar .brand h1{font-size:2.3rem;font-weight:800;letter-spacing:.06em;line-height:1;color:var(--brand);display:flex;align-items:center;gap:12px}
+.topbar .brand h1 .hmk{font-size:.95rem;font-weight:600;letter-spacing:.12em;color:var(--lav);border:1px solid var(--lav-m);border-radius:6px;padding:3px 7px;line-height:1.1}
+.topbar .brand small{font-size:1.05rem;font-weight:600;line-height:1.3;color:var(--ink);margin-top:7px;display:block}
+.topbar .brand small b{font-weight:800;color:var(--lav)}
+.topbar #theme{order:2;margin-left:auto}
+.topbar #tabs{order:3;flex:1 0 100%;gap:2px;padding:0;margin:8px -8px 0;border-top:1px solid var(--line);overflow-x:auto}
+.topbar #tabs button{font-size:.95rem;font-weight:600;padding:12px 14px 11px;border-radius:0;border-bottom:3px solid transparent;color:var(--ink);gap:8px}
+.topbar #tabs button svg{width:20px;height:20px}
+.topbar #tabs button:hover{background:var(--lav-s)}
+.topbar #tabs button[aria-selected=true]{background:transparent;border-bottom-color:var(--lav);color:var(--lav);font-weight:700}
+:root[data-theme=dark] .topbar .brand small{color:var(--ink)}
+:root[data-theme=dark] .topbar .brand h1{color:var(--brand)}
+@media(max-width:900px){.topbar{padding:10px 14px 0}.topbar .brand h1{font-size:1.6rem}.topbar .brand img{width:42px}.topbar .brand small{font-size:.85rem}}
+@media(max-width:760px){.topbar .brand small{display:block}.topbar #tabs button{padding:10px 10px 9px;font-size:.88rem}}
+/* Ẩn thanh bên trái (điểm danh, tiến độ, sao lưu). Dữ liệu và mã vẫn còn nguyên, chỉ ẩn hiển thị.
+   Để khôi phục: xoá khối CSS "Ẩn thanh bên" này. */
+.app .sb{display:none!important}
+.app{grid-template-columns:minmax(0,1fr)!important}
+/* Bố cục rộng: nội dung các tab dùng gần hết chiều ngang màn hình */
+.app{max-width:1600px!important;padding-left:24px;padding-right:24px}
+.topbar{max-width:1600px!important}
+main>section,body.wide main>section{max-width:none!important}
+/* Header: HANZI AI – Chinese Learning Studio (asset: assets/header/hero-hanzi-studio) */
+.topbar{overflow:hidden;background:linear-gradient(180deg,var(--lav-s) 0,var(--card) 100%);padding-top:10px}
+.topbar::before{content:"";position:absolute;right:70px;top:0;width:690px;height:172px;background:url(assets/header/hero-hanzi-studio.png) right bottom/contain no-repeat;background-image:image-set(url(assets/header/hero-hanzi-studio.webp) type("image/webp"),url(assets/header/hero-hanzi-studio.png) type("image/png"));pointer-events:none;z-index:0}
+.topbar>*{position:relative;z-index:1}
+.topbar .brand{min-height:164px;align-items:center;gap:18px}
+.topbar .brand img{width:84px}
+.topbar .brand h1{font-size:3.1rem;letter-spacing:.05em;gap:14px}
+.topbar .brand h1 .hmk{font-family:"Noto Serif CJK SC","Songti SC","STSong","SimSun",serif;font-size:1.5rem;font-weight:700;letter-spacing:.08em;padding:4px 10px;border-radius:8px;background:var(--card);color:var(--lav)}
+.topbar .brand small{font-size:1.2rem;margin-top:10px}
+.topbar #tabs{background:var(--card);margin-left:-26px;margin-right:-26px;padding:0 18px}
+.topbar #theme{align-self:flex-start;margin-top:4px}
+:root[data-theme=dark] .topbar{background:linear-gradient(180deg,var(--lav-s) 0,var(--card) 100%)}
+:root[data-theme=dark] .topbar::before{filter:brightness(.78) saturate(.85);opacity:.92}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .topbar::before{filter:brightness(.78) saturate(.85);opacity:.92}}
+@media(max-width:900px){.topbar #tabs{margin-left:-14px;margin-right:-14px}}
+@media(max-width:1100px){.topbar::before{width:420px;height:120px;right:64px;opacity:.55}.topbar .brand{min-height:120px}.topbar .brand h1{font-size:2.4rem}}
+@media(max-width:760px){.topbar::before{display:none}.topbar .brand{min-height:0}.topbar .brand img{width:46px}.topbar .brand h1{font-size:1.7rem}.topbar .brand h1 .hmk{font-size:.95rem}.topbar .brand small{font-size:.9rem}.topbar #tabs{margin-left:-14px;margin-right:-14px}}
 /* Luyện nghe: mascot gấu */
 #dict .lnartb,#dict img.lnart{width:130px;height:130px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(124,100,190,.2))}
 #dict #lnpx .lnbearbar{display:flex;align-items:center;gap:14px;margin:-4px 0 14px;padding:6px 16px 6px 8px;border-radius:99px;background:var(--lL);min-height:64px}
@@ -2276,7 +2319,7 @@ main>section#dict{max-width:none}
 </head>
 <body>
 <header class="topbar">
-  <div class="brand"><img src="hz-lotus.png" alt="" width="96" height="51"><div><h1>Hanzial</h1><small>Học thêm một ngôn ngữ,<br>sống thêm một cuộc đời</small></div></div>
+  <div class="brand"><img src="hz-lotus.png" alt="" width="96" height="51"><div><h1>HANZI AI<span class="hmk zh" aria-hidden="true">汉字</span></h1><small>Học thêm một <b>ngôn ngữ</b>, sống thêm một <b>cuộc đời</b>.</small></div></div>
   <nav role="tablist" id="tabs" aria-label="Các mục học"><button role="tab" data-t="vocab" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 10h.01M16 10h.01M8.5 14.5c2 1.5 5 1.5 7 0"/></svg><span>Từ vựng</span></button>
     <button role="tab" data-t="grammar" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Ngữ pháp</span></button>
     <button role="tab" data-t="hz" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fl" d="M12 2 6.2 9.2h3.3L4.6 15.6h5.7V22h3.4v-6.4h5.7l-4.9-6.4h3.3z"/></svg><span>Chiết tự</span></button>
