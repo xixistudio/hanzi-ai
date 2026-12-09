@@ -2294,6 +2294,53 @@ main>section,body.wide main>section{max-width:none!important}
 @media(max-width:900px){.topbar #tabs{margin-left:-14px;margin-right:-14px}}
 @media(max-width:1100px){.topbar::before{width:420px;height:120px;right:64px;opacity:.55}.topbar .brand{min-height:120px}.topbar .brand h1{font-size:2.4rem}}
 @media(max-width:760px){.topbar::before{display:none}.topbar .brand{min-height:0}.topbar .brand img{width:46px}.topbar .brand h1{font-size:1.7rem}.topbar .brand h1 .hmk{font-size:.95rem}.topbar .brand small{font-size:.9rem}.topbar #tabs{margin-left:-14px;margin-right:-14px}}
+/* Luyện chép: Chinese Writing Studio */
+#copy{--wp:color-mix(in srgb,var(--lav-s) 55%,var(--card));--wl:color-mix(in srgb,var(--lav) 22%,transparent)}
+#copy .wrh{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:0 0 16px;padding:0 4px}
+#copy .wrh-k{font:700 .72rem/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--lav)}
+#copy .wrh h2{margin:8px 0 4px;font-size:2.4rem;font-weight:800;color:var(--brand);line-height:1.1}
+#copy .wrh h2 .zh{font-family:"Noto Serif CJK SC","Songti SC","STSong",serif;font-weight:700;color:var(--lav)}
+#copy .wrh p{margin:0;font-size:1.1rem;font-weight:600;color:var(--ink)}
+#copy .wrh-p{display:flex;align-items:center;gap:6px;flex:none}
+#copy .wrh-b{max-width:280px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:.92rem;color:var(--ink);position:relative}
+#copy .wrh-b::after{content:"";position:absolute;right:-7px;top:50%;width:12px;height:12px;background:var(--card);border-right:1px solid var(--line);border-top:1px solid var(--line);transform:translateY(-50%) rotate(45deg)}
+#copy .wrh-p img{width:132px;height:132px;object-fit:contain}
+#copy .wrc{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:16px;box-shadow:var(--sh)}
+#copy .wrc-in{padding:16px 20px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+#copy .wrl{font:700 .72rem/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+#copy #ctext{min-height:96px;font-size:1.25rem;border-radius:8px;resize:vertical;flex:1}
+#copy .wrc-go{display:flex;align-items:center;gap:14px;flex-wrap:wrap}#copy .wrc-go .c{margin:0;text-align:left}
+#copy .wrc-opt{padding:8px 20px;display:flex;flex-direction:column}
+#copy .wrg{padding:10px 0;border-top:1px solid var(--line)}#copy .wrg:first-child{border-top:0}
+#copy .wrg>b{display:block;font:700 .7rem/1 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--lav);margin-bottom:2px}
+#copy .wrg .tb{margin-top:6px;gap:8px 12px}
+#copy .wrg .tb label{font-weight:600;font-size:.92rem}
+/* khu luyện viết */
+#copy .cgrid{grid-template-columns:minmax(0,1fr) 340px;gap:16px}
+#copy .wrp{background:var(--wp);border:1px solid var(--line);border-radius:10px;padding:18px 22px 22px;min-height:420px;box-shadow:var(--sh)}
+#copy .wrp-h{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+#copy .wrp-h h2{margin:0;font-size:1.15rem}
+#copy .wrp-t{color:var(--mute);font-size:.88rem}
+#copy .wrp-lg{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:.78rem;color:var(--mute)}
+#copy .wrp-lg i{width:14px;height:14px;border:1px solid var(--lav);border-radius:2px;display:inline-block;margin-left:8px}
+#copy .wrp-lg .a{background:color-mix(in srgb,var(--lav) 14%,var(--card))}#copy .wrp-lg .b{background:var(--card)}#copy .wrp-lg .c{border-style:dashed;background:transparent}
+#copy #cbody{gap:10px}
+#copy .bx{--cs:calc(var(--mm,10)*5.6px);border:1.5px solid color-mix(in srgb,var(--lav) 55%,var(--line));border-radius:3px;transition:box-shadow .15s,border-color .15s;
+ background-image:linear-gradient(to right,transparent calc(50% - .5px),var(--wl) calc(50% - .5px),var(--wl) calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(to bottom,transparent calc(50% - .5px),var(--wl) calc(50% - .5px),var(--wl) calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(45deg,transparent calc(50% - .5px),var(--wl) calc(50% - .5px),var(--wl) calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(-45deg,transparent calc(50% - .5px),var(--wl) calc(50% - .5px),var(--wl) calc(50% + .5px),transparent calc(50% + .5px))}
+#copy .bx:hover{border-color:var(--lav);box-shadow:0 0 0 3px color-mix(in srgb,var(--lav) 22%,transparent)}
+#copy .bx:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
+#copy .bx .g{color:var(--brand)}
+:root[data-theme=dark] #copy .bx .g{color:var(--ink)}
+#copy.hid .bx{border-style:dashed;background-color:transparent}
+#copy .py{color:var(--lav)}
+#copy .wre{display:flex;flex-direction:column;align-items:center;gap:6px;padding:44px 10px;color:var(--mute);text-align:center}
+#copy .wre img{width:120px;height:120px;object-fit:contain}#copy .wre p{margin:0}
+#copy #qk{border-radius:10px;border:1px solid var(--line);box-shadow:var(--sh);top:12px}
+#copy #qk h2{font:700 .75rem/1 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--lav);margin-bottom:12px}
+@media(max-width:1100px){#copy .wrc{grid-template-columns:1fr}#copy .wrc-in{border-right:0;border-bottom:1px solid var(--line)}#copy .cgrid{grid-template-columns:1fr}}
+@media(max-width:760px){#copy .wrh{flex-direction:column;align-items:flex-start}#copy .wrh h2{font-size:1.8rem}#copy .wrh-b{display:none}#copy .wrh-p img{width:84px;height:84px}#copy .wrp{padding:14px}#copy .wrp-lg{display:none}#copy .bx{--cs:calc(var(--mm,10)*4.4px)}}
+@media(prefers-reduced-motion:reduce){#copy *{transition:none!important}}
+.app:has(#copy:not([hidden])) .hero{display:none}
 /* Luyện nghe: mascot gấu */
 #dict .lnartb,#dict img.lnart{width:130px;height:130px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(124,100,190,.2))}
 #dict #lnpx .lnbearbar{display:flex;align-items:center;gap:14px;margin:-4px 0 14px;padding:6px 16px 6px 8px;border-radius:99px;background:var(--lL);min-height:64px}
@@ -2604,30 +2651,27 @@ main>section,body.wide main>section{max-width:none!important}
 </section>
 
 <section id="copy" hidden data-d="mid">
-  <div class="card">
-    <h2>Nội dung luyện chép</h2>
-    <textarea id="ctext" class="zh" rows="4" style="min-height:110px;font-size:1.1rem" placeholder="Nhập hoặc dán câu, đoạn văn tiếng Trung…" aria-label="Nội dung luyện chép"></textarea>
-    <div class="tb">
-      <button class="btn" id="csplit">Tách chữ và hiện nét</button>
-      <button class="btn soft" id="clisten">Nghe cả đoạn</button>
-      <button class="btn soft" id="chide" aria-pressed="false">Ẩn mặt chữ</button>
-      <label>Cỡ ô in <select id="csize"><option value="8">Nhỏ (8 mm)</option><option value="10" selected>Vừa (10 mm)</option><option value="13">Lớn (13 mm)</option></select></label>
-      <label>Chữ mẫu <select id="cdens"><option value="light">Nhạt</option><option value="mid" selected>Vừa</option><option value="dark">Đậm</option></select></label>
-      <button class="btn soft" id="cprint">In trang luyện viết</button>
+  <header class="wrh"><div class="wrh-t"><span class="wrh-k">Chinese Writing Studio</span><h2>Luyện chép <span class="zh">· 练字</span></h2><p>Mỗi chữ Hán là một hành trình.</p></div><div class="wrh-p"><div class="wrh-b" id="cbub" role="status">Nhập một câu tiếng Trung rồi bấm “Tách chữ và hiện nét” để bắt đầu.</div><img id="cpanda" src="assets/writing/panda-welcome.png" alt="" width="132" height="132"></div></header>
+  <div class="wrc">
+    <div class="wrc-in"><label class="wrl" for="ctext">Nội dung cần luyện chép</label>
+      <textarea id="ctext" class="zh" rows="3" placeholder="Nhập hoặc dán câu, đoạn văn tiếng Trung…" aria-label="Nội dung luyện chép"></textarea>
+      <div class="wrc-go"><button class="btn" id="csplit">Tách chữ và hiện nét</button><p id="cmsg" class="c" role="status"></p></div></div>
+    <div class="wrc-opt">
+      <div class="wrg"><b>Hiển thị</b><div class="tb"><button class="btn soft" id="chide" aria-pressed="false">Ẩn mặt chữ</button>
+        <label>Cỡ ô in <select id="csize"><option value="8">Nhỏ (8 mm)</option><option value="10" selected>Vừa (10 mm)</option><option value="13">Lớn (13 mm)</option></select></label>
+        <label>Chữ mẫu <select id="cdens"><option value="light">Nhạt</option><option value="mid" selected>Vừa</option><option value="dark">Đậm</option></select></label>
+        <label><input type="checkbox" id="cpy" checked> Hiện pinyin</label></div></div>
+      <div class="wrg"><b>Âm thanh</b><div class="tb"><button class="btn soft" id="clisten">Nghe cả đoạn</button>
+        <label>Tốc độ đọc <select id="crate"><option value=".6">Chậm</option><option value=".85" selected>Vừa</option><option value="1">Thường</option></select></label>
+        <label id="cvwrap" hidden>Giọng <select id="cvoice"></select></label>
+        <span id="spk"><button class="btn ghost" id="cpause">Tạm dừng</button><button class="btn ghost" id="cstop">Dừng</button></span></div></div>
+      <div class="wrg"><b>In ấn</b><div class="tb"><button class="btn soft" id="cprint">In trang luyện viết</button></div></div>
     </div>
-    <div class="tb" style="margin-top:8px">
-      <label><input type="checkbox" id="cpy" checked> Hiện pinyin</label>
-      <label>Tốc độ đọc <select id="crate"><option value=".6">Chậm</option><option value=".85" selected>Vừa</option><option value="1">Thường</option></select></label>
-      <label id="cvwrap" hidden>Giọng <select id="cvoice"></select></label>
-      <span id="spk"><button class="btn ghost" id="cpause">Tạm dừng</button><button class="btn ghost" id="cstop">Dừng</button></span>
-    </div>
-    <p id="cmsg" class="c" style="text-align:left;margin:8px 0 0"></p>
   </div>
   <div class="cgrid">
-    <div class="card">
-      <h2>Bài luyện chép</h2>
-      <p class="c" style="text-align:left;margin:0 0 10px">Rê chuột lên ô hoặc chạm vào chữ để xem nét.</p>
-      <div id="cbody" aria-live="polite"><p class="c" style="text-align:left">Nhập nội dung rồi bấm “Tách chữ và hiện nét”.</p></div>
+    <div class="wrp">
+      <div class="wrp-h"><h2>Bài luyện chép</h2><span class="wrp-t">Rê chuột lên ô hoặc chạm vào chữ để xem nét.</span><span class="wrp-lg" aria-hidden="true"><i class="a"></i>Chữ mẫu <i class="b"></i>Ô luyện <i class="c"></i>Đã ẩn</span></div>
+      <div id="cbody" aria-live="polite"><div class="wre"><img src="assets/writing/panda-welcome.png" alt="" width="120" height="120"><p>Nhập nội dung rồi bấm “Tách chữ và hiện nét”.</p></div></div>
     </div>
     <aside class="card" id="qk" aria-label="Tra nhanh">
       <h2>Tra nhanh</h2>
@@ -4400,6 +4444,8 @@ let cfg={text:'我喜欢学中文，也喜欢写汉字。',size:10,dens:'mid',py
 try{Object.assign(cfg,JSON.parse(localStorage.getItem(CK)||'{}'))}catch(e){}
 const store=()=>{try{localStorage.setItem(CK,JSON.stringify(cfg))}catch(e){}};
 const msg=t=>{$('#cmsg').textContent=t||''};
+let PT=0;const PANDA={welcome:'Nhập một câu tiếng Trung rồi bấm “Tách chữ và hiện nét” để bắt đầu.',practice:'Rê chuột hoặc chạm vào một ô để xem thứ tự nét.',success:'Đã tách xong! Cùng luyện chữ nào.',thinking:'Mình chưa thấy chữ Hán nào trong nội dung này.'};
+function panda(k,back){const im=$('#cpanda'),b=$('#cbub');if(!im)return;im.src='assets/writing/panda-'+k+'.png';b.textContent=PANDA[k];clearTimeout(PT);if(back)PT=setTimeout(()=>panda(back),2600)}
 
 /* ---- Chỉ mục từ kho HSK (không tạo kho mới) ---- */
 let WI=null,CP=null;
@@ -4460,11 +4506,11 @@ function applyOpts(){
   sec.style.setProperty('--mm',cfg.size);sec.dataset.d=cfg.dens;
   sec.classList.toggle('nopy',!cfg.py);sec.classList.toggle('hid',!!cfg.hide);
   $('#chide').textContent=cfg.hide?'Hiện mặt chữ':'Ẩn mặt chữ';$('#chide').setAttribute('aria-pressed',!!cfg.hide);
-  $('#csize').value=String(cfg.size);$('#cdens').value=cfg.dens;$('#cpy').checked=!!cfg.py;$('#crate').value=String(cfg.rate);
+  $('#csize').value=String(cfg.size);$('#cdens').value=cfg.dens;$('#cpy').checked=!!cfg.py;{const r=$('#crate');r.value=String(cfg.rate);if(!r.value){const o=[...r.options].find(x=>Math.abs(parseFloat(x.value)-cfg.rate)<.001);if(o)r.value=o.value}}
 }
 function render(){
   const hasHan=toks.some(k=>k.t==='h');
-  if(!toks.length){$('#cbody').innerHTML='<p class="c" style="text-align:left">Chưa có nội dung. Hãy nhập hoặc dán câu tiếng Trung ở khung trên.</p>';return}
+  if(!toks.length){$('#cbody').innerHTML='<div class="wre"><img src="assets/writing/panda-welcome.png" alt="" width="120" height="120"><p>Chưa có nội dung. Hãy nhập hoặc dán câu tiếng Trung ở khung trên.</p></div>';panda('welcome');return}
   $('#cbody').innerHTML=lines().map(ln=>'<div class="ln">'+ln.map(g=>{
     if(g[0].t==='sp')return'<span class="spc"></span>';
     return'<span class="gr">'+g.map(k=>k.t==='h'
@@ -4472,7 +4518,7 @@ function render(){
       :`<span class="pu"><i></i><b class="zh">${esc(k.s)}</b></span>`).join('')+'</span>';
   }).join('')+'</div>').join('');
   sel=-1;
-  if(!hasHan)msg('Nội dung chưa có chữ Hán nào để luyện chép.');else msg('');
+  if(!hasHan){msg('Nội dung chưa có chữ Hán nào để luyện chép.');panda('thinking')}else{msg('');panda('success','practice')}
 }
 let sel=-1;
 function split(){
