@@ -3208,6 +3208,15 @@ main>section,body.wide main>section{max-width:none!important}
           <button type="button" class="rv-mode" data-m="mcp"><img class="rv-mimg" src="assets/grammar/pandas-256/panda-happy.png" alt="" loading="lazy"><b>Nhìn chữ, chọn pinyin</b><small>Trắc nghiệm 4 đáp án</small></button>
         </div>
       </div>
+      <div class="card" id="rxcard">
+        <h3 class="rv-h3"><span class="rvk-em" aria-hidden="true">📝</span>Làm đề HSK</h3>
+        <p class="c" style="margin:0 0 10px">Luyện đề nghe theo cấp, chấm đáp án và làm lại câu sai. Đề và audio nạp từ máy bạn, không lưu trên trang web.</p>
+        <div class="bar" role="group" aria-label="Chọn cấp đề">
+          <button type="button" class="btn" data-xl="4">HSK 4</button>
+          <button type="button" class="btn" data-xl="5">HSK 5</button>
+          <button type="button" class="btn" data-xl="6">HSK 6</button>
+        </div>
+      </div>
       <div class="card rv-box">
         <p class="c" id="rinfo" style="margin:0 0 8px"></p>
         <div id="rbox"></div>
@@ -3229,6 +3238,7 @@ main>section,body.wide main>section{max-width:none!important}
     </div>
   </div>
   </div>
+  <div class="rv-detail" id="rexam" hidden></div>
   <div class="rv-detail" id="rdetail" hidden>
     <div class="card rv-det-head">
       <button type="button" class="btn ghost" id="rdetback">← Quay lại Ôn tập</button>
@@ -3522,6 +3532,10 @@ function rdetRender(){const r=S.rstat||{n:0,f:0,h:0,r:0,sessions:0},hist=r.histo
   L.innerHTML='<table class="rv-dtable"><thead><tr><th>Ngày ôn</th><th>Số từ đã ôn</th><th>Kết quả phiên</th><th>Nhớ rõ lũy kế</th></tr></thead><tbody>'+
    hist.slice().reverse().map(p=>{const has=p.done!=null;
     return `<tr><td>${p.t?new Date(p.t).toLocaleString('vi-VN',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}):na}</td><td>${has?p.done:na}</td><td>${has?`<span class="rv-dpill" style="background:var(--okb)">✅ ${p.r}</span><span class="rv-dpill" style="background:var(--sun)">❓ ${p.h}</span><span class="rv-dpill" style="background:color-mix(in srgb,var(--seal) 14%,var(--card))">❌ ${p.f}</span>`:na}</td><td>${p.pct}%</td></tr>`}).join('')+'</tbody></table>'}
+/* Làm đề HSK: code nằm ở hsk-exam.js (nạp khi bấm). Không có đề/audio trong repo. */
+document.querySelectorAll('#rxcard [data-xl]').forEach(b=>b.onclick=()=>{const l=+b.dataset.xl;
+  if(window.HSK_EXAM)return window.HSK_EXAM.open(l);
+  {const s=document.createElement('script');s.src='hsk-exam.js?v=20261210';s.onload=()=>window.HSK_EXAM&&window.HSK_EXAM.open(l);s.onerror=()=>toast('Không tải được tính năng Làm đề HSK.');document.head.appendChild(s)}});
 function rdetShow(on){$('#rdetail').hidden=!on;document.querySelector('#review .rv-dash').hidden=on;if(on){rdetRender();window.scrollTo({top:0})}}
 $('#rdetbtn').onclick=()=>rdetShow(true);$('#rdetback').onclick=()=>{rdetShow(false);$('#rdetbtn').focus()};
 function rstart(){rtopicsInit();const n=+$('#rn').value||30;
