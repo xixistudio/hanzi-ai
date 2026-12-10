@@ -1,0 +1,592 @@
+{
+ "schema": 1,
+ "grammar_id": "3-24",
+ "grammar_source": "hsk-grammar",
+ "title": "看起来 (trông có vẻ)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-040"
+ ],
+ "batch": 6,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-24-001",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "他的脸色不好，___很累。",
+   "options": [
+    {
+     "key": "A",
+     "text": "看起来"
+    },
+    {
+     "key": "B",
+     "text": "看到"
+    },
+    {
+     "key": "C",
+     "text": "看完"
+    },
+    {
+     "key": "D",
+     "text": "看见"
+    }
+   ],
+   "correct_answer": "看起来",
+   "correct_key": "A",
+   "answer_sentence": "他的脸色不好，看起来很累。",
+   "pinyin": "tā de liǎn sè bù hǎo, kàn qǐ lái hěn lèi.",
+   "translation_vi": "Sắc mặt anh ấy không tốt, trông có vẻ rất mệt.",
+   "explanation_vi": "看起来 đưa ra nhận xét dựa trên quan sát bề ngoài. 看见 và 看到 là thấy một vật cụ thể, 看完 là xem xong; đều không dùng để đánh giá vẻ ngoài.",
+   "explanation_zh": "“看起来＋形容词”表示根据外表判断。",
+   "tags": [
+    "看起来",
+    "判断"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-002",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这个苹果___很新鲜。",
+   "options": [
+    {
+     "key": "A",
+     "text": "看起来"
+    },
+    {
+     "key": "B",
+     "text": "看过"
+    },
+    {
+     "key": "C",
+     "text": "看见"
+    },
+    {
+     "key": "D",
+     "text": "看完"
+    }
+   ],
+   "correct_answer": "看起来",
+   "correct_key": "A",
+   "answer_sentence": "这个苹果看起来很新鲜。",
+   "pinyin": "zhè ge píng guǒ kàn qǐ lái hěn xīn xiān.",
+   "translation_vi": "Quả táo này trông rất tươi.",
+   "explanation_vi": "看起来很新鲜 là nhận xét từ bề ngoài của quả táo. 看见 (nhìn thấy), 看完 (xem xong), 看过 (đã xem qua) đều chỉ hành động xem chứ không đánh giá.",
+   "explanation_zh": "“看起来”后接形容词。",
+   "tags": [
+    "看起来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-003",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“她看起来很年轻”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cô ấy xem xong rồi"
+    },
+    {
+     "key": "B",
+     "text": "Cô ấy rất thích người trẻ"
+    },
+    {
+     "key": "C",
+     "text": "Cô ấy nhìn thấy người trẻ"
+    },
+    {
+     "key": "D",
+     "text": "Cô ấy trông rất trẻ"
+    }
+   ],
+   "correct_answer": "Cô ấy trông rất trẻ",
+   "correct_key": "D",
+   "answer_sentence": "她看起来很年轻。",
+   "pinyin": "tā kàn qǐ lái hěn nián qīng.",
+   "translation_vi": "Cô ấy trông rất trẻ.",
+   "explanation_vi": "看起来 + tính từ nghĩa là trông có vẻ như thế nào. Câu không có nghĩa là cô ấy nhìn thấy ai, xem xong thứ gì hoặc thích ai.",
+   "explanation_zh": "“看起来”表示给人的印象。",
+   "tags": [
+    "看起来",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-004",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "天___要下雨了，我们带伞吧。",
+   "options": [
+    {
+     "key": "A",
+     "text": "看过"
+    },
+    {
+     "key": "B",
+     "text": "看见"
+    },
+    {
+     "key": "C",
+     "text": "看起来"
+    },
+    {
+     "key": "D",
+     "text": "看完"
+    }
+   ],
+   "correct_answer": "看起来",
+   "correct_key": "C",
+   "answer_sentence": "天看起来要下雨了，我们带伞吧。",
+   "pinyin": "tiān kàn qǐ lái yào xià yǔ le, wǒ men dài sǎn ba.",
+   "translation_vi": "Trời trông như sắp mưa, chúng ta mang ô đi.",
+   "explanation_vi": "看起来 + 要下雨了 là phán đoán từ dấu hiệu quan sát được. 看见, 看完, 看过 đều chỉ việc nhìn hay xem đã xảy ra nên không hợp nghĩa.",
+   "explanation_zh": "“看起来”后可接短句。",
+   "tags": [
+    "看起来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-005",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "这家饭馆___不大，但是很干净。",
+   "options": [
+    {
+     "key": "A",
+     "text": "看起来"
+    },
+    {
+     "key": "B",
+     "text": "看完"
+    },
+    {
+     "key": "C",
+     "text": "看见"
+    },
+    {
+     "key": "D",
+     "text": "看出"
+    }
+   ],
+   "correct_answer": "看起来",
+   "correct_key": "A",
+   "answer_sentence": "这家饭馆看起来不大，但是很干净。",
+   "pinyin": "zhè jiā fàn guǎn kàn qǐ lái bú dà, dàn shì hěn gān jìng.",
+   "translation_vi": "Quán này trông không lớn, nhưng rất sạch.",
+   "explanation_vi": "看起来 nêu ấn tượng bề ngoài rồi vế sau chuyển ý bằng 但是. 看出 là nhận ra, 看见 là nhìn thấy, 看完 là xem xong nên không dùng để mở đầu nhận xét.",
+   "explanation_zh": "“看起来……，但是……”。",
+   "tags": [
+    "看起来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-006",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "他今天___很高兴。",
+   "correct_answer": "看起来",
+   "accepted_answers": [
+    "看上去"
+   ],
+   "answer_sentence": "他今天看起来很高兴。",
+   "pinyin": "tā jīn tiān kàn qǐ lái hěn gāo xìng.",
+   "translation_vi": "Hôm nay anh ấy trông rất vui.",
+   "explanation_vi": "Điền 看起来 trước tính từ để nêu ấn tượng. 看上去 có nghĩa tương tự.",
+   "explanation_zh": "“看起来”表示外表给人的感觉。",
+   "tags": [
+    "看起来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-007",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "这件衣服___很贵，其实不贵。",
+   "correct_answer": "看起来",
+   "accepted_answers": [
+    "看上去"
+   ],
+   "answer_sentence": "这件衣服看起来很贵，其实不贵。",
+   "pinyin": "zhè jiàn yī fu kàn qǐ lái hěn guì, qí shí bú guì.",
+   "translation_vi": "Cái áo này trông rất đắt, thật ra không đắt.",
+   "explanation_vi": "Vế sau 其实不贵 đối lập với ấn tượng ở vế đầu, nên vế đầu dùng 看起来.",
+   "explanation_zh": "“看起来……其实……”。",
+   "tags": [
+    "看起来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-008",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "孩子们___都很健康。",
+   "correct_answer": "看起来",
+   "accepted_answers": [],
+   "answer_sentence": "孩子们看起来都很健康。",
+   "pinyin": "hái zi men kàn qǐ lái dōu hěn jiàn kāng.",
+   "translation_vi": "Bọn trẻ trông đều rất khỏe mạnh.",
+   "explanation_vi": "看起来 đứng sau chủ ngữ và trước 都 hoặc tính từ để nêu nhận xét chung.",
+   "explanation_zh": "“看起来”放在主语后。",
+   "tags": [
+    "看起来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-009",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "看起来",
+    "她",
+    "累",
+    "很"
+   ],
+   "correct_answer": "她看起来很累。",
+   "accepted_answers": [],
+   "answer_sentence": "她看起来很累。",
+   "pinyin": "tā kàn qǐ lái hěn lèi.",
+   "translation_vi": "Cô ấy trông có vẻ mệt.",
+   "explanation_vi": "Trật tự: chủ ngữ + 看起来 + 很 + tính từ.",
+   "explanation_zh": "主语＋看起来＋很＋形容词。",
+   "tags": [
+    "看起来",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-010",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "不太难",
+    "这个",
+    "看起来",
+    "问题"
+   ],
+   "correct_answer": "这个问题看起来不太难。",
+   "accepted_answers": [],
+   "answer_sentence": "这个问题看起来不太难。",
+   "pinyin": "zhè ge wèn tí kàn qǐ lái bú tài nán.",
+   "translation_vi": "Câu hỏi này trông không khó lắm.",
+   "explanation_vi": "Trật tự: chủ ngữ + 看起来 + cụm tính từ.",
+   "explanation_zh": "“看起来”放在谓语前。",
+   "tags": [
+    "看起来",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-011",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "他很看起来高兴。",
+   "correct_answer": "他看起来很高兴。",
+   "accepted_answers": [],
+   "answer_sentence": "他看起来很高兴。",
+   "pinyin": "tā kàn qǐ lái hěn gāo xìng.",
+   "translation_vi": "Anh ấy trông rất vui.",
+   "explanation_vi": "Lỗi: 很 đặt trước 看起来. Cách sửa: 看起来很高兴. Lý do: 看起来 nối chủ ngữ với phần nhận xét, 很 đứng trước tính từ.",
+   "explanation_zh": "“很”要放在形容词前。",
+   "tags": [
+    "看起来",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-012",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "这本书看起来了很有意思。",
+   "correct_answer": "这本书看起来很有意思。",
+   "accepted_answers": [],
+   "answer_sentence": "这本书看起来很有意思。",
+   "pinyin": "zhè běn shū kàn qǐ lái hěn yǒu yì si.",
+   "translation_vi": "Cuốn sách này trông rất thú vị.",
+   "explanation_vi": "Lỗi: thêm 了 sau 看起来. Cách sửa: bỏ 了. Lý do: 看起来 diễn tả ấn tượng, không phải hành động đã hoàn thành.",
+   "explanation_zh": "“看起来”后面不加“了”。",
+   "tags": [
+    "看起来",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-013",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "那个人很看起来年轻。"
+    },
+    {
+     "key": "B",
+     "text": "那个看起来人很年轻。"
+    },
+    {
+     "key": "C",
+     "text": "看起来那个人年轻很。"
+    },
+    {
+     "key": "D",
+     "text": "那个人看起来很年轻。"
+    }
+   ],
+   "correct_answer": "那个人看起来很年轻。",
+   "correct_key": "D",
+   "answer_sentence": "那个人看起来很年轻。",
+   "pinyin": "nà ge rén kàn qǐ lái hěn nián qīng.",
+   "translation_vi": "Người đó trông rất trẻ.",
+   "explanation_vi": "Đúng: chủ ngữ + 看起来 + 很 + tính từ. Câu 1 đặt 很 trước 看起来, câu 2 chen 看起来 vào giữa 那个 và 人, câu 3 đặt 很 sau tính từ nên đều sai.",
+   "explanation_zh": "“看起来”在主语后。",
+   "tags": [
+    "看起来",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-014",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这道菜看起来很好吃。"
+    },
+    {
+     "key": "B",
+     "text": "这道菜看起来好吃很。"
+    },
+    {
+     "key": "C",
+     "text": "看起来这道菜很好吃的。"
+    },
+    {
+     "key": "D",
+     "text": "这道看起来菜很好吃。"
+    }
+   ],
+   "correct_answer": "这道菜看起来很好吃。",
+   "correct_key": "A",
+   "answer_sentence": "这道菜看起来很好吃。",
+   "pinyin": "zhè dào cài kàn qǐ lái hěn hǎo chī.",
+   "translation_vi": "Món này trông rất ngon.",
+   "explanation_vi": "Đúng: 这道菜 + 看起来 + 很好吃. Câu 1 đặt 很 sau 好吃, câu 2 chen 看起来 giữa 这道 và 菜, câu 3 thêm 的 thừa ở cuối nên sai.",
+   "explanation_zh": "“看起来”放在谓语前。",
+   "tags": [
+    "看起来",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-24-015",
+   "grammar_id": "3-24",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-040"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "天空像看起来要下雨。"
+    },
+    {
+     "key": "B",
+     "text": "天空看起来像要下雨。"
+    },
+    {
+     "key": "C",
+     "text": "天空看起来下雨像要。"
+    },
+    {
+     "key": "D",
+     "text": "天空看起来要像下雨。"
+    }
+   ],
+   "correct_answer": "天空看起来像要下雨。",
+   "correct_key": "B",
+   "answer_sentence": "天空看起来像要下雨。",
+   "pinyin": "tiān kōng kàn qǐ lái xiàng yào xià yǔ.",
+   "translation_vi": "Bầu trời trông như sắp mưa.",
+   "explanation_vi": "Đúng: 看起来 + 像 + 要下雨. Các câu còn lại đảo 像 và 要 hoặc đặt 像 trước 看起来 nên không đúng trật tự.",
+   "explanation_zh": "“看起来像……”。",
+   "tags": [
+    "看起来",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

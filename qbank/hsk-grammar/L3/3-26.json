@@ -1,0 +1,594 @@
+{
+ "schema": 1,
+ "grammar_id": "3-26",
+ "grammar_source": "hsk-grammar",
+ "title": "应该 (nên, phải)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-004"
+ ],
+ "batch": 6,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-26-001",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "身体不舒服的时候，你___去医院。",
+   "options": [
+    {
+     "key": "A",
+     "text": "刚才"
+    },
+    {
+     "key": "B",
+     "text": "可能"
+    },
+    {
+     "key": "C",
+     "text": "应该"
+    },
+    {
+     "key": "D",
+     "text": "一直"
+    }
+   ],
+   "correct_answer": "应该",
+   "correct_key": "C",
+   "answer_sentence": "身体不舒服的时候，你应该去医院。",
+   "pinyin": "shēn tǐ bù shū fú de shí hòu, nǐ yīng gāi qù yī yuàn.",
+   "translation_vi": "Khi trong người không khỏe, bạn nên đi bệnh viện.",
+   "explanation_vi": "应该 + động từ diễn đạt lời khuyên, điều nên làm. 可能 nói khả năng, 一直 nói sự liên tục, 刚才 là vừa nãy nên không dùng để khuyên.",
+   "explanation_zh": "“应该”表示建议。",
+   "tags": [
+    "应该",
+    "建议"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-002",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "学生___认真听课。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一直"
+    },
+    {
+     "key": "B",
+     "text": "应该"
+    },
+    {
+     "key": "C",
+     "text": "可能"
+    },
+    {
+     "key": "D",
+     "text": "刚才"
+    }
+   ],
+   "correct_answer": "应该",
+   "correct_key": "B",
+   "answer_sentence": "学生应该认真听课。",
+   "pinyin": "xué shēng yīng gāi rèn zhēn tīng kè.",
+   "translation_vi": "Học sinh nên chăm chú nghe giảng.",
+   "explanation_vi": "应该 nêu nghĩa vụ hay điều hợp lẽ. 可能, 一直, 刚才 đều không có nghĩa nên.",
+   "explanation_zh": "“应该”表示义务。",
+   "tags": [
+    "应该"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-003",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“你不应该迟到”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bạn chưa đến muộn"
+    },
+    {
+     "key": "B",
+     "text": "Bạn có thể đến muộn"
+    },
+    {
+     "key": "C",
+     "text": "Bạn không thể đến muộn"
+    },
+    {
+     "key": "D",
+     "text": "Bạn không nên đến muộn"
+    }
+   ],
+   "correct_answer": "Bạn không nên đến muộn",
+   "correct_key": "D",
+   "answer_sentence": "你不应该迟到。",
+   "pinyin": "nǐ bù yīng gāi chí dào.",
+   "translation_vi": "Bạn không nên đến muộn.",
+   "explanation_vi": "不应该 là phủ định của 应该: không nên làm gì. Câu không nói không có khả năng, chưa xảy ra hay được phép.",
+   "explanation_zh": "“不应该”表示不对或不好。",
+   "tags": [
+    "应该",
+    "否定",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-004",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "路上车多，我们___早点儿出发。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一直"
+    },
+    {
+     "key": "B",
+     "text": "可能"
+    },
+    {
+     "key": "C",
+     "text": "应该"
+    },
+    {
+     "key": "D",
+     "text": "刚才"
+    }
+   ],
+   "correct_answer": "应该",
+   "correct_key": "C",
+   "answer_sentence": "路上车多，我们应该早点儿出发。",
+   "pinyin": "lù shàng chē duō, wǒ men yīng gāi zǎo diǎn ér chū fā.",
+   "translation_vi": "Trên đường nhiều xe, chúng ta nên xuất phát sớm một chút.",
+   "explanation_vi": "Lời đề nghị hợp lý dựa vào tình huống nên dùng 应该. 可能 là phỏng đoán, 刚才 và 一直 là từ chỉ thời gian nên không hợp.",
+   "explanation_zh": "“应该”用于提出合理的做法。",
+   "tags": [
+    "应该"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-005",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "这么晚了，他___到家了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "总是"
+    },
+    {
+     "key": "B",
+     "text": "应该"
+    },
+    {
+     "key": "C",
+     "text": "刚才"
+    },
+    {
+     "key": "D",
+     "text": "一直"
+    }
+   ],
+   "correct_answer": "应该",
+   "correct_key": "B",
+   "answer_sentence": "这么晚了，他应该到家了。",
+   "pinyin": "zhè me wǎn le, tā yīng gāi dào jiā le.",
+   "translation_vi": "Muộn thế này rồi, chắc anh ấy đã về đến nhà.",
+   "explanation_vi": "应该 còn dùng để suy đoán hợp lý với nghĩa “chắc là”. 一直 (suốt), 刚才 (vừa nãy), 总是 (luôn luôn) không có nghĩa suy đoán.",
+   "explanation_zh": "“应该”也可表示推测。",
+   "tags": [
+    "应该",
+    "推测"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-006",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "我们___帮助有困难的人。",
+   "correct_answer": "应该",
+   "accepted_answers": [
+    "要"
+   ],
+   "answer_sentence": "我们应该帮助有困难的人。",
+   "pinyin": "wǒ men yīng gāi bāng zhù yǒu kùn nán de rén.",
+   "translation_vi": "Chúng ta nên giúp người gặp khó khăn.",
+   "explanation_vi": "Điền 应该 trước động từ để nêu điều nên làm.",
+   "explanation_zh": "“应该＋动词”。",
+   "tags": [
+    "应该"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-007",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "生病了，你不___喝冰水。",
+   "correct_answer": "应该",
+   "accepted_answers": [],
+   "answer_sentence": "生病了，你不应该喝冰水。",
+   "pinyin": "shēng bìng le, nǐ bù yīng gāi hē bīng shuǐ.",
+   "translation_vi": "Bị bệnh rồi, bạn không nên uống nước đá.",
+   "explanation_vi": "Phủ định 不应该 + động từ nghĩa là không nên làm.",
+   "explanation_zh": "“不应该”。",
+   "tags": [
+    "应该"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-008",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "你昨天没睡好，今天___早点儿休息。",
+   "correct_answer": "应该",
+   "accepted_answers": [],
+   "answer_sentence": "你昨天没睡好，今天应该早点儿休息。",
+   "pinyin": "nǐ zuó tiān méi shuì hǎo, jīn tiān yīng gāi zǎo diǎn ér xiū xi.",
+   "translation_vi": "Hôm qua bạn ngủ không ngon, hôm nay nên nghỉ ngơi sớm.",
+   "explanation_vi": "Lời khuyên dựa trên hoàn cảnh nên điền 应该.",
+   "explanation_zh": "“应该”表示建议。",
+   "tags": [
+    "应该"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-009",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "回家",
+    "应该",
+    "早点儿",
+    "我们"
+   ],
+   "correct_answer": "我们应该早点儿回家。",
+   "accepted_answers": [],
+   "answer_sentence": "我们应该早点儿回家。",
+   "pinyin": "wǒ men yīng gāi zǎo diǎn ér huí jiā.",
+   "translation_vi": "Chúng ta nên về nhà sớm một chút.",
+   "explanation_vi": "Trật tự: chủ ngữ + 应该 + trạng ngữ + động từ. 应该 đứng trước động từ.",
+   "explanation_zh": "主语＋应该＋动词。",
+   "tags": [
+    "应该",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-010",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "你",
+    "睡觉",
+    "这么",
+    "晚",
+    "不",
+    "应该"
+   ],
+   "correct_answer": "你不应该这么晚睡觉。",
+   "accepted_answers": [],
+   "answer_sentence": "你不应该这么晚睡觉。",
+   "pinyin": "nǐ bù yīng gāi zhè me wǎn shuì jiào.",
+   "translation_vi": "Bạn không nên đi ngủ muộn như vậy.",
+   "explanation_vi": "Trật tự: 不 + 应该 + trạng ngữ + động từ. 不 đứng trước 应该.",
+   "explanation_zh": "“不应该”连用。",
+   "tags": [
+    "应该",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-011",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我应该不去那里。",
+   "correct_answer": "我不应该去那里。",
+   "accepted_answers": [],
+   "answer_sentence": "我不应该去那里。",
+   "pinyin": "wǒ bù yīng gāi qù nà lǐ.",
+   "translation_vi": "Tôi không nên đến đó.",
+   "explanation_vi": "Lỗi: đặt 不 sau 应该. Cách sửa: 不应该去. Lý do: phủ định của 应该 là 不应该, 不 đứng trước.",
+   "explanation_zh": "“不”放在“应该”前。",
+   "tags": [
+    "应该",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-012",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "你应该会去医院。",
+   "correct_answer": "你应该去医院。",
+   "accepted_answers": [],
+   "answer_sentence": "你应该去医院。",
+   "pinyin": "nǐ yīng gāi qù yī yuàn.",
+   "translation_vi": "Bạn nên đi bệnh viện.",
+   "explanation_vi": "Lỗi: thêm 会 thừa sau 应该. Cách sửa: bỏ 会. Lý do: 应该 đã biểu thị điều nên làm, không cần 会.",
+   "explanation_zh": "“应该”后直接接动词。",
+   "tags": [
+    "应该",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-013",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "应该我们多锻炼身体。"
+    },
+    {
+     "key": "B",
+     "text": "我们应该身体多锻炼。"
+    },
+    {
+     "key": "C",
+     "text": "我们应该多锻炼身体。"
+    },
+    {
+     "key": "D",
+     "text": "我们多应该锻炼身体。"
+    }
+   ],
+   "correct_answer": "我们应该多锻炼身体。",
+   "correct_key": "C",
+   "answer_sentence": "我们应该多锻炼身体。",
+   "pinyin": "wǒ men yīng gāi duō duàn liàn shēn tǐ.",
+   "translation_vi": "Chúng ta nên rèn luyện thân thể nhiều hơn.",
+   "explanation_vi": "Đúng: chủ ngữ + 应该 + 多 + động từ. Câu 1 đặt 多 trước 应该, câu 2 đảo tân ngữ lên trước động từ, câu 3 đặt 应该 trước chủ ngữ nên đều sai.",
+   "explanation_zh": "“应该”放在动词前。",
+   "tags": [
+    "应该",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-014",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "不小孩子应该玩火。"
+    },
+    {
+     "key": "B",
+     "text": "小孩子应该不玩火。"
+    },
+    {
+     "key": "C",
+     "text": "小孩子不应该玩火。"
+    },
+    {
+     "key": "D",
+     "text": "小孩子不玩应该火。"
+    }
+   ],
+   "correct_answer": "小孩子不应该玩火。",
+   "correct_key": "C",
+   "answer_sentence": "小孩子不应该玩火。",
+   "pinyin": "xiǎo hái zi bù yīng gāi wán huǒ.",
+   "translation_vi": "Trẻ con không nên nghịch lửa.",
+   "explanation_vi": "Đúng: 不应该 + động từ. Câu 1 đặt 不 sau 应该, câu 2 chen 应该 vào giữa động từ và tân ngữ, câu 3 đặt 不 ở đầu câu nên đều sai.",
+   "explanation_zh": "“不应该”。",
+   "tags": [
+    "应该",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-26-015",
+   "grammar_id": "3-26",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-004"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他已经应该到了。"
+    },
+    {
+     "key": "B",
+     "text": "他应该已经到了。"
+    },
+    {
+     "key": "C",
+     "text": "应该他已经到了。"
+    },
+    {
+     "key": "D",
+     "text": "他应该到已经了。"
+    }
+   ],
+   "correct_answer": "他应该已经到了。",
+   "correct_key": "B",
+   "answer_sentence": "他应该已经到了。",
+   "pinyin": "tā yīng gāi yǐ jīng dào le.",
+   "translation_vi": "Chắc anh ấy đã đến rồi.",
+   "explanation_vi": "Đúng: 应该 + 已经 + động từ. Câu 1 đặt 已经 trước 应该, câu 2 đặt 已经 sau động từ, câu 3 đặt 应该 trước chủ ngữ nên đều sai.",
+   "explanation_zh": "“应该”后接“已经”。",
+   "tags": [
+    "应该",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

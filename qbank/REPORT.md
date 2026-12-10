@@ -81,3 +81,8 @@ Kiểm tra: validator 0 lỗi; thử trên giao diện bằng cách làm cả 15
 - 3-20 và 3-22 là điểm bổ sung, chưa có mục chính thức tương ứng (official_ids rỗng).
 - Validator: 0 lỗi. Giải bài tự động trên UI: 375 câu, lệch 0, không lỗi JS.
 - Vẫn là bản nháp: human_verified = false, cần giáo viên duyệt.
+
+## Lô 6 (5 điểm × 15 câu = 75 câu mới; tổng 450 câu)
+- 3-24 看起来, 3-25 让/叫/使, 3-26 应该, 3-27 难/好 + động từ (điểm bổ sung, official_ids rỗng), 3-28 thời lượng với 了
+- Validator: 0 lỗi. Giải bài tự động trên UI: 450 câu, lệch 0, không lỗi JS.
+- Vẫn là bản nháp: human_verified = false.

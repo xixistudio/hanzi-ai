@@ -1,0 +1,591 @@
+{
+ "schema": 1,
+ "grammar_id": "3-28",
+ "grammar_source": "hsk-grammar",
+ "title": "Thời lượng với 了",
+ "hsk20_level": "3",
+ "hsk30_level": "2",
+ "official_ids": [
+  "o-2-053"
+ ],
+ "batch": 6,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-28-001",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我学___两年汉语。",
+   "options": [
+    {
+     "key": "A",
+     "text": "的"
+    },
+    {
+     "key": "B",
+     "text": "着"
+    },
+    {
+     "key": "C",
+     "text": "了"
+    },
+    {
+     "key": "D",
+     "text": "过"
+    }
+   ],
+   "correct_answer": "了",
+   "correct_key": "C",
+   "answer_sentence": "我学了两年汉语。",
+   "pinyin": "wǒ xué le liǎng nián hàn yǔ.",
+   "translation_vi": "Tôi đã học tiếng Trung hai năm.",
+   "explanation_vi": "Động từ + 了 + thời lượng + tân ngữ diễn tả hành động đã kéo dài bao lâu. 过 chỉ kinh nghiệm, 着 chỉ trạng thái đang tiếp diễn, 的 không đứng ngay sau động từ trong cấu trúc này.",
+   "explanation_zh": "“动词＋了＋时量”。",
+   "tags": [
+    "了",
+    "时量"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-002",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "他等___我三十分钟。",
+   "options": [
+    {
+     "key": "A",
+     "text": "过"
+    },
+    {
+     "key": "B",
+     "text": "的"
+    },
+    {
+     "key": "C",
+     "text": "了"
+    },
+    {
+     "key": "D",
+     "text": "着"
+    }
+   ],
+   "correct_answer": "了",
+   "correct_key": "C",
+   "answer_sentence": "他等了我三十分钟。",
+   "pinyin": "tā děng le wǒ sān shí fēn zhōng.",
+   "translation_vi": "Anh ấy đã đợi tôi ba mươi phút.",
+   "explanation_vi": "等 + 了 + 我 + 三十分钟 diễn tả hành động đã kéo dài. 过, 着, 的 không dùng để hoàn thành thời lượng ở đây.",
+   "explanation_zh": "“动词＋了＋人＋时量”。",
+   "tags": [
+    "了",
+    "时量"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-003",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“我看了一个小时电视”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tôi đang xem tivi"
+    },
+    {
+     "key": "B",
+     "text": "Tôi chưa xem tivi một tiếng"
+    },
+    {
+     "key": "C",
+     "text": "Tôi sẽ xem tivi một tiếng"
+    },
+    {
+     "key": "D",
+     "text": "Tôi đã xem tivi một tiếng"
+    }
+   ],
+   "correct_answer": "Tôi đã xem tivi một tiếng",
+   "correct_key": "D",
+   "answer_sentence": "我昨晚看了一个小时电视。",
+   "pinyin": "wǒ zuó wǎn kàn le yí gè xiǎo shí diàn shì.",
+   "translation_vi": "Tối qua tôi đã xem tivi một tiếng.",
+   "explanation_vi": "了 sau động từ cho thấy hành động đã xảy ra và kéo dài một tiếng. Câu không nói tương lai, không nói đang diễn ra hay phủ định.",
+   "explanation_zh": "“了”表示动作已经完成。",
+   "tags": [
+    "了",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-004",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他在北京住___三年。",
+   "options": [
+    {
+     "key": "A",
+     "text": "着"
+    },
+    {
+     "key": "B",
+     "text": "了"
+    },
+    {
+     "key": "C",
+     "text": "在"
+    },
+    {
+     "key": "D",
+     "text": "过"
+    }
+   ],
+   "correct_answer": "了",
+   "correct_key": "B",
+   "answer_sentence": "他在北京住了三年。",
+   "pinyin": "tā zài běi jīng zhù le sān nián.",
+   "translation_vi": "Anh ấy đã sống ở Bắc Kinh ba năm.",
+   "explanation_vi": "住 + 了 + 三年 nói thời gian đã ở. 过 chỉ từng có kinh nghiệm nhưng không nhấn thời lượng, 在 và 着 không đứng sau 住 với nghĩa này.",
+   "explanation_zh": "“住了三年”。",
+   "tags": [
+    "了",
+    "时量"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-005",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "他昨天踢___两个小时足球。",
+   "options": [
+    {
+     "key": "A",
+     "text": "过"
+    },
+    {
+     "key": "B",
+     "text": "了"
+    },
+    {
+     "key": "C",
+     "text": "在"
+    },
+    {
+     "key": "D",
+     "text": "到"
+    }
+   ],
+   "correct_answer": "了",
+   "correct_key": "B",
+   "answer_sentence": "他昨天踢了两个小时足球。",
+   "pinyin": "tā zuó tiān tī le liǎng gè xiǎo shí zú qiú.",
+   "translation_vi": "Hôm qua anh ấy đá bóng hai tiếng.",
+   "explanation_vi": "踢 + 了 + 两个小时 nói thời lượng đã đá. 过 và 在 không hợp, 到 chỉ điểm đến chứ không nói thời lượng.",
+   "explanation_zh": "“动词＋了＋时量”。",
+   "tags": [
+    "了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-006",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "我昨天睡___九个小时。",
+   "correct_answer": "了",
+   "accepted_answers": [],
+   "answer_sentence": "我昨天睡了九个小时。",
+   "pinyin": "wǒ zuó tiān shuì le jiǔ gè xiǎo shí.",
+   "translation_vi": "Hôm qua tôi ngủ chín tiếng.",
+   "explanation_vi": "Hành động đã xảy ra và có thời lượng nên điền 了 sau động từ.",
+   "explanation_zh": "“睡了九个小时”。",
+   "tags": [
+    "了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-007",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "她学___三年钢琴。",
+   "correct_answer": "了",
+   "accepted_answers": [],
+   "answer_sentence": "她学了三年钢琴。",
+   "pinyin": "tā xué le sān nián gāng qín.",
+   "translation_vi": "Cô ấy học piano ba năm.",
+   "explanation_vi": "学 + 了 + 三年 + 钢琴 diễn tả thời gian đã học.",
+   "explanation_zh": "“学了三年”。",
+   "tags": [
+    "了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-008",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我们聊___一个多小时。",
+   "correct_answer": "了",
+   "accepted_answers": [],
+   "answer_sentence": "我们聊了一个多小时。",
+   "pinyin": "wǒ men liáo le yí gè duō xiǎo shí.",
+   "translation_vi": "Chúng tôi trò chuyện hơn một tiếng.",
+   "explanation_vi": "聊 + 了 + 一个多小时 nói hành động đã kéo dài.",
+   "explanation_zh": "“聊了一个多小时”。",
+   "tags": [
+    "了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-009",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "了",
+    "工作",
+    "我",
+    "五年"
+   ],
+   "correct_answer": "我工作了五年。",
+   "accepted_answers": [],
+   "answer_sentence": "我工作了五年。",
+   "pinyin": "wǒ gōng zuò le wǔ nián.",
+   "translation_vi": "Tôi đã làm việc năm năm.",
+   "explanation_vi": "Trật tự: chủ ngữ + động từ + 了 + thời lượng.",
+   "explanation_zh": "主语＋动词＋了＋时量。",
+   "tags": [
+    "了",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-010",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "了",
+    "书",
+    "他",
+    "看",
+    "两个小时"
+   ],
+   "correct_answer": "他看了两个小时书。",
+   "accepted_answers": [],
+   "answer_sentence": "他看了两个小时书。",
+   "pinyin": "tā kàn le liǎng gè xiǎo shí shū.",
+   "translation_vi": "Anh ấy đã đọc sách hai tiếng.",
+   "explanation_vi": "Trật tự: động từ + 了 + thời lượng + tân ngữ.",
+   "explanation_zh": "“动词＋了＋时量＋宾语”。",
+   "tags": [
+    "了",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-011",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我工作公司了三年。",
+   "correct_answer": "我在公司工作了三年。",
+   "accepted_answers": [],
+   "answer_sentence": "我在公司工作了三年。",
+   "pinyin": "wǒ zài gōng sī gōng zuò le sān nián.",
+   "translation_vi": "Tôi đã làm việc ở công ty ba năm.",
+   "explanation_vi": "Lỗi: 了 đặt sai chỗ và 在 bị thiếu. Cách sửa: 在公司工作了三年. Lý do: 了 đứng ngay sau động từ, thời lượng theo sau.",
+   "explanation_zh": "“了”要紧跟动词。",
+   "tags": [
+    "了",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-012",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "她等了朋友二十分钟了的。",
+   "correct_answer": "她等了朋友二十分钟。",
+   "accepted_answers": [],
+   "answer_sentence": "她等了朋友二十分钟。",
+   "pinyin": "tā děng le péng you èr shí fēn zhōng.",
+   "translation_vi": "Cô ấy đã đợi bạn hai mươi phút.",
+   "explanation_vi": "Lỗi: thêm 了 và 的 thừa ở cuối. Cách sửa: bỏ 了 và 的 cuối câu. Lý do: cấu trúc chỉ cần một 了 sau động từ.",
+   "explanation_zh": "“句末不要加‘了的’”。",
+   "tags": [
+    "了",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-013",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他工作在上海了三年。"
+    },
+    {
+     "key": "B",
+     "text": "他在上海工作了三。"
+    },
+    {
+     "key": "C",
+     "text": "他在上海工作三年了了。"
+    },
+    {
+     "key": "D",
+     "text": "他在上海工作了三年。"
+    }
+   ],
+   "correct_answer": "他在上海工作了三年。",
+   "correct_key": "D",
+   "answer_sentence": "他在上海工作了三年。",
+   "pinyin": "tā zài shàng hǎi gōng zuò le sān nián.",
+   "translation_vi": "Anh ấy đã làm việc ở Thượng Hải ba năm.",
+   "explanation_vi": "Đúng: 在上海 + 工作了 + 三年. Câu 1 thêm 了 thừa, câu 2 đặt 在上海 sai chỗ, câu 3 thiếu lượng từ nên đều sai.",
+   "explanation_zh": "“了”紧跟动词。",
+   "tags": [
+    "了",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-014",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我昨天了看两个小时电影。"
+    },
+    {
+     "key": "B",
+     "text": "我昨天看了两个小时电影。"
+    },
+    {
+     "key": "C",
+     "text": "我昨天看两个小时了电影。"
+    },
+    {
+     "key": "D",
+     "text": "我昨天看电影了两个小时。"
+    }
+   ],
+   "correct_answer": "我昨天看了两个小时电影。",
+   "correct_key": "B",
+   "answer_sentence": "我昨天看了两个小时电影。",
+   "pinyin": "wǒ zuó tiān kàn le liǎng gè xiǎo shí diàn yǐng.",
+   "translation_vi": "Hôm qua tôi xem phim hai tiếng.",
+   "explanation_vi": "Đúng: 看了 + 两个小时 + 电影. Các câu còn lại đặt 了 sau tân ngữ hoặc đặt 了 trước động từ nên không đúng.",
+   "explanation_zh": "“动词＋了＋时量＋宾语”。",
+   "tags": [
+    "了",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-28-015",
+   "grammar_id": "3-28",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-053"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "妈妈了做一个小时饭。"
+    },
+    {
+     "key": "B",
+     "text": "妈妈做饭了一个小时。"
+    },
+    {
+     "key": "C",
+     "text": "妈妈做一个小时了饭。"
+    },
+    {
+     "key": "D",
+     "text": "妈妈做了一个小时饭。"
+    }
+   ],
+   "correct_answer": "妈妈做了一个小时饭。",
+   "correct_key": "D",
+   "answer_sentence": "妈妈做了一个小时饭。",
+   "pinyin": "mā ma zuò le yí gè xiǎo shí fàn.",
+   "translation_vi": "Mẹ nấu cơm một tiếng.",
+   "explanation_vi": "Đúng: 做了 + 一个小时 + 饭. Các câu còn lại đặt 了 sau tân ngữ hoặc trước động từ nên sai.",
+   "explanation_zh": "“了”在动词后。",
+   "tags": [
+    "了",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

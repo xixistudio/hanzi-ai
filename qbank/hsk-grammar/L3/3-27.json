@@ -1,0 +1,560 @@
+{
+ "schema": 1,
+ "grammar_id": "3-27",
+ "grammar_source": "hsk-grammar",
+ "title": "难 / 好 + động từ",
+ "hsk20_level": "3",
+ "hsk30_level": "",
+ "official_ids": [],
+ "batch": 6,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-27-001",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这个字很___写，我写了三遍才写对。",
+   "options": [
+    {
+     "key": "A",
+     "text": "会"
+    },
+    {
+     "key": "B",
+     "text": "能"
+    },
+    {
+     "key": "C",
+     "text": "难"
+    },
+    {
+     "key": "D",
+     "text": "好"
+    }
+   ],
+   "correct_answer": "难",
+   "correct_key": "C",
+   "answer_sentence": "这个字很难写，我写了三遍才写对。",
+   "pinyin": "zhè ge zì hěn nán xiě, wǒ xiě le sān biàn cái xiě duì.",
+   "translation_vi": "Chữ này rất khó viết, tôi viết ba lần mới đúng.",
+   "explanation_vi": "难 + động từ nghĩa là khó làm. 好 + động từ nghĩa là dễ làm, nên trái nghĩa với câu. 会 và 能 là động từ năng nguyện, không cùng nghĩa.",
+   "explanation_zh": "“难＋动词”表示不容易做。",
+   "tags": [
+    "难",
+    "好"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-002",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这种水果很___吃，又甜又脆。",
+   "options": [
+    {
+     "key": "A",
+     "text": "要"
+    },
+    {
+     "key": "B",
+     "text": "好"
+    },
+    {
+     "key": "C",
+     "text": "会"
+    },
+    {
+     "key": "D",
+     "text": "难"
+    }
+   ],
+   "correct_answer": "好",
+   "correct_key": "B",
+   "answer_sentence": "这种水果很好吃，又甜又脆。",
+   "pinyin": "zhè zhǒng shuǐ guǒ hěn hǎo chī, yòu tián yòu cuì.",
+   "translation_vi": "Loại hoa quả này rất ngon, vừa ngọt vừa giòn.",
+   "explanation_vi": "好吃 (ngon) là 好 + động từ. 难吃 trái nghĩa với 又甜又脆, còn 会 và 要 không tạo từ chỉ đánh giá như vậy.",
+   "explanation_zh": "“好＋动词”表示容易或值得。",
+   "tags": [
+    "好",
+    "难"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-003",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“这首歌很好听”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bài hát này nghe rất hay"
+    },
+    {
+     "key": "B",
+     "text": "Bài hát này dài lắm"
+    },
+    {
+     "key": "C",
+     "text": "Bài hát này nghe xong rồi"
+    },
+    {
+     "key": "D",
+     "text": "Bài hát này rất khó nghe"
+    }
+   ],
+   "correct_answer": "Bài hát này nghe rất hay",
+   "correct_key": "A",
+   "answer_sentence": "这首歌很好听。",
+   "pinyin": "zhè shǒu gē hěn hǎo tīng.",
+   "translation_vi": "Bài hát này nghe rất hay.",
+   "explanation_vi": "好听 nghĩa là nghe hay, dễ chịu. Không phải khó nghe (难听), không nói đã nghe xong, cũng không nói về độ dài.",
+   "explanation_zh": "“好听”表示声音美。",
+   "tags": [
+    "好",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-004",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "这个问题很___回答，我不知道怎么说。",
+   "options": [
+    {
+     "key": "A",
+     "text": "难"
+    },
+    {
+     "key": "B",
+     "text": "好"
+    },
+    {
+     "key": "C",
+     "text": "能"
+    },
+    {
+     "key": "D",
+     "text": "会"
+    }
+   ],
+   "correct_answer": "难",
+   "correct_key": "A",
+   "answer_sentence": "这个问题很难回答，我不知道怎么说。",
+   "pinyin": "zhè ge wèn tí hěn nán huí dá, wǒ bù zhī dào zěn me shuō.",
+   "translation_vi": "Câu hỏi này rất khó trả lời, tôi không biết nói thế nào.",
+   "explanation_vi": "Vế sau nói không biết nói sao nên dùng 难回答. 好回答 là dễ trả lời, trái nghĩa, còn 能 và 会 không đi với 很 theo kiểu này.",
+   "explanation_zh": "“难＋动词”。",
+   "tags": [
+    "难"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-005",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "这条路很___走，我们小心点儿。",
+   "options": [
+    {
+     "key": "A",
+     "text": "好"
+    },
+    {
+     "key": "B",
+     "text": "能"
+    },
+    {
+     "key": "C",
+     "text": "难"
+    },
+    {
+     "key": "D",
+     "text": "会"
+    }
+   ],
+   "correct_answer": "难",
+   "correct_key": "C",
+   "answer_sentence": "这条路很难走，我们小心点儿。",
+   "pinyin": "zhè tiáo lù hěn nán zǒu, wǒ men xiǎo xīn diǎn ér.",
+   "translation_vi": "Con đường này rất khó đi, chúng ta cẩn thận nhé.",
+   "explanation_vi": "难走 nghĩa là khó đi, hợp với lời nhắc cẩn thận. 好走 là dễ đi nên trái nghĩa, 能 và 会 không đi với 很.",
+   "explanation_zh": "“难走”。",
+   "tags": [
+    "难"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-006",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "这个菜很___吃，我还想再吃一点儿。",
+   "correct_answer": "好",
+   "accepted_answers": [],
+   "answer_sentence": "这个菜很好吃，我还想再吃一点儿。",
+   "pinyin": "zhè ge cài hěn hǎo chī, wǒ hái xiǎng zài chī yì diǎn ér.",
+   "translation_vi": "Món này rất ngon, tôi còn muốn ăn thêm một chút.",
+   "explanation_vi": "Muốn ăn thêm nghĩa là ngon, nên điền 好.",
+   "explanation_zh": "“好吃”。",
+   "tags": [
+    "好"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-007",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "汉字很___写，我练习了很多遍。",
+   "correct_answer": "难",
+   "accepted_answers": [],
+   "answer_sentence": "汉字很难写，我练习了很多遍。",
+   "pinyin": "hàn zì hěn nán xiě, wǒ liàn xí le hěn duō biàn.",
+   "translation_vi": "Chữ Hán rất khó viết, tôi đã luyện nhiều lần.",
+   "explanation_vi": "Luyện nhiều lần cho thấy khó nên điền 难.",
+   "explanation_zh": "“难写”。",
+   "tags": [
+    "难"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-008",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "这件事很___办，大家都帮不了他。",
+   "correct_answer": "难",
+   "accepted_answers": [],
+   "answer_sentence": "这件事很难办，大家都帮不了他。",
+   "pinyin": "zhè jiàn shì hěn nán bàn, dà jiā dōu bāng bù liǎo tā.",
+   "translation_vi": "Việc này rất khó giải quyết, mọi người đều không giúp được anh ấy.",
+   "explanation_vi": "Vế sau cho thấy không ai giúp được nên điền 难 (khó làm).",
+   "explanation_zh": "“难办”。",
+   "tags": [
+    "难"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-009",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "很",
+    "这个",
+    "字",
+    "难",
+    "写"
+   ],
+   "correct_answer": "这个字很难写。",
+   "accepted_answers": [],
+   "answer_sentence": "这个字很难写。",
+   "pinyin": "zhè ge zì hěn nán xiě.",
+   "translation_vi": "Chữ này rất khó viết.",
+   "explanation_vi": "Trật tự: chủ ngữ + 很 + 难 + động từ.",
+   "explanation_zh": "主语＋很＋难＋动词。",
+   "tags": [
+    "难",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-010",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "好吃",
+    "的",
+    "很",
+    "这家",
+    "菜",
+    "饭馆"
+   ],
+   "correct_answer": "这家饭馆的菜很好吃。",
+   "accepted_answers": [],
+   "answer_sentence": "这家饭馆的菜很好吃。",
+   "pinyin": "zhè jiā fàn guǎn de cài hěn hǎo chī.",
+   "translation_vi": "Món ăn của quán này rất ngon.",
+   "explanation_vi": "Trật tự: chủ ngữ (这家饭馆的菜) + 很 + 好吃. 好 đứng trước động từ 吃.",
+   "explanation_zh": "主语＋很＋好＋动词。",
+   "tags": [
+    "好",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-011",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "这道题难做很。",
+   "correct_answer": "这道题很难做。",
+   "accepted_answers": [],
+   "answer_sentence": "这道题很难做。",
+   "pinyin": "zhè dào tí hěn nán zuò.",
+   "translation_vi": "Bài này rất khó làm.",
+   "explanation_vi": "Lỗi: 很 đặt sau 难做. Cách sửa: 很难做. Lý do: 很 phải đứng trước 难.",
+   "explanation_zh": "“很”放在“难”前。",
+   "tags": [
+    "难",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-012",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "这个问题好难回答。",
+   "correct_answer": "这个问题很难回答。",
+   "accepted_answers": [],
+   "answer_sentence": "这个问题很难回答。",
+   "pinyin": "zhè ge wèn tí hěn nán huí dá.",
+   "translation_vi": "Câu hỏi này rất khó trả lời.",
+   "explanation_vi": "Lỗi: dùng 好难 trong khi 好 là dạng khẩu ngữ nhấn mạnh khác. Cách sửa: dùng 很难 theo cấu trúc chuẩn. Lý do: bài học này luyện 很难 + động từ.",
+   "explanation_zh": "“很难＋动词”。",
+   "tags": [
+    "难",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-013",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这条路难很走。"
+    },
+    {
+     "key": "B",
+     "text": "这条路很难走。"
+    },
+    {
+     "key": "C",
+     "text": "这条很路难走。"
+    },
+    {
+     "key": "D",
+     "text": "这条路走很难。"
+    }
+   ],
+   "correct_answer": "这条路很难走。",
+   "correct_key": "B",
+   "answer_sentence": "这条路很难走。",
+   "pinyin": "zhè tiáo lù hěn nán zǒu.",
+   "translation_vi": "Con đường này rất khó đi.",
+   "explanation_vi": "Đúng: 很 + 难 + 走. Câu 1 đặt 很 sau 难, câu 2 đặt 难 sau 走, câu 3 chen 很 vào giữa 这条 và 路 nên đều sai.",
+   "explanation_zh": "“难”放在动词前。",
+   "tags": [
+    "难",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-014",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "今天的菜很好吃。"
+    },
+    {
+     "key": "B",
+     "text": "今天的菜吃好很。"
+    },
+    {
+     "key": "C",
+     "text": "今天的很菜好吃。"
+    },
+    {
+     "key": "D",
+     "text": "今天的菜好很吃。"
+    }
+   ],
+   "correct_answer": "今天的菜很好吃。",
+   "correct_key": "A",
+   "answer_sentence": "今天的菜很好吃。",
+   "pinyin": "jīn tiān de cài hěn hǎo chī.",
+   "translation_vi": "Món ăn hôm nay rất ngon.",
+   "explanation_vi": "Đúng: 很 + 好吃. Câu 1 đảo 好 và 吃 và 很, câu 2 đặt 很 giữa 好 và 吃, câu 3 chen 很 vào giữa 的 và 菜 nên đều sai.",
+   "explanation_zh": "“很＋好吃”。",
+   "tags": [
+    "好",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-27-015",
+   "grammar_id": "3-27",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这个很汉字难写。"
+    },
+    {
+     "key": "B",
+     "text": "这个汉字写很难。"
+    },
+    {
+     "key": "C",
+     "text": "这个汉字难写很。"
+    },
+    {
+     "key": "D",
+     "text": "这个汉字很难写。"
+    }
+   ],
+   "correct_answer": "这个汉字很难写。",
+   "correct_key": "D",
+   "answer_sentence": "这个汉字很难写。",
+   "pinyin": "zhè ge hàn zì hěn nán xiě.",
+   "translation_vi": "Chữ Hán này rất khó viết.",
+   "explanation_vi": "Đúng: 很 + 难 + 写. Câu 1 đặt 难 sau 写, câu 2 chen 很 vào giữa 这个 và 汉字, câu 3 đặt 很 ở cuối nên đều sai.",
+   "explanation_zh": "“很难＋动词”。",
+   "tags": [
+    "难",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+{
+ "schema": 1,
+ "grammar_id": "3-25",
+ "grammar_source": "hsk-grammar",
+ "title": "Câu khiến: 让 / 叫 / 使",
+ "hsk20_level": "3",
+ "hsk30_level": "2",
+ "official_ids": [
+  "o-2-066"
+ ],
+ "batch": 6,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-25-001",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "妈妈___我早点儿睡觉。",
+   "options": [
+    {
+     "key": "A",
+     "text": "被"
+    },
+    {
+     "key": "B",
+     "text": "让"
+    },
+    {
+     "key": "C",
+     "text": "比"
+    },
+    {
+     "key": "D",
+     "text": "把"
+    }
+   ],
+   "correct_answer": "让",
+   "correct_key": "B",
+   "answer_sentence": "妈妈让我早点儿睡觉。",
+   "pinyin": "mā ma ràng wǒ zǎo diǎn ér shuì jiào.",
+   "translation_vi": "Mẹ bảo tôi đi ngủ sớm một chút.",
+   "explanation_vi": "让 + người + động từ diễn tả sai khiến. 把 và 被 là giới từ của câu 把 và câu bị động, 比 dùng để so sánh; đều không tạo câu khiến.",
+   "explanation_zh": "“让＋人＋动词”。",
+   "tags": [
+    "让",
+    "兼语句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-002",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "老师___我们回答问题。",
+   "options": [
+    {
+     "key": "A",
+     "text": "被"
+    },
+    {
+     "key": "B",
+     "text": "把"
+    },
+    {
+     "key": "C",
+     "text": "比"
+    },
+    {
+     "key": "D",
+     "text": "叫"
+    }
+   ],
+   "correct_answer": "叫",
+   "correct_key": "D",
+   "answer_sentence": "老师叫我们回答问题。",
+   "pinyin": "lǎo shī jiào wǒ men huí dá wèn tí.",
+   "translation_vi": "Thầy giáo bảo chúng tôi trả lời câu hỏi.",
+   "explanation_vi": "叫 trong câu khiến nghĩa là bảo, gọi ai làm gì. 把, 被, 比 đều không có nghĩa sai khiến.",
+   "explanation_zh": "“叫＋人＋动词”。",
+   "tags": [
+    "叫",
+    "兼语句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-003",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“这个消息使我很高兴”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tôi không vui vì tin này"
+    },
+    {
+     "key": "B",
+     "text": "Tin này bảo tôi đi"
+    },
+    {
+     "key": "C",
+     "text": "Tôi sai khiến tin này"
+    },
+    {
+     "key": "D",
+     "text": "Tin này làm tôi rất vui"
+    }
+   ],
+   "correct_answer": "Tin này làm tôi rất vui",
+   "correct_key": "D",
+   "answer_sentence": "这个消息使我很高兴。",
+   "pinyin": "zhè ge xiāo xi shǐ wǒ hěn gāo xìng.",
+   "translation_vi": "Tin này làm tôi rất vui.",
+   "explanation_vi": "使 + người + tính từ nghĩa là làm cho ai ở trạng thái nào. Câu không có nghĩa tôi sai khiến, không phải phủ định và cũng không phải ra lệnh.",
+   "explanation_zh": "“使”表示引起某种结果。",
+   "tags": [
+    "使",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-004",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "医生___他多休息。",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "把"
+    },
+    {
+     "key": "C",
+     "text": "使"
+    },
+    {
+     "key": "D",
+     "text": "让"
+    }
+   ],
+   "correct_answer": "让",
+   "correct_key": "D",
+   "answer_sentence": "医生让他多休息。",
+   "pinyin": "yī shēng ràng tā duō xiū xi.",
+   "translation_vi": "Bác sĩ bảo anh ấy nghỉ ngơi nhiều hơn.",
+   "explanation_vi": "Ở đây là lời khuyên, ra lệnh thực sự nên dùng 让. 使 chỉ dùng khi sự việc làm ai thay đổi trạng thái, không dùng để bảo ai làm gì; 把 và 对 cũng không phải câu khiến.",
+   "explanation_zh": "“让”可表示建议或要求。",
+   "tags": [
+    "让",
+    "使",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-005",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "他的话___我很感动。",
+   "options": [
+    {
+     "key": "A",
+     "text": "叫"
+    },
+    {
+     "key": "B",
+     "text": "使"
+    },
+    {
+     "key": "C",
+     "text": "把"
+    },
+    {
+     "key": "D",
+     "text": "被"
+    }
+   ],
+   "correct_answer": "使",
+   "correct_key": "B",
+   "answer_sentence": "他的话使我很感动。",
+   "pinyin": "tā de huà shǐ wǒ hěn gǎn dòng.",
+   "translation_vi": "Lời của anh ấy làm tôi rất cảm động.",
+   "explanation_vi": "使 + người + tính từ biểu thị cảm xúc tạo ra bởi sự việc. 叫 thường dùng trong khẩu ngữ để bảo ai làm gì, còn 把 và 被 không tạo câu khiến.",
+   "explanation_zh": "“使＋人＋形容词”。",
+   "tags": [
+    "使",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-006",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "爸爸不___我玩手机。",
+   "correct_answer": "让",
+   "accepted_answers": [
+    "叫"
+   ],
+   "answer_sentence": "爸爸不让我玩手机。",
+   "pinyin": "bà ba bú ràng wǒ wán shǒu jī.",
+   "translation_vi": "Bố không cho tôi chơi điện thoại.",
+   "explanation_vi": "让 còn có nghĩa cho phép; ở thể phủ định 不让 nghĩa là không cho.",
+   "explanation_zh": "“不让”表示不允许。",
+   "tags": [
+    "让"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-007",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "老板___他去北京出差。",
+   "correct_answer": "叫",
+   "accepted_answers": [
+    "让"
+   ],
+   "answer_sentence": "老板叫他去北京出差。",
+   "pinyin": "lǎo bǎn jiào tā qù běi jīng chū chāi.",
+   "translation_vi": "Ông chủ bảo anh ấy đi công tác ở Bắc Kinh.",
+   "explanation_vi": "Đây là việc sai khiến nên điền 叫; 让 cũng dùng được với nghĩa tương tự.",
+   "explanation_zh": "“叫＋人＋动词”。",
+   "tags": [
+    "叫"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-008",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "这个好消息___大家都很高兴。",
+   "correct_answer": "使",
+   "accepted_answers": [],
+   "answer_sentence": "这个好消息使大家都很高兴。",
+   "pinyin": "zhè ge hǎo xiāo xi shǐ dà jiā dōu hěn gāo xìng.",
+   "translation_vi": "Tin vui này làm mọi người đều rất vui.",
+   "explanation_vi": "Điền 使 để nói sự việc khiến mọi người ở trạng thái vui.",
+   "explanation_zh": "“使”引出结果。",
+   "tags": [
+    "使"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-009",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "妈妈",
+    "洗碗",
+    "我",
+    "让"
+   ],
+   "correct_answer": "妈妈让我洗碗。",
+   "accepted_answers": [],
+   "answer_sentence": "妈妈让我洗碗。",
+   "pinyin": "mā ma ràng wǒ xǐ wǎn.",
+   "translation_vi": "Mẹ bảo tôi rửa bát.",
+   "explanation_vi": "Trật tự: A + 让 + B + động từ. B vừa là tân ngữ của 让 vừa là chủ ngữ của 洗碗.",
+   "explanation_zh": "A＋让＋B＋动词。",
+   "tags": [
+    "让",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-010",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "打开",
+    "叫",
+    "书",
+    "同学们",
+    "老师"
+   ],
+   "correct_answer": "老师叫同学们打开书。",
+   "accepted_answers": [],
+   "answer_sentence": "老师叫同学们打开书。",
+   "pinyin": "lǎo shī jiào tóng xué men dǎ kāi shū.",
+   "translation_vi": "Thầy giáo bảo các bạn mở sách ra.",
+   "explanation_vi": "Trật tự: A + 叫 + B + động từ + tân ngữ.",
+   "explanation_zh": "A＋叫＋B＋动词。",
+   "tags": [
+    "叫",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-011",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "妈妈让我去买菜了她。",
+   "correct_answer": "妈妈让弟弟去买菜。",
+   "accepted_answers": [],
+   "answer_sentence": "妈妈让弟弟去买菜。",
+   "pinyin": "mā ma ràng dì di qù mǎi cài.",
+   "translation_vi": "Mẹ bảo em trai đi mua rau.",
+   "explanation_vi": "Lỗi: thêm đại từ 她 thừa ở cuối câu và 了 không cần. Cách sửa: 妈妈让弟弟去买菜. Lý do: người được sai khiến đứng ngay sau 让, trước động từ.",
+   "explanation_zh": "“让”后面直接接人。",
+   "tags": [
+    "让",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-012",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "老师叫我们要不迟到。",
+   "correct_answer": "老师叫我们不要迟到。",
+   "accepted_answers": [],
+   "answer_sentence": "老师叫我们不要迟到。",
+   "pinyin": "lǎo shī jiào wǒ men bú yào chí dào.",
+   "translation_vi": "Thầy giáo bảo chúng tôi đừng đến muộn.",
+   "explanation_vi": "Lỗi: dùng 要不 sai chỗ. Cách sửa: 不要迟到. Lý do: lời ngăn cấm dùng 不要 đặt trước động từ.",
+   "explanation_zh": "“不要＋动词”表示禁止。",
+   "tags": [
+    "叫",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-013",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "爸爸让我去买水。"
+    },
+    {
+     "key": "B",
+     "text": "爸爸让去我买水。"
+    },
+    {
+     "key": "C",
+     "text": "爸爸我让去买水。"
+    },
+    {
+     "key": "D",
+     "text": "让爸爸我去买水。"
+    }
+   ],
+   "correct_answer": "爸爸让我去买水。",
+   "correct_key": "A",
+   "answer_sentence": "爸爸让我去买水。",
+   "pinyin": "bà ba ràng wǒ qù mǎi shuǐ.",
+   "translation_vi": "Bố bảo tôi đi mua nước.",
+   "explanation_vi": "Đúng: A + 让 + B + động từ. Câu 1 đặt 让 sau 我, câu 2 đặt 去 trước 我, câu 3 đặt 让 trước chủ ngữ nên đều sai.",
+   "explanation_zh": "“让”后接人再接动词。",
+   "tags": [
+    "让",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-014",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这件事使我很难过。"
+    },
+    {
+     "key": "B",
+     "text": "使这件事我很难过。"
+    },
+    {
+     "key": "C",
+     "text": "这件使事我很难过。"
+    },
+    {
+     "key": "D",
+     "text": "这件事我使很难过。"
+    }
+   ],
+   "correct_answer": "这件事使我很难过。",
+   "correct_key": "A",
+   "answer_sentence": "这件事使我很难过。",
+   "pinyin": "zhè jiàn shì shǐ wǒ hěn nán guò.",
+   "translation_vi": "Chuyện này làm tôi rất buồn.",
+   "explanation_vi": "Đúng: A + 使 + B + tính từ. Câu 1 đặt 使 sau 我, câu 2 chen 使 vào giữa 这件 và 事, câu 3 đặt 使 ở đầu câu nên sai.",
+   "explanation_zh": "“使”放在原因和结果之间。",
+   "tags": [
+    "使",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-25-015",
+   "grammar_id": "3-25",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-066"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "叫医生病人多喝水。"
+    },
+    {
+     "key": "B",
+     "text": "医生病人叫多喝水。"
+    },
+    {
+     "key": "C",
+     "text": "医生叫多喝水病人。"
+    },
+    {
+     "key": "D",
+     "text": "医生叫病人多喝水。"
+    }
+   ],
+   "correct_answer": "医生叫病人多喝水。",
+   "correct_key": "D",
+   "answer_sentence": "医生叫病人多喝水。",
+   "pinyin": "yī shēng jiào bìng rén duō hē shuǐ.",
+   "translation_vi": "Bác sĩ bảo bệnh nhân uống nhiều nước.",
+   "explanation_vi": "Đúng: 医生 + 叫 + 病人 + 多喝水. Các câu còn lại đặt 叫 sai vị trí hoặc đảo trật tự giữa người và động từ.",
+   "explanation_zh": "“叫”后面先接人。",
+   "tags": [
+    "叫",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}
