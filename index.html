@@ -4079,7 +4079,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
    <button type="button" class="x-gx-sc x-m1" data-src="hsk"><span class="x-z">汉</span><span class="x-tx"><b>HSK 3.0</b><small>Điểm ngữ pháp theo cấp HSK 1 đến 9</small></span></button>
    <button type="button" class="x-gx-sc x-m2" data-src="cmp"><span class="x-z">辨</span><span class="x-tx"><b>Phân biệt từ</b><small>Các nhóm từ dễ nhầm</small></span></button>
    <button type="button" class="x-gx-sc x-m3" data-src="syn"><span class="x-z">近</span><span class="x-tx"><b>Cấu trúc gần nghĩa</b><small>Cấu trúc cùng nghĩa, khác cách dùng</small></span></button>
-   <button type="button" class="x-gx-sc x-m4" data-src="own"><span class="x-z">自</span><span class="x-tx"><b>Ngữ pháp tự chọn</b><small>Kết hợp nhiều điểm từ các cấp khác nhau</small></span></button>
+   <button type="button" class="x-gx-sc x-m4" data-src="own"><span class="x-z">自</span><span class="x-tx"><b>Ngữ pháp tự chọn</b><small>Bài không theo cấp HSK, lấy từ tab Ngữ pháp → Tự chọn</small></span></button>
   </div>
   <p class="x-note"><button type="button" class="x-gx-link" data-open-gr>Mở mục Ngữ pháp để xem bài học →</button></p>
  </section>
@@ -4473,12 +4473,13 @@ const SYN=[{z:'不',n:'不但…而且… / 不仅…还…',d:'Không những�
 const S={src:'hsk',sel:new Set(),lv:new Set(),q:''};
 const NAMES={hsk:'HSK 3.0',cmp:'Phân biệt từ',syn:'Cấu trúc gần nghĩa',own:'Ngữ pháp tự chọn'};
 const $g=s=>G.querySelector(s),$$g=s=>[...G.querySelectorAll(s)];
-function data(){return S.src==='cmp'?CMP:S.src==='syn'?SYN:GR}
+function OWN(){return (window.HSK_OWN||[]).map(o=>{const w=(o.items&&o.items[0])||{};return{z:w.w||'自',n:(w.w||o.id)+(w.p?' ('+w.p+')':''),d:o.summary||''}})}
+function data(){return S.src==='cmp'?CMP:S.src==='syn'?SYN:S.src==='own'?OWN():GR}
 function key(x){return x.n}
 function view(v){G.dataset.v=v;$$g('.x-gx-v').forEach(e=>e.hidden=e.dataset.view!==v);const st=v==='res'?'do':v;$$g('.x-gx-st').forEach(e=>e.classList.toggle('x-on',e.dataset.st===st));if(v==='pick')drawPick();if(v==='do')drawDo()}
-function drawPick(){const hasLv=S.src==='hsk'||S.src==='own';
- $('#gxPickT').textContent=S.src==='hsk'?'Chọn điểm ngữ pháp HSK 3.0':S.src==='own'?'Kết hợp điểm ngữ pháp từ nhiều cấp':S.src==='cmp'?'Chọn nhóm từ cần phân biệt':'Chọn nhóm cấu trúc gần nghĩa';
- $('#gxPickS').textContent='Nguồn: '+NAMES[S.src]+' · dữ liệu minh họa';
+function drawPick(){const hasLv=S.src==='hsk';
+ $('#gxPickT').textContent=S.src==='hsk'?'Chọn điểm ngữ pháp HSK 3.0':S.src==='own'?'Chọn bài ngữ pháp tự chọn':S.src==='cmp'?'Chọn nhóm từ cần phân biệt':'Chọn nhóm cấu trúc gần nghĩa';
+ $('#gxPickS').textContent='Nguồn: '+(S.src==='own'?'Ngữ pháp → Tự chọn · bài không theo cấp HSK':NAMES[S.src]+' · dữ liệu minh họa');
  const lv=$('#gxLv');lv.hidden=!hasLv;
  if(hasLv)lv.innerHTML=P('<button type="button" class="chip" data-l="0" aria-pressed="'+(S.lv.size===0)+'">Tất cả</button>'+[1,2,3,4,5,6,7,8,9].map(i=>'<button type="button" class="chip" data-l="'+i+'" aria-pressed="'+S.lv.has(i)+'">HSK'+i+'</button>').join(''));
  const q=S.q.trim().toLowerCase();
@@ -4495,7 +4496,7 @@ G.addEventListener('click',e=>{const t=e.target.closest('button,.x-pill');if(!t|
  if(t.dataset.l!==undefined&&t.closest('#gxLv')){const l=+t.dataset.l;if(!l)S.lv.clear();else S.lv.has(l)?S.lv.delete(l):S.lv.add(l);drawPick();return}
  if(t.dataset.k){S.sel.has(t.dataset.k)?S.sel.delete(t.dataset.k):S.sel.add(t.dataset.k);t.setAttribute('aria-pressed',String(S.sel.has(t.dataset.k)));count();return}
  if(t.dataset.rm){S.sel.delete(t.dataset.rm);drawPick();return}
- if(t.id==='gxAll'){const q=S.q.trim().toLowerCase(),hasLv=S.src==='hsk'||S.src==='own';data().filter(x=>(!hasLv||!S.lv.size||S.lv.has(x.l))&&(!q||(x.n+' '+x.d+' '+x.z).toLowerCase().includes(q))).forEach(x=>S.sel.add(key(x)));drawPick();return}
+ if(t.id==='gxAll'){const q=S.q.trim().toLowerCase(),hasLv=S.src==='hsk';data().filter(x=>(!hasLv||!S.lv.size||S.lv.has(x.l))&&(!q||(x.n+' '+x.d+' '+x.z).toLowerCase().includes(q))).forEach(x=>S.sel.add(key(x)));drawPick();return}
  if(t.id==='gxNone'){S.sel.clear();drawPick();return}
  if(t.dataset.n){$$g('#gxN .x-chip').forEach(c=>c.setAttribute('aria-pressed',String(c===t)));return}
  if(t.closest('#gxT')){t.setAttribute('aria-pressed',String(t.getAttribute('aria-pressed')!=='true'));return}
