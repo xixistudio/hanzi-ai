@@ -3652,7 +3652,11 @@ main>section,body.wide main>section{max-width:none!important}
 :root:not([data-theme=light]) #review .rvn .x-ban button.x-note{color:#e0d9ff}
 @media(max-width:720px){:root:not([data-theme=light]) #review .rvn .x-ban .x-note{background:rgba(31,27,61,.8)}}
 }
-#review[data-rvt=de] .rv-box,#review[data-rvt=ng] .rv-box{display:none}
+#review .rvn .rv-box{display:none;margin-top:4px}
+#review .rvn.rv-run .rv-box{display:block}
+#review .rvn.rv-run .x-modes{display:none}
+#review .rvn .rv-x{border:1px solid var(--line2);background:var(--s1);color:var(--lavt);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;cursor:pointer}
+#review .rvn .rv-x:hover{background:var(--lavs)}
 #review .rv-dash{display:flex;flex-direction:column;gap:16px}
 #review .rv-dash[hidden]{display:none}
 #review .rvn .rvn-hold{display:none}
@@ -3883,6 +3887,7 @@ main>section,body.wide main>section{max-width:none!important}
     <button type="button" data-m="mcz" class="x-mode x-m2" aria-pressed="false"><span class="x-im"><img src="assets/review/hn/mode-exercise.png" alt="" width="90" height="96" style="height:112px"><img class="x-sp" src="assets/review/hn/decor-sparkle.png" alt="" width="77" height="96" style="right:-8px;top:10px;width:13px"><img class="x-sp" src="assets/review/hn/decor-sparkle.png" alt="" width="77" height="96" style="left:-10px;bottom:10px;width:10px;opacity:.7"></span><span class="x-tx2"><b>Nhìn nghĩa, chọn chữ Hán</b><small>Trắc nghiệm 4 đáp án</small></span><span class="x-go" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></button>
     <button type="button" data-m="mcp" class="x-mode x-m3" aria-pressed="false"><span class="x-im"><img src="assets/review/hn/mode-listening.png" alt="" width="108" height="96" style="height:108px"><span class="x-nt" style="left:-16px;top:18px"><svg viewBox="0 0 24 28" width="14" height="17" aria-hidden="true" fill="#8f78e8"><path d="M9 3v16.2a4.2 3.4 0 1 0 2.2 3V9l9-2.4V3z" /></svg></span><span class="x-nt" style="right:-18px;top:30px"><svg viewBox="0 0 24 28" width="12" height="15" aria-hidden="true" fill="#f0b84a"><path d="M9 3v16.2a4.2 3.4 0 1 0 2.2 3V9l9-2.4V3z" /></svg></span><img class="x-sp" src="assets/review/hn/decor-sparkle.png" alt="" width="77" height="96" style="right:-8px;top:4px;width:12px"></span><span class="x-tx2"><b>Nhìn chữ, chọn pinyin</b><small>Trắc nghiệm 4 đáp án</small></span><span class="x-go" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></button>
    </div>
+   <div class="rv-box"><button type="button" class="rv-x">← Chọn kiểu ôn khác</button><p class="x-c" id="rinfo" style="margin:8px 0"></p><div id="rbox"></div></div>
   </section>
     <section class="x-cheer">
    <img class="x-p" src="assets/review/hn/panda-resting.png" alt="" width="380" height="282">
@@ -3933,10 +3938,6 @@ main>section,body.wide main>section{max-width:none!important}
  </div>
 </div>
 </div>
-  </div>
-  <div class="card rv-box">
-    <p class="c" id="rinfo" style="margin:0 0 8px"></p>
-    <div id="rbox"></div>
   </div>
   <div class="rvn-hold" hidden aria-hidden="true"><div id="rprow"></div><div id="rpbar"></div><div id="rpleg"></div><div id="rchart"></div></div>
   </div>
@@ -4261,6 +4262,11 @@ function show(k){V.dataset.screen=k;R.dataset.rvt=k;V.querySelectorAll('.x-tab')
 V.querySelectorAll('.x-tab').forEach(t=>t.addEventListener('click',()=>show(t.dataset.k)));
 V.querySelectorAll('.x-mode[data-m]').forEach(b=>b.addEventListener('click',()=>{V.querySelectorAll('.x-mode[data-m]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const s=$('#rmode');s.value=b.dataset.m;s.dispatchEvent(new Event('change'));$('#rstart').click()}));
 V.querySelectorAll('.x-gp[data-go]').forEach(b=>b.addEventListener('click',()=>{const t=document.querySelector('#tabs [data-t="grammar"]');if(t)t.click();setTimeout(()=>{const g=document.querySelector('#gseg [data-g="'+b.dataset.go+'"]');if(g)g.click()},60)}));
+const BX=R.querySelector('.rv-box');
+function openBox(){V.classList.add('rv-run')}
+function closeBox(){V.classList.remove('rv-run')}
+['#rstart','#rgstart'].forEach(s=>$(s).addEventListener('click',openBox));
+BX.querySelector('.rv-x').addEventListener('click',closeBox);
 })();
 rpanel();
 function rchoices(w,key,n){ /* n đáp án, gồm 1 đúng + nhiễu lấy từ S.words, không trùng giá trị */
