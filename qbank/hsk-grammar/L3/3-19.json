@@ -1,0 +1,598 @@
+{
+ "schema": 1,
+ "grammar_id": "3-19",
+ "grammar_source": "hsk-grammar",
+ "title": "刚才 và 刚",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-018"
+ ],
+ "batch": 5,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-19-001",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我___给你打过电话，你没接。",
+   "options": [
+    {
+     "key": "A",
+     "text": "以后"
+    },
+    {
+     "key": "B",
+     "text": "刚才"
+    },
+    {
+     "key": "C",
+     "text": "刚刚才"
+    },
+    {
+     "key": "D",
+     "text": "马上"
+    }
+   ],
+   "correct_answer": "刚才",
+   "correct_key": "B",
+   "answer_sentence": "我刚才给你打过电话，你没接。",
+   "pinyin": "wǒ gāng cái gěi nǐ dǎ guò diàn huà, nǐ méi jiē.",
+   "translation_vi": "Vừa nãy tôi có gọi điện cho bạn, bạn không nghe.",
+   "explanation_vi": "刚才 là danh từ chỉ thời gian (vừa nãy), có thể đứng trước hoặc sau chủ ngữ. 刚刚才 không phải cách nói, 马上 nghĩa là ngay lập tức, 以后 là sau này nên không hợp với việc đã xảy ra.",
+   "explanation_zh": "“刚才”是时间词，指说话前不久。",
+   "tags": [
+    "刚才",
+    "刚",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-002",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "他___到北京，还不太习惯这里的天气。",
+   "options": [
+    {
+     "key": "A",
+     "text": "刚才"
+    },
+    {
+     "key": "B",
+     "text": "刚"
+    },
+    {
+     "key": "C",
+     "text": "以后"
+    },
+    {
+     "key": "D",
+     "text": "马上"
+    }
+   ],
+   "correct_answer": "刚",
+   "correct_key": "B",
+   "answer_sentence": "他刚到北京，还不太习惯这里的天气。",
+   "pinyin": "tā gāng dào běi jīng, hái bú tài xí guàn zhè lǐ de tiān qì.",
+   "translation_vi": "Anh ấy vừa mới đến Bắc Kinh, còn chưa quen thời tiết ở đây.",
+   "explanation_vi": "刚 là phó từ đứng ngay trước động từ, chỉ hành động mới xảy ra. 刚才 không đứng được sau chủ ngữ để làm trạng ngữ theo cách này khi nhấn mạnh việc mới đến, còn 马上 và 以后 không chỉ quá khứ gần.",
+   "explanation_zh": "“刚＋动词”表示动作刚发生。",
+   "tags": [
+    "刚",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-003",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“刚才”和“刚”，哪个可以放在“我”前面？",
+   "options": [
+    {
+     "key": "A",
+     "text": "两个都可以"
+    },
+    {
+     "key": "B",
+     "text": "两个都不可以"
+    },
+    {
+     "key": "C",
+     "text": "刚"
+    },
+    {
+     "key": "D",
+     "text": "刚才"
+    }
+   ],
+   "correct_answer": "刚才",
+   "correct_key": "D",
+   "answer_sentence": "刚才我在楼下看见他了。",
+   "pinyin": "gāng cái wǒ zài lóu xià kàn jiàn tā le.",
+   "translation_vi": "Vừa nãy tôi nhìn thấy anh ấy ở dưới nhà.",
+   "explanation_vi": "刚才 là danh từ chỉ thời gian nên có thể đứng trước chủ ngữ. 刚 là phó từ, chỉ đứng sau chủ ngữ và trước động từ, nên không đặt được trước 我.",
+   "explanation_zh": "“刚才”可放在主语前，“刚”不能。",
+   "tags": [
+    "刚才",
+    "刚",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-004",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "我___吃完饭，你就来了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "刚"
+    },
+    {
+     "key": "B",
+     "text": "后来"
+    },
+    {
+     "key": "C",
+     "text": "刚才"
+    },
+    {
+     "key": "D",
+     "text": "一直"
+    }
+   ],
+   "correct_answer": "刚",
+   "correct_key": "A",
+   "answer_sentence": "我刚吃完饭，你就来了。",
+   "pinyin": "wǒ gāng chī wán fàn, nǐ jiù lái le.",
+   "translation_vi": "Tôi vừa ăn xong cơm thì bạn đến.",
+   "explanation_vi": "刚 đứng trước động từ 吃完 để chỉ việc vừa xảy ra ngay trước một mốc khác. 刚才 là từ chỉ thời điểm, 后来 chỉ việc xảy ra sau đó, 一直 chỉ sự liên tục.",
+   "explanation_zh": "“刚……就……”表示紧接着。",
+   "tags": [
+    "刚",
+    "就"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-005",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "你___说什么？我没听清楚。",
+   "options": [
+    {
+     "key": "A",
+     "text": "后来"
+    },
+    {
+     "key": "B",
+     "text": "刚才"
+    },
+    {
+     "key": "C",
+     "text": "一直"
+    },
+    {
+     "key": "D",
+     "text": "刚好"
+    }
+   ],
+   "correct_answer": "刚才",
+   "correct_key": "B",
+   "answer_sentence": "你刚才说什么？我没听清楚。",
+   "pinyin": "nǐ gāng cái shuō shén me? wǒ méi tīng qīng chǔ.",
+   "translation_vi": "Vừa nãy bạn nói gì? Tôi nghe không rõ.",
+   "explanation_vi": "Hỏi lại điều người kia vừa nói cách đây ít phút nên dùng 刚才. 刚好 nghĩa là vừa vặn, 一直 là suốt, 后来 là về sau nên không đúng nghĩa.",
+   "explanation_zh": "“刚才”指刚过去的一段时间。",
+   "tags": [
+    "刚才",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-006",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "他___回家，你打他的手机吧。",
+   "correct_answer": "刚",
+   "accepted_answers": [
+    "刚刚"
+   ],
+   "answer_sentence": "他刚回家，你打他的手机吧。",
+   "pinyin": "tā gāng huí jiā, nǐ dǎ tā de shǒu jī ba.",
+   "translation_vi": "Anh ấy vừa về nhà, bạn gọi vào di động của anh ấy đi.",
+   "explanation_vi": "Điền 刚 trước động từ 回家 để chỉ hành động mới xảy ra. 刚刚 cũng dùng được với nghĩa tương tự.",
+   "explanation_zh": "“刚＋动词”。",
+   "tags": [
+    "刚"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-007",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "___我去超市买了一些水果。",
+   "correct_answer": "刚才",
+   "accepted_answers": [],
+   "answer_sentence": "刚才我去超市买了一些水果。",
+   "pinyin": "gāng cái wǒ qù chāo shì mǎi le yì xiē shuǐ guǒ.",
+   "translation_vi": "Vừa nãy tôi đi siêu thị mua một ít hoa quả.",
+   "explanation_vi": "Chỗ trống đứng đầu câu trước chủ ngữ nên phải là danh từ thời gian 刚才, không dùng 刚.",
+   "explanation_zh": "“刚才”可放在句首。",
+   "tags": [
+    "刚才"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-008",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我们___认识，还不太了解对方。",
+   "correct_answer": "刚",
+   "accepted_answers": [],
+   "answer_sentence": "我们刚认识，还不太了解对方。",
+   "pinyin": "wǒ men gāng rèn shí, hái bú tài liǎo jiě duì fāng.",
+   "translation_vi": "Chúng tôi mới quen nhau, còn chưa hiểu nhau lắm.",
+   "explanation_vi": "Vế sau nói chưa hiểu nhau nhiều, hợp với 刚认识 (mới quen). 刚 đứng sau chủ ngữ, trước động từ.",
+   "explanation_zh": "“刚”修饰动词。",
+   "tags": [
+    "刚"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-009",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "她",
+    "下班",
+    "刚"
+   ],
+   "correct_answer": "她刚下班。",
+   "accepted_answers": [],
+   "answer_sentence": "她刚下班。",
+   "pinyin": "tā gāng xià bān.",
+   "translation_vi": "Cô ấy vừa tan làm.",
+   "explanation_vi": "Trật tự: chủ ngữ + 刚 + động từ. 刚 đứng ngay trước 下班.",
+   "explanation_zh": "主语＋刚＋动词。",
+   "tags": [
+    "刚",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-010",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "给",
+    "我们",
+    "作业",
+    "发了",
+    "刚才",
+    "老师"
+   ],
+   "correct_answer": "刚才老师给我们发了作业。",
+   "accepted_answers": [],
+   "answer_sentence": "刚才老师给我们发了作业。",
+   "pinyin": "gāng cái lǎo shī gěi wǒ men fā le zuò yè.",
+   "translation_vi": "Vừa nãy thầy giáo phát bài tập cho chúng tôi.",
+   "explanation_vi": "刚才 là danh từ thời gian nên có thể đứng đầu câu, sau đó là chủ ngữ + 给 + người + động từ + tân ngữ.",
+   "explanation_zh": "“刚才”放在主语前。",
+   "tags": [
+    "刚才",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-011",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我们刚才到了学校，他就走了。",
+   "correct_answer": "我们刚到学校，他就走了。",
+   "accepted_answers": [],
+   "answer_sentence": "我们刚到学校，他就走了。",
+   "pinyin": "wǒ men gāng dào xué xiào, tā jiù zǒu le.",
+   "translation_vi": "Chúng tôi vừa đến trường thì anh ấy đã đi.",
+   "explanation_vi": "Lỗi: dùng 刚才 ở cấu trúc 刚……就……. Cách sửa: dùng 刚 trước động từ 到. Lý do: 刚 cùng 就 diễn tả hai việc nối tiếp nhau, còn 刚才 là danh từ chỉ thời gian.",
+   "explanation_zh": "“刚……就……”用“刚”。",
+   "tags": [
+    "刚",
+    "刚才",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-012",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "刚我在楼下遇到了小王。",
+   "correct_answer": "刚才我在楼下遇到了小王。",
+   "accepted_answers": [],
+   "answer_sentence": "刚才我在楼下遇到了小王。",
+   "pinyin": "gāng cái wǒ zài lóu xià yù dào le xiǎo wáng.",
+   "translation_vi": "Vừa nãy tôi gặp Tiểu Vương ở dưới nhà.",
+   "explanation_vi": "Lỗi: 刚 đứng đầu câu trước chủ ngữ. Cách sửa: đổi thành 刚才. Lý do: 刚 là phó từ nên chỉ đứng sau chủ ngữ, còn 刚才 mới đứng được trước chủ ngữ.",
+   "explanation_zh": "“刚”不能放在主语前。",
+   "tags": [
+    "刚",
+    "刚才",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-013",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他刚起床，还没吃早饭。"
+    },
+    {
+     "key": "B",
+     "text": "刚他起床，还没吃早饭。"
+    },
+    {
+     "key": "C",
+     "text": "他起床刚，还没吃早饭。"
+    },
+    {
+     "key": "D",
+     "text": "他起刚床，还没吃早饭。"
+    }
+   ],
+   "correct_answer": "他刚起床，还没吃早饭。",
+   "correct_key": "A",
+   "answer_sentence": "他刚起床，还没吃早饭。",
+   "pinyin": "tā gāng qǐ chuáng, hái méi chī zǎo fàn.",
+   "translation_vi": "Anh ấy vừa dậy, chưa ăn sáng.",
+   "explanation_vi": "Đúng: 他 + 刚 + 起床. Câu 1 đặt 刚 trước chủ ngữ, câu 2 chen 刚 vào giữa 起 và 床, câu 3 đặt 刚 sau động từ nên đều sai.",
+   "explanation_zh": "“刚”放在动词前面。",
+   "tags": [
+    "刚",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-014",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "刚有人给你送来一封信才。"
+    },
+    {
+     "key": "B",
+     "text": "有刚才人给你送来一封信。"
+    },
+    {
+     "key": "C",
+     "text": "有人刚才给你送来一封信刚。"
+    },
+    {
+     "key": "D",
+     "text": "刚才有人给你送来一封信。"
+    }
+   ],
+   "correct_answer": "刚才有人给你送来一封信。",
+   "correct_key": "D",
+   "answer_sentence": "刚才有人给你送来一封信。",
+   "pinyin": "gāng cái yǒu rén gěi nǐ sòng lái yì fēng xìn.",
+   "translation_vi": "Vừa nãy có người đưa đến cho bạn một lá thư.",
+   "explanation_vi": "Đúng: 刚才 đứng đầu câu. Câu 1 chen 刚才 vào giữa 有 và 人, câu 2 thêm 刚 thừa ở cuối, câu 3 đặt 才 thừa ở cuối nên đều sai.",
+   "explanation_zh": "“刚才”是时间词。",
+   "tags": [
+    "刚才",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-19-015",
+   "grammar_id": "3-19",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我刚学汉语，说得不好。"
+    },
+    {
+     "key": "B",
+     "text": "刚我学汉语，说得不好。"
+    },
+    {
+     "key": "C",
+     "text": "我学汉语刚，说得不好。"
+    },
+    {
+     "key": "D",
+     "text": "我学刚汉语，说得不好。"
+    }
+   ],
+   "correct_answer": "我刚学汉语，说得不好。",
+   "correct_key": "A",
+   "answer_sentence": "我刚学汉语，说得不好。",
+   "pinyin": "wǒ gāng xué hàn yǔ, shuō de bù hǎo.",
+   "translation_vi": "Tôi mới học tiếng Trung, nói chưa tốt.",
+   "explanation_vi": "Đúng: 我 + 刚 + 学汉语. Câu 1 đặt 刚 giữa động từ và tân ngữ, câu 2 đặt 刚 ở cuối, câu 3 đặt 刚 trước chủ ngữ nên đều sai.",
+   "explanation_zh": "“刚”放在动词前。",
+   "tags": [
+    "刚",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

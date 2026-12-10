@@ -1,0 +1,608 @@
+{
+ "schema": 1,
+ "grammar_id": "3-23",
+ "grammar_source": "hsk-grammar",
+ "title": "向 (về phía)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-024",
+  "o-3-025"
+ ],
+ "batch": 5,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-23-001",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "他___我挥了挥手。",
+   "options": [
+    {
+     "key": "A",
+     "text": "从"
+    },
+    {
+     "key": "B",
+     "text": "在"
+    },
+    {
+     "key": "C",
+     "text": "向"
+    },
+    {
+     "key": "D",
+     "text": "把"
+    }
+   ],
+   "correct_answer": "向",
+   "correct_key": "C",
+   "answer_sentence": "他向我挥了挥手。",
+   "pinyin": "tā xiàng wǒ huī le huī shǒu.",
+   "translation_vi": "Anh ấy vẫy tay với tôi.",
+   "explanation_vi": "向 nêu hướng hoặc đối tượng của hành động: 向我挥手. 从 chỉ điểm xuất phát, 在 chỉ nơi chốn, 把 là giới từ đưa tân ngữ lên trước động từ, đều không dùng ở đây.",
+   "explanation_zh": "“向＋人”表示动作对象。",
+   "tags": [
+    "向",
+    "介词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-002",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "请你___前走，不要回头。",
+   "options": [
+    {
+     "key": "A",
+     "text": "向"
+    },
+    {
+     "key": "B",
+     "text": "从"
+    },
+    {
+     "key": "C",
+     "text": "在"
+    },
+    {
+     "key": "D",
+     "text": "对"
+    }
+   ],
+   "correct_answer": "向",
+   "correct_key": "A",
+   "answer_sentence": "请你向前走，不要回头。",
+   "pinyin": "qǐng nǐ xiàng qián zǒu, bú yào huí tóu.",
+   "translation_vi": "Mời bạn đi về phía trước, đừng quay đầu lại.",
+   "explanation_vi": "向前走 chỉ hướng di chuyển. 从 chỉ điểm bắt đầu, 在 chỉ nơi chốn, 对 chỉ đối tượng thái độ chứ không chỉ hướng.",
+   "explanation_zh": "“向＋方向”。",
+   "tags": [
+    "向",
+    "方向"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-003",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“学生向老师问好”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Học sinh hỏi thầy giáo bài"
+    },
+    {
+     "key": "B",
+     "text": "Học sinh chào hỏi thầy giáo"
+    },
+    {
+     "key": "C",
+     "text": "Thầy giáo chào học sinh"
+    },
+    {
+     "key": "D",
+     "text": "Học sinh cùng thầy giáo đi"
+    }
+   ],
+   "correct_answer": "Học sinh chào hỏi thầy giáo",
+   "correct_key": "B",
+   "answer_sentence": "学生向老师问好。",
+   "pinyin": "xué shēng xiàng lǎo shī wèn hǎo.",
+   "translation_vi": "Học sinh chào hỏi thầy giáo.",
+   "explanation_vi": "向 chỉ đối tượng nhận hành động 问好: người chào là học sinh, người được chào là thầy giáo. Câu không đảo vai và cũng không nói chuyện hỏi bài hay cùng đi.",
+   "explanation_zh": "“向”引出动作的对象。",
+   "tags": [
+    "向",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-004",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他一直___东走，走到了海边。",
+   "options": [
+    {
+     "key": "A",
+     "text": "向"
+    },
+    {
+     "key": "B",
+     "text": "给"
+    },
+    {
+     "key": "C",
+     "text": "从"
+    },
+    {
+     "key": "D",
+     "text": "对"
+    }
+   ],
+   "correct_answer": "向",
+   "correct_key": "A",
+   "answer_sentence": "他一直向东走，走到了海边。",
+   "pinyin": "tā yì zhí xiàng dōng zǒu, zǒu dào le hǎi biān.",
+   "translation_vi": "Anh ấy cứ đi về phía đông, đi đến bờ biển.",
+   "explanation_vi": "向东走 chỉ hướng đi. 从 chỉ điểm xuất phát, 对 chỉ đối tượng thái độ, 给 chỉ người nhận lợi ích nên không hợp.",
+   "explanation_zh": "“向＋方位词”。",
+   "tags": [
+    "向",
+    "方向"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-005",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "我们应该___他学习。",
+   "options": [
+    {
+     "key": "A",
+     "text": "把"
+    },
+    {
+     "key": "B",
+     "text": "从"
+    },
+    {
+     "key": "C",
+     "text": "向"
+    },
+    {
+     "key": "D",
+     "text": "在"
+    }
+   ],
+   "correct_answer": "向",
+   "correct_key": "C",
+   "answer_sentence": "我们应该向他学习。",
+   "pinyin": "wǒ men yīng gāi xiàng tā xué xí.",
+   "translation_vi": "Chúng ta nên học hỏi anh ấy.",
+   "explanation_vi": "向他学习 nghĩa là học theo anh ấy, dùng 向 để chỉ đối tượng học hỏi. 从 chỉ nơi xuất phát hay nguồn gốc, 在 chỉ nơi chốn, 把 không đi với 学习 theo kiểu này.",
+   "explanation_zh": "“向……学习”。",
+   "tags": [
+    "向",
+    "搭配"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-006",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "他___我借了一本书。",
+   "correct_answer": "向",
+   "accepted_answers": [],
+   "answer_sentence": "他向我借了一本书。",
+   "pinyin": "tā xiàng wǒ jiè le yì běn shū.",
+   "translation_vi": "Anh ấy mượn tôi một cuốn sách.",
+   "explanation_vi": "Điền 向 để nêu đối tượng bị mượn đồ: 向我借.",
+   "explanation_zh": "“向＋人＋借”。",
+   "tags": [
+    "向"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-007",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "请___右拐，然后走五分钟就到了。",
+   "correct_answer": "向",
+   "accepted_answers": [],
+   "answer_sentence": "请向右拐，然后走五分钟就到了。",
+   "pinyin": "qǐng xiàng yòu guǎi, rán hòu zǒu wǔ fēn zhōng jiù dào le.",
+   "translation_vi": "Hãy rẽ phải, sau đó đi năm phút là tới.",
+   "explanation_vi": "Điền 向 để chỉ hướng rẽ: 向右拐.",
+   "explanation_zh": "“向右”表示方向。",
+   "tags": [
+    "向"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-008",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "孩子___妈妈跑过去。",
+   "correct_answer": "向",
+   "accepted_answers": [],
+   "answer_sentence": "孩子向妈妈跑过去。",
+   "pinyin": "hái zi xiàng mā ma pǎo guò qù.",
+   "translation_vi": "Đứa bé chạy về phía mẹ.",
+   "explanation_vi": "向妈妈跑过去 chỉ hướng chạy tới người mẹ nên điền 向.",
+   "explanation_zh": "“向＋人＋动词”。",
+   "tags": [
+    "向"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-009",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "笑了笑",
+    "向",
+    "他",
+    "我"
+   ],
+   "correct_answer": "他向我笑了笑。",
+   "accepted_answers": [],
+   "answer_sentence": "他向我笑了笑。",
+   "pinyin": "tā xiàng wǒ xiào le xiào.",
+   "translation_vi": "Anh ấy mỉm cười với tôi.",
+   "explanation_vi": "Trật tự: chủ ngữ + 向 + đối tượng + động từ. 向 đứng trước 我.",
+   "explanation_zh": "“向＋对象”在动词前。",
+   "tags": [
+    "向",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-010",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "我",
+    "请教一个问题",
+    "想",
+    "老师",
+    "向"
+   ],
+   "correct_answer": "我想向老师请教一个问题。",
+   "accepted_answers": [],
+   "answer_sentence": "我想向老师请教一个问题。",
+   "pinyin": "wǒ xiǎng xiàng lǎo shī qǐng jiào yí gè wèn tí.",
+   "translation_vi": "Tôi muốn thỉnh giáo thầy một câu hỏi.",
+   "explanation_vi": "Trật tự: chủ ngữ + 想 + 向 + người + động từ. Cụm 向老师 đứng trước động từ chính.",
+   "explanation_zh": "“向老师”放在动词前。",
+   "tags": [
+    "向",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-011",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "他走向了前。",
+   "correct_answer": "他向前走。",
+   "accepted_answers": [],
+   "answer_sentence": "他向前走。",
+   "pinyin": "tā xiàng qián zǒu.",
+   "translation_vi": "Anh ấy đi về phía trước.",
+   "explanation_vi": "Lỗi: dùng 走向了前. Cách sửa: 向前走. Lý do: 向 làm giới từ phải đứng trước động từ, theo sau là từ chỉ hướng.",
+   "explanation_zh": "“向”要放在动词前。",
+   "tags": [
+    "向",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-012",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我走向学校去。",
+   "correct_answer": "我向学校走去。",
+   "accepted_answers": [],
+   "answer_sentence": "我向学校走去。",
+   "pinyin": "wǒ xiàng xué xiào zǒu qù.",
+   "translation_vi": "Tôi đi về phía trường học.",
+   "explanation_vi": "Lỗi: dùng 走向 rồi thêm 去 ở cuối. Cách sửa: 向学校走去. Lý do: 向 đứng trước nơi đến, theo sau là động từ 走去.",
+   "explanation_zh": "“向＋地点＋动词”。",
+   "tags": [
+    "向",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-013",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他我向借了一支笔。"
+    },
+    {
+     "key": "B",
+     "text": "他借向我了一支笔。"
+    },
+    {
+     "key": "C",
+     "text": "他向我借了一支笔。"
+    },
+    {
+     "key": "D",
+     "text": "向他我借了一支笔。"
+    }
+   ],
+   "correct_answer": "他向我借了一支笔。",
+   "correct_key": "C",
+   "answer_sentence": "他向我借了一支笔。",
+   "pinyin": "tā xiàng wǒ jiè le yì zhī bǐ.",
+   "translation_vi": "Anh ấy mượn tôi một cây bút.",
+   "explanation_vi": "Đúng: 他 + 向我 + 借了. Câu 1 đặt 向 sau 我, câu 2 đặt 向 sau 借, câu 3 đặt 向 ở đầu câu nên đều sai.",
+   "explanation_zh": "“向＋对象”放动词前。",
+   "tags": [
+    "向",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-014",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "请左向拐。"
+    },
+    {
+     "key": "B",
+     "text": "请向左拐。"
+    },
+    {
+     "key": "C",
+     "text": "向请左拐。"
+    },
+    {
+     "key": "D",
+     "text": "请拐向左。"
+    }
+   ],
+   "correct_answer": "请向左拐。",
+   "correct_key": "B",
+   "answer_sentence": "请向左拐。",
+   "pinyin": "qǐng xiàng zuǒ guǎi.",
+   "translation_vi": "Xin hãy rẽ trái.",
+   "explanation_vi": "Đúng: 向左拐 với 向 đứng trước 左. Câu 1 đảo 向 và 左, câu 2 đặt 向 sau 拐, câu 3 đặt 向 trước 请 nên không đúng.",
+   "explanation_zh": "“向＋方向＋动词”。",
+   "tags": [
+    "向",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-23-015",
+   "grammar_id": "3-23",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024",
+    "o-3-025"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我们要向他学习。"
+    },
+    {
+     "key": "B",
+     "text": "我们要他向学习。"
+    },
+    {
+     "key": "C",
+     "text": "向我们要他学习。"
+    },
+    {
+     "key": "D",
+     "text": "我们向要他学习。"
+    }
+   ],
+   "correct_answer": "我们要向他学习。",
+   "correct_key": "A",
+   "answer_sentence": "我们要向他学习。",
+   "pinyin": "wǒ men yào xiàng tā xué xí.",
+   "translation_vi": "Chúng ta phải học hỏi anh ấy.",
+   "explanation_vi": "Đúng: 要 + 向他 + 学习. Các câu còn lại chen 向 giữa 要 và 他 hoặc đặt 向 trước 学习 và đầu câu nên sai.",
+   "explanation_zh": "“向他学习”放在助动词后。",
+   "tags": [
+    "向",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

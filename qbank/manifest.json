@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Mục lục ngân hàng bài tập. Tải theo nhu cầu: chỉ nạp file của điểm ngữ pháp được chọn.",
- "batch": 4,
+ "batch": 5,
  "sources": {
   "hsk-grammar": {
    "desc": "Điểm ngữ pháp trong HSK_G (hsk-grammar.js), grammar_id = khóa \"cấp-chỉ số\" gốc",
@@ -305,9 +305,84 @@
       "fix_error": 2,
       "choose_sentence": 3
      }
+    },
+    {
+     "grammar_id": "3-19",
+     "title": "刚才 và 刚",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-19.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-20",
+     "title": "后来 (sau đó, về sau)",
+     "hsk30_level": "",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-20.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-21",
+     "title": "关于 (về)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-21.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-22",
+     "title": "直到 (mãi đến, cho đến khi)",
+     "hsk30_level": "",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-22.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-23",
+     "title": "向 (về phía)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-23.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
     }
    ]
   }
  },
- "total": 300
+ "total": 375
 }

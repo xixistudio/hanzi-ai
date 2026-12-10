@@ -1,0 +1,559 @@
+{
+ "schema": 1,
+ "grammar_id": "3-20",
+ "grammar_source": "hsk-grammar",
+ "title": "后来 (sau đó, về sau)",
+ "hsk20_level": "3",
+ "hsk30_level": "",
+ "official_ids": [],
+ "batch": 5,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-20-001",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "他先去了北京，___又去了上海。",
+   "options": [
+    {
+     "key": "A",
+     "text": "将来"
+    },
+    {
+     "key": "B",
+     "text": "以后"
+    },
+    {
+     "key": "C",
+     "text": "后来"
+    },
+    {
+     "key": "D",
+     "text": "然后的"
+    }
+   ],
+   "correct_answer": "后来",
+   "correct_key": "C",
+   "answer_sentence": "他先去了北京，后来又去了上海。",
+   "pinyin": "tā xiān qù le běi jīng, hòu lái yòu qù le shàng hǎi.",
+   "translation_vi": "Anh ấy đi Bắc Kinh trước, về sau lại đi Thượng Hải.",
+   "explanation_vi": "后来 kể việc xảy ra sau một mốc trong quá khứ. 以后 cần có mốc đứng trước nó, 然后的 không phải cách nói, 将来 chỉ tương lai nên không hợp với việc đã xảy ra.",
+   "explanation_zh": "“后来”只用于过去。",
+   "tags": [
+    "后来",
+    "过去"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-002",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我们小时候是邻居，___他搬家了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "然后的"
+    },
+    {
+     "key": "B",
+     "text": "后来"
+    },
+    {
+     "key": "C",
+     "text": "以后"
+    },
+    {
+     "key": "D",
+     "text": "将来"
+    }
+   ],
+   "correct_answer": "后来",
+   "correct_key": "B",
+   "answer_sentence": "我们小时候是邻居，后来他搬家了。",
+   "pinyin": "wǒ men xiǎo shí hòu shì lín jū, hòu lái tā bān jiā le.",
+   "translation_vi": "Hồi nhỏ chúng tôi là hàng xóm, về sau anh ấy chuyển nhà.",
+   "explanation_vi": "后来 nối một việc quá khứ với diễn biến sau đó. 将来 chỉ việc chưa xảy ra, 以后 phải đi sau một mốc cụ thể, 然后的 không đúng cách dùng.",
+   "explanation_zh": "“后来”表示过去的某事之后。",
+   "tags": [
+    "后来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-003",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "下面哪个句子不能用“后来”？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我们先吵架了，后来又和好了。"
+    },
+    {
+     "key": "B",
+     "text": "她先学英语，后来学汉语。"
+    },
+    {
+     "key": "C",
+     "text": "他一开始不同意，后来同意了。"
+    },
+    {
+     "key": "D",
+     "text": "我想大学毕业后来北京工作。"
+    }
+   ],
+   "correct_answer": "我想大学毕业后来北京工作。",
+   "correct_key": "D",
+   "answer_sentence": "我想大学毕业以后来北京工作。",
+   "pinyin": "wǒ xiǎng dà xué bì yè yǐ hòu lái běi jīng gōng zuò.",
+   "translation_vi": "Tôi muốn sau khi tốt nghiệp đại học sẽ đến Bắc Kinh làm việc.",
+   "explanation_vi": "Câu đúng nói về dự định tương lai nên không dùng 后来 mà dùng 以后. Ba câu còn lại đều kể việc đã xảy ra trong quá khứ nên dùng 后来 được.",
+   "explanation_zh": "“后来”不能用于将来。",
+   "tags": [
+    "后来",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-004",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "小王刚来公司时很害羞，___变得很活泼。",
+   "options": [
+    {
+     "key": "A",
+     "text": "后来"
+    },
+    {
+     "key": "B",
+     "text": "刚才"
+    },
+    {
+     "key": "C",
+     "text": "将来"
+    },
+    {
+     "key": "D",
+     "text": "一直"
+    }
+   ],
+   "correct_answer": "后来",
+   "correct_key": "A",
+   "answer_sentence": "小王刚来公司时很害羞，后来变得很活泼。",
+   "pinyin": "xiǎo wáng gāng lái gōng sī shí hěn hài xiū, hòu lái biàn de hěn huó pō.",
+   "translation_vi": "Lúc mới vào công ty tiểu Vương rất nhút nhát, về sau trở nên rất hoạt bát.",
+   "explanation_vi": "Câu kể thay đổi trong quá khứ nên dùng 后来. 刚才 chỉ thời gian vừa nãy, 将来 chỉ tương lai, 一直 chỉ sự liên tục nên không đúng.",
+   "explanation_zh": "“后来”引出过去的后续情况。",
+   "tags": [
+    "后来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-005",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "我去年见过她一次，___就没再见过。",
+   "options": [
+    {
+     "key": "A",
+     "text": "以后"
+    },
+    {
+     "key": "B",
+     "text": "将来"
+    },
+    {
+     "key": "C",
+     "text": "后来"
+    },
+    {
+     "key": "D",
+     "text": "然后"
+    }
+   ],
+   "correct_answer": "后来",
+   "correct_key": "C",
+   "answer_sentence": "我去年见过她一次，后来就没再见过。",
+   "pinyin": "wǒ qù nián jiàn guò tā yí cì, hòu lái jiù méi zài jiàn guò.",
+   "translation_vi": "Năm ngoái tôi gặp cô ấy một lần, về sau thì không gặp lại.",
+   "explanation_vi": "Chỉ việc quá khứ sau một lần gặp nên dùng 后来. 以后 cần mốc đứng trước, 将来 chỉ tương lai, 然后 nhấn mạnh trình tự động tác chứ không dùng thế này.",
+   "explanation_zh": "“后来”只用在过去的叙述中。",
+   "tags": [
+    "后来",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-006",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "他以前不喜欢吃辣的，___慢慢喜欢了。",
+   "correct_answer": "后来",
+   "accepted_answers": [],
+   "answer_sentence": "他以前不喜欢吃辣的，后来慢慢喜欢了。",
+   "pinyin": "tā yǐ qián bù xǐ huan chī là de, hòu lái màn màn xǐ huan le.",
+   "translation_vi": "Trước kia anh ấy không thích ăn cay, về sau dần dần thích.",
+   "explanation_vi": "Câu kể thay đổi trong quá khứ nên điền 后来.",
+   "explanation_zh": "“后来”表示过去的变化。",
+   "tags": [
+    "后来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-007",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我学过一年钢琴，___就不学了。",
+   "correct_answer": "后来",
+   "accepted_answers": [],
+   "answer_sentence": "我学过一年钢琴，后来就不学了。",
+   "pinyin": "wǒ xué guò yì nián gāng qín, hòu lái jiù bù xué le.",
+   "translation_vi": "Tôi học piano một năm, về sau thì không học nữa.",
+   "explanation_vi": "Vế đầu nêu một mốc trong quá khứ, vế sau dùng 后来 kể diễn biến sau đó.",
+   "explanation_zh": "“后来”接在过去事件之后。",
+   "tags": [
+    "后来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-008",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "他一开始很紧张，___就不紧张了。",
+   "correct_answer": "后来",
+   "accepted_answers": [],
+   "answer_sentence": "他一开始很紧张，后来就不紧张了。",
+   "pinyin": "tā yì kāi shǐ hěn jǐn zhāng, hòu lái jiù bù jǐn zhāng le.",
+   "translation_vi": "Lúc đầu anh ấy rất căng thẳng, về sau thì hết căng thẳng.",
+   "explanation_vi": "一开始 và 后来 là cặp từ quen dùng để so sánh trạng thái đầu và về sau trong quá khứ.",
+   "explanation_zh": "“一开始……，后来……”。",
+   "tags": [
+    "后来"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-009",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "去了",
+    "她",
+    "美国",
+    "后来"
+   ],
+   "correct_answer": "后来她去了美国。",
+   "accepted_answers": [],
+   "answer_sentence": "后来她去了美国。",
+   "pinyin": "hòu lái tā qù le měi guó.",
+   "translation_vi": "Về sau cô ấy sang Mỹ.",
+   "explanation_vi": "后来 là từ chỉ thời gian nên có thể đứng đầu câu: 后来 + chủ ngữ + động từ + tân ngữ.",
+   "explanation_zh": "“后来”可放在主语前。",
+   "tags": [
+    "后来",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-010",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "学英语",
+    "他",
+    "后来",
+    "先",
+    "学汉语"
+   ],
+   "correct_answer": "他先学英语，后来学汉语。",
+   "accepted_answers": [],
+   "answer_sentence": "他先学英语，后来学汉语。",
+   "pinyin": "tā xiān xué yīng yǔ, hòu lái xué hàn yǔ.",
+   "translation_vi": "Anh ấy học tiếng Anh trước, về sau học tiếng Trung.",
+   "explanation_vi": "Trật tự: 先 + việc thứ nhất，后来 + việc thứ hai. 先 và 后来 tạo thành cặp kể trình tự quá khứ.",
+   "explanation_zh": "“先……，后来……”。",
+   "tags": [
+    "后来",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-011",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我想后来去中国学习汉语。",
+   "correct_answer": "我想以后去中国学习汉语。",
+   "accepted_answers": [],
+   "answer_sentence": "我想以后去中国学习汉语。",
+   "pinyin": "wǒ xiǎng yǐ hòu qù zhōng guó xué xí hàn yǔ.",
+   "translation_vi": "Sau này tôi muốn sang Trung Quốc học tiếng Trung.",
+   "explanation_vi": "Lỗi: dùng 后来 cho việc tương lai. Cách sửa: đổi thành 以后. Lý do: 后来 chỉ dùng cho quá khứ, còn 以后 dùng được cho tương lai.",
+   "explanation_zh": "“后来”不能指将来。",
+   "tags": [
+    "后来",
+    "以后",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-012",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "他后来去北京明年。",
+   "correct_answer": "他明年去北京。",
+   "accepted_answers": [],
+   "answer_sentence": "他明年去北京。",
+   "pinyin": "tā míng nián qù běi jīng.",
+   "translation_vi": "Năm sau anh ấy đi Bắc Kinh.",
+   "explanation_vi": "Lỗi: dùng 后来 với 明年 (tương lai) và đặt trạng ngữ thời gian sai chỗ. Cách sửa: 明年 đứng trước động từ, bỏ 后来. Lý do: 后来 chỉ dùng cho quá khứ.",
+   "explanation_zh": "“后来”不能用于将来。",
+   "tags": [
+    "后来",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-013",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我们先吃饭，去后来看电影了。"
+    },
+    {
+     "key": "B",
+     "text": "后来我们先吃饭，去看电影了。"
+    },
+    {
+     "key": "C",
+     "text": "我们先吃饭，后来去看电影了。"
+    },
+    {
+     "key": "D",
+     "text": "我们后来先吃饭，去看电影了。"
+    }
+   ],
+   "correct_answer": "我们先吃饭，后来去看电影了。",
+   "correct_key": "C",
+   "answer_sentence": "我们先吃饭，后来去看电影了。",
+   "pinyin": "wǒ men xiān chī fàn, hòu lái qù kàn diàn yǐng le.",
+   "translation_vi": "Chúng tôi ăn cơm trước, rồi đi xem phim.",
+   "explanation_vi": "Đúng: 先……，后来……. Câu 1 đặt 后来 trước 先, câu 2 chen 后来 vào giữa 去 và 看, câu 3 đặt 后来 ở đầu câu làm đảo trật tự nên đều sai.",
+   "explanation_zh": "“后来”放在第二件事前。",
+   "tags": [
+    "后来",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-014",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "后来她以前住在上海，搬到了北京。"
+    },
+    {
+     "key": "B",
+     "text": "她以前住在上海搬到了北京，后来。"
+    },
+    {
+     "key": "C",
+     "text": "她以前住在上海，后来搬到了北京。"
+    },
+    {
+     "key": "D",
+     "text": "她以前住在上海，搬后来到了北京。"
+    }
+   ],
+   "correct_answer": "她以前住在上海，后来搬到了北京。",
+   "correct_key": "C",
+   "answer_sentence": "她以前住在上海，后来搬到了北京。",
+   "pinyin": "tā yǐ qián zhù zài shàng hǎi, hòu lái bān dào le běi jīng.",
+   "translation_vi": "Trước đây cô ấy ở Thượng Hải, về sau chuyển đến Bắc Kinh.",
+   "explanation_vi": "Đúng: 后来 đứng đầu vế thứ hai. Câu 1 chen 后来 vào giữa 搬 và 到, câu 2 đặt 后来 ở cuối, câu 3 đặt 后来 ở đầu cả câu nên đều sai.",
+   "explanation_zh": "“后来”引出后一个分句。",
+   "tags": [
+    "后来",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-20-015",
+   "grammar_id": "3-20",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他后来成了有名的医生。"
+    },
+    {
+     "key": "B",
+     "text": "他成了有名的后来医生。"
+    },
+    {
+     "key": "C",
+     "text": "他成了有名的医生后来。"
+    },
+    {
+     "key": "D",
+     "text": "他成了后来有名的医生。"
+    }
+   ],
+   "correct_answer": "他后来成了有名的医生。",
+   "correct_key": "A",
+   "answer_sentence": "他后来成了有名的医生。",
+   "pinyin": "tā hòu lái chéng le yǒu míng de yī shēng.",
+   "translation_vi": "Về sau anh ấy trở thành bác sĩ nổi tiếng.",
+   "explanation_vi": "Đúng: 后来 đứng sau chủ ngữ, trước động từ 成了. Các câu còn lại đặt 后来 giữa động từ và tân ngữ hoặc ở cuối nên sai.",
+   "explanation_zh": "“后来”放在动词前。",
+   "tags": [
+    "后来",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

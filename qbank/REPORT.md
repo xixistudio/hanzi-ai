@@ -75,3 +75,9 @@ Kiểm tra: validator 0 lỗi; thử trên giao diện bằng cách làm cả 15
 - 3-14 又……又……, 3-15 比较, 3-16 跟……一样, 3-17 没有 (so sánh), 3-18 还是 / 或者
 - Validator: 0 lỗi. Giải bài tự động trên UI: 300 câu, lệch 0, không lỗi JS.
 - Vẫn là bản nháp: review.human_verified = false, cần giáo viên duyệt.
+
+## Lô 5 (5 điểm × 15 câu = 75 câu mới; tổng 375 câu)
+- 3-19 刚才 và 刚, 3-20 后来, 3-21 关于, 3-22 直到, 3-23 向
+- 3-20 và 3-22 là điểm bổ sung, chưa có mục chính thức tương ứng (official_ids rỗng).
+- Validator: 0 lỗi. Giải bài tự động trên UI: 375 câu, lệch 0, không lỗi JS.
+- Vẫn là bản nháp: human_verified = false, cần giáo viên duyệt.

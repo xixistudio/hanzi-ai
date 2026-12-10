@@ -1,0 +1,564 @@
+{
+ "schema": 1,
+ "grammar_id": "3-22",
+ "grammar_source": "hsk-grammar",
+ "title": "直到 (mãi đến, cho đến khi)",
+ "hsk20_level": "3",
+ "hsk30_level": "",
+ "official_ids": [],
+ "batch": 5,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-22-001",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "他一直工作___晚上十二点。",
+   "options": [
+    {
+     "key": "A",
+     "text": "直到"
+    },
+    {
+     "key": "B",
+     "text": "到了"
+    },
+    {
+     "key": "C",
+     "text": "才"
+    },
+    {
+     "key": "D",
+     "text": "就"
+    }
+   ],
+   "correct_answer": "直到",
+   "correct_key": "A",
+   "answer_sentence": "他一直工作直到晚上十二点。",
+   "pinyin": "tā yì zhí gōng zuò zhí dào wǎn shang shí èr diǎn.",
+   "translation_vi": "Anh ấy làm việc suốt cho đến mười hai giờ đêm.",
+   "explanation_vi": "直到 nêu mốc thời gian mà trạng thái hay hành động kéo dài tới. 到了 chỉ việc đã đạt tới, 才 và 就 là phó từ trước động từ, không đứng trước mốc thời gian theo cách này.",
+   "explanation_zh": "“直到＋时间”表示持续到某时。",
+   "tags": [
+    "直到",
+    "持续"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-002",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我们等了很久，___他来了才开始。",
+   "options": [
+    {
+     "key": "A",
+     "text": "但是"
+    },
+    {
+     "key": "B",
+     "text": "直到"
+    },
+    {
+     "key": "C",
+     "text": "因为"
+    },
+    {
+     "key": "D",
+     "text": "到了"
+    }
+   ],
+   "correct_answer": "直到",
+   "correct_key": "B",
+   "answer_sentence": "我们等了很久，直到他来了才开始。",
+   "pinyin": "wǒ men děng le hěn jiǔ, zhí dào tā lái le cái kāi shǐ.",
+   "translation_vi": "Chúng tôi chờ rất lâu, mãi đến khi anh ấy đến mới bắt đầu.",
+   "explanation_vi": "直到……才…… nhấn mạnh phải đợi tới mốc đó thì việc mới xảy ra. 因为 và 但是 là liên từ chỉ nguyên nhân và chuyển ý, còn 到了 không đi với 才 như vậy.",
+   "explanation_zh": "“直到……才……”。",
+   "tags": [
+    "直到",
+    "才"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-003",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“直到十点他才回来”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mãi đến mười giờ anh ấy mới về"
+    },
+    {
+     "key": "B",
+     "text": "Mười giờ anh ấy đã về rồi"
+    },
+    {
+     "key": "C",
+     "text": "Anh ấy về trước mười giờ"
+    },
+    {
+     "key": "D",
+     "text": "Anh ấy không về lúc mười giờ"
+    }
+   ],
+   "correct_answer": "Mãi đến mười giờ anh ấy mới về",
+   "correct_key": "A",
+   "answer_sentence": "直到十点他才回来。",
+   "pinyin": "zhí dào shí diǎn tā cái huí lái.",
+   "translation_vi": "Mãi đến mười giờ anh ấy mới về.",
+   "explanation_vi": "直到……才…… nhấn mạnh việc xảy ra muộn, phải tới mốc mười giờ mới có. Câu không có nghĩa là đã về sớm, không về hay về trước mười giờ.",
+   "explanation_zh": "“直到”强调时间晚。",
+   "tags": [
+    "直到",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-004",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他___大学毕业，才明白父母的辛苦。",
+   "options": [
+    {
+     "key": "A",
+     "text": "直到"
+    },
+    {
+     "key": "B",
+     "text": "到了"
+    },
+    {
+     "key": "C",
+     "text": "因为"
+    },
+    {
+     "key": "D",
+     "text": "关于"
+    }
+   ],
+   "correct_answer": "直到",
+   "correct_key": "A",
+   "answer_sentence": "他直到大学毕业，才明白父母的辛苦。",
+   "pinyin": "tā zhí dào dà xué bì yè, cái míng bái fù mǔ de xīn kǔ.",
+   "translation_vi": "Mãi đến khi tốt nghiệp đại học, anh ấy mới hiểu sự vất vả của bố mẹ.",
+   "explanation_vi": "直到 nêu mốc sự việc (tốt nghiệp đại học) dẫn đến nhận thức muộn ở vế sau cùng với 才. 关于 chỉ chủ đề, 因为 chỉ nguyên nhân, 到了 không đi với 才 theo kiểu này.",
+   "explanation_zh": "“直到……，才……”。",
+   "tags": [
+    "直到",
+    "才"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-005",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "孩子一直玩游戏，___妈妈回家才关电脑。",
+   "options": [
+    {
+     "key": "A",
+     "text": "就"
+    },
+    {
+     "key": "B",
+     "text": "到了"
+    },
+    {
+     "key": "C",
+     "text": "直到"
+    },
+    {
+     "key": "D",
+     "text": "因为"
+    }
+   ],
+   "correct_answer": "直到",
+   "correct_key": "C",
+   "answer_sentence": "孩子一直玩游戏，直到妈妈回家才关电脑。",
+   "pinyin": "hái zi yì zhí wán yóu xì, zhí dào mā ma huí jiā cái guān diàn nǎo.",
+   "translation_vi": "Đứa trẻ cứ chơi game, mãi đến khi mẹ về mới tắt máy tính.",
+   "explanation_vi": "直到……才…… nhấn mạnh việc tắt máy muộn đến khi mẹ về. 因为 chỉ nguyên nhân, 就 là phó từ trước động từ, 到了 không nối được hai vế như vậy.",
+   "explanation_zh": "“直到……才……”。",
+   "tags": [
+    "直到",
+    "搭配"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-006",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "我们一直等___天黑。",
+   "correct_answer": "直到",
+   "accepted_answers": [],
+   "answer_sentence": "我们一直等直到天黑。",
+   "pinyin": "wǒ men yì zhí děng zhí dào tiān hēi.",
+   "translation_vi": "Chúng tôi chờ mãi cho đến khi trời tối.",
+   "explanation_vi": "Điền 直到 để chỉ việc chờ kéo dài tới mốc trời tối.",
+   "explanation_zh": "“直到”表示持续到。",
+   "tags": [
+    "直到"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-007",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "他___半夜才睡觉。",
+   "correct_answer": "直到",
+   "accepted_answers": [],
+   "answer_sentence": "他直到半夜才睡觉。",
+   "pinyin": "tā zhí dào bàn yè cái shuì jiào.",
+   "translation_vi": "Mãi đến nửa đêm anh ấy mới đi ngủ.",
+   "explanation_vi": "Đi với 才 nên chỗ trống là 直到, nhấn mạnh việc đi ngủ rất muộn.",
+   "explanation_zh": "“直到……才……”。",
+   "tags": [
+    "直到",
+    "才"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-008",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "___他离开北京，我们才见了一面。",
+   "correct_answer": "直到",
+   "accepted_answers": [],
+   "answer_sentence": "直到他离开北京，我们才见了一面。",
+   "pinyin": "zhí dào tā lí kāi běi jīng, wǒ men cái jiàn le yí miàn.",
+   "translation_vi": "Mãi đến khi anh ấy rời Bắc Kinh, chúng tôi mới gặp nhau một lần.",
+   "explanation_vi": "Đầu câu nêu mốc sự việc, kết hợp với 才 ở vế sau nên điền 直到.",
+   "explanation_zh": "“直到……”引出时间点。",
+   "tags": [
+    "直到"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-009",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "十点",
+    "睡",
+    "才",
+    "我",
+    "直到"
+   ],
+   "correct_answer": "我直到十点才睡。",
+   "accepted_answers": [],
+   "answer_sentence": "我直到十点才睡。",
+   "pinyin": "wǒ zhí dào shí diǎn cái shuì.",
+   "translation_vi": "Mãi đến mười giờ tôi mới ngủ.",
+   "explanation_vi": "Trật tự: chủ ngữ + 直到 + mốc thời gian + 才 + động từ. 才 đứng ngay trước động từ.",
+   "explanation_zh": "“直到＋时间＋才＋动词”。",
+   "tags": [
+    "直到",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-010",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "回家",
+    "天黑了",
+    "孩子们",
+    "才",
+    "直到"
+   ],
+   "correct_answer": "直到天黑了孩子们才回家。",
+   "accepted_answers": [],
+   "answer_sentence": "直到天黑了孩子们才回家。",
+   "pinyin": "zhí dào tiān hēi le hái zi men cái huí jiā.",
+   "translation_vi": "Mãi đến khi trời tối bọn trẻ mới về nhà.",
+   "explanation_vi": "Trật tự: 直到 + sự việc + chủ ngữ + 才 + động từ. 才 đứng ngay trước 回家.",
+   "explanation_zh": "“直到”放在句首。",
+   "tags": [
+    "直到",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-011",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "他直到十二点就睡觉了。",
+   "correct_answer": "他直到十二点才睡觉。",
+   "accepted_answers": [],
+   "answer_sentence": "他直到十二点才睡觉。",
+   "pinyin": "tā zhí dào shí èr diǎn cái shuì jiào.",
+   "translation_vi": "Mãi đến mười hai giờ anh ấy mới ngủ.",
+   "explanation_vi": "Lỗi: dùng 就 sau 直到. Cách sửa: đổi 就 thành 才. Lý do: 直到 đi với 才 để nhấn mạnh sự việc xảy ra muộn.",
+   "explanation_zh": "“直到”后面搭配“才”。",
+   "tags": [
+    "直到",
+    "才",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-012",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我们直到了他来才开始。",
+   "correct_answer": "我们直到他来才开始。",
+   "accepted_answers": [],
+   "answer_sentence": "我们直到他来才开始。",
+   "pinyin": "wǒ men zhí dào tā lái cái kāi shǐ.",
+   "translation_vi": "Mãi đến khi anh ấy đến chúng tôi mới bắt đầu.",
+   "explanation_vi": "Lỗi: thêm 了 sau 直到. Cách sửa: bỏ 了. Lý do: 直到 là giới từ liên kết nên không đi kèm 了.",
+   "explanation_zh": "“直到”后面不加“了”。",
+   "tags": [
+    "直到",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-013",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "直到他才下雨，回家。"
+    },
+    {
+     "key": "B",
+     "text": "下雨直到，他才回家。"
+    },
+    {
+     "key": "C",
+     "text": "直到下雨，他才回家。"
+    },
+    {
+     "key": "D",
+     "text": "他直到才下雨，回家。"
+    }
+   ],
+   "correct_answer": "直到下雨，他才回家。",
+   "correct_key": "C",
+   "answer_sentence": "直到下雨，他才回家。",
+   "pinyin": "zhí dào xià yǔ, tā cái huí jiā.",
+   "translation_vi": "Mãi đến khi mưa, anh ấy mới về nhà.",
+   "explanation_vi": "Đúng: 直到 + sự việc，主语 + 才 + động từ. Câu 1 và 2 đặt 才 sai vị trí, câu 3 đặt 直到 sau 下雨 nên đều sai.",
+   "explanation_zh": "“直到……，……才……”。",
+   "tags": [
+    "直到",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-014",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我昨天直到才知道这个消息。"
+    },
+    {
+     "key": "B",
+     "text": "我直到昨天才知道这个消息。"
+    },
+    {
+     "key": "C",
+     "text": "直到我昨天才知道这个消息。"
+    },
+    {
+     "key": "D",
+     "text": "我才直到昨天知道这个消息。"
+    }
+   ],
+   "correct_answer": "我直到昨天才知道这个消息。",
+   "correct_key": "B",
+   "answer_sentence": "我直到昨天才知道这个消息。",
+   "pinyin": "wǒ zhí dào zuó tiān cái zhī dào zhè ge xiāo xi.",
+   "translation_vi": "Mãi đến hôm qua tôi mới biết tin này.",
+   "explanation_vi": "Đúng: 直到 + mốc thời gian + 才 + động từ. Các câu còn lại đặt 才 trước 直到 hoặc đặt 直到 sai chỗ nên không hợp.",
+   "explanation_zh": "“直到＋时间＋才”。",
+   "tags": [
+    "直到",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-22-015",
+   "grammar_id": "3-22",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我们一直天黑等到。"
+    },
+    {
+     "key": "B",
+     "text": "我们一直等到天黑。"
+    },
+    {
+     "key": "C",
+     "text": "我们等一直到天黑。"
+    },
+    {
+     "key": "D",
+     "text": "我们一直等天黑到。"
+    }
+   ],
+   "correct_answer": "我们一直等到天黑。",
+   "correct_key": "B",
+   "answer_sentence": "我们一直等到天黑。",
+   "pinyin": "wǒ men yì zhí děng dào tiān hēi.",
+   "translation_vi": "Chúng tôi chờ mãi đến khi trời tối.",
+   "explanation_vi": "Đúng: 一直 + 等到 + 天黑. Các câu còn lại đảo 等, 到 hoặc đặt 天黑 sai chỗ nên không đúng ngữ pháp.",
+   "explanation_zh": "“一直等到……”。",
+   "tags": [
+    "直到",
+    "一直",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

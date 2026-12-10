@@ -1,0 +1,594 @@
+{
+ "schema": 1,
+ "grammar_id": "3-21",
+ "grammar_source": "hsk-grammar",
+ "title": "关于 (về)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-024"
+ ],
+ "batch": 5,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-21-001",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这是一本___中国历史的书。",
+   "options": [
+    {
+     "key": "A",
+     "text": "所以"
+    },
+    {
+     "key": "B",
+     "text": "关于"
+    },
+    {
+     "key": "C",
+     "text": "因为"
+    },
+    {
+     "key": "D",
+     "text": "对于"
+    }
+   ],
+   "correct_answer": "关于",
+   "correct_key": "B",
+   "answer_sentence": "这是一本关于中国历史的书。",
+   "pinyin": "zhè shì yì běn guān yú zhōng guó lì shǐ de shū.",
+   "translation_vi": "Đây là một cuốn sách về lịch sử Trung Quốc.",
+   "explanation_vi": "关于 nêu chủ đề của nội dung: 关于中国历史的书. 对于 chỉ đối tượng thái độ, 因为 (vì) và 所以 (cho nên) không đi với danh từ trong vai trò chủ đề.",
+   "explanation_zh": "“关于＋内容”表示涉及的范围。",
+   "tags": [
+    "关于",
+    "搭配"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-002",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我看过一部___爱情的电影。",
+   "options": [
+    {
+     "key": "A",
+     "text": "关于"
+    },
+    {
+     "key": "B",
+     "text": "向"
+    },
+    {
+     "key": "C",
+     "text": "对于"
+    },
+    {
+     "key": "D",
+     "text": "把"
+    }
+   ],
+   "correct_answer": "关于",
+   "correct_key": "A",
+   "answer_sentence": "我看过一部关于爱情的电影。",
+   "pinyin": "wǒ kàn guò yí bù guān yú ài qíng de diàn yǐng.",
+   "translation_vi": "Tôi đã xem một bộ phim về tình yêu.",
+   "explanation_vi": "关于爱情的电影 là phim có chủ đề về tình yêu. 对于 thường nêu đối tượng của thái độ, 向 chỉ hướng, 把 là giới từ trong câu 把 nên không hợp.",
+   "explanation_zh": "“关于……的＋名词”。",
+   "tags": [
+    "关于"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-003",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“关于这件事，我不知道”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vì việc này mà tôi không biết"
+    },
+    {
+     "key": "B",
+     "text": "Tôi không biết ai làm việc này"
+    },
+    {
+     "key": "C",
+     "text": "Việc này không liên quan đến tôi"
+    },
+    {
+     "key": "D",
+     "text": "Về việc này, tôi không biết"
+    }
+   ],
+   "correct_answer": "Về việc này, tôi không biết",
+   "correct_key": "D",
+   "answer_sentence": "关于这件事，我不知道。",
+   "pinyin": "guān yú zhè jiàn shì, wǒ bù zhī dào.",
+   "translation_vi": "Về việc này, tôi không biết.",
+   "explanation_vi": "关于 mở đầu câu để nêu chủ đề được nói đến. Câu không nói nguyên nhân (vì), không hỏi ai làm và cũng không nói liên quan hay không.",
+   "explanation_zh": "“关于”引出话题。",
+   "tags": [
+    "关于",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-004",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "___学习汉语，我有一些问题想问老师。",
+   "options": [
+    {
+     "key": "A",
+     "text": "如果"
+    },
+    {
+     "key": "B",
+     "text": "对于"
+    },
+    {
+     "key": "C",
+     "text": "关于"
+    },
+    {
+     "key": "D",
+     "text": "因为"
+    }
+   ],
+   "correct_answer": "关于",
+   "correct_key": "C",
+   "answer_sentence": "关于学习汉语，我有一些问题想问老师。",
+   "pinyin": "guān yú xué xí hàn yǔ, wǒ yǒu yì xiē wèn tí xiǎng wèn lǎo shī.",
+   "translation_vi": "Về chuyện học tiếng Trung, tôi có vài câu muốn hỏi thầy.",
+   "explanation_vi": "关于 đứng đầu câu để nêu chủ đề. 因为 và 如果 là liên từ đòi hỏi có vế sau chỉ nguyên nhân hoặc điều kiện, 对于 nhấn vào thái độ chứ không phải chủ đề của câu hỏi.",
+   "explanation_zh": "“关于＋话题，……”。",
+   "tags": [
+    "关于",
+    "话题"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-005",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "这是一篇___环境保护的文章。",
+   "options": [
+    {
+     "key": "A",
+     "text": "对于"
+    },
+    {
+     "key": "B",
+     "text": "向"
+    },
+    {
+     "key": "C",
+     "text": "关于"
+    },
+    {
+     "key": "D",
+     "text": "对"
+    }
+   ],
+   "correct_answer": "关于",
+   "correct_key": "C",
+   "answer_sentence": "这是一篇关于环境保护的文章。",
+   "pinyin": "zhè shì yì piān guān yú huán jìng bǎo hù de wén zhāng.",
+   "translation_vi": "Đây là một bài viết về bảo vệ môi trường.",
+   "explanation_vi": "关于 nêu chủ đề của bài viết. 对于 và 对 thường chỉ thái độ hay ảnh hưởng đối với một đối tượng, 向 chỉ hướng của hành động; không dùng để nêu chủ đề.",
+   "explanation_zh": "“关于”常用来说明文章的主题。",
+   "tags": [
+    "关于",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-006",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "我想买一本___养花的书。",
+   "correct_answer": "关于",
+   "accepted_answers": [],
+   "answer_sentence": "我想买一本关于养花的书。",
+   "pinyin": "wǒ xiǎng mǎi yì běn guān yú yǎng huā de shū.",
+   "translation_vi": "Tôi muốn mua một cuốn sách về cách trồng hoa.",
+   "explanation_vi": "Điền 关于 để nói chủ đề của cuốn sách là trồng hoa.",
+   "explanation_zh": "“关于……的书”。",
+   "tags": [
+    "关于"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-007",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "___这个问题，大家的看法不一样。",
+   "correct_answer": "关于",
+   "accepted_answers": [
+    "对于"
+   ],
+   "answer_sentence": "关于这个问题，大家的看法不一样。",
+   "pinyin": "guān yú zhè ge wèn tí, dà jiā de kàn fǎ bù yí yàng.",
+   "translation_vi": "Về vấn đề này, quan điểm của mọi người khác nhau.",
+   "explanation_vi": "Đầu câu nêu chủ đề nên điền 关于. 对于 cũng dùng được ở chỗ này.",
+   "explanation_zh": "“关于”引出话题。",
+   "tags": [
+    "关于"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-008",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "他写了一本___自己童年的小说。",
+   "correct_answer": "关于",
+   "accepted_answers": [],
+   "answer_sentence": "他写了一本关于自己童年的小说。",
+   "pinyin": "tā xiě le yì běn guān yú zì jǐ tóng nián de xiǎo shuō.",
+   "translation_vi": "Anh ấy viết một cuốn tiểu thuyết về tuổi thơ của chính mình.",
+   "explanation_vi": "Điền 关于 để chỉ nội dung cuốn tiểu thuyết là tuổi thơ.",
+   "explanation_zh": "“关于”表示内容涉及的方面。",
+   "tags": [
+    "关于"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-009",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "音乐",
+    "一本",
+    "这是",
+    "关于",
+    "的书"
+   ],
+   "correct_answer": "这是一本关于音乐的书。",
+   "accepted_answers": [],
+   "answer_sentence": "这是一本关于音乐的书。",
+   "pinyin": "zhè shì yì běn guān yú yīn yuè de shū.",
+   "translation_vi": "Đây là một cuốn sách về âm nhạc.",
+   "explanation_vi": "Trật tự: 一本 + 关于 + chủ đề + 的 + danh từ. 关于 đứng trước chủ đề và đi với 的.",
+   "explanation_zh": "“关于＋内容＋的＋名词”。",
+   "tags": [
+    "关于",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-010",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "这次旅行",
+    "关于",
+    "我",
+    "已经",
+    "准备好了"
+   ],
+   "correct_answer": "关于这次旅行，我已经准备好了。",
+   "accepted_answers": [],
+   "answer_sentence": "关于这次旅行，我已经准备好了。",
+   "pinyin": "guān yú zhè cì lǚ xíng, wǒ yǐ jīng zhǔn bèi hǎo le.",
+   "translation_vi": "Về chuyến du lịch lần này, tôi đã chuẩn bị xong.",
+   "explanation_vi": "关于 + chủ đề đứng đầu câu, theo sau là dấu phẩy, rồi chủ ngữ + vị ngữ.",
+   "explanation_zh": "“关于”放在句首。",
+   "tags": [
+    "关于",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-011",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我想看一本关于了历史的书。",
+   "correct_answer": "我想看一本关于历史的书。",
+   "accepted_answers": [],
+   "answer_sentence": "我想看一本关于历史的书。",
+   "pinyin": "wǒ xiǎng kàn yì běn guān yú lì shǐ de shū.",
+   "translation_vi": "Tôi muốn xem một cuốn sách về lịch sử.",
+   "explanation_vi": "Lỗi: thêm 了 sau 关于. Cách sửa: bỏ 了. Lý do: 关于 là giới từ nên không đi kèm 了.",
+   "explanation_zh": "“关于”后面不加“了”。",
+   "tags": [
+    "关于",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-012",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "关于这个问题的我有意见。",
+   "correct_answer": "关于这个问题，我有意见。",
+   "accepted_answers": [],
+   "answer_sentence": "关于这个问题，我有意见。",
+   "pinyin": "guān yú zhè ge wèn tí, wǒ yǒu yì jiàn.",
+   "translation_vi": "Về vấn đề này, tôi có ý kiến.",
+   "explanation_vi": "Lỗi: thêm 的 sau 问题 khi cụm 关于…… đứng đầu câu. Cách sửa: dùng dấu phẩy thay cho 的. Lý do: 的 chỉ cần khi cụm 关于 bổ nghĩa cho danh từ phía sau.",
+   "explanation_zh": "“关于”作状语时后面用逗号。",
+   "tags": [
+    "关于",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-013",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我买了一本关于植物的书。"
+    },
+    {
+     "key": "B",
+     "text": "我买了关于一本植物的书。"
+    },
+    {
+     "key": "C",
+     "text": "我买了一本植物关于的书。"
+    },
+    {
+     "key": "D",
+     "text": "我关于买了一本植物的书。"
+    }
+   ],
+   "correct_answer": "我买了一本关于植物的书。",
+   "correct_key": "A",
+   "answer_sentence": "我买了一本关于植物的书。",
+   "pinyin": "wǒ mǎi le yì běn guān yú zhí wù de shū.",
+   "translation_vi": "Tôi mua một cuốn sách về thực vật.",
+   "explanation_vi": "Đúng: 一本 + 关于植物的 + 书. Câu 1 chen 关于 vào giữa 了 và 一本, câu 2 đặt 关于 trước động từ, câu 3 đặt 关于 sau 植物 nên đều sai.",
+   "explanation_zh": "“关于”要放在内容前面。",
+   "tags": [
+    "关于",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-014",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "关于这件事，我们明天再说吧。"
+    },
+    {
+     "key": "B",
+     "text": "关于我们这件事，明天再说吧。"
+    },
+    {
+     "key": "C",
+     "text": "我们关于这件事明天，再说吧。"
+    },
+    {
+     "key": "D",
+     "text": "这件事关于，我们明天再说吧。"
+    }
+   ],
+   "correct_answer": "关于这件事，我们明天再说吧。",
+   "correct_key": "A",
+   "answer_sentence": "关于这件事，我们明天再说吧。",
+   "pinyin": "guān yú zhè jiàn shì, wǒ men míng tiān zài shuō ba.",
+   "translation_vi": "Về việc này, ngày mai chúng ta bàn tiếp nhé.",
+   "explanation_vi": "Đúng: 关于 + chủ đề rồi mới đến chủ ngữ. Câu 1 chen 关于 vào giữa câu, câu 2 đặt 关于 sau 这件事, câu 3 đặt 我们 vào giữa 关于 và 这件事 nên đều sai.",
+   "explanation_zh": "“关于”连接话题。",
+   "tags": [
+    "关于",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-21-015",
+   "grammar_id": "3-21",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-024"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这是一部关于家庭的电影。"
+    },
+    {
+     "key": "B",
+     "text": "这是一部家庭关于的电影。"
+    },
+    {
+     "key": "C",
+     "text": "这是关于一部家庭的电影。"
+    },
+    {
+     "key": "D",
+     "text": "这关于是一部家庭的电影。"
+    }
+   ],
+   "correct_answer": "这是一部关于家庭的电影。",
+   "correct_key": "A",
+   "answer_sentence": "这是一部关于家庭的电影。",
+   "pinyin": "zhè shì yí bù guān yú jiā tíng de diàn yǐng.",
+   "translation_vi": "Đây là một bộ phim về gia đình.",
+   "explanation_vi": "Đúng: 一部 + 关于家庭的 + 电影. Các câu còn lại đặt 关于 sai chỗ: trước 一部, sau 家庭 hoặc trước 是.",
+   "explanation_zh": "“关于＋话题＋的＋名词”。",
+   "tags": [
+    "关于",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}
