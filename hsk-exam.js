@@ -87,7 +87,7 @@ async function viewList(){
   revoke();state.view='list';
   const packs=(await allPacks()).filter(p=>+p.level===state.level).sort((a,b)=>String(a.title).localeCompare(String(b.title),'vi',{numeric:true}));
   const audioKeys=new Set(await keys('audio'));
-  let h=`<div class="rx-card"><div class="rx-row"><button type="button" class="btn ghost" id="rxback">← Quay lại Ôn tập</button></div>
+  let h=`<div class="rx-card"><div class="rx-row"><button type="button" class="btn ghost" id="rxback">← Quay lại Ôn luyện</button></div>
   <h2 style="margin-top:10px">Làm đề HSK</h2>
   <div class="rx-lv" role="group" aria-label="Chọn cấp">${[4,5,6].map(l=>`<button type="button" data-l="${l}" aria-pressed="${l===state.level}">HSK ${l}</button>`).join('')}</div></div>`;
   h+=`<div class="rx-card"><div class="rx-warn"><b>Đề và audio chỉ nằm trên máy này.</b> Trang web chỉ chứa tính năng làm bài. Gói đề và file nghe bạn chọn được lưu trong trình duyệt (IndexedDB), không tải lên mạng và không nằm trong dữ liệu sao lưu. Đổi trình duyệt hoặc xoá dữ liệu trình duyệt thì cần nạp lại.</div>
