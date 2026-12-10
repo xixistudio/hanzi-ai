@@ -1,0 +1,602 @@
+{
+ "schema": 1,
+ "grammar_id": "3-4",
+ "grammar_source": "hsk-grammar",
+ "title": "越来越……",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-039"
+ ],
+ "batch": 2,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-4-001",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "天气___冷了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "越来越"
+    },
+    {
+     "key": "B",
+     "text": "一边"
+    },
+    {
+     "key": "C",
+     "text": "因为"
+    },
+    {
+     "key": "D",
+     "text": "越……越"
+    }
+   ],
+   "correct_answer": "越来越",
+   "correct_key": "A",
+   "answer_sentence": "天气越来越冷了。",
+   "pinyin": "tiān qì yuè lái yuè lěng le.",
+   "translation_vi": "Thời tiết ngày càng lạnh.",
+   "explanation_vi": "Mức độ lạnh tăng dần theo thời gian nên dùng 越来越 + tính từ (ngày càng lạnh). 越……越…… cần hai thành phần cùng thay đổi (越A越B), không đứng một mình trước 冷; 一边 chỉ hai hành động song song; 因为 chỉ nguyên nhân.",
+   "explanation_zh": "“越来越＋形容词”表示程度随时间逐渐加深。",
+   "tags": [
+    "越来越",
+    "程度变化"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-002",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我们的生活越来越___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "大概"
+    },
+    {
+     "key": "C",
+     "text": "错"
+    },
+    {
+     "key": "D",
+     "text": "好"
+    }
+   ],
+   "correct_answer": "好",
+   "correct_key": "D",
+   "answer_sentence": "我们的生活越来越好。",
+   "pinyin": "wǒ men de shēng huó yuè lái yuè hǎo.",
+   "translation_vi": "Cuộc sống của chúng ta ngày càng tốt hơn.",
+   "explanation_vi": "越来越 đi với tính từ có thể tăng giảm mức độ, như 好 (tốt). 对 (đúng) và 错 (sai) là những trạng thái hoặc có hoặc không, không có mức độ tăng dần; 大概 là phó từ (khoảng, có lẽ) nên không đứng sau 越来越.",
+   "explanation_zh": "“越来越”后面要用可以变化程度的词。",
+   "tags": [
+    "越来越",
+    "形容词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-003",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "这里的人越来越___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "多"
+    },
+    {
+     "key": "B",
+     "text": "三个"
+    },
+    {
+     "key": "C",
+     "text": "很多"
+    },
+    {
+     "key": "D",
+     "text": "一些"
+    }
+   ],
+   "correct_answer": "多",
+   "correct_key": "A",
+   "answer_sentence": "这里的人越来越多。",
+   "pinyin": "zhè lǐ de rén yuè lái yuè duō.",
+   "translation_vi": "Người ở đây ngày càng đông.",
+   "explanation_vi": "越来越 kết hợp với tính từ đơn như 多 để diễn tả sự tăng dần. 三个 là số lượng cụ thể và 一些 là lượng từ, không có nghĩa tăng dần; 很多 đã chứa 很 nên không dùng cùng 越来越.",
+   "explanation_zh": "“越来越”不能和具体数量或“很”连用。",
+   "tags": [
+    "越来越",
+    "搭配限制"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-004",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他跑___越来越快了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "得"
+    },
+    {
+     "key": "B",
+     "text": "了"
+    },
+    {
+     "key": "C",
+     "text": "着"
+    },
+    {
+     "key": "D",
+     "text": "地"
+    }
+   ],
+   "correct_answer": "得",
+   "correct_key": "A",
+   "answer_sentence": "他跑得越来越快了。",
+   "pinyin": "tā pǎo de yuè lái yuè kuài le.",
+   "translation_vi": "Anh ấy chạy ngày càng nhanh.",
+   "explanation_vi": "Bổ ngữ trạng thái nối động từ 跑 với phần miêu tả mức độ bằng 得: 跑得越来越快. 了 và 着 là trợ từ thể, không nối bổ ngữ mức độ; 地 đứng sau trạng ngữ trước động từ, không đứng sau động từ.",
+   "explanation_zh": "动词后面用“得”连接程度补语。",
+   "tags": [
+    "越来越",
+    "得"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-005",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "“天气越来越热了”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thời tiết ngày càng nóng"
+    },
+    {
+     "key": "B",
+     "text": "Thời tiết nóng bằng hôm qua"
+    },
+    {
+     "key": "C",
+     "text": "Thời tiết không nóng nữa"
+    },
+    {
+     "key": "D",
+     "text": "Thời tiết rất nóng rồi"
+    }
+   ],
+   "correct_answer": "Thời tiết ngày càng nóng",
+   "correct_key": "A",
+   "answer_sentence": "天气越来越热了。",
+   "pinyin": "tiān qì yuè lái yuè rè le.",
+   "translation_vi": "Thời tiết ngày càng nóng lên.",
+   "explanation_vi": "越来越 diễn tả mức độ tăng dần theo thời gian, nên 越来越热 là ngày càng nóng. Nó không chỉ một mức cố định (rất nóng), không diễn tả hết nóng, cũng không so sánh bằng nhau với một thời điểm cụ thể.",
+   "explanation_zh": "“越来越热”表示一天比一天热。",
+   "tags": [
+    "越来越",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-006",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "他的汉语说得___来___好了。",
+   "correct_answer": [
+    "越",
+    "越"
+   ],
+   "accepted_answers": [],
+   "answer_sentence": "他的汉语说得越来越好了。",
+   "pinyin": "tā de hàn yǔ shuō de yuè lái yuè hǎo le.",
+   "translation_vi": "Tiếng Trung của anh ấy nói ngày càng tốt.",
+   "explanation_vi": "Cấu trúc cố định là 越来越 + tính từ. Hai chỗ trống lần lượt là 越 và 越.",
+   "explanation_zh": "“越来越”是固定结构。",
+   "tags": [
+    "越来越"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-007",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "来这里学习的学生越___越多。",
+   "correct_answer": "来",
+   "accepted_answers": [],
+   "answer_sentence": "来这里学习的学生越来越多。",
+   "pinyin": "lái zhè lǐ xué xí de xué shēng yuè lái yuè duō.",
+   "translation_vi": "Học sinh đến đây học ngày càng đông.",
+   "explanation_vi": "Chỗ trống là 来, tạo thành 越来越多 (ngày càng nhiều). Không thay bằng chữ khác vì 越来越 là cấu trúc cố định.",
+   "explanation_zh": "“越来越多”表示数量不断增加。",
+   "tags": [
+    "越来越"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-008",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我的汉语越来越___了，老师常常表扬我。",
+   "correct_answer": "好",
+   "accepted_answers": [
+    "流利"
+   ],
+   "answer_sentence": "我的汉语越来越好了，老师常常表扬我。",
+   "pinyin": "wǒ de hàn yǔ yuè lái yuè hǎo le, lǎo shī cháng cháng biǎo yáng wǒ.",
+   "translation_vi": "Tiếng Trung của tôi ngày càng tốt, thầy cô thường khen tôi.",
+   "explanation_vi": "Từ điền vào phải là tính từ chỉ mức độ tăng dần và hợp ngữ cảnh được thầy cô khen: 好 (tốt). 流利 (lưu loát) cũng chấp nhận được.",
+   "explanation_zh": "根据后文“老师常常表扬我”，应填“好”。",
+   "tags": [
+    "越来越",
+    "语境"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-009",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "热",
+    "了",
+    "越来越",
+    "夏天"
+   ],
+   "correct_answer": "夏天越来越热了。",
+   "accepted_answers": [],
+   "answer_sentence": "夏天越来越热了。",
+   "pinyin": "xià tiān yuè lái yuè rè le.",
+   "translation_vi": "Mùa hè ngày càng nóng.",
+   "explanation_vi": "Trật tự: chủ ngữ + 越来越 + tính từ + 了. 越来越 đứng ngay trước tính từ 热.",
+   "explanation_zh": "主语＋越来越＋形容词＋了。",
+   "tags": [
+    "越来越",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-010",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "城市",
+    "越来越",
+    "我",
+    "喜欢",
+    "这个"
+   ],
+   "correct_answer": "我越来越喜欢这个城市。",
+   "accepted_answers": [],
+   "answer_sentence": "我越来越喜欢这个城市。",
+   "pinyin": "wǒ yuè lái yuè xǐ huan zhè ge chéng shì.",
+   "translation_vi": "Tôi ngày càng thích thành phố này.",
+   "explanation_vi": "越来越 đứng trước động từ tâm lý 喜欢 và sau chủ ngữ 我: 我越来越喜欢这个城市. Tân ngữ 这个城市 đứng cuối câu.",
+   "explanation_zh": "越来越可以放在表示心理的动词前。",
+   "tags": [
+    "越来越",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-011",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "他的工作很越来越忙。",
+   "correct_answer": "他的工作越来越忙。",
+   "accepted_answers": [],
+   "answer_sentence": "他的工作越来越忙。",
+   "pinyin": "tā de gōng zuò yuè lái yuè máng.",
+   "translation_vi": "Công việc của anh ấy ngày càng bận.",
+   "explanation_vi": "Lỗi: có 很 đứng trước 越来越. Cách sửa: bỏ 很, nói 他的工作越来越忙. Lý do: 越来越 đã mang nghĩa tăng dần nên không đi cùng 很 hoặc các phó từ mức độ khác.",
+   "explanation_zh": "“越来越”前面不能加“很”。",
+   "tags": [
+    "越来越",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-012",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "她的英语越来越说得好。",
+   "correct_answer": "她的英语说得越来越好。",
+   "accepted_answers": [
+    "她英语说得越来越好。"
+   ],
+   "answer_sentence": "她的英语说得越来越好。",
+   "pinyin": "tā de yīng yǔ shuō de yuè lái yuè hǎo.",
+   "translation_vi": "Tiếng Anh của cô ấy nói ngày càng tốt.",
+   "explanation_vi": "Lỗi: 越来越 đặt trước 说得 nên thứ tự bị đảo. Cách sửa: đưa 越来越 xuống sau 得, trước 好: 说得越来越好. Lý do: trong bổ ngữ trạng thái, thành phần miêu tả mức độ đứng sau 得.",
+   "explanation_zh": "“越来越”要放在“得”后面，直接修饰形容词。",
+   "tags": [
+    "越来越",
+    "得",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-013",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "东西越来越很贵了。"
+    },
+    {
+     "key": "B",
+     "text": "东西越来越贵了。"
+    },
+    {
+     "key": "C",
+     "text": "东西越来贵越了。"
+    },
+    {
+     "key": "D",
+     "text": "东西越越来贵了。"
+    }
+   ],
+   "correct_answer": "东西越来越贵了。",
+   "correct_key": "B",
+   "answer_sentence": "东西越来越贵了。",
+   "pinyin": "dōng xi yuè lái yuè guì le.",
+   "translation_vi": "Đồ đạc ngày càng đắt.",
+   "explanation_vi": "Chỉ câu đầu dùng đúng cấu trúc 越来越 + tính từ. Câu 1 thêm 很 sau 越来越 gây thừa mức độ; câu 2 và 3 sắp xếp lại ba chữ 越, 来, 越 sai thứ tự nên không tạo thành cấu trúc cố định.",
+   "explanation_zh": "结构是“越来越＋形容词”。",
+   "tags": [
+    "越来越",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-014",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "她越来越漂亮了。"
+    },
+    {
+     "key": "B",
+     "text": "她漂亮越来越了。"
+    },
+    {
+     "key": "C",
+     "text": "她越来漂亮越了。"
+    },
+    {
+     "key": "D",
+     "text": "她很越来越漂亮了。"
+    }
+   ],
+   "correct_answer": "她越来越漂亮了。",
+   "correct_key": "A",
+   "answer_sentence": "她越来越漂亮了。",
+   "pinyin": "tā yuè lái yuè piào liàng le.",
+   "translation_vi": "Cô ấy ngày càng xinh đẹp.",
+   "explanation_vi": "Đúng: 越来越 đặt ngay trước tính từ 漂亮. Câu 1 thừa 很 trước 越来越; câu 2 tách 越来 và 越 ra hai bên tính từ; câu 3 đặt 越来越 sau tính từ nên sai vị trí.",
+   "explanation_zh": "“越来越”放在形容词前。",
+   "tags": [
+    "越来越",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-4-015",
+   "grammar_id": "3-4",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-039"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "孩子们长越来越得高。"
+    },
+    {
+     "key": "B",
+     "text": "孩子们长得越来越高。"
+    },
+    {
+     "key": "C",
+     "text": "孩子们长得越来高越。"
+    },
+    {
+     "key": "D",
+     "text": "孩子们长得越来越高很。"
+    }
+   ],
+   "correct_answer": "孩子们长得越来越高。",
+   "correct_key": "B",
+   "answer_sentence": "孩子们长得越来越高。",
+   "pinyin": "hái zi men zhǎng dé yuè lái yuè gāo.",
+   "translation_vi": "Bọn trẻ ngày càng cao lớn.",
+   "explanation_vi": "Đúng: 长 + 得 + 越来越高. Câu 1 viết sai thứ tự 越来越; câu 2 đặt 得 sau cả 越来越; câu 3 thêm 很 ở cuối câu không đúng chỗ, làm câu thừa và sai trật tự.",
+   "explanation_zh": "动词＋得＋越来越＋形容词。",
+   "tags": [
+    "越来越",
+    "选正确句",
+    "得"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

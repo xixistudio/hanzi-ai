@@ -1,0 +1,600 @@
+{
+ "schema": 1,
+ "grammar_id": "3-5",
+ "grammar_source": "hsk-grammar",
+ "title": "……极了 (cực kỳ)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-063"
+ ],
+ "batch": 2,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-5-001",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这个蛋糕好吃___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "很了"
+    },
+    {
+     "key": "B",
+     "text": "极了"
+    },
+    {
+     "key": "C",
+     "text": "极很"
+    },
+    {
+     "key": "D",
+     "text": "最了"
+    }
+   ],
+   "correct_answer": "极了",
+   "correct_key": "B",
+   "answer_sentence": "这个蛋糕好吃极了。",
+   "pinyin": "zhè ge dàn gāo hǎo chī jí le.",
+   "translation_vi": "Cái bánh này ngon cực kỳ.",
+   "explanation_vi": "极了 đặt ngay sau tính từ để nhấn mức độ rất cao: 好吃极了 (ngon cực kỳ). 很了 không phải cách nói, 很 phải đứng trước tính từ (很好吃); 极很 và 最了 ghép sai chữ nên không thành cấu trúc.",
+   "explanation_zh": "“形容词＋极了”表示程度很高。",
+   "tags": [
+    "极了",
+    "程度"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-002",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "哪个词语后面可以加“极了”？",
+   "options": [
+    {
+     "key": "A",
+     "text": "很漂亮"
+    },
+    {
+     "key": "B",
+     "text": "不漂亮"
+    },
+    {
+     "key": "C",
+     "text": "漂亮"
+    },
+    {
+     "key": "D",
+     "text": "非常漂亮"
+    }
+   ],
+   "correct_answer": "漂亮",
+   "correct_key": "C",
+   "answer_sentence": "这里的风景漂亮极了。",
+   "pinyin": "zhè lǐ de fēng jǐng piào liàng ji le.",
+   "translation_vi": "Phong cảnh ở đây đẹp cực kỳ.",
+   "explanation_vi": "极了 chỉ đi sau tính từ trần như 漂亮. 不漂亮 có phủ định, không dùng với 极了; 很漂亮 và 非常漂亮 đã có phó từ mức độ, nên nói 漂亮极了 hoặc 很漂亮 chứ không cộng dồn cả hai.",
+   "explanation_zh": "“极了”前面不能再加“很”“非常”或否定词。",
+   "tags": [
+    "极了",
+    "搭配限制"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-003",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“他高兴极了”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Anh ấy hơi vui"
+    },
+    {
+     "key": "B",
+     "text": "Anh ấy vừa mới vui"
+    },
+    {
+     "key": "C",
+     "text": "Anh ấy vui cực kỳ"
+    },
+    {
+     "key": "D",
+     "text": "Anh ấy không vui lắm"
+    }
+   ],
+   "correct_answer": "Anh ấy vui cực kỳ",
+   "correct_key": "C",
+   "answer_sentence": "他高兴极了。",
+   "pinyin": "tā gāo xìng jí le.",
+   "translation_vi": "Anh ấy vui cực kỳ.",
+   "explanation_vi": "极了 nhấn mức độ rất cao nên 高兴极了 nghĩa là vui đến cực điểm. Nó không diễn tả mức độ thấp (hơi vui, không vui lắm) và cũng không nói về thời điểm (vừa mới vui).",
+   "explanation_zh": "“极了”表示程度非常高。",
+   "tags": [
+    "极了",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-004",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这件衣服漂亮___，我很喜欢。",
+   "options": [
+    {
+     "key": "A",
+     "text": "极了"
+    },
+    {
+     "key": "B",
+     "text": "很极"
+    },
+    {
+     "key": "C",
+     "text": "极的"
+    },
+    {
+     "key": "D",
+     "text": "极得"
+    }
+   ],
+   "correct_answer": "极了",
+   "correct_key": "A",
+   "answer_sentence": "这件衣服漂亮极了，我很喜欢。",
+   "pinyin": "zhè jiàn yī fu piào liàng ji le, wǒ hěn xǐ huan.",
+   "translation_vi": "Cái áo này đẹp cực kỳ, tôi rất thích.",
+   "explanation_vi": "Cấu trúc cố định là tính từ + 极了, không chen 的, 得 hay 很. 极的 và 极得 là cách ghép không tồn tại, còn 很极 đặt 很 vào chỗ sai và làm thừa mức độ.",
+   "explanation_zh": "“极了”是固定结构，中间不能加别的字。",
+   "tags": [
+    "极了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-005",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "今天我累___，想马上回家。",
+   "options": [
+    {
+     "key": "A",
+     "text": "得极"
+    },
+    {
+     "key": "B",
+     "text": "非常极了"
+    },
+    {
+     "key": "C",
+     "text": "极了"
+    },
+    {
+     "key": "D",
+     "text": "极很"
+    }
+   ],
+   "correct_answer": "极了",
+   "correct_key": "C",
+   "answer_sentence": "今天我累极了，想马上回家。",
+   "pinyin": "jīn tiān wǒ lèi jí le, xiǎng mǎ shàng huí jiā.",
+   "translation_vi": "Hôm nay tôi mệt cực kỳ, chỉ muốn về nhà ngay.",
+   "explanation_vi": "Dùng 极了 sau tính từ 累 để nhấn mạnh sự mệt. 得极 đảo thứ tự hai chữ, 极很 ghép sai, còn 非常极了 dùng chồng hai phó từ mức độ (非常 và 极了) nên không đúng.",
+   "explanation_zh": "“累极了”表示非常累。",
+   "tags": [
+    "极了",
+    "程度"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-006",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "这个房间干净___。",
+   "correct_answer": "极了",
+   "accepted_answers": [],
+   "answer_sentence": "这个房间干净极了。",
+   "pinyin": "zhè ge fáng jiān gān jìng jí le.",
+   "translation_vi": "Căn phòng này sạch sẽ cực kỳ.",
+   "explanation_vi": "Sau tính từ 干净 dùng 极了 để nhấn mức độ rất cao. Không cần thêm 很 hay 非常.",
+   "explanation_zh": "“干净极了”表示非常干净。",
+   "tags": [
+    "极了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-007",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "昨天的电影好看___，我看了两次。",
+   "correct_answer": "极了",
+   "accepted_answers": [],
+   "answer_sentence": "昨天的电影好看极了，我看了两次。",
+   "pinyin": "zuó tiān de diàn yǐng hǎo kàn jí le, wǒ kàn le liǎng cì.",
+   "translation_vi": "Bộ phim hôm qua hay cực kỳ, tôi xem hai lần.",
+   "explanation_vi": "Vế sau cho thấy bộ phim rất hay nên dùng 好看极了. 极了 đứng ngay sau tính từ.",
+   "explanation_zh": "“好看极了”表示非常好看。",
+   "tags": [
+    "极了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-008",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我今天___极了，想早点睡觉。",
+   "correct_answer": "累",
+   "accepted_answers": [
+    "困"
+   ],
+   "answer_sentence": "我今天累极了，想早点睡觉。",
+   "pinyin": "wǒ jīn tiān lèi jí le, xiǎng zǎo diǎn shuì jiào.",
+   "translation_vi": "Hôm nay tôi mệt cực kỳ, muốn đi ngủ sớm.",
+   "explanation_vi": "Chỗ trống phải là tính từ đứng trước 极了 và hợp với việc muốn đi ngủ sớm: 累 (mệt). 困 (buồn ngủ) cũng chấp nhận được.",
+   "explanation_zh": "根据后文“想早点睡觉”，应填“累”。",
+   "tags": [
+    "极了",
+    "语境"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-009",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "的",
+    "这家",
+    "饭馆",
+    "好吃",
+    "极了",
+    "菜"
+   ],
+   "correct_answer": "这家饭馆的菜好吃极了。",
+   "accepted_answers": [],
+   "answer_sentence": "这家饭馆的菜好吃极了。",
+   "pinyin": "zhè jiā fàn guǎn de cài hǎo chī jí le.",
+   "translation_vi": "Món ăn của quán này ngon cực kỳ.",
+   "explanation_vi": "Trật tự: chủ ngữ (这家饭馆的菜) + tính từ + 极了. 极了 luôn đứng sau tính từ, không đứng trước.",
+   "explanation_zh": "形容词＋极了。",
+   "tags": [
+    "极了",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-010",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "高兴",
+    "极了",
+    "消息",
+    "听到",
+    "这个",
+    "我"
+   ],
+   "correct_answer": "听到这个消息，我高兴极了。",
+   "accepted_answers": [
+    "我听到这个消息高兴极了。"
+   ],
+   "answer_sentence": "听到这个消息，我高兴极了。",
+   "pinyin": "tīng dào zhè ge xiāo xi, wǒ gāo xìng jí le.",
+   "translation_vi": "Nghe tin này, tôi vui cực kỳ.",
+   "explanation_vi": "Cụm 听到这个消息 nêu điều kiện, sau đó là 我高兴极了 với 极了 đứng cuối sau tính từ 高兴. Có thể đặt 我 trước 听到 mà nghĩa giữ nguyên.",
+   "explanation_zh": "“极了”放在形容词后面。",
+   "tags": [
+    "极了",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-011",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "今天天气很热极了。",
+   "correct_answer": "今天天气热极了。",
+   "accepted_answers": [],
+   "answer_sentence": "今天天气热极了。",
+   "pinyin": "jīn tiān tiān qì rè jí le.",
+   "translation_vi": "Hôm nay trời nóng cực kỳ.",
+   "explanation_vi": "Lỗi: có 很 đứng trước 热 trong khi đã có 极了. Cách sửa: bỏ 很. Lý do: 极了 đã diễn tả mức độ rất cao, không dùng cùng 很 hay 非常.",
+   "explanation_zh": "“极了”前面不能加“很”。",
+   "tags": [
+    "极了",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-012",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "今天我极了累。",
+   "correct_answer": "今天我累极了。",
+   "accepted_answers": [],
+   "answer_sentence": "今天我累极了。",
+   "pinyin": "jīn tiān wǒ lèi jí le.",
+   "translation_vi": "Hôm nay tôi mệt cực kỳ.",
+   "explanation_vi": "Lỗi: 极了 đứng trước tính từ 累. Cách sửa: đảo lại thành 累极了. Lý do: 极了 là bổ ngữ mức độ, phải đứng sau tính từ mà nó bổ nghĩa.",
+   "explanation_zh": "“极了”要放在形容词后面。",
+   "tags": [
+    "极了",
+    "纠错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-013",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这条路很长极了。"
+    },
+    {
+     "key": "B",
+     "text": "这条路长极了。"
+    },
+    {
+     "key": "C",
+     "text": "这条路极了长。"
+    },
+    {
+     "key": "D",
+     "text": "这条极了路长。"
+    }
+   ],
+   "correct_answer": "这条路长极了。",
+   "correct_key": "B",
+   "answer_sentence": "这条路长极了。",
+   "pinyin": "zhè tiáo lù zhǎng jí le.",
+   "translation_vi": "Con đường này dài cực kỳ.",
+   "explanation_vi": "Chỉ câu đầu dùng đúng: 长 + 极了. Câu 1 đặt 极了 trước tính từ, câu 2 thêm 很 gây thừa mức độ, câu 3 chen 极了 vào giữa danh từ 这条路.",
+   "explanation_zh": "“极了”紧跟在形容词后面。",
+   "tags": [
+    "极了",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-014",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他今天非常高兴极了。"
+    },
+    {
+     "key": "B",
+     "text": "他今天高极了兴。"
+    },
+    {
+     "key": "C",
+     "text": "他今天极了高兴。"
+    },
+    {
+     "key": "D",
+     "text": "他今天高兴极了。"
+    }
+   ],
+   "correct_answer": "他今天高兴极了。",
+   "correct_key": "D",
+   "answer_sentence": "他今天高兴极了。",
+   "pinyin": "tā jīn tiān gāo xìng jí le.",
+   "translation_vi": "Hôm nay anh ấy vui cực kỳ.",
+   "explanation_vi": "Đúng: 高兴 + 极了. Câu 1 đặt 极了 trước tính từ, câu 2 dùng 非常 cùng 极了 nên thừa, câu 3 chen 极了 vào giữa từ 高兴 làm hỏng từ.",
+   "explanation_zh": "不能把“极了”放在词的中间。",
+   "tags": [
+    "极了",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-5-015",
+   "grammar_id": "3-5",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-063"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "昨天的电影极了有意思。"
+    },
+    {
+     "key": "B",
+     "text": "昨天的电影有意思极了。"
+    },
+    {
+     "key": "C",
+     "text": "昨天的电影有极了意思。"
+    },
+    {
+     "key": "D",
+     "text": "昨天的电影不有意思极了。"
+    }
+   ],
+   "correct_answer": "昨天的电影有意思极了。",
+   "correct_key": "B",
+   "answer_sentence": "昨天的电影有意思极了。",
+   "pinyin": "zuó tiān de diàn yǐng yǒu yì si jí le.",
+   "translation_vi": "Bộ phim hôm qua thú vị cực kỳ.",
+   "explanation_vi": "有意思 là một cụm tính từ, 极了 đứng ngay sau cả cụm: 有意思极了. Câu 1 để 极了 trước cụm, câu 2 dùng 不有 (sai) với phủ định, câu 3 chen 极了 vào giữa 有 và 意思.",
+   "explanation_zh": "整个形容词短语后面才能加“极了”。",
+   "tags": [
+    "极了",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

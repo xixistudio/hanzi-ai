@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Mục lục ngân hàng bài tập. Tải theo nhu cầu: chỉ nạp file của điểm ngữ pháp được chọn.",
- "batch": 1,
+ "batch": 2,
  "sources": {
   "hsk-grammar": {
    "desc": "Điểm ngữ pháp trong HSK_G (hsk-grammar.js), grammar_id = khóa \"cấp-chỉ số\" gốc",
@@ -80,9 +80,84 @@
       "fix_error": 2,
       "choose_sentence": 3
      }
+    },
+    {
+     "grammar_id": "3-1",
+     "title": "被字句 (bị động)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-1.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-3",
+     "title": "如果……就……",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-3.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-4",
+     "title": "越来越……",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-4.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-5",
+     "title": "……极了 (cực kỳ)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-5.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-7",
+     "title": "一直 (suốt, liên tục)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-7.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
     }
    ]
   }
  },
- "total": 75
+ "total": 150
 }

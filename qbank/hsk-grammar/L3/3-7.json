@@ -1,0 +1,601 @@
+{
+ "schema": 1,
+ "grammar_id": "3-7",
+ "grammar_source": "hsk-grammar",
+ "title": "一直 (suốt, liên tục)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-018"
+ ],
+ "batch": 2,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-7-001",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "昨天晚上我___在等你，你怎么没来？",
+   "options": [
+    {
+     "key": "A",
+     "text": "一直"
+    },
+    {
+     "key": "B",
+     "text": "一共"
+    },
+    {
+     "key": "C",
+     "text": "一起"
+    },
+    {
+     "key": "D",
+     "text": "一点"
+    }
+   ],
+   "correct_answer": "一直",
+   "correct_key": "A",
+   "answer_sentence": "昨天晚上我一直在等你，你怎么没来？",
+   "pinyin": "zuó tiān wǎn shang wǒ yì zhí zài děng nǐ, nǐ zěn me méi lái?",
+   "translation_vi": "Tối qua tôi cứ đợi bạn suốt, sao bạn không đến?",
+   "explanation_vi": "一直 đặt trước động từ để nói hành động kéo dài liên tục không gián đoạn: 一直在等 (cứ đợi suốt). 一起 (cùng nhau) cần có người cùng làm, 一共 (tổng cộng) dùng khi đếm số lượng, 一点 (một chút) chỉ lượng nhỏ và không đứng trước 在 để chỉ sự liên tục, nên đều không hợp.",
+   "explanation_zh": "“一直”表示动作或状态持续不断。",
+   "tags": [
+    "一直",
+    "持续"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-002",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这几年他___在国外工作。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一直"
+    },
+    {
+     "key": "B",
+     "text": "一共"
+    },
+    {
+     "key": "C",
+     "text": "一些"
+    },
+    {
+     "key": "D",
+     "text": "一起"
+    }
+   ],
+   "correct_answer": "一直",
+   "correct_key": "A",
+   "answer_sentence": "这几年他一直在国外工作。",
+   "pinyin": "zhè jǐ nián tā yì zhí zài guó wài gōng zuò.",
+   "translation_vi": "Mấy năm nay anh ấy vẫn luôn làm việc ở nước ngoài.",
+   "explanation_vi": "Khoảng thời gian 这几年 kéo dài không đứt đoạn nên dùng 一直 trước 在国外工作. 一起 chỉ làm cùng nhau, 一共 chỉ tổng số, 一些 (một vài) là lượng từ đứng trước danh từ, không đứng trước động từ.",
+   "explanation_zh": "“一直＋在＋地点＋动词”表示一段时间里持续如此。",
+   "tags": [
+    "一直",
+    "持续"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-003",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“他一直在等你”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Anh ấy chỉ đợi bạn một lần"
+    },
+    {
+     "key": "B",
+     "text": "Anh ấy vừa đợi bạn xong"
+    },
+    {
+     "key": "C",
+     "text": "Anh ấy ngày mai sẽ đợi bạn"
+    },
+    {
+     "key": "D",
+     "text": "Anh ấy cứ đợi bạn suốt"
+    }
+   ],
+   "correct_answer": "Anh ấy cứ đợi bạn suốt",
+   "correct_key": "D",
+   "answer_sentence": "他一直在等你。",
+   "pinyin": "tā yì zhí zài děng nǐ.",
+   "translation_vi": "Anh ấy cứ đợi bạn suốt.",
+   "explanation_vi": "一直 + 在 + động từ diễn tả hành động đang kéo dài liên tục, nên 一直在等 là cứ đợi suốt. Câu không nói việc xảy ra một lần, không nói đã xong, và cũng không nói về tương lai.",
+   "explanation_zh": "“一直在”表示动作一直进行没有中断。",
+   "tags": [
+    "一直",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-004",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "你一直___走，就能看到那家银行。",
+   "options": [
+    {
+     "key": "A",
+     "text": "是前"
+    },
+    {
+     "key": "B",
+     "text": "前面"
+    },
+    {
+     "key": "C",
+     "text": "在前"
+    },
+    {
+     "key": "D",
+     "text": "往前"
+    }
+   ],
+   "correct_answer": "往前",
+   "correct_key": "D",
+   "answer_sentence": "你一直往前走，就能看到那家银行。",
+   "pinyin": "nǐ yì zhí wǎng qián zǒu, jiù néng kàn dào nà jiā yín háng.",
+   "translation_vi": "Bạn cứ đi thẳng về phía trước là sẽ thấy ngân hàng đó.",
+   "explanation_vi": "一直 còn có nghĩa đi thẳng không rẽ, thường đi với 往 + phương hướng + động từ: 一直往前走. 在前 và 是前 không có cấu trúc như vậy, 前面 là danh từ chỉ phương vị nên không đặt ngay sau 一直 trước 走.",
+   "explanation_zh": "“一直往前走”表示一个方向不拐弯。",
+   "tags": [
+    "一直",
+    "方向"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-005",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "从早上到现在，他___在看书，没有休息。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一直"
+    },
+    {
+     "key": "B",
+     "text": "一起"
+    },
+    {
+     "key": "C",
+     "text": "一共"
+    },
+    {
+     "key": "D",
+     "text": "一点"
+    }
+   ],
+   "correct_answer": "一直",
+   "correct_key": "A",
+   "answer_sentence": "从早上到现在，他一直在看书，没有休息。",
+   "pinyin": "cóng zǎo shang dào xiàn zài, tā yì zhí zài kàn shū, méi yǒu xiū xi.",
+   "translation_vi": "Từ sáng đến giờ anh ấy cứ đọc sách mãi, không nghỉ ngơi.",
+   "explanation_vi": "从早上到现在 là một khoảng thời gian liên tục, vế sau còn nói 没有休息, nên dùng 一直在看书. 一起 là cùng nhau, 一共 là tổng cộng, 一点 là một chút, đều không diễn tả sự liên tục nên không phù hợp.",
+   "explanation_zh": "“从……到……一直……”强调时间上没有中断。",
+   "tags": [
+    "一直",
+    "持续"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-006",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "昨天我___在家，哪儿也没去。",
+   "correct_answer": "一直",
+   "accepted_answers": [],
+   "answer_sentence": "昨天我一直在家，哪儿也没去。",
+   "pinyin": "zuó tiān wǒ yì zhí zài jiā, nǎ ér yě méi qù.",
+   "translation_vi": "Hôm qua tôi ở nhà suốt, chẳng đi đâu cả.",
+   "explanation_vi": "Cả ngày hôm qua tôi ở nhà không rời đi nên dùng 一直 trước 在家 để nhấn sự liên tục.",
+   "explanation_zh": "“一直”表示整个时间段里都如此。",
+   "tags": [
+    "一直"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-007",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "请___往前走，不要拐弯。",
+   "correct_answer": "一直",
+   "accepted_answers": [],
+   "answer_sentence": "请一直往前走，不要拐弯。",
+   "pinyin": "qǐng yì zhí wǎng qián zǒu, bú yào guǎi wān.",
+   "translation_vi": "Xin cứ đi thẳng về phía trước, đừng rẽ.",
+   "explanation_vi": "Vế sau 不要拐弯 (đừng rẽ) cho thấy cần đi thẳng một mạch, nên dùng 一直 trước 往前走.",
+   "explanation_zh": "“一直往前走”表示不拐弯地直走。",
+   "tags": [
+    "一直",
+    "方向"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-008",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "从小到大，他___住在北京。",
+   "correct_answer": "一直",
+   "accepted_answers": [],
+   "answer_sentence": "从小到大，他一直住在北京。",
+   "pinyin": "cóng xiǎo dào dà, tā yì zhí zhù zài běi jīng.",
+   "translation_vi": "Từ nhỏ đến lớn, anh ấy luôn sống ở Bắc Kinh.",
+   "explanation_vi": "从小到大 là khoảng thời gian dài liên tục nên dùng 一直 trước động từ 住. Câu nói tình trạng không đổi suốt thời gian đó.",
+   "explanation_zh": "“从小到大”后面常用“一直”。",
+   "tags": [
+    "一直",
+    "持续"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-009",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "看",
+    "一直",
+    "在",
+    "他",
+    "书"
+   ],
+   "correct_answer": "他一直在看书。",
+   "accepted_answers": [],
+   "answer_sentence": "他一直在看书。",
+   "pinyin": "tā yì zhí zài kàn shū.",
+   "translation_vi": "Anh ấy cứ đọc sách mãi.",
+   "explanation_vi": "Trật tự: chủ ngữ + 一直 + 在 + động từ + tân ngữ. 一直 đứng ngay sau chủ ngữ, trước 在.",
+   "explanation_zh": "主语＋一直＋在＋动词。",
+   "tags": [
+    "一直",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-010",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "走",
+    "一直",
+    "往前",
+    "请"
+   ],
+   "correct_answer": "请一直往前走。",
+   "accepted_answers": [],
+   "answer_sentence": "请一直往前走。",
+   "pinyin": "qǐng yì zhí wǎng qián zǒu.",
+   "translation_vi": "Xin cứ đi thẳng về phía trước.",
+   "explanation_vi": "Trật tự: 请 + 一直 + 往前 + 走. 一直 đứng trước cụm chỉ phương hướng 往前 rồi mới đến động từ 走.",
+   "explanation_zh": "“一直”放在“往前走”前面。",
+   "tags": [
+    "一直",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-011",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我一直昨天在家。",
+   "correct_answer": "昨天我一直在家。",
+   "accepted_answers": [
+    "我昨天一直在家。"
+   ],
+   "answer_sentence": "昨天我一直在家。",
+   "pinyin": "zuó tiān wǒ yì zhí zài jiā.",
+   "translation_vi": "Hôm qua tôi ở nhà suốt.",
+   "explanation_vi": "Lỗi: 昨天 (từ chỉ thời gian) đứng sau 一直. Cách sửa: đặt 昨天 trước 一直, thành 昨天我一直在家 hoặc 我昨天一直在家. Lý do: từ chỉ thời gian là trạng ngữ, phải đứng trước phó từ 一直.",
+   "explanation_zh": "时间词要放在“一直”前面。",
+   "tags": [
+    "一直",
+    "纠错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-012",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "昨天我一直去了超市。",
+   "correct_answer": "昨天我去了超市。",
+   "accepted_answers": [
+    "昨天我一直在超市。"
+   ],
+   "answer_sentence": "昨天我去了超市。",
+   "pinyin": "zuó tiān wǒ qù le chāo shì.",
+   "translation_vi": "Hôm qua tôi đã đi siêu thị.",
+   "explanation_vi": "Lỗi: 去了超市 là một việc đã hoàn thành một lần, không kéo dài, nên không dùng 一直. Cách sửa: bỏ 一直, nói 昨天我去了超市; hoặc đổi sang trạng thái liên tục 一直在超市. Lý do: 一直 chỉ đi với hành động hoặc trạng thái kéo dài.",
+   "explanation_zh": "一次性完成的动作不能用“一直”。",
+   "tags": [
+    "一直",
+    "纠错",
+    "搭配限制"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-013",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我一直家在等你。"
+    },
+    {
+     "key": "B",
+     "text": "我一直在家等你。"
+    },
+    {
+     "key": "C",
+     "text": "我家在一直等你。"
+    },
+    {
+     "key": "D",
+     "text": "我在一直家等你。"
+    }
+   ],
+   "correct_answer": "我一直在家等你。",
+   "correct_key": "B",
+   "answer_sentence": "我一直在家等你。",
+   "pinyin": "wǒ yì zhí zài jiā děng nǐ.",
+   "translation_vi": "Tôi cứ ở nhà đợi bạn suốt.",
+   "explanation_vi": "Đúng: chủ ngữ + 一直 + 在家 + 等你, 一直 đứng trước cụm 在家. Câu 1 chen 一直 vào giữa 在 và 家, câu 2 đặt 家 sai chỗ, câu 3 biến 我家 thành chủ ngữ rồi chen 在一直 nên đều sai.",
+   "explanation_zh": "“一直”放在谓语前面。",
+   "tags": [
+    "一直",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-014",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他一直给没我打电话。"
+    },
+    {
+     "key": "B",
+     "text": "他给一直没我打电话。"
+    },
+    {
+     "key": "C",
+     "text": "他一直没给我打电话。"
+    },
+    {
+     "key": "D",
+     "text": "他一直没我给打电话。"
+    }
+   ],
+   "correct_answer": "他一直没给我打电话。",
+   "correct_key": "C",
+   "answer_sentence": "他一直没给我打电话。",
+   "pinyin": "tā yì zhí méi gěi wǒ dǎ diàn huà.",
+   "translation_vi": "Anh ấy mãi vẫn chưa gọi điện cho tôi.",
+   "explanation_vi": "一直没……diễn tả từ trước đến giờ vẫn chưa xảy ra: 一直没给我打电话. Ba câu còn lại đảo thứ tự 没, 给, 我 nên sai ngữ pháp; 没 phải đứng ngay trước 给我打电话.",
+   "explanation_zh": "“一直没＋动词”表示到现在还没有。",
+   "tags": [
+    "一直",
+    "否定",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-7-015",
+   "grammar_id": "3-7",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他一直在公司工作。"
+    },
+    {
+     "key": "B",
+     "text": "他一直公司在工作。"
+    },
+    {
+     "key": "C",
+     "text": "他公司在一直工作。"
+    },
+    {
+     "key": "D",
+     "text": "他在一直公司工作。"
+    }
+   ],
+   "correct_answer": "他一直在公司工作。",
+   "correct_key": "A",
+   "answer_sentence": "他一直在公司工作。",
+   "pinyin": "tā yì zhí zài gōng sī gōng zuò.",
+   "translation_vi": "Anh ấy vẫn luôn làm việc ở công ty.",
+   "explanation_vi": "Đúng: chủ ngữ + 一直 + 在公司 + 工作, 一直 đứng trước cụm 在公司. Câu 1 chen 一直 vào giữa 在 và 公司, câu 2 đặt 公司 sai chỗ, câu 3 biến 他公司 thành cụm chủ ngữ rồi chen 在一直 nên đều sai.",
+   "explanation_zh": "“一直”放在谓语前面。",
+   "tags": [
+    "一直",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

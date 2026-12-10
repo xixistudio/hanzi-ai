@@ -38,3 +38,20 @@ Loại cấu trúc: câu đặc biệt (把), liên từ nhượng bộ (虽然�
 
 ## 5. Điều kiện để mở rộng
 Chỉ nên làm toàn bộ ngân hàng sau khi một giáo viên hoặc người bản ngữ đọc 75 câu mẫu này, đặc biệt các câu chọn câu đúng, sửa lỗi và đề dạng nghĩa, rồi chốt schema ở mục 4.
+
+---
+# Lô 2 (batch 2)
+
+Thêm 5 điểm ngữ pháp HSK 3.0, mỗi điểm 15 câu (5 trắc nghiệm / 3 điền / 2 sắp xếp / 2 sửa lỗi / 3 chọn câu đúng), tổng 75 câu mới. Ngân hàng: 10 điểm, 150 câu.
+
+| grammar_id | Điểm | Cấp HSK 3.0 | official_ids | File |
+|---|---|---|---|---|
+| 3-1 | 被字句 | 3 | o-3-070, o-3-071 | hsk-grammar/L3/3-1.json |
+| 3-3 | 如果……就…… | 3 | o-3-017, o-3-022, o-3-030 | hsk-grammar/L3/3-3.json |
+| 3-4 | 越来越…… | 3 | o-3-039 | hsk-grammar/L3/3-4.json |
+| 3-5 | ……极了 | 3 | o-3-063 | hsk-grammar/L3/3-5.json |
+| 3-7 | 一直 | 3 | o-3-018 | hsk-grammar/L3/3-7.json |
+
+Ghi chú: grammar_id và official_ids lấy nguyên từ `HSK_G` / `HSK_GO.entries`. Với 3-3 và 3-7, liên kết sang mục chính thức trong dữ liệu gốc là liên kết tự động theo tên và cấp (`auto-name+level`), chưa được rà soát nội dung. Điểm 3-6 (lặp AA/AABB) được bỏ qua vì thiên về hình thái từ, khó ra đề trắc nghiệm rõ nghĩa.
+
+Kiểm tra: `python3 _tools/validate_qbank.py <thư_mục>` → 10 file, 150 câu, 0 lỗi, 12 cảnh báo (đều là cảnh báo mềm: câu hỏi nghĩa tiếng Việt, hai câu cố ý gần giống). Tất cả câu mới giữ `human_verified: false`; chưa có giáo viên hoặc người bản ngữ duyệt.

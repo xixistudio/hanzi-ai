@@ -1,0 +1,641 @@
+{
+ "schema": 1,
+ "grammar_id": "3-1",
+ "grammar_source": "hsk-grammar",
+ "title": "被字句 (bị động)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-070",
+  "o-3-071"
+ ],
+ "batch": 2,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-1-001",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我的自行车被人___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "偷"
+    },
+    {
+     "key": "B",
+     "text": "偷走了"
+    },
+    {
+     "key": "C",
+     "text": "会偷"
+    },
+    {
+     "key": "D",
+     "text": "想偷"
+    }
+   ],
+   "correct_answer": "偷走了",
+   "correct_key": "B",
+   "answer_sentence": "我的自行车被人偷走了。",
+   "pinyin": "wǒ de zì xíng chē bèi rén tōu zǒu le.",
+   "translation_vi": "Xe đạp của tôi bị người ta lấy trộm mất rồi.",
+   "explanation_vi": "Sau 被 + tác nhân, động từ phải có thành phần khác như 了 hoặc bổ ngữ kết quả: 偷走了 (lấy trộm mất). Chỉ có 偷 thì câu chưa hoàn chỉnh; 想偷 (muốn trộm) và 会偷 (biết trộm/sẽ trộm) là động từ năng nguyện chỉ ý muốn hoặc khả năng, không diễn tả việc đã xảy ra với chiếc xe nên không hợp với 被.",
+   "explanation_zh": "“被”字句的动词后面要有“了”或补语，不能只用光杆动词。",
+   "tags": [
+    "被字句",
+    "动词后成分"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-002",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "蛋糕被孩子们___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "吃"
+    },
+    {
+     "key": "B",
+     "text": "吃完了"
+    },
+    {
+     "key": "C",
+     "text": "喜欢吃"
+    },
+    {
+     "key": "D",
+     "text": "想吃"
+    }
+   ],
+   "correct_answer": "吃完了",
+   "correct_key": "B",
+   "answer_sentence": "蛋糕被孩子们吃完了。",
+   "pinyin": "dàn gāo bèi hái zi men chī wán le.",
+   "translation_vi": "Bánh kem bị bọn trẻ ăn hết rồi.",
+   "explanation_vi": "被字句 nhấn mạnh chủ ngữ (蛋糕) chịu tác động và kết quả của tác động đó, nên sau động từ cần có 完了 (xong, hết). 吃 đứng một mình thì thiếu thành phần; 想吃 và 喜欢吃 diễn tả mong muốn, sở thích chứ không phải việc đã xảy ra với chiếc bánh.",
+   "explanation_zh": "被字句要说明动作的结果，所以用“吃完了”。",
+   "tags": [
+    "被字句",
+    "结果补语"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-003",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“他被老师批评了”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Anh ấy muốn thầy giáo phê bình"
+    },
+    {
+     "key": "B",
+     "text": "Anh ấy bị thầy giáo phê bình"
+    },
+    {
+     "key": "C",
+     "text": "Anh ấy phê bình thầy giáo"
+    },
+    {
+     "key": "D",
+     "text": "Anh ấy cùng thầy giáo đi phê bình"
+    }
+   ],
+   "correct_answer": "Anh ấy bị thầy giáo phê bình",
+   "correct_key": "B",
+   "answer_sentence": "他被老师批评了。",
+   "pinyin": "tā bèi lǎo shī pī píng le.",
+   "translation_vi": "Anh ấy bị thầy giáo phê bình rồi.",
+   "explanation_vi": "Trong 被字句, chủ ngữ (他) là đối tượng chịu tác động, còn người thực hiện hành động đứng sau 被 (老师). Vì vậy 他被老师批评了 nghĩa là anh ấy bị thầy phê bình, chứ không phải anh ấy phê bình thầy. Hai phương án còn lại thêm ý muốn hoặc ý cùng làm mà câu không có.",
+   "explanation_zh": "“被”后面是做动作的人，前面的主语是受动作影响的人。",
+   "tags": [
+    "被字句",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-004",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他___批评了，所以很不高兴。",
+   "options": [
+    {
+     "key": "A",
+     "text": "对老师"
+    },
+    {
+     "key": "B",
+     "text": "和老师"
+    },
+    {
+     "key": "C",
+     "text": "被老师"
+    },
+    {
+     "key": "D",
+     "text": "向老师"
+    }
+   ],
+   "correct_answer": "被老师",
+   "correct_key": "C",
+   "answer_sentence": "他被老师批评了，所以很不高兴。",
+   "pinyin": "tā bèi lǎo shī pī píng le, suǒ yǐ hěn bù gāo xìng.",
+   "translation_vi": "Anh ấy bị thầy giáo phê bình nên rất không vui.",
+   "explanation_vi": "Chủ ngữ 他 là người bị phê bình, tác nhân là 老师, nên dùng 被老师. 对老师 và 向老师 chỉ đối tượng hoặc hướng của hành động, không dẫn ra người thực hiện trong câu bị động; 和老师 nghĩa là cùng với thầy giáo, cũng không biểu thị việc bị phê bình, nên đều không hợp với 批评了 ở cuối.",
+   "explanation_zh": "“被＋施事者＋动词”表示主语受到动作的影响。",
+   "tags": [
+    "被字句",
+    "把被辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-005",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "杯子___弟弟打破了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "被"
+    },
+    {
+     "key": "C",
+     "text": "和"
+    },
+    {
+     "key": "D",
+     "text": "向"
+    }
+   ],
+   "correct_answer": "被",
+   "correct_key": "B",
+   "answer_sentence": "杯子被弟弟打破了。",
+   "pinyin": "bēi zi bèi dì di dǎ pò le.",
+   "translation_vi": "Cái cốc bị em trai làm vỡ rồi.",
+   "explanation_vi": "杯子 là vật chịu tác động, 弟弟 là người gây ra, nên cần 被 đặt trước tác nhân: 杯子被弟弟打破了. 和 nghĩa là “và, cùng với” nên không biểu thị tác nhân gây ra hành động. 对 và 向 chỉ đối tượng hoặc hướng của hành động nên cũng không dùng để dẫn tác nhân.",
+   "explanation_zh": "受事者做主语，施事者前面用“被”。",
+   "tags": [
+    "被字句",
+    "把被辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-006",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "我的钱包___小偷偷走了。",
+   "correct_answer": "被",
+   "accepted_answers": [
+    "让",
+    "叫"
+   ],
+   "answer_sentence": "我的钱包被小偷偷走了。",
+   "pinyin": "wǒ de qián bāo bèi xiǎo tōu tōu zǒu le.",
+   "translation_vi": "Ví của tôi bị kẻ trộm lấy mất rồi.",
+   "explanation_vi": "Chỗ trống cần giới từ dẫn tác nhân 小偷: 被. Trong khẩu ngữ có thể dùng 让 hoặc 叫, nhưng ở trình độ này nên ưu tiên 被.",
+   "explanation_zh": "“被”引出动作的施事者。",
+   "tags": [
+    "被字句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-007",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "窗户被风吹___了。",
+   "correct_answer": "开",
+   "accepted_answers": [
+    "坏",
+    "破"
+   ],
+   "answer_sentence": "窗户被风吹开了。",
+   "pinyin": "chuāng hu bèi fēng chuī kāi le.",
+   "translation_vi": "Cửa sổ bị gió thổi mở ra rồi.",
+   "explanation_vi": "Sau động từ 吹 cần bổ ngữ kết quả cho biết cửa sổ ra sao: 开 (mở ra). 坏 (hỏng) hoặc 破 (vỡ) cũng hợp nghĩa nếu gió mạnh.",
+   "explanation_zh": "动词后要有结果补语，如“开”。",
+   "tags": [
+    "被字句",
+    "结果补语"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-008",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我的书___朋友借___了。",
+   "correct_answer": [
+    "被",
+    "走"
+   ],
+   "accepted_answers": [
+    [
+     "让",
+     "走"
+    ],
+    [
+     "叫",
+     "走"
+    ],
+    [
+     "给",
+     "走"
+    ]
+   ],
+   "answer_sentence": "我的书被朋友借走了。",
+   "pinyin": "wǒ de shū bèi péng you jiè zǒu le.",
+   "translation_vi": "Sách của tôi bị bạn mượn đi rồi.",
+   "explanation_vi": "Chỗ trống thứ nhất là 被 (hoặc 让/叫/给 trong khẩu ngữ) dẫn tác nhân 朋友. Chỗ trống thứ hai là 走, bổ ngữ xu hướng/kết quả cho thấy quyển sách đã bị mang đi: 借走了.",
+   "explanation_zh": "“被”引出施事者，“走”表示东西被拿走。",
+   "tags": [
+    "被字句",
+    "补语"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-009",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "被",
+    "拿走",
+    "了",
+    "我的伞",
+    "同学"
+   ],
+   "correct_answer": "我的伞被同学拿走了。",
+   "accepted_answers": [],
+   "answer_sentence": "我的伞被同学拿走了。",
+   "pinyin": "wǒ de sǎn bèi tóng xué ná zǒu le.",
+   "translation_vi": "Ô của tôi bị bạn học lấy đi rồi.",
+   "explanation_vi": "Trật tự của 被字句: đối tượng chịu tác động + 被 + tác nhân + động từ + 了. 被 luôn đứng trước tác nhân và động từ.",
+   "explanation_zh": "受事者＋被＋施事者＋动词＋了。",
+   "tags": [
+    "被字句",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-010",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "他",
+    "被",
+    "发现",
+    "老师",
+    "没"
+   ],
+   "correct_answer": "他没被老师发现。",
+   "accepted_answers": [],
+   "answer_sentence": "他没被老师发现。",
+   "pinyin": "tā méi bèi lǎo shī fā xiàn.",
+   "translation_vi": "Anh ấy không bị thầy giáo phát hiện.",
+   "explanation_vi": "Từ phủ định 没 đặt trước 被, không đặt sau tác nhân hay sau động từ: 他没被老师发现. Vị trí 没 + 被 + tác nhân + động từ là cố định.",
+   "explanation_zh": "否定词“没”要放在“被”前面。",
+   "tags": [
+    "被字句",
+    "否定",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-011",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "手机被他摔。",
+   "correct_answer": "手机被他摔坏了。",
+   "accepted_answers": [
+    "手机被他摔了。"
+   ],
+   "answer_sentence": "手机被他摔坏了。",
+   "pinyin": "shǒu jī bèi tā shuāi huài le.",
+   "translation_vi": "Điện thoại bị anh ấy làm rơi hỏng rồi.",
+   "explanation_vi": "Lỗi: động từ 摔 đứng trơ trọi cuối câu, sau 被 không có thành phần nào khác. Cách sửa: thêm bổ ngữ kết quả và 了, thành 摔坏了 (có thể chỉ thêm 了). Lý do: 被字句 phải nói rõ kết quả tác động lên chủ ngữ.",
+   "explanation_zh": "“被”字句动词后面要有补语或“了”。",
+   "tags": [
+    "被字句",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-012",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我被老师不批评。",
+   "correct_answer": "我没被老师批评。",
+   "accepted_answers": [
+    "我没有被老师批评。"
+   ],
+   "answer_sentence": "我没被老师批评。",
+   "pinyin": "wǒ méi bèi lǎo shī pī píng.",
+   "translation_vi": "Tôi không bị thầy giáo phê bình.",
+   "explanation_vi": "Lỗi: từ phủ định 不 đặt sau 被老师, trước động từ. Cách sửa: đưa phủ định lên trước 被 và dùng 没 vì việc đã xảy ra hoặc không xảy ra trong quá khứ: 我没被老师批评. Lý do: trong 被字句, từ phủ định đứng ngay trước 被.",
+   "explanation_zh": "否定词要放在“被”前面，用“没（有）”。",
+   "tags": [
+    "被字句",
+    "否定",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-013",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我的作业被老师收走了。"
+    },
+    {
+     "key": "B",
+     "text": "我的作业被收老师走了。"
+    },
+    {
+     "key": "C",
+     "text": "我的作业老师被收走了。"
+    },
+    {
+     "key": "D",
+     "text": "被老师我的作业收走了。"
+    }
+   ],
+   "correct_answer": "我的作业被老师收走了。",
+   "correct_key": "A",
+   "answer_sentence": "我的作业被老师收走了。",
+   "pinyin": "wǒ de zuò yè bèi lǎo shī shōu zǒu le.",
+   "translation_vi": "Bài tập của tôi bị thầy giáo thu đi rồi.",
+   "explanation_vi": "Đúng: 我的作业 (chịu tác động) + 被 + 老师 (tác nhân) + 收走了. Câu 1 đặt 被 sau 老师, câu 2 chen 老师 vào giữa 收 và 走, câu 3 đặt 被 lên đầu câu nên đều sai.",
+   "explanation_zh": "正确语序：受事者＋被＋施事者＋动词＋补语。",
+   "tags": [
+    "被字句",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-014",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我被没雨淋湿。"
+    },
+    {
+     "key": "B",
+     "text": "我被雨没淋湿。"
+    },
+    {
+     "key": "C",
+     "text": "我没被雨淋湿。"
+    },
+    {
+     "key": "D",
+     "text": "我没雨被淋湿。"
+    }
+   ],
+   "correct_answer": "我没被雨淋湿。",
+   "correct_key": "C",
+   "answer_sentence": "我没被雨淋湿。",
+   "pinyin": "wǒ méi bèi yǔ lín shī.",
+   "translation_vi": "Tôi không bị mưa làm ướt.",
+   "explanation_vi": "Từ phủ định 没 phải đứng ngay trước 被: 我没被雨淋湿. Ba câu còn lại đặt 没 sau 被, sau tác nhân hoặc làm đảo thứ tự 被 và 雨, đều sai.",
+   "explanation_zh": "否定词放在“被”前面。",
+   "tags": [
+    "被字句",
+    "否定",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-1-015",
+   "grammar_id": "3-1",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-070",
+    "o-3-071"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "被花风吹倒了。"
+    },
+    {
+     "key": "B",
+     "text": "花被风吹倒了。"
+    },
+    {
+     "key": "C",
+     "text": "花被风倒吹了。"
+    },
+    {
+     "key": "D",
+     "text": "花被吹风倒了。"
+    }
+   ],
+   "correct_answer": "花被风吹倒了。",
+   "correct_key": "B",
+   "answer_sentence": "花被风吹倒了。",
+   "pinyin": "huā bèi fēng chuī dào le.",
+   "translation_vi": "Hoa bị gió thổi đổ rồi.",
+   "explanation_vi": "Đúng: 花 + 被 + 风 + 吹倒 + 了, tác nhân 风 đứng ngay sau 被, bổ ngữ kết quả 倒 dính liền với động từ 吹. Câu 1 đặt 吹 trước 风, câu 2 tách 倒 khỏi 吹, câu 3 đặt 被 ở đầu câu nên đều sai.",
+   "explanation_zh": "“被”后面紧跟施事者，结果补语紧跟动词。",
+   "tags": [
+    "被字句",
+    "选正确句",
+    "结果补语"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

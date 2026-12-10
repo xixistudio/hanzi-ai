@@ -1,0 +1,649 @@
+{
+ "schema": 1,
+ "grammar_id": "3-3",
+ "grammar_source": "hsk-grammar",
+ "title": "如果……就……",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-017",
+  "o-3-022",
+  "o-3-030"
+ ],
+ "batch": 2,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-3-001",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "___你有时间，我们就去看电影。",
+   "options": [
+    {
+     "key": "A",
+     "text": "虽然"
+    },
+    {
+     "key": "B",
+     "text": "如果"
+    },
+    {
+     "key": "C",
+     "text": "但是"
+    },
+    {
+     "key": "D",
+     "text": "然后"
+    }
+   ],
+   "correct_answer": "如果",
+   "correct_key": "B",
+   "answer_sentence": "如果你有时间，我们就去看电影。",
+   "pinyin": "rú guǒ nǐ yǒu shí jiān, wǒ men jiù qù kàn diàn yǐng.",
+   "translation_vi": "Nếu bạn có thời gian thì chúng ta đi xem phim.",
+   "explanation_vi": "Vế đầu nêu điều kiện giả định (nếu bạn có thời gian), vế sau nêu kết quả bằng 就, nên dùng 如果. 虽然 (tuy) phải đi với 但是 và nêu sự chuyển ý; 但是 (nhưng) đứng ở vế sau, không mở đầu vế điều kiện; 然后 (sau đó) chỉ thứ tự hai việc, không nêu giả định.",
+   "explanation_zh": "“如果”引出假设条件，后面常用“就”。",
+   "tags": [
+    "如果就",
+    "关联词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-002",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "如果明天下雨，我们___在家休息。",
+   "options": [
+    {
+     "key": "A",
+     "text": "就"
+    },
+    {
+     "key": "B",
+     "text": "才"
+    },
+    {
+     "key": "C",
+     "text": "但"
+    },
+    {
+     "key": "D",
+     "text": "却"
+    }
+   ],
+   "correct_answer": "就",
+   "correct_key": "A",
+   "answer_sentence": "如果明天下雨，我们就在家休息。",
+   "pinyin": "rú guǒ míng tiān xià yǔ, wǒ men jiù zài jiā xiū xi.",
+   "translation_vi": "Nếu ngày mai trời mưa thì chúng tôi ở nhà nghỉ ngơi.",
+   "explanation_vi": "Vế sau của câu điều kiện 如果……就…… dùng 就 để nối với kết quả. 才 thường đi với 只有 hoặc diễn tả việc xảy ra muộn, không đi với 如果; 但 và 却 chỉ sự chuyển ý, không phù hợp với một kết quả thuận theo điều kiện.",
+   "explanation_zh": "“如果……，就……”表示假设和结果。",
+   "tags": [
+    "如果就",
+    "关联词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-003",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "如果你不舒服，___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "就去医院吧"
+    },
+    {
+     "key": "B",
+     "text": "但是去医院吧"
+    },
+    {
+     "key": "C",
+     "text": "所以去医院吧"
+    },
+    {
+     "key": "D",
+     "text": "因为去医院吧"
+    }
+   ],
+   "correct_answer": "就去医院吧",
+   "correct_key": "A",
+   "answer_sentence": "如果你不舒服，就去医院吧。",
+   "pinyin": "rú guǒ nǐ bù shū fú, jiù qù yī yuàn ba.",
+   "translation_vi": "Nếu bạn thấy không khỏe thì đi bệnh viện đi.",
+   "explanation_vi": "Sau vế điều kiện 如果你不舒服, vế kết quả hoặc lời đề nghị mở đầu bằng 就. 所以 chỉ kết quả của một nguyên nhân đã nêu, 但是 chỉ chuyển ý, 因为 nêu nguyên nhân; cả ba đều không tạo thành quan hệ điều kiện – kết quả với vế trước.",
+   "explanation_zh": "“如果……，就……”中，“就”引出结果或建议。",
+   "tags": [
+    "如果就",
+    "关联词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-004",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "下面哪个词可以代替“如果”？",
+   "options": [
+    {
+     "key": "A",
+     "text": "虽然"
+    },
+    {
+     "key": "B",
+     "text": "所以"
+    },
+    {
+     "key": "C",
+     "text": "因为"
+    },
+    {
+     "key": "D",
+     "text": "要是"
+    }
+   ],
+   "correct_answer": "要是",
+   "correct_key": "D",
+   "answer_sentence": "要是明天天气好，我们就去爬山。",
+   "pinyin": "yào shì míng tiān tiān qì hǎo, wǒ men jiù qù pá shān.",
+   "translation_vi": "Nếu ngày mai thời tiết đẹp thì chúng ta đi leo núi.",
+   "explanation_vi": "要是 có nghĩa tương tự 如果 (nếu), thường dùng trong khẩu ngữ. 所以 (cho nên) chỉ kết quả, 虽然 (tuy) chỉ sự nhượng bộ, 因为 (bởi vì) chỉ nguyên nhân, đều không mang nghĩa giả định.",
+   "explanation_zh": "“要是”和“如果”意思相近。",
+   "tags": [
+    "如果就",
+    "要是",
+    "同义"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-005",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "“如果你喜欢，我就买给你”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vì bạn thích nên tôi đã mua cho bạn"
+    },
+    {
+     "key": "B",
+     "text": "Bạn thích nên bạn tự mua"
+    },
+    {
+     "key": "C",
+     "text": "Tuy bạn thích nhưng tôi không mua"
+    },
+    {
+     "key": "D",
+     "text": "Nếu bạn thích thì tôi sẽ mua cho bạn"
+    }
+   ],
+   "correct_answer": "Nếu bạn thích thì tôi sẽ mua cho bạn",
+   "correct_key": "D",
+   "answer_sentence": "如果你喜欢，我就买给你。",
+   "pinyin": "rú guǒ nǐ xǐ huan, wǒ jiù mǎi gěi nǐ.",
+   "translation_vi": "Nếu bạn thích thì tôi sẽ mua cho bạn.",
+   "explanation_vi": "如果……就…… nêu một điều kiện chưa chắc xảy ra và kết quả đi kèm: nếu bạn thích thì tôi sẽ mua. Nó không phải nguyên nhân đã có (vì thích nên mua), cũng không phải sự chuyển ý (tuy thích nhưng không mua).",
+   "explanation_zh": "“如果”表示还没有确定的假设。",
+   "tags": [
+    "如果就",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-006",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "___你有问题，就问老师。",
+   "correct_answer": "如果",
+   "accepted_answers": [
+    "要是",
+    "假如"
+   ],
+   "answer_sentence": "如果你有问题，就问老师。",
+   "pinyin": "rú guǒ nǐ yǒu wèn tí, jiù wèn lǎo shī.",
+   "translation_vi": "Nếu bạn có câu hỏi thì hãy hỏi thầy cô.",
+   "explanation_vi": "Chỗ trống mở đầu vế điều kiện nên dùng 如果. Có thể thay bằng 要是 (khẩu ngữ) hoặc 假如 (trang trọng hơn).",
+   "explanation_zh": "用“如果”表示假设。",
+   "tags": [
+    "如果就"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-007",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "如果你饿了，___吃点东西吧。",
+   "correct_answer": "就",
+   "accepted_answers": [],
+   "answer_sentence": "如果你饿了，就吃点东西吧。",
+   "pinyin": "rú guǒ nǐ è le, jiù chī diǎn dōng xi ba.",
+   "translation_vi": "Nếu bạn đói thì ăn chút gì đi.",
+   "explanation_vi": "Vế sau của câu điều kiện dùng 就 để dẫn kết quả hoặc lời đề nghị: 就吃点东西吧.",
+   "explanation_zh": "后一分句用“就”。",
+   "tags": [
+    "如果就"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-008",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "___明天下雨，我___不去公园了。",
+   "correct_answer": [
+    "如果",
+    "就"
+   ],
+   "accepted_answers": [
+    [
+     "要是",
+     "就"
+    ],
+    [
+     "假如",
+     "就"
+    ]
+   ],
+   "answer_sentence": "如果明天下雨，我就不去公园了。",
+   "pinyin": "rú guǒ míng tiān xià yǔ, wǒ jiù bú qù gōng yuán le.",
+   "translation_vi": "Nếu ngày mai trời mưa thì tôi sẽ không đi công viên nữa.",
+   "explanation_vi": "Cặp quan hệ từ là 如果……就……. 如果 đứng đầu vế điều kiện; 就 đứng trước 不去 ở vế kết quả. 要是 hoặc 假如 cũng thay được cho 如果.",
+   "explanation_zh": "“如果……，就……”成对使用。",
+   "tags": [
+    "如果就"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-009",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "你",
+    "有",
+    "我家",
+    "如果",
+    "来",
+    "就",
+    "时间"
+   ],
+   "correct_answer": "如果你有时间，就来我家。",
+   "accepted_answers": [
+    "你如果有时间，就来我家。"
+   ],
+   "answer_sentence": "如果你有时间，就来我家。",
+   "pinyin": "rú guǒ nǐ yǒu shí jiān, jiù lái wǒ jiā.",
+   "translation_vi": "Nếu bạn có thời gian thì đến nhà tôi nhé.",
+   "explanation_vi": "Trật tự: 如果 + vế điều kiện, 就 + vế kết quả. 如果 có thể đứng trước hoặc sau chủ ngữ của vế đầu (如果你有时间 / 你如果有时间), còn 就 luôn đứng đầu vế sau.",
+   "explanation_zh": "“如果”放在条件分句里，“就”放在结果分句里。",
+   "tags": [
+    "如果就",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-010",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "就",
+    "公园",
+    "我们",
+    "好",
+    "去",
+    "天气",
+    "如果"
+   ],
+   "correct_answer": "如果天气好，我们就去公园。",
+   "accepted_answers": [],
+   "answer_sentence": "如果天气好，我们就去公园。",
+   "pinyin": "rú guǒ tiān qì hǎo, wǒ men jiù qù gōng yuán.",
+   "translation_vi": "Nếu thời tiết đẹp thì chúng ta đi công viên.",
+   "explanation_vi": "Vế điều kiện 如果天气好 đứng trước, vế kết quả 我们就去公园 đứng sau; 就 đặt giữa chủ ngữ 我们 và động từ 去.",
+   "explanation_zh": "条件在前，结果在后，“就”放在动词前。",
+   "tags": [
+    "如果就",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-011",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "如果天冷，我们才多穿衣服。",
+   "correct_answer": "如果天冷，我们就多穿衣服。",
+   "accepted_answers": [],
+   "answer_sentence": "如果天冷，我们就多穿衣服。",
+   "pinyin": "rú guǒ tiān lěng, wǒ men jiù duō chuān yī fu.",
+   "translation_vi": "Nếu trời lạnh thì chúng ta mặc thêm áo.",
+   "explanation_vi": "Lỗi: dùng 才 ở vế sau. Cách sửa: đổi 才 thành 就, được 如果天冷，我们就多穿衣服. Lý do: 如果 đi với 就 để nối điều kiện với kết quả; 才 nhấn mạnh điều kiện bắt buộc hoặc việc xảy ra muộn, không dùng trong cấu trúc này.",
+   "explanation_zh": "“如果”后面搭配“就”，不用“才”。",
+   "tags": [
+    "如果就",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-012",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "如果你想去，我们去就。",
+   "correct_answer": "如果你想去，我们就去。",
+   "accepted_answers": [],
+   "answer_sentence": "如果你想去，我们就去。",
+   "pinyin": "rú guǒ nǐ xiǎng qù, wǒ men jiù qù.",
+   "translation_vi": "Nếu bạn muốn đi thì chúng ta đi.",
+   "explanation_vi": "Lỗi: 就 đặt ở cuối câu. Cách sửa: chuyển 就 lên trước động từ, thành 我们就去. Lý do: 就 là phó từ, phải đứng sau chủ ngữ và trước động từ.",
+   "explanation_zh": "“就”是副词，要放在动词前面。",
+   "tags": [
+    "如果就",
+    "纠错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-013",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "不下雨如果，我们就去打球。"
+    },
+    {
+     "key": "B",
+     "text": "如果不下雨，我们但是去打球。"
+    },
+    {
+     "key": "C",
+     "text": "如果不下雨，我们所以去打球。"
+    },
+    {
+     "key": "D",
+     "text": "如果不下雨，我们就去打球。"
+    }
+   ],
+   "correct_answer": "如果不下雨，我们就去打球。",
+   "correct_key": "D",
+   "answer_sentence": "如果不下雨，我们就去打球。",
+   "pinyin": "rú guǒ bú xià yǔ, wǒ men jiù qù dǎ qiú.",
+   "translation_vi": "Nếu không mưa thì chúng ta đi đánh bóng.",
+   "explanation_vi": "Câu đúng dùng cặp 如果……就……. Câu 1 dùng 但是 (chuyển ý) ở vị trí kết quả, câu 2 dùng 所以 vốn nối kết quả của một nguyên nhân đã nêu, câu 3 để 如果 ở cuối vế đầu, sai vị trí vì 如果 phải đứng đầu vế điều kiện hoặc ngay sau chủ ngữ.",
+   "explanation_zh": "“如果……，就……”是固定搭配。",
+   "tags": [
+    "如果就",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-014",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "如果你累了，就休息一会儿。"
+    },
+    {
+     "key": "B",
+     "text": "如果你累了，却休息一会儿。"
+    },
+    {
+     "key": "C",
+     "text": "如果你累了，但是休息一会儿。"
+    },
+    {
+     "key": "D",
+     "text": "你累了如果，就休息一会儿。"
+    }
+   ],
+   "correct_answer": "如果你累了，就休息一会儿。",
+   "correct_key": "A",
+   "answer_sentence": "如果你累了，就休息一会儿。",
+   "pinyin": "rú guǒ nǐ lèi le, jiù xiū xi yí huì er.",
+   "translation_vi": "Nếu bạn mệt thì nghỉ một lát.",
+   "explanation_vi": "Câu đúng là 如果你累了，就休息一会儿. Câu 1 và 2 dùng 却 / 但是 (chuyển ý) nên vế sau không nối được với điều kiện; câu 3 đặt 如果 ở cuối vế đầu, sai vị trí vì 如果 phải đứng trước hoặc ngay sau chủ ngữ.",
+   "explanation_zh": "“如果”要放在条件分句的前面。",
+   "tags": [
+    "如果就",
+    "选正确句",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-3-015",
+   "grammar_id": "3-3",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017",
+    "o-3-022",
+    "o-3-030"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "明天下雨，我们就在家如果看电影。"
+    },
+    {
+     "key": "B",
+     "text": "如果明天下雨，我们但是在家看电影。"
+    },
+    {
+     "key": "C",
+     "text": "如果明天下雨，我们所以在家看电影。"
+    },
+    {
+     "key": "D",
+     "text": "如果明天下雨，我们就在家看电影。"
+    }
+   ],
+   "correct_answer": "如果明天下雨，我们就在家看电影。",
+   "correct_key": "D",
+   "answer_sentence": "如果明天下雨，我们就在家看电影。",
+   "pinyin": "rú guǒ míng tiān xià yǔ, wǒ men jiù zài jiā kàn diàn yǐng.",
+   "translation_vi": "Nếu ngày mai trời mưa thì chúng ta ở nhà xem phim.",
+   "explanation_vi": "Đúng: 如果 mở đầu vế điều kiện, 就 đứng trước động từ ở vế kết quả. Câu 1 dùng 但是 chuyển ý, câu 2 để 如果 chen giữa vế sau, câu 3 dùng 所以 vốn nối kết quả của một nguyên nhân đã nêu.",
+   "explanation_zh": "假设句：如果在前，就在后。",
+   "tags": [
+    "如果就",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}
