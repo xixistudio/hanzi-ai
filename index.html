@@ -3656,6 +3656,7 @@ main>section,body.wide main>section{max-width:none!important}
 #review .rv-dash{display:flex;flex-direction:column;gap:16px}
 #review .rv-dash[hidden]{display:none}
 #review .rvn .rvn-hold{display:none}
+#review .rvn .x-scr.x-on .x-cheer p{font-family:var(--ff)!important;font-style:normal!important;font-weight:800;font-size:17px;letter-spacing:.005em}
 #review .rvn .x-gp[data-go]{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;gap:12px;align-items:center;margin-top:8px;color:var(--ink)}
 
 /* ===== hết Ôn luyện v2 ===== */
@@ -4258,7 +4259,7 @@ document.querySelectorAll('.rv-mode').forEach(b=>b.onclick=()=>{
 (function(){const R=document.getElementById('review'),V=R.querySelector('.rvn');
 function show(k){V.dataset.screen=k;R.dataset.rvt=k;V.querySelectorAll('.x-tab').forEach(t=>t.setAttribute('aria-selected',String(t.dataset.k===k)));V.querySelectorAll('.x-scr').forEach(m=>m.classList.toggle('x-on',m.classList.contains('x-'+k)))}
 V.querySelectorAll('.x-tab').forEach(t=>t.addEventListener('click',()=>show(t.dataset.k)));
-V.querySelectorAll('.x-mode[data-m]').forEach(b=>b.addEventListener('click',()=>{V.querySelectorAll('.x-mode[data-m]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const s=$('#rmode');s.value=b.dataset.m;s.dispatchEvent(new Event('change'))}));
+V.querySelectorAll('.x-mode[data-m]').forEach(b=>b.addEventListener('click',()=>{V.querySelectorAll('.x-mode[data-m]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const s=$('#rmode');s.value=b.dataset.m;s.dispatchEvent(new Event('change'));$('#rstart').click()}));
 V.querySelectorAll('.x-gp[data-go]').forEach(b=>b.addEventListener('click',()=>{const t=document.querySelector('#tabs [data-t="grammar"]');if(t)t.click();setTimeout(()=>{const g=document.querySelector('#gseg [data-g="'+b.dataset.go+'"]');if(g)g.click()},60)}));
 })();
 rpanel();
