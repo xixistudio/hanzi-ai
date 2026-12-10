@@ -1,0 +1,616 @@
+{
+ "schema": 1,
+ "grammar_id": "3-10",
+ "grammar_source": "hsk-grammar",
+ "title": "才 (mới, muộn)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-018",
+  "o-3-022"
+ ],
+ "batch": 3,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-10-001",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "已经十点了，他___起床。",
+   "options": [
+    {
+     "key": "A",
+     "text": "才"
+    },
+    {
+     "key": "B",
+     "text": "一共"
+    },
+    {
+     "key": "C",
+     "text": "就"
+    },
+    {
+     "key": "D",
+     "text": "一边"
+    }
+   ],
+   "correct_answer": "才",
+   "correct_key": "A",
+   "answer_sentence": "已经十点了，他才起床。",
+   "pinyin": "yǐ jīng shí diǎn le, tā cái qǐ chuáng.",
+   "translation_vi": "Đã mười giờ rồi mà anh ấy mới dậy.",
+   "explanation_vi": "已经十点了 cho thấy đã muộn, nên việc dậy xảy ra muộn hơn mong đợi, dùng 才. 就 diễn tả việc xảy ra sớm hoặc thuận lợi nên mâu thuẫn với 已经十点; 一共 chỉ tổng số và 一边 phải đi cặp, nên không hợp.",
+   "explanation_zh": "“才”表示事情发生得晚。",
+   "tags": [
+    "才",
+    "晚"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-002",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这本书___五块钱，真便宜。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一直"
+    },
+    {
+     "key": "B",
+     "text": "一起"
+    },
+    {
+     "key": "C",
+     "text": "一边"
+    },
+    {
+     "key": "D",
+     "text": "才"
+    }
+   ],
+   "correct_answer": "才",
+   "correct_key": "D",
+   "answer_sentence": "这本书才五块钱，真便宜。",
+   "pinyin": "zhè běn shū cái wǔ kuài qián, zhēn pián yi.",
+   "translation_vi": "Cuốn sách này mới có năm đồng, rẻ thật.",
+   "explanation_vi": "才 đặt trước số lượng để nhấn là ít hơn mong đợi: 才五块钱. 一直 chỉ sự liên tục, 一起 chỉ cùng nhau, 一边 phải đi thành cặp, đều không đứng được trước số tiền.",
+   "explanation_zh": "“才＋数量”表示数量少。",
+   "tags": [
+    "才",
+    "数量"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-003",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“他十点才起床”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mười giờ anh ấy mới dậy (muộn)"
+    },
+    {
+     "key": "B",
+     "text": "Anh ấy không dậy lúc mười giờ"
+    },
+    {
+     "key": "C",
+     "text": "Anh ấy dậy lúc mười giờ rồi lại ngủ"
+    },
+    {
+     "key": "D",
+     "text": "Mười giờ anh ấy đã dậy rồi"
+    }
+   ],
+   "correct_answer": "Mười giờ anh ấy mới dậy (muộn)",
+   "correct_key": "A",
+   "answer_sentence": "他十点才起床。",
+   "pinyin": "tā shí diǎn cái qǐ chuáng.",
+   "translation_vi": "Mười giờ anh ấy mới dậy.",
+   "explanation_vi": "才 sau thời điểm nhấn mạnh việc xảy ra muộn: mười giờ mới dậy. Nghĩa “đã dậy rồi” là của 就, câu không nói ngủ lại và cũng không phủ định việc dậy.",
+   "explanation_zh": "“时间＋才＋动词”表示动作发生得晚。",
+   "tags": [
+    "才",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-004",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "我六点___起床了，你怎么还在睡？",
+   "options": [
+    {
+     "key": "A",
+     "text": "一共"
+    },
+    {
+     "key": "B",
+     "text": "才"
+    },
+    {
+     "key": "C",
+     "text": "一直"
+    },
+    {
+     "key": "D",
+     "text": "就"
+    }
+   ],
+   "correct_answer": "就",
+   "correct_key": "D",
+   "answer_sentence": "我六点就起床了，你怎么还在睡？",
+   "pinyin": "wǒ liù diǎn jiù qǐ chuáng le, nǐ zěn me hái zài shuì?",
+   "translation_vi": "Sáu giờ tôi đã dậy rồi, sao bạn vẫn còn ngủ?",
+   "explanation_vi": "Sáu giờ là sớm, nên việc dậy xảy ra sớm dùng 就. 才 diễn tả muộn nên mâu thuẫn với 怎么还在睡; 一直 chỉ liên tục, 一共 chỉ tổng số, đều không hợp.",
+   "explanation_zh": "“就”表示动作发生得早。",
+   "tags": [
+    "才",
+    "就",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-005",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "我找了很久，___找到那本书。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一起"
+    },
+    {
+     "key": "B",
+     "text": "才"
+    },
+    {
+     "key": "C",
+     "text": "一直"
+    },
+    {
+     "key": "D",
+     "text": "一共"
+    }
+   ],
+   "correct_answer": "才",
+   "correct_key": "B",
+   "answer_sentence": "我找了很久，才找到那本书。",
+   "pinyin": "wǒ zhǎo le hěn jiǔ, cái zhǎo dào nà běn shū.",
+   "translation_vi": "Tôi tìm rất lâu mới tìm thấy cuốn sách đó.",
+   "explanation_vi": "找了很久 cho thấy phải mất nhiều thời gian, kết quả đến muộn nên dùng 才. 一直 chỉ liên tục, 一共 chỉ tổng số, 一起 chỉ cùng nhau, đều không diễn tả việc đến muộn.",
+   "explanation_zh": "“才”表示经过一段时间后事情才发生。",
+   "tags": [
+    "才",
+    "晚"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-006",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "十二点了，他___起床。",
+   "correct_answer": "才",
+   "accepted_answers": [],
+   "answer_sentence": "十二点了，他才起床。",
+   "pinyin": "shí èr diǎn le, tā cái qǐ chuáng.",
+   "translation_vi": "Mười hai giờ rồi, anh ấy mới dậy.",
+   "explanation_vi": "Đã mười hai giờ mà mới dậy là muộn hơn thường lệ, nên điền 才 đặt trước động từ 起床 để nhấn mạnh việc xảy ra muộn.",
+   "explanation_zh": "“才”表示晚。",
+   "tags": [
+    "才"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-007",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我早上五点___起床了，现在觉得很困。",
+   "correct_answer": "就",
+   "accepted_answers": [],
+   "answer_sentence": "我早上五点就起床了，现在觉得很困。",
+   "pinyin": "wǒ zǎo shang wǔ diǎn jiù qǐ chuáng le, xiàn zài jué de hěn kùn.",
+   "translation_vi": "Năm giờ sáng tôi đã dậy rồi, bây giờ thấy rất buồn ngủ.",
+   "explanation_vi": "Dậy lúc năm giờ sáng là rất sớm nên dùng 就 để nhấn mạnh việc xảy ra sớm, và đó cũng là lý do hiện giờ thấy buồn ngủ.",
+   "explanation_zh": "“就”表示早。",
+   "tags": [
+    "就",
+    "才",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-008",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "等了三个小时，他___来。",
+   "correct_answer": "才",
+   "accepted_answers": [],
+   "answer_sentence": "等了三个小时，他才来。",
+   "pinyin": "děng le sān gè xiǎo shí, tā cái lái.",
+   "translation_vi": "Chờ ba tiếng, anh ấy mới đến.",
+   "explanation_vi": "Chờ ba tiếng rồi mới đến là việc xảy ra muộn nên dùng 才 trước 来.",
+   "explanation_zh": "“才”强调时间长、来得晚。",
+   "tags": [
+    "才"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-009",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "才",
+    "到",
+    "我",
+    "八点",
+    "学校"
+   ],
+   "correct_answer": "我八点才到学校。",
+   "accepted_answers": [],
+   "answer_sentence": "我八点才到学校。",
+   "pinyin": "wǒ bā diǎn cái dào xué xiào.",
+   "translation_vi": "Tám giờ tôi mới đến trường.",
+   "explanation_vi": "Trật tự: chủ ngữ + thời điểm + 才 + động từ + nơi chốn. 才 đứng sau từ chỉ thời gian.",
+   "explanation_zh": "时间词＋才＋动词。",
+   "tags": [
+    "才",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-010",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "到",
+    "北京",
+    "才",
+    "昨天",
+    "她"
+   ],
+   "correct_answer": "她昨天才到北京。",
+   "accepted_answers": [],
+   "answer_sentence": "她昨天才到北京。",
+   "pinyin": "tā zuó tiān cái dào běi jīng.",
+   "translation_vi": "Hôm qua cô ấy mới đến Bắc Kinh.",
+   "explanation_vi": "Trật tự: chủ ngữ + 昨天 + 才 + 到 + địa điểm. 才 đứng ngay sau từ chỉ thời gian.",
+   "explanation_zh": "“才”放在时间词后、动词前。",
+   "tags": [
+    "才",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-011",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "已经十二点了，他就起床。",
+   "correct_answer": "已经十二点了，他才起床。",
+   "accepted_answers": [],
+   "answer_sentence": "已经十二点了，他才起床。",
+   "pinyin": "yǐ jīng shí èr diǎn le, tā cái qǐ chuáng.",
+   "translation_vi": "Đã mười hai giờ rồi mà anh ấy mới dậy.",
+   "explanation_vi": "Lỗi: dùng 就 trong ngữ cảnh đã muộn. Cách sửa: đổi 就 thành 才. Lý do: 已经十二点了 nhấn mạnh đã muộn, việc dậy xảy ra muộn thì dùng 才; 就 dùng cho việc xảy ra sớm.",
+   "explanation_zh": "“已经……了”后面表示晚，要用“才”。",
+   "tags": [
+    "才",
+    "就",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-012",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "他七点才起床，所以很早到学校。",
+   "correct_answer": "他七点就起床，所以很早到学校。",
+   "accepted_answers": [
+    "他七点就起床了，所以很早到学校。"
+   ],
+   "answer_sentence": "他七点就起床，所以很早到学校。",
+   "pinyin": "tā qī diǎn jiù qǐ chuáng, suǒ yǐ hěn zǎo dào xué xiào.",
+   "translation_vi": "Bảy giờ anh ấy đã dậy nên đến trường rất sớm.",
+   "explanation_vi": "Lỗi: dùng 才 trong khi câu nói đến trường rất sớm. Cách sửa: đổi 才 thành 就. Lý do: vế sau 很早到学校 cho thấy việc dậy xảy ra sớm, nên dùng 就 chỉ việc xảy ra sớm.",
+   "explanation_zh": "“就”表示早，“才”表示晚。",
+   "tags": [
+    "才",
+    "就",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-013",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他十二点才回家。"
+    },
+    {
+     "key": "B",
+     "text": "才他十二点回家。"
+    },
+    {
+     "key": "C",
+     "text": "他十二才点回家。"
+    },
+    {
+     "key": "D",
+     "text": "他回家十二点才。"
+    }
+   ],
+   "correct_answer": "他十二点才回家。",
+   "correct_key": "A",
+   "answer_sentence": "他十二点才回家。",
+   "pinyin": "tā shí èr diǎn cái huí jiā.",
+   "translation_vi": "Mười hai giờ anh ấy mới về nhà.",
+   "explanation_vi": "Đúng: chủ ngữ + thời điểm + 才 + động từ. Câu 1 đặt thời điểm và 才 sau động từ, câu 2 đặt 才 ở đầu câu, câu 3 chen 才 vào giữa số và chữ 点 nên đều sai.",
+   "explanation_zh": "“才”在时间词后面。",
+   "tags": [
+    "才",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-014",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "昨天我知道这件事才。"
+    },
+    {
+     "key": "B",
+     "text": "我才昨天这件事知道。"
+    },
+    {
+     "key": "C",
+     "text": "我昨天知道才这件事。"
+    },
+    {
+     "key": "D",
+     "text": "我昨天才知道这件事。"
+    }
+   ],
+   "correct_answer": "我昨天才知道这件事。",
+   "correct_key": "D",
+   "answer_sentence": "我昨天才知道这件事。",
+   "pinyin": "wǒ zuó tiān cái zhī dào zhè jiàn shì.",
+   "translation_vi": "Hôm qua tôi mới biết chuyện này.",
+   "explanation_vi": "Đúng: 昨天 + 才 + 知道. Câu 1 chen 才 vào giữa 知道 và 这件事, câu 2 đảo trật tự các thành phần, câu 3 đặt 才 ở cuối câu nên đều sai.",
+   "explanation_zh": "“才”放在动词前。",
+   "tags": [
+    "才",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-10-015",
+   "grammar_id": "3-10",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018",
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我二十岁开始才学汉语。"
+    },
+    {
+     "key": "B",
+     "text": "我才二十岁开始学汉语了。"
+    },
+    {
+     "key": "C",
+     "text": "我二十岁才开始学汉语。"
+    },
+    {
+     "key": "D",
+     "text": "我二十岁开始学汉语才。"
+    }
+   ],
+   "correct_answer": "我二十岁才开始学汉语。",
+   "correct_key": "C",
+   "answer_sentence": "我二十岁才开始学汉语。",
+   "pinyin": "wǒ èr shí suì cái kāi shǐ xué hàn yǔ.",
+   "translation_vi": "Hai mươi tuổi tôi mới bắt đầu học tiếng Trung.",
+   "explanation_vi": "Đúng: 二十岁 + 才 + 开始学汉语, nhấn mạnh bắt đầu khá muộn. Câu 1 đặt 才 sau 开始, câu 2 đặt 才 trước 二十岁 làm đổi nghĩa thành “mới hai mươi tuổi” và thêm 了 không hợp, câu 3 đặt 才 ở cuối câu.",
+   "explanation_zh": "“才”放在表示时间的词语之后。",
+   "tags": [
+    "才",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

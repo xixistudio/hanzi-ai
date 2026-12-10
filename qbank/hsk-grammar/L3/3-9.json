@@ -1,0 +1,596 @@
+{
+ "schema": 1,
+ "grammar_id": "3-9",
+ "grammar_source": "hsk-grammar",
+ "title": "终于 (cuối cùng cũng)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-022"
+ ],
+ "batch": 3,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-9-001",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "等了很久，公共汽车___来了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "终于"
+    },
+    {
+     "key": "B",
+     "text": "总是"
+    },
+    {
+     "key": "C",
+     "text": "一共"
+    },
+    {
+     "key": "D",
+     "text": "一直"
+    }
+   ],
+   "correct_answer": "终于",
+   "correct_key": "A",
+   "answer_sentence": "等了很久，公共汽车终于来了。",
+   "pinyin": "děng le hěn jiǔ, gōng gòng qì chē zhōng yú lái le.",
+   "translation_vi": "Chờ lâu lắm, cuối cùng xe buýt cũng đến.",
+   "explanation_vi": "Việc mong đợi sau thời gian chờ đã xảy ra nên dùng 终于 (cuối cùng cũng). 一直 chỉ sự liên tục không gián đoạn, 总是 chỉ lặp lại nhiều lần, 一共 chỉ tổng số; không cái nào diễn tả kết quả sau chờ đợi.",
+   "explanation_zh": "“终于”表示等待或努力之后，期待的事发生了。",
+   "tags": [
+    "终于",
+    "结果"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-002",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "他努力了三年，___考上了大学。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一边"
+    },
+    {
+     "key": "B",
+     "text": "一共"
+    },
+    {
+     "key": "C",
+     "text": "刚才"
+    },
+    {
+     "key": "D",
+     "text": "终于"
+    }
+   ],
+   "correct_answer": "终于",
+   "correct_key": "D",
+   "answer_sentence": "他努力了三年，终于考上了大学。",
+   "pinyin": "tā nǔ lì le sān nián, zhōng yú kǎo shàng le dà xué.",
+   "translation_vi": "Anh ấy cố gắng ba năm, cuối cùng đã đỗ đại học.",
+   "explanation_vi": "Sau ba năm nỗ lực, kết quả mong muốn đã đến nên dùng 终于. 刚才 chỉ lúc vừa qua, 一共 chỉ tổng số, 一边 phải đi cặp 一边……一边……, đều không hợp.",
+   "explanation_zh": "“终于”表示经过努力，最后实现了。",
+   "tags": [
+    "终于",
+    "结果"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-003",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“我终于找到工作了”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tôi vừa mới bắt đầu tìm việc"
+    },
+    {
+     "key": "B",
+     "text": "Cuối cùng tôi cũng tìm được việc"
+    },
+    {
+     "key": "C",
+     "text": "Tôi tìm việc suốt mà chưa thấy"
+    },
+    {
+     "key": "D",
+     "text": "Tôi không muốn tìm việc"
+    }
+   ],
+   "correct_answer": "Cuối cùng tôi cũng tìm được việc",
+   "correct_key": "B",
+   "answer_sentence": "我终于找到工作了。",
+   "pinyin": "wǒ zhōng yú zhǎo dào gōng zuò le.",
+   "translation_vi": "Cuối cùng tôi cũng tìm được việc rồi.",
+   "explanation_vi": "终于……了 diễn tả điều mong đợi cuối cùng đã xảy ra sau một quá trình. Câu không nói mới bắt đầu, không nói không muốn, và không nói là chưa tìm được.",
+   "explanation_zh": "“终于……了”表示等了很久的事发生了。",
+   "tags": [
+    "终于",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-004",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "问题___解决了，大家都很高兴。",
+   "options": [
+    {
+     "key": "A",
+     "text": "总是"
+    },
+    {
+     "key": "B",
+     "text": "一边"
+    },
+    {
+     "key": "C",
+     "text": "一直"
+    },
+    {
+     "key": "D",
+     "text": "终于"
+    }
+   ],
+   "correct_answer": "终于",
+   "correct_key": "D",
+   "answer_sentence": "问题终于解决了，大家都很高兴。",
+   "pinyin": "wèn tí zhōng yú jiě jué le, dà jiā dōu hěn gāo xìng.",
+   "translation_vi": "Vấn đề cuối cùng đã được giải quyết, mọi người đều rất vui.",
+   "explanation_vi": "Vế sau 大家都很高兴 cho thấy một kết quả mong đợi đã đến, nên dùng 终于. 一直 và 总是 diễn tả sự kéo dài hoặc lặp lại chứ không phải kết quả cuối cùng, 一边 thì phải đi thành cặp.",
+   "explanation_zh": "“终于”表示期待的结果出现了。",
+   "tags": [
+    "终于",
+    "结果"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-005",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "她___找到了丢了三天的手机。",
+   "options": [
+    {
+     "key": "A",
+     "text": "终于"
+    },
+    {
+     "key": "B",
+     "text": "总是"
+    },
+    {
+     "key": "C",
+     "text": "一直"
+    },
+    {
+     "key": "D",
+     "text": "一起"
+    }
+   ],
+   "correct_answer": "终于",
+   "correct_key": "A",
+   "answer_sentence": "她终于找到了丢了三天的手机。",
+   "pinyin": "tā zhōng yú zhǎo dào le diū le sān tiān de shǒu jī.",
+   "translation_vi": "Cuối cùng cô ấy cũng tìm được chiếc điện thoại mất ba ngày.",
+   "explanation_vi": "Điện thoại bị mất ba ngày rồi mới tìm thấy, đúng ý mong đợi nên dùng 终于. 一直 (liên tục), 总是 (luôn luôn) và 一起 (cùng nhau) không diễn tả kết quả đạt được sau chờ đợi.",
+   "explanation_zh": "“终于”表示等了很久才实现。",
+   "tags": [
+    "终于",
+    "结果"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-006",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "等了两个小时，他___来了。",
+   "correct_answer": "终于",
+   "accepted_answers": [],
+   "answer_sentence": "等了两个小时，他终于来了。",
+   "pinyin": "děng le liǎng gè xiǎo shí, tā zhōng yú lái le.",
+   "translation_vi": "Chờ hai tiếng, cuối cùng anh ấy cũng đến.",
+   "explanation_vi": "Chờ rất lâu rồi người mong đợi mới đến nên dùng 终于 trước 来了.",
+   "explanation_zh": "“终于”表示盼了很久的事发生。",
+   "tags": [
+    "终于"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-007",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我___完成作业了，可以去玩游戏了。",
+   "correct_answer": "终于",
+   "accepted_answers": [],
+   "answer_sentence": "我终于完成作业了，可以去玩游戏了。",
+   "pinyin": "wǒ zhōng yú wán chéng zuò yè le, kě yǐ qù wán yóu xì le.",
+   "translation_vi": "Cuối cùng tôi cũng làm xong bài tập, có thể chơi game rồi.",
+   "explanation_vi": "Hoàn thành bài tập là điều mong chờ nên dùng 终于; câu thường kết thúc bằng 了.",
+   "explanation_zh": "“终于……了”常一起使用。",
+   "tags": [
+    "终于"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-008",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "经过努力，她___成功了。",
+   "correct_answer": "终于",
+   "accepted_answers": [],
+   "answer_sentence": "经过努力，她终于成功了。",
+   "pinyin": "jīng guò nǔ lì, tā zhōng yú chéng gōng le.",
+   "translation_vi": "Sau nỗ lực, cuối cùng cô ấy đã thành công.",
+   "explanation_vi": "经过努力 (qua nỗ lực) dẫn tới kết quả cuối cùng là thành công, nên dùng 终于 trước 成功.",
+   "explanation_zh": "“终于”表示经过过程后达到结果。",
+   "tags": [
+    "终于"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-009",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "了",
+    "终于",
+    "停",
+    "雨"
+   ],
+   "correct_answer": "雨终于停了。",
+   "accepted_answers": [],
+   "answer_sentence": "雨终于停了。",
+   "pinyin": "yǔ zhōng yú tíng le.",
+   "translation_vi": "Mưa cuối cùng cũng tạnh rồi.",
+   "explanation_vi": "Trật tự: chủ ngữ + 终于 + động từ + 了. 终于 đứng ngay trước động từ.",
+   "explanation_zh": "主语＋终于＋动词＋了。",
+   "tags": [
+    "终于",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-010",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "到",
+    "终于",
+    "火车",
+    "了",
+    "北京"
+   ],
+   "correct_answer": "火车终于到北京了。",
+   "accepted_answers": [],
+   "answer_sentence": "火车终于到北京了。",
+   "pinyin": "huǒ chē zhōng yú dào běi jīng le.",
+   "translation_vi": "Tàu cuối cùng cũng đến Bắc Kinh.",
+   "explanation_vi": "Trật tự: chủ ngữ + 终于 + 到 + địa điểm + 了. 终于 đứng trước động từ 到.",
+   "explanation_zh": "“终于”放在动词前面。",
+   "tags": [
+    "终于",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-011",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "作业我写完终于了。",
+   "correct_answer": "我终于写完作业了。",
+   "accepted_answers": [],
+   "answer_sentence": "我终于写完作业了。",
+   "pinyin": "wǒ zhōng yú xiě wán zuò yè le.",
+   "translation_vi": "Cuối cùng tôi cũng viết xong bài tập.",
+   "explanation_vi": "Lỗi: 终于 đặt gần cuối câu và tân ngữ 作业 đứng đầu. Cách sửa: đưa 终于 lên trước động từ 写完, thành 我终于写完作业了. Lý do: 终于 là phó từ, đứng trước động từ.",
+   "explanation_zh": "“终于”是副词，要放在动词前面。",
+   "tags": [
+    "终于",
+    "纠错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-012",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我终于每天去学校。",
+   "correct_answer": "我终于去学校了。",
+   "accepted_answers": [
+    "我终于到学校了。"
+   ],
+   "answer_sentence": "我终于去学校了。",
+   "pinyin": "wǒ zhōng yú qù xué xiào le.",
+   "translation_vi": "Cuối cùng tôi cũng đến trường rồi.",
+   "explanation_vi": "Lỗi: 终于 diễn tả một việc đã xảy ra sau chờ đợi, nhưng 每天 (mỗi ngày) lại chỉ thói quen lặp lại. Cách sửa: bỏ 每天 và thêm 了, thành 我终于去学校了. Lý do: 终于 không đi với thói quen lặp lại.",
+   "explanation_zh": "“终于”不用于经常性的动作。",
+   "tags": [
+    "终于",
+    "纠错",
+    "搭配限制"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-013",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他终于回家了。"
+    },
+    {
+     "key": "B",
+     "text": "他回家终于了。"
+    },
+    {
+     "key": "C",
+     "text": "他终于了回家。"
+    },
+    {
+     "key": "D",
+     "text": "他回终于家了。"
+    }
+   ],
+   "correct_answer": "他终于回家了。",
+   "correct_key": "A",
+   "answer_sentence": "他终于回家了。",
+   "pinyin": "tā zhōng yú huí jiā le.",
+   "translation_vi": "Cuối cùng anh ấy đã về nhà.",
+   "explanation_vi": "Đúng: chủ ngữ + 终于 + động từ + 了. Câu 1 chen 终于 giữa 回 và 家, câu 2 đặt 了 trước động từ, câu 3 đặt 终于 sau 回家 nên đều sai.",
+   "explanation_zh": "“终于”在动词前，“了”在动词后。",
+   "tags": [
+    "终于",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-014",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "终于我们队了赢。"
+    },
+    {
+     "key": "B",
+     "text": "我们队赢终于了。"
+    },
+    {
+     "key": "C",
+     "text": "我们队终于赢了。"
+    },
+    {
+     "key": "D",
+     "text": "我们终于队赢了。"
+    }
+   ],
+   "correct_answer": "我们队终于赢了。",
+   "correct_key": "C",
+   "answer_sentence": "我们队终于赢了。",
+   "pinyin": "wǒ men duì zhōng yú yíng le.",
+   "translation_vi": "Cuối cùng đội chúng tôi đã thắng.",
+   "explanation_vi": "Đúng: 我们队 + 终于 + 赢了. Câu 1 đặt 终于 sau động từ, câu 2 chen 终于 vào giữa 我们 và 队, câu 3 đặt 了 sai chỗ nên đều sai.",
+   "explanation_zh": "“终于”放在谓语动词前。",
+   "tags": [
+    "终于",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-9-015",
+   "grammar_id": "3-9",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-022"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "等了一个小时，终于车了来。"
+    },
+    {
+     "key": "B",
+     "text": "等了一个小时，车来终于了。"
+    },
+    {
+     "key": "C",
+     "text": "等了一个小时，车终于来了。"
+    },
+    {
+     "key": "D",
+     "text": "等了一个小时，车终于了来。"
+    }
+   ],
+   "correct_answer": "等了一个小时，车终于来了。",
+   "correct_key": "C",
+   "answer_sentence": "等了一个小时，车终于来了。",
+   "pinyin": "děng le yí gè xiǎo shí, chē zhōng yú lái le.",
+   "translation_vi": "Chờ một tiếng, cuối cùng xe cũng đến.",
+   "explanation_vi": "Đúng: 车 + 终于 + 来了. Các câu còn lại đảo 终于 và 了 hoặc đặt sai vị trí so với động từ 来 nên không đúng ngữ pháp.",
+   "explanation_zh": "“终于来了”的顺序是固定的。",
+   "tags": [
+    "终于",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

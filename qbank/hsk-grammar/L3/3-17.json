@@ -1,0 +1,594 @@
+{
+ "schema": 1,
+ "grammar_id": "3-17",
+ "grammar_source": "hsk-grammar",
+ "title": "没有 (so sánh không bằng)",
+ "hsk20_level": "3",
+ "hsk30_level": "2",
+ "official_ids": [
+  "o-2-063"
+ ],
+ "batch": 4,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-17-001",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "今年___去年冷。",
+   "options": [
+    {
+     "key": "A",
+     "text": "别"
+    },
+    {
+     "key": "B",
+     "text": "不是"
+    },
+    {
+     "key": "C",
+     "text": "没有"
+    },
+    {
+     "key": "D",
+     "text": "不有"
+    }
+   ],
+   "correct_answer": "没有",
+   "correct_key": "C",
+   "answer_sentence": "今年没有去年冷。",
+   "pinyin": "jīn nián méi yǒu qù nián lěng.",
+   "translation_vi": "Năm nay không lạnh bằng năm ngoái.",
+   "explanation_vi": "A 没有 B + tính từ diễn tả A không bằng B. 不是 dùng để khẳng định bản chất (是 + danh từ), 不有 không phải cách nói, 别 dùng trong câu cầu khiến; đều không thể so sánh hơn kém.",
+   "explanation_zh": "“A没有B＋形容词”表示A不如B。",
+   "tags": [
+    "没有",
+    "比较"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-002",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "我没有他那么___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "很忙"
+    },
+    {
+     "key": "B",
+     "text": "忙"
+    },
+    {
+     "key": "C",
+     "text": "非常忙"
+    },
+    {
+     "key": "D",
+     "text": "忙了"
+    }
+   ],
+   "correct_answer": "忙",
+   "correct_key": "B",
+   "answer_sentence": "我没有他那么忙。",
+   "pinyin": "wǒ méi yǒu tā nà me máng.",
+   "translation_vi": "Tôi không bận bằng anh ấy.",
+   "explanation_vi": "Sau 没有……那么 chỉ đặt tính từ trần: 那么忙. Thêm 很 hoặc 非常 làm thừa mức độ vì 那么 đã chỉ mức độ; 忙了 thêm 了 không hợp với cấu trúc so sánh phủ định này.",
+   "explanation_zh": "“没有……那么”后面直接接形容词。",
+   "tags": [
+    "没有",
+    "那么"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-003",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“他没有我高”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Anh ấy không cao bằng tôi"
+    },
+    {
+     "key": "B",
+     "text": "Anh ấy cao hơn tôi"
+    },
+    {
+     "key": "C",
+     "text": "Anh ấy cao bằng tôi"
+    },
+    {
+     "key": "D",
+     "text": "Anh ấy không có tôi"
+    }
+   ],
+   "correct_answer": "Anh ấy không cao bằng tôi",
+   "correct_key": "A",
+   "answer_sentence": "他没有我高。",
+   "pinyin": "tā méi yǒu wǒ gāo.",
+   "translation_vi": "Anh ấy không cao bằng tôi.",
+   "explanation_vi": "没有 trong so sánh nghĩa là không bằng, nên 他没有我高 là anh ấy thấp hơn tôi. Câu không nói anh ấy cao hơn, không nói “không có tôi” và cũng không phải cao bằng nhau.",
+   "explanation_zh": "“没有”表示不如。",
+   "tags": [
+    "没有",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-004",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "这个手机___那个手机贵。",
+   "options": [
+    {
+     "key": "A",
+     "text": "比较"
+    },
+    {
+     "key": "B",
+     "text": "一样"
+    },
+    {
+     "key": "C",
+     "text": "不是"
+    },
+    {
+     "key": "D",
+     "text": "没有"
+    }
+   ],
+   "correct_answer": "没有",
+   "correct_key": "D",
+   "answer_sentence": "这个手机没有那个手机贵。",
+   "pinyin": "zhè ge shǒu jī méi yǒu nà ge shǒu jī guì.",
+   "translation_vi": "Cái điện thoại này không đắt bằng cái kia.",
+   "explanation_vi": "A 没有 B + tính từ là dạng phủ định của so sánh. 不是 không đi trước tính từ so sánh, 比较 thành 这个手机比较那个手机贵 là sai trật tự, 一样 dùng với 跟 chứ không đứng một mình trước B.",
+   "explanation_zh": "“没有”引出比较对象。",
+   "tags": [
+    "没有",
+    "搭配"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-005",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "她唱歌没有你___好听。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一边"
+    },
+    {
+     "key": "B",
+     "text": "一共"
+    },
+    {
+     "key": "C",
+     "text": "非常"
+    },
+    {
+     "key": "D",
+     "text": "那么"
+    }
+   ],
+   "correct_answer": "那么",
+   "correct_key": "D",
+   "answer_sentence": "她唱歌没有你那么好听。",
+   "pinyin": "tā chàng gē méi yǒu nǐ nà me hǎo tīng.",
+   "translation_vi": "Cô ấy hát không hay bằng bạn.",
+   "explanation_vi": "没有 + B + 那么 + tính từ nhấn mức độ so sánh. 非常 (rất) mâu thuẫn với nghĩa phủ định so sánh, 一共 và 一边 không chỉ mức độ.",
+   "explanation_zh": "“没有……那么……”是固定格式。",
+   "tags": [
+    "没有",
+    "那么"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-006",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "我家没有你家___大。",
+   "correct_answer": "那么",
+   "accepted_answers": [
+    "这么"
+   ],
+   "answer_sentence": "我家没有你家那么大。",
+   "pinyin": "wǒ jiā méi yǒu nǐ jiā nà me dà.",
+   "translation_vi": "Nhà tôi không rộng bằng nhà bạn.",
+   "explanation_vi": "Chỗ trống là 那么, chỉ mức độ của người được so sánh. Khi người nói ở gần đối tượng có thể dùng 这么.",
+   "explanation_zh": "“没有……那么……”表示不如。",
+   "tags": [
+    "没有"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-007",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "弟弟没___哥哥高。",
+   "correct_answer": "有",
+   "accepted_answers": [],
+   "answer_sentence": "弟弟没有哥哥高。",
+   "pinyin": "dì di méi yǒu gē ge gāo.",
+   "translation_vi": "Em trai không cao bằng anh trai.",
+   "explanation_vi": "Dạng phủ định của so sánh là 没有: 没有哥哥高 (không cao bằng anh).",
+   "explanation_zh": "“没有”不能省略“有”。",
+   "tags": [
+    "没有"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-008",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "这个房间___有那个房间大。",
+   "correct_answer": "没",
+   "accepted_answers": [],
+   "answer_sentence": "这个房间没有那个房间大。",
+   "pinyin": "zhè ge fáng jiān méi yǒu nà ge fáng jiān dà.",
+   "translation_vi": "Căn phòng này không rộng bằng căn phòng kia.",
+   "explanation_vi": "Chỗ trống là 没, kết hợp với 有 thành 没有 để so sánh không bằng.",
+   "explanation_zh": "“没有”表示不如。",
+   "tags": [
+    "没有"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-009",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "没有",
+    "爸爸",
+    "高",
+    "哥哥"
+   ],
+   "correct_answer": "哥哥没有爸爸高。",
+   "accepted_answers": [],
+   "answer_sentence": "哥哥没有爸爸高。",
+   "pinyin": "gē ge méi yǒu bà ba gāo.",
+   "translation_vi": "Anh trai không cao bằng bố.",
+   "explanation_vi": "Trật tự: A + 没有 + B + tính từ. 没有 đứng trước đối tượng được so sánh.",
+   "explanation_zh": "A＋没有＋B＋形容词。",
+   "tags": [
+    "没有",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-010",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "没有",
+    "那么",
+    "姐姐",
+    "高",
+    "她"
+   ],
+   "correct_answer": "她没有姐姐那么高。",
+   "accepted_answers": [],
+   "answer_sentence": "她没有姐姐那么高。",
+   "pinyin": "tā méi yǒu jiě jie nà me gāo.",
+   "translation_vi": "Cô ấy không cao bằng chị.",
+   "explanation_vi": "Trật tự: A + 没有 + B + 那么 + tính từ. 那么 đứng ngay trước tính từ.",
+   "explanation_zh": "“那么”放在形容词前。",
+   "tags": [
+    "没有",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-011",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我不有你高。",
+   "correct_answer": "我没有你高。",
+   "accepted_answers": [],
+   "answer_sentence": "我没有你高。",
+   "pinyin": "wǒ méi yǒu nǐ gāo.",
+   "translation_vi": "Tôi không cao bằng bạn.",
+   "explanation_vi": "Lỗi: dùng 不有. Cách sửa: dùng 没有. Lý do: phủ định của 有 là 没有, không dùng 不有.",
+   "explanation_zh": "“有”的否定是“没有”。",
+   "tags": [
+    "没有",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-012",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我没有你那么很高。",
+   "correct_answer": "我没有你那么高。",
+   "accepted_answers": [],
+   "answer_sentence": "我没有你那么高。",
+   "pinyin": "wǒ méi yǒu nǐ nà me gāo.",
+   "translation_vi": "Tôi không cao bằng bạn.",
+   "explanation_vi": "Lỗi: có 很 sau 那么. Cách sửa: bỏ 很, nói 那么高. Lý do: 那么 đã chỉ mức độ nên không thêm 很 trước tính từ.",
+   "explanation_zh": "“那么”后面不再加“很”。",
+   "tags": [
+    "没有",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-013",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我的书你的没有多。"
+    },
+    {
+     "key": "B",
+     "text": "我的书没有多你的。"
+    },
+    {
+     "key": "C",
+     "text": "我的书没有你的多。"
+    },
+    {
+     "key": "D",
+     "text": "没有我的书你的多。"
+    }
+   ],
+   "correct_answer": "我的书没有你的多。",
+   "correct_key": "C",
+   "answer_sentence": "我的书没有你的多。",
+   "pinyin": "wǒ de shū méi yǒu nǐ de duō.",
+   "translation_vi": "Sách của tôi không nhiều bằng của bạn.",
+   "explanation_vi": "Đúng: A + 没有 + B + tính từ. Câu 1 đặt tính từ trước B, câu 2 đảo trật tự, câu 3 đặt 没有 ở đầu câu nên đều sai.",
+   "explanation_zh": "“没有”后面先接比较对象，再接形容词。",
+   "tags": [
+    "没有",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-014",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这家店没有那家店那么贵。"
+    },
+    {
+     "key": "B",
+     "text": "这家店那家店没有那么贵。"
+    },
+    {
+     "key": "C",
+     "text": "这家店没有那么那家店贵。"
+    },
+    {
+     "key": "D",
+     "text": "这家店没有那家店贵那么。"
+    }
+   ],
+   "correct_answer": "这家店没有那家店那么贵。",
+   "correct_key": "A",
+   "answer_sentence": "这家店没有那家店那么贵。",
+   "pinyin": "zhè jiā diàn méi yǒu nà jiā diàn nà me guì.",
+   "translation_vi": "Tiệm này không đắt bằng tiệm kia.",
+   "explanation_vi": "Đúng: A + 没有 + B + 那么 + tính từ. Câu 1 đặt 那么 sau tính từ, câu 2 bỏ 没有 khỏi vị trí trước B, câu 3 chen 那么 vào giữa 没有 và B nên đều sai.",
+   "explanation_zh": "“那么”放在形容词前。",
+   "tags": [
+    "没有",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-17-015",
+   "grammar_id": "3-17",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-063"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "今天没有那么昨天热。"
+    },
+    {
+     "key": "B",
+     "text": "今天昨天没有那么热。"
+    },
+    {
+     "key": "C",
+     "text": "今天没有昨天热那么。"
+    },
+    {
+     "key": "D",
+     "text": "今天没有昨天那么热。"
+    }
+   ],
+   "correct_answer": "今天没有昨天那么热。",
+   "correct_key": "D",
+   "answer_sentence": "今天没有昨天那么热。",
+   "pinyin": "jīn tiān méi yǒu zuó tiān nà me rè.",
+   "translation_vi": "Hôm nay không nóng bằng hôm qua.",
+   "explanation_vi": "Đúng: 今天 + 没有 + 昨天 + 那么 + 热. Các câu còn lại đặt 那么 sau tính từ hoặc đảo vị trí của 没有 và 昨天 nên không đúng trật tự.",
+   "explanation_zh": "“没有……那么……”顺序固定。",
+   "tags": [
+    "没有",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

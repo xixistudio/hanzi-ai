@@ -1,0 +1,600 @@
+{
+ "schema": 1,
+ "grammar_id": "3-14",
+ "grammar_source": "hsk-grammar",
+ "title": "又……又…… (vừa … vừa …)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-019"
+ ],
+ "batch": 4,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-14-001",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这个苹果___红___大。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一边……一边……"
+    },
+    {
+     "key": "B",
+     "text": "因为……所以……"
+    },
+    {
+     "key": "C",
+     "text": "虽然……但是……"
+    },
+    {
+     "key": "D",
+     "text": "又……又……"
+    }
+   ],
+   "correct_answer": "又……又……",
+   "correct_key": "D",
+   "answer_sentence": "这个苹果又红又大。",
+   "pinyin": "zhè ge píng guǒ yòu hóng yòu dà.",
+   "translation_vi": "Quả táo này vừa đỏ vừa to.",
+   "explanation_vi": "Hai đặc điểm cùng tồn tại ở một vật (đỏ và to) nên dùng 又……又……. 一边……一边…… chỉ hai hành động song song, 因为……所以…… chỉ nguyên nhân – kết quả, 虽然……但是…… chỉ sự chuyển ý; đều không dùng để liệt kê hai đặc điểm.",
+   "explanation_zh": "“又……又……”并列两个特点或状态。",
+   "tags": [
+    "又又",
+    "并列"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-002",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "他的房间又干净___漂亮。",
+   "options": [
+    {
+     "key": "A",
+     "text": "就"
+    },
+    {
+     "key": "B",
+     "text": "又"
+    },
+    {
+     "key": "C",
+     "text": "再"
+    },
+    {
+     "key": "D",
+     "text": "才"
+    }
+   ],
+   "correct_answer": "又",
+   "correct_key": "B",
+   "answer_sentence": "他的房间又干净又漂亮。",
+   "pinyin": "tā de fáng jiān yòu gān jìng yòu piào liàng.",
+   "translation_vi": "Phòng của anh ấy vừa sạch vừa đẹp.",
+   "explanation_vi": "Vế sau cũng cần 又 để nối hai tính từ cùng nhóm: 又干净又漂亮. 才 và 就 chỉ thời điểm hoặc điều kiện, 再 chỉ việc lặp lại sau này; không dùng để nối hai đặc điểm.",
+   "explanation_zh": "“又”要成对出现。",
+   "tags": [
+    "又又",
+    "搭配"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-003",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“她又聪明又努力”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cô ấy thông minh nhưng không chăm chỉ"
+    },
+    {
+     "key": "B",
+     "text": "Cô ấy chỉ chăm chỉ chứ không thông minh"
+    },
+    {
+     "key": "C",
+     "text": "Cô ấy thông minh nên chăm chỉ"
+    },
+    {
+     "key": "D",
+     "text": "Cô ấy vừa thông minh vừa chăm chỉ"
+    }
+   ],
+   "correct_answer": "Cô ấy vừa thông minh vừa chăm chỉ",
+   "correct_key": "D",
+   "answer_sentence": "她又聪明又努力。",
+   "pinyin": "tā yòu cōng ming yòu nǔ lì.",
+   "translation_vi": "Cô ấy vừa thông minh vừa chăm chỉ.",
+   "explanation_vi": "又……又…… nêu đồng thời hai đặc điểm của cùng một người. Câu không diễn tả quan hệ nguyên nhân (nên), không chuyển ý (nhưng) và cũng không loại trừ đặc điểm nào.",
+   "explanation_zh": "“又……又……”表示两个特点同时存在。",
+   "tags": [
+    "又又",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-004",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "这家饭馆的菜又便宜___好吃。",
+   "options": [
+    {
+     "key": "A",
+     "text": "才"
+    },
+    {
+     "key": "B",
+     "text": "也"
+    },
+    {
+     "key": "C",
+     "text": "又"
+    },
+    {
+     "key": "D",
+     "text": "再"
+    }
+   ],
+   "correct_answer": "又",
+   "correct_key": "C",
+   "answer_sentence": "这家饭馆的菜又便宜又好吃。",
+   "pinyin": "zhè jiā fàn guǎn de cài yòu pián yi yòu hǎo chī.",
+   "translation_vi": "Món ăn ở quán này vừa rẻ vừa ngon.",
+   "explanation_vi": "又便宜又好吃 là cấu trúc đối xứng, vế sau lặp lại 又. 也 (cũng), 再 (lại, nữa) và 才 (mới) không thể thay 又 trong cấu trúc này.",
+   "explanation_zh": "两个形容词前面都用“又”。",
+   "tags": [
+    "又又",
+    "搭配"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-005",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "他又会唱歌___会跳舞。",
+   "options": [
+    {
+     "key": "A",
+     "text": "刚"
+    },
+    {
+     "key": "B",
+     "text": "才"
+    },
+    {
+     "key": "C",
+     "text": "就"
+    },
+    {
+     "key": "D",
+     "text": "又"
+    }
+   ],
+   "correct_answer": "又",
+   "correct_key": "D",
+   "answer_sentence": "他又会唱歌又会跳舞。",
+   "pinyin": "tā yòu huì chàng gē yòu huì tiào wǔ.",
+   "translation_vi": "Anh ấy vừa biết hát vừa biết nhảy.",
+   "explanation_vi": "又会……又会…… nối hai khả năng của cùng một người. 才, 就, 刚 là phó từ chỉ thời điểm nên không thay được 又 ở vị trí này.",
+   "explanation_zh": "“又”也可以连接两个动词短语。",
+   "tags": [
+    "又又",
+    "动词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-006",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "今天的天气___晴___暖和。",
+   "correct_answer": [
+    "又",
+    "又"
+   ],
+   "accepted_answers": [],
+   "answer_sentence": "今天的天气又晴又暖和。",
+   "pinyin": "jīn tiān de tiān qì yòu qíng yòu nuǎn huo.",
+   "translation_vi": "Thời tiết hôm nay vừa nắng vừa ấm.",
+   "explanation_vi": "Hai đặc điểm của thời tiết (nắng, ấm) cùng tồn tại, nên điền 又……又…… trước từng tính từ.",
+   "explanation_zh": "“又……又……”连接两个形容词。",
+   "tags": [
+    "又又"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-007",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "她工作___认真___热情。",
+   "correct_answer": [
+    "又",
+    "又"
+   ],
+   "accepted_answers": [],
+   "answer_sentence": "她工作又认真又热情。",
+   "pinyin": "tā gōng zuò yòu rèn zhēn yòu rè qíng.",
+   "translation_vi": "Cô ấy làm việc vừa nghiêm túc vừa nhiệt tình.",
+   "explanation_vi": "Hai tính từ 认真 và 热情 miêu tả cùng một người nên dùng 又……又……, mỗi chữ 又 đứng trước một tính từ.",
+   "explanation_zh": "“又……又……”并列两个特点。",
+   "tags": [
+    "又又"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-008",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "这本书又有意思，___很便宜。",
+   "correct_answer": "又",
+   "accepted_answers": [],
+   "answer_sentence": "这本书又有意思，又很便宜。",
+   "pinyin": "zhè běn shū yòu yǒu yì si, yòu hěn pián yi.",
+   "translation_vi": "Cuốn sách này vừa thú vị, lại rẻ nữa.",
+   "explanation_vi": "Chỗ trống là 又 thứ hai, nối với 又有意思 ở vế đầu. Ở vế sau có thể thêm 很 trước tính từ khi chỉ có một 又.",
+   "explanation_zh": "“又……，又……”可以分句使用。",
+   "tags": [
+    "又又"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-009",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "西瓜",
+    "大",
+    "这个",
+    "又",
+    "甜",
+    "又"
+   ],
+   "correct_answer": "这个西瓜又大又甜。",
+   "accepted_answers": [],
+   "answer_sentence": "这个西瓜又大又甜。",
+   "pinyin": "zhè ge xī guā yòu dà yòu tián.",
+   "translation_vi": "Quả dưa hấu này vừa to vừa ngọt.",
+   "explanation_vi": "Trật tự: chủ ngữ + 又 + tính từ 1 + 又 + tính từ 2. Mỗi 又 đứng ngay trước một tính từ.",
+   "explanation_zh": "主语＋又＋形容词＋又＋形容词。",
+   "tags": [
+    "又又",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-010",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "他",
+    "高",
+    "又",
+    "又",
+    "帅"
+   ],
+   "correct_answer": "他又高又帅。",
+   "accepted_answers": [],
+   "answer_sentence": "他又高又帅。",
+   "pinyin": "tā yòu gāo yòu shuài.",
+   "translation_vi": "Anh ấy vừa cao vừa đẹp trai.",
+   "explanation_vi": "Trật tự giống nhau: chủ ngữ + 又 + 高 + 又 + 帅. Hai tính từ có thể đảo vị trí mà nghĩa vẫn giữ.",
+   "explanation_zh": "“又”放在形容词前。",
+   "tags": [
+    "又又",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-011",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "这件衣服又好看便宜。",
+   "correct_answer": "这件衣服又好看又便宜。",
+   "accepted_answers": [],
+   "answer_sentence": "这件衣服又好看又便宜。",
+   "pinyin": "zhè jiàn yī fu yòu hǎo kàn yòu pián yi.",
+   "translation_vi": "Cái áo này vừa đẹp vừa rẻ.",
+   "explanation_vi": "Lỗi: thiếu 又 trước 便宜. Cách sửa: thêm 又 để thành 又好看又便宜. Lý do: cấu trúc 又……又…… cần có 又 trước cả hai tính từ.",
+   "explanation_zh": "“又……又……”两个“又”都不能少。",
+   "tags": [
+    "又又",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-012",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "这个房间又大又很干净。",
+   "correct_answer": "这个房间又大又干净。",
+   "accepted_answers": [],
+   "answer_sentence": "这个房间又大又干净。",
+   "pinyin": "zhè ge fáng jiān yòu dà yòu gān jìng.",
+   "translation_vi": "Căn phòng này vừa rộng vừa sạch.",
+   "explanation_vi": "Lỗi: có 很 trước 干净 trong cấu trúc 又……又……. Cách sửa: bỏ 很. Lý do: 又 đã đóng vai trò nối và nhấn mạnh nên không thêm 很 vào tính từ.",
+   "explanation_zh": "“又……又……”中的形容词前不加“很”。",
+   "tags": [
+    "又又",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-013",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这个城市又大又很漂亮。"
+    },
+    {
+     "key": "B",
+     "text": "这个城市大又漂亮又。"
+    },
+    {
+     "key": "C",
+     "text": "这个城市又大又漂亮。"
+    },
+    {
+     "key": "D",
+     "text": "这个城市又大漂亮又。"
+    }
+   ],
+   "correct_answer": "这个城市又大又漂亮。",
+   "correct_key": "C",
+   "answer_sentence": "这个城市又大又漂亮。",
+   "pinyin": "zhè ge chéng shì yòu dà yòu piào liàng.",
+   "translation_vi": "Thành phố này vừa lớn vừa đẹp.",
+   "explanation_vi": "Đúng: 又 + 大 + 又 + 漂亮. Câu 1 đặt 又 ở cuối, câu 2 đặt 又 sau tính từ, câu 3 thêm 很 trước 漂亮 nên đều sai.",
+   "explanation_zh": "每个形容词前各有一个“又”。",
+   "tags": [
+    "又又",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-014",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我的同学又高又很瘦。"
+    },
+    {
+     "key": "B",
+     "text": "我的同学又高瘦又。"
+    },
+    {
+     "key": "C",
+     "text": "我的同学高又瘦又。"
+    },
+    {
+     "key": "D",
+     "text": "我的同学又高又瘦。"
+    }
+   ],
+   "correct_answer": "我的同学又高又瘦。",
+   "correct_key": "D",
+   "answer_sentence": "我的同学又高又瘦。",
+   "pinyin": "wǒ de tóng xué yòu gāo yòu shòu.",
+   "translation_vi": "Bạn học của tôi vừa cao vừa gầy.",
+   "explanation_vi": "Đúng: 又高又瘦. Câu 1 và 2 đặt 又 ở cuối hoặc sau tính từ, câu 3 thêm 很 trước 瘦 trong cấu trúc 又……又…… nên sai.",
+   "explanation_zh": "“又”放在形容词前面。",
+   "tags": [
+    "又又",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-14-015",
+   "grammar_id": "3-14",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "她又会做饭又洗会衣服。"
+    },
+    {
+     "key": "B",
+     "text": "她会又做饭又会洗衣服。"
+    },
+    {
+     "key": "C",
+     "text": "她又会做饭会又洗衣服。"
+    },
+    {
+     "key": "D",
+     "text": "她又会做饭又会洗衣服。"
+    }
+   ],
+   "correct_answer": "她又会做饭又会洗衣服。",
+   "correct_key": "D",
+   "answer_sentence": "她又会做饭又会洗衣服。",
+   "pinyin": "tā yòu huì zuò fàn yòu huì xǐ yī fu.",
+   "translation_vi": "Cô ấy vừa biết nấu ăn vừa biết giặt quần áo.",
+   "explanation_vi": "Đúng: 又会做饭又会洗衣服. Ba câu còn lại đảo 会 với 又 hoặc chen 会 vào giữa 洗 và 衣服 nên không đúng trật tự.",
+   "explanation_zh": "“又”要放在“会＋动词”前面。",
+   "tags": [
+    "又又",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

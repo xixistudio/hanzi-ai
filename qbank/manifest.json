@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Mục lục ngân hàng bài tập. Tải theo nhu cầu: chỉ nạp file của điểm ngữ pháp được chọn.",
- "batch": 2,
+ "batch": 4,
  "sources": {
   "hsk-grammar": {
    "desc": "Điểm ngữ pháp trong HSK_G (hsk-grammar.js), grammar_id = khóa \"cấp-chỉ số\" gốc",
@@ -155,9 +155,159 @@
       "fix_error": 2,
       "choose_sentence": 3
      }
+    },
+    {
+     "grammar_id": "3-8",
+     "title": "总是 (luôn luôn)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-8.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-9",
+     "title": "终于 (cuối cùng cũng)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-9.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-10",
+     "title": "才 (mới, muộn)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-10.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-11",
+     "title": "只 (chỉ)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-11.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-12",
+     "title": "先……再…… (trước … sau …)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-12.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-14",
+     "title": "又……又…… (vừa … vừa …)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-14.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-15",
+     "title": "比较 (khá, tương đối)",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-15.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-16",
+     "title": "跟……一样 (giống như)",
+     "hsk30_level": "2",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-16.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-17",
+     "title": "没有 (so sánh không bằng)",
+     "hsk30_level": "2",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-17.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-18",
+     "title": "还是 (hay là) và 或者",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-18.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
     }
    ]
   }
  },
- "total": 150
+ "total": 300
 }

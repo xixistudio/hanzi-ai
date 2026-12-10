@@ -1,0 +1,596 @@
+{
+ "schema": 1,
+ "grammar_id": "3-15",
+ "grammar_source": "hsk-grammar",
+ "title": "比较 (khá, tương đối)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-016"
+ ],
+ "batch": 4,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-15-001",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这里的东西___贵，我们去别的商店吧。",
+   "options": [
+    {
+     "key": "A",
+     "text": "比较"
+    },
+    {
+     "key": "B",
+     "text": "一共"
+    },
+    {
+     "key": "C",
+     "text": "一边"
+    },
+    {
+     "key": "D",
+     "text": "一起"
+    }
+   ],
+   "correct_answer": "比较",
+   "correct_key": "A",
+   "answer_sentence": "这里的东西比较贵，我们去别的商店吧。",
+   "pinyin": "zhè lǐ de dōng xi bǐ jiào guì, wǒ men qù bié de shāng diàn ba.",
+   "translation_vi": "Đồ ở đây khá đắt, chúng ta sang cửa hàng khác đi.",
+   "explanation_vi": "比较 đặt trước tính từ để nói mức độ khá, tương đối: 比较贵 (khá đắt). 一共 chỉ tổng số, 一起 chỉ cùng nhau, 一边 phải đi thành cặp, nên không đứng trước tính từ được.",
+   "explanation_zh": "“比较＋形容词”表示程度相当高。",
+   "tags": [
+    "比较",
+    "程度"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-002",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我___喜欢吃面条，不太喜欢吃米饭。",
+   "options": [
+    {
+     "key": "A",
+     "text": "比较"
+    },
+    {
+     "key": "B",
+     "text": "一边"
+    },
+    {
+     "key": "C",
+     "text": "刚才"
+    },
+    {
+     "key": "D",
+     "text": "一起"
+    }
+   ],
+   "correct_answer": "比较",
+   "correct_key": "A",
+   "answer_sentence": "我比较喜欢吃面条，不太喜欢吃米饭。",
+   "pinyin": "wǒ bǐ jiào xǐ huan chī miàn tiáo, bú tài xǐ huan chī mǐ fàn.",
+   "translation_vi": "Tôi khá thích ăn mì, không thích cơm lắm.",
+   "explanation_vi": "比较 đứng trước động từ tâm lý 喜欢 để chỉ mức độ khá thích, đối lập với 不太喜欢 ở vế sau. 一起, 刚才 và 一边 không chỉ mức độ nên không dùng được.",
+   "explanation_zh": "“比较＋心理动词”表示倾向。",
+   "tags": [
+    "比较",
+    "喜欢"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-003",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“这里的东西比较贵”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Đồ ở đây rẻ hơn chỗ khác"
+    },
+    {
+     "key": "B",
+     "text": "Đồ ở đây không đắt"
+    },
+    {
+     "key": "C",
+     "text": "Đồ ở đây khá đắt"
+    },
+    {
+     "key": "D",
+     "text": "Đồ ở đây đắt nhất"
+    }
+   ],
+   "correct_answer": "Đồ ở đây khá đắt",
+   "correct_key": "C",
+   "answer_sentence": "这里的东西比较贵。",
+   "pinyin": "zhè lǐ de dōng xi bǐ jiào guì.",
+   "translation_vi": "Đồ ở đây khá đắt.",
+   "explanation_vi": "比较 chỉ mức độ khá, không phải cao nhất (最) và không phải phủ định. Nó cũng không nói đồ ở đây rẻ hơn nơi khác.",
+   "explanation_zh": "“比较”表示程度中等偏高。",
+   "tags": [
+    "比较",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-004",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "今天___冷，要多穿一件衣服。",
+   "options": [
+    {
+     "key": "A",
+     "text": "刚才"
+    },
+    {
+     "key": "B",
+     "text": "比较"
+    },
+    {
+     "key": "C",
+     "text": "马上"
+    },
+    {
+     "key": "D",
+     "text": "一边"
+    }
+   ],
+   "correct_answer": "比较",
+   "correct_key": "B",
+   "answer_sentence": "今天比较冷，要多穿一件衣服。",
+   "pinyin": "jīn tiān bǐ jiào lěng, yào duō chuān yí jiàn yī fu.",
+   "translation_vi": "Hôm nay khá lạnh, phải mặc thêm một cái áo.",
+   "explanation_vi": "Vế sau cho thấy trời lạnh ở mức đáng kể nên dùng 比较冷. 刚才 (vừa nãy) và 马上 (ngay lập tức) chỉ thời gian, 一边 phải đi cặp nên không nói về mức độ.",
+   "explanation_zh": "“比较”修饰形容词表示程度。",
+   "tags": [
+    "比较",
+    "程度"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-005",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "我觉得这个房间___大，住三个人没问题。",
+   "options": [
+    {
+     "key": "A",
+     "text": "刚才"
+    },
+    {
+     "key": "B",
+     "text": "一边"
+    },
+    {
+     "key": "C",
+     "text": "一起"
+    },
+    {
+     "key": "D",
+     "text": "比较"
+    }
+   ],
+   "correct_answer": "比较",
+   "correct_key": "D",
+   "answer_sentence": "我觉得这个房间比较大，住三个人没问题。",
+   "pinyin": "wǒ jué de zhè ge fáng jiān bǐ jiào dà, zhù sān gè rén méi wèn tí.",
+   "translation_vi": "Tôi thấy căn phòng này khá rộng, ba người ở cũng được.",
+   "explanation_vi": "比较大 nói căn phòng khá rộng, hợp với kết luận ở vế sau. 一起, 刚才, 一边 không phải phó từ chỉ mức độ nên không đứng trước 大.",
+   "explanation_zh": "“比较大”表示相当大。",
+   "tags": [
+    "比较",
+    "程度"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-006",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "这家饭馆的菜___好吃，价格也不贵。",
+   "correct_answer": "比较",
+   "accepted_answers": [
+    "挺"
+   ],
+   "answer_sentence": "这家饭馆的菜比较好吃，价格也不贵。",
+   "pinyin": "zhè jiā fàn guǎn de cài bǐ jiào hǎo chī, jià gé yě bú guì.",
+   "translation_vi": "Món ăn ở quán này khá ngon, giá cũng không đắt.",
+   "explanation_vi": "Điền 比较 trước tính từ 好吃 để nói mức độ khá ngon. Khẩu ngữ có thể dùng 挺 với nghĩa gần tương tự.",
+   "explanation_zh": "“比较好吃”表示相当好吃。",
+   "tags": [
+    "比较"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-007",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我___喜欢春天，不太喜欢夏天。",
+   "correct_answer": "比较",
+   "accepted_answers": [],
+   "answer_sentence": "我比较喜欢春天，不太喜欢夏天。",
+   "pinyin": "wǒ bǐ jiào xǐ huan chūn tiān, bú tài xǐ huan xià tiān.",
+   "translation_vi": "Tôi khá thích mùa xuân, không thích mùa hè lắm.",
+   "explanation_vi": "Vế sau 不太喜欢 cho thấy mức độ thích ở vế đầu là vừa phải, nên dùng 比较 trước 喜欢.",
+   "explanation_zh": "“比较喜欢”表示有倾向。",
+   "tags": [
+    "比较"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-008",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "这个问题___容易，我一会儿就做完了。",
+   "correct_answer": "比较",
+   "accepted_answers": [
+    "挺"
+   ],
+   "answer_sentence": "这个问题比较容易，我一会儿就做完了。",
+   "pinyin": "zhè ge wèn tí bǐ jiào róng yì, wǒ yí huì er jiù zuò wán le.",
+   "translation_vi": "Câu hỏi này khá dễ, một lát tôi làm xong.",
+   "explanation_vi": "Vế sau cho thấy làm xong nhanh, hợp với 比较容易 (khá dễ). 挺 cũng chấp nhận được trong khẩu ngữ.",
+   "explanation_zh": "“比较”表示程度相当。",
+   "tags": [
+    "比较"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-009",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "房间",
+    "小",
+    "比较",
+    "这个"
+   ],
+   "correct_answer": "这个房间比较小。",
+   "accepted_answers": [],
+   "answer_sentence": "这个房间比较小。",
+   "pinyin": "zhè ge fáng jiān bǐ jiào xiǎo.",
+   "translation_vi": "Căn phòng này khá nhỏ.",
+   "explanation_vi": "Trật tự: chủ ngữ + 比较 + tính từ. 比较 đứng ngay trước tính từ 小.",
+   "explanation_zh": "主语＋比较＋形容词。",
+   "tags": [
+    "比较",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-010",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "我",
+    "面条",
+    "喜欢",
+    "比较",
+    "吃"
+   ],
+   "correct_answer": "我比较喜欢吃面条。",
+   "accepted_answers": [],
+   "answer_sentence": "我比较喜欢吃面条。",
+   "pinyin": "wǒ bǐ jiào xǐ huan chī miàn tiáo.",
+   "translation_vi": "Tôi khá thích ăn mì.",
+   "explanation_vi": "Trật tự: chủ ngữ + 比较 + 喜欢 + động từ + tân ngữ. 比较 đứng trước động từ tâm lý 喜欢.",
+   "explanation_zh": "“比较”放在“喜欢”前。",
+   "tags": [
+    "比较",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-011",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我比较很喜欢这个城市。",
+   "correct_answer": "我比较喜欢这个城市。",
+   "accepted_answers": [],
+   "answer_sentence": "我比较喜欢这个城市。",
+   "pinyin": "wǒ bǐ jiào xǐ huan zhè ge chéng shì.",
+   "translation_vi": "Tôi khá thích thành phố này.",
+   "explanation_vi": "Lỗi: dùng 比较 và 很 cùng lúc trước 喜欢. Cách sửa: bỏ 很. Lý do: hai phó từ chỉ mức độ không đứng chồng lên nhau.",
+   "explanation_zh": "“比较”和“很”不能连用。",
+   "tags": [
+    "比较",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-012",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "这个房间比较大很。",
+   "correct_answer": "这个房间比较大。",
+   "accepted_answers": [],
+   "answer_sentence": "这个房间比较大。",
+   "pinyin": "zhè ge fáng jiān bǐ jiào dà.",
+   "translation_vi": "Căn phòng này khá rộng.",
+   "explanation_vi": "Lỗi: thêm 很 sau tính từ 大. Cách sửa: bỏ 很, nói 比较大. Lý do: 比较 đã chỉ mức độ, và 很 không đặt sau tính từ như vậy.",
+   "explanation_zh": "“比较”后面不再加“很”。",
+   "tags": [
+    "比较",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-013",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这里比较的东西便宜。"
+    },
+    {
+     "key": "B",
+     "text": "这里的东西比较很便宜。"
+    },
+    {
+     "key": "C",
+     "text": "这里的东西便宜比较。"
+    },
+    {
+     "key": "D",
+     "text": "这里的东西比较便宜。"
+    }
+   ],
+   "correct_answer": "这里的东西比较便宜。",
+   "correct_key": "D",
+   "answer_sentence": "这里的东西比较便宜。",
+   "pinyin": "zhè lǐ de dōng xi bǐ jiào pián yi.",
+   "translation_vi": "Đồ ở đây khá rẻ.",
+   "explanation_vi": "Đúng: 比较 đứng ngay trước 便宜. Câu 1 đặt 比较 sau tính từ, câu 2 chen 比较 vào giữa 这里 và 的东西, câu 3 thêm 很 gây thừa mức độ.",
+   "explanation_zh": "“比较”放在形容词前面。",
+   "tags": [
+    "比较",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-014",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我比较喜欢茶喝。"
+    },
+    {
+     "key": "B",
+     "text": "比较我喜欢喝茶。"
+    },
+    {
+     "key": "C",
+     "text": "我喜欢比较喝茶。"
+    },
+    {
+     "key": "D",
+     "text": "我比较喜欢喝茶。"
+    }
+   ],
+   "correct_answer": "我比较喜欢喝茶。",
+   "correct_key": "D",
+   "answer_sentence": "我比较喜欢喝茶。",
+   "pinyin": "wǒ bǐ jiào xǐ huan hē chá.",
+   "translation_vi": "Tôi khá thích uống trà.",
+   "explanation_vi": "Đúng: 我 + 比较 + 喜欢 + 喝茶. Câu 1 đặt 比较 sau 喜欢, câu 2 đảo 茶 và 喝, câu 3 đặt 比较 trước chủ ngữ nên đều sai.",
+   "explanation_zh": "“比较”放在谓语前。",
+   "tags": [
+    "比较",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-15-015",
+   "grammar_id": "3-15",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-016"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这家店的菜好吃比较。"
+    },
+    {
+     "key": "B",
+     "text": "这家店的菜比较好吃。"
+    },
+    {
+     "key": "C",
+     "text": "这家店比较的菜好吃。"
+    },
+    {
+     "key": "D",
+     "text": "这家店的比较菜好吃。"
+    }
+   ],
+   "correct_answer": "这家店的菜比较好吃。",
+   "correct_key": "B",
+   "answer_sentence": "这家店的菜比较好吃。",
+   "pinyin": "zhè jiā diàn de cài bǐ jiào hǎo chī.",
+   "translation_vi": "Món ăn của tiệm này khá ngon.",
+   "explanation_vi": "Đúng: 比较 đứng ngay trước 好吃. Câu 1 đặt 比较 sau tính từ, câu 2 và 3 chen 比较 vào trong cụm danh từ 这家店的菜 nên sai.",
+   "explanation_zh": "“比较”修饰后面的形容词。",
+   "tags": [
+    "比较",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

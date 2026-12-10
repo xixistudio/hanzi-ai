@@ -1,0 +1,601 @@
+{
+ "schema": 1,
+ "grammar_id": "3-18",
+ "grammar_source": "hsk-grammar",
+ "title": "还是 (hay là) và 或者",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-029"
+ ],
+ "batch": 4,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-18-001",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "你喜欢喝咖啡___喝茶？",
+   "options": [
+    {
+     "key": "A",
+     "text": "而且"
+    },
+    {
+     "key": "B",
+     "text": "还是"
+    },
+    {
+     "key": "C",
+     "text": "或者"
+    },
+    {
+     "key": "D",
+     "text": "所以"
+    }
+   ],
+   "correct_answer": "还是",
+   "correct_key": "B",
+   "answer_sentence": "你喜欢喝咖啡还是喝茶？",
+   "pinyin": "nǐ xǐ huan hē kā fēi hái shi hē chá?",
+   "translation_vi": "Bạn thích uống cà phê hay uống trà?",
+   "explanation_vi": "Trong câu hỏi lựa chọn dùng 还是 (hay là). 或者 dùng trong câu trần thuật để nói “hoặc”, 而且 (hơn nữa) và 所以 (cho nên) không nêu hai lựa chọn.",
+   "explanation_zh": "“还是”用于选择疑问句。",
+   "tags": [
+    "还是",
+    "或者",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-002",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "你可以坐火车___坐飞机去。",
+   "options": [
+    {
+     "key": "A",
+     "text": "但是"
+    },
+    {
+     "key": "B",
+     "text": "还是"
+    },
+    {
+     "key": "C",
+     "text": "所以"
+    },
+    {
+     "key": "D",
+     "text": "或者"
+    }
+   ],
+   "correct_answer": "或者",
+   "correct_key": "D",
+   "answer_sentence": "你可以坐火车或者坐飞机去。",
+   "pinyin": "nǐ kě yǐ zuò huǒ chē huò zhě zuò fēi jī qù.",
+   "translation_vi": "Bạn có thể đi tàu hỏa hoặc đi máy bay.",
+   "explanation_vi": "Câu trần thuật nêu hai khả năng dùng 或者 (hoặc). 还是 chỉ dùng trong câu hỏi lựa chọn, 但是 chỉ chuyển ý và 所以 chỉ kết quả nên không đúng.",
+   "explanation_zh": "“或者”用于陈述句。",
+   "tags": [
+    "还是",
+    "或者",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-003",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“你要茶还是咖啡？”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bạn muốn cả trà và cà phê"
+    },
+    {
+     "key": "B",
+     "text": "Bạn không muốn trà cũng không muốn cà phê"
+    },
+    {
+     "key": "C",
+     "text": "Bạn muốn trà hay cà phê?"
+    },
+    {
+     "key": "D",
+     "text": "Tôi muốn trà hoặc cà phê"
+    }
+   ],
+   "correct_answer": "Bạn muốn trà hay cà phê?",
+   "correct_key": "C",
+   "answer_sentence": "你要茶还是咖啡？",
+   "pinyin": "nǐ yào chá hái shi kā fēi?",
+   "translation_vi": "Bạn muốn trà hay cà phê?",
+   "explanation_vi": "还是 trong câu hỏi mời người nghe chọn một trong hai. Câu không hỏi muốn cả hai, không phải câu trần thuật của người nói và cũng không phải phủ định.",
+   "explanation_zh": "“还是”让对方在两个选项中选择。",
+   "tags": [
+    "还是",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-004",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "你是中国人___日本人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "如果"
+    },
+    {
+     "key": "B",
+     "text": "还是"
+    },
+    {
+     "key": "C",
+     "text": "因为"
+    },
+    {
+     "key": "D",
+     "text": "或者"
+    }
+   ],
+   "correct_answer": "还是",
+   "correct_key": "B",
+   "answer_sentence": "你是中国人还是日本人？",
+   "pinyin": "nǐ shì zhōng guó rén hái shi rì běn rén?",
+   "translation_vi": "Bạn là người Trung Quốc hay người Nhật?",
+   "explanation_vi": "Câu hỏi nêu hai khả năng để người nghe chọn nên dùng 还是. 或者 dùng cho câu trần thuật, 因为 chỉ nguyên nhân, 如果 chỉ giả định; không nối được hai lựa chọn trong câu hỏi.",
+   "explanation_zh": "“A还是B？”用于提问。",
+   "tags": [
+    "还是",
+    "选择疑问"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-005",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "请给我一杯咖啡___茶。",
+   "options": [
+    {
+     "key": "A",
+     "text": "还是"
+    },
+    {
+     "key": "B",
+     "text": "因为"
+    },
+    {
+     "key": "C",
+     "text": "或者"
+    },
+    {
+     "key": "D",
+     "text": "如果"
+    }
+   ],
+   "correct_answer": "或者",
+   "correct_key": "C",
+   "answer_sentence": "请给我一杯咖啡或者茶。",
+   "pinyin": "qǐng gěi wǒ yì bēi kā fēi huò zhě chá.",
+   "translation_vi": "Cho tôi một cốc cà phê hoặc trà.",
+   "explanation_vi": "Đây là câu cầu khiến, không phải câu hỏi, nên nêu hai lựa chọn tùy ý dùng 或者. 还是 chỉ dùng để hỏi, 因为 và 如果 không nối hai thứ được yêu cầu.",
+   "explanation_zh": "陈述或请求中表示“二选一都可以”用“或者”。",
+   "tags": [
+    "还是",
+    "或者",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-006",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "你想吃米饭___面条？",
+   "correct_answer": "还是",
+   "accepted_answers": [],
+   "answer_sentence": "你想吃米饭还是面条？",
+   "pinyin": "nǐ xiǎng chī mǐ fàn hái shi miàn tiáo?",
+   "translation_vi": "Bạn muốn ăn cơm hay ăn mì?",
+   "explanation_vi": "Câu hỏi lựa chọn giữa hai món nên điền 还是.",
+   "explanation_zh": "“还是”用在选择疑问句中。",
+   "tags": [
+    "还是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-007",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "周末你可以在家休息___出去玩。",
+   "correct_answer": "或者",
+   "accepted_answers": [
+    "或"
+   ],
+   "answer_sentence": "周末你可以在家休息或者出去玩。",
+   "pinyin": "zhōu mò nǐ kě yǐ zài jiā xiū xi huò zhě chū qù wán.",
+   "translation_vi": "Cuối tuần bạn có thể ở nhà nghỉ hoặc ra ngoài chơi.",
+   "explanation_vi": "Câu trần thuật nêu hai khả năng, điền 或者 (hoặc). Khẩu ngữ cũng dùng 或.",
+   "explanation_zh": "“或者”表示选择，用于陈述句。",
+   "tags": [
+    "或者"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-008",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "他是老师___学生？",
+   "correct_answer": "还是",
+   "accepted_answers": [],
+   "answer_sentence": "他是老师还是学生？",
+   "pinyin": "tā shì lǎo shī hái shi xué shēng?",
+   "translation_vi": "Anh ấy là thầy giáo hay học sinh?",
+   "explanation_vi": "Câu hỏi chọn một trong hai thân phận nên dùng 还是.",
+   "explanation_zh": "“A还是B”提出两个选择。",
+   "tags": [
+    "还是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-009",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "还是",
+    "茶",
+    "喝",
+    "你",
+    "咖啡"
+   ],
+   "correct_answer": "你喝茶还是咖啡？",
+   "accepted_answers": [],
+   "answer_sentence": "你喝茶还是咖啡？",
+   "pinyin": "nǐ hē chá hái shi kā fēi?",
+   "translation_vi": "Bạn uống trà hay cà phê?",
+   "explanation_vi": "Trật tự: chủ ngữ + động từ + lựa chọn 1 + 还是 + lựa chọn 2. 还是 đứng giữa hai lựa chọn.",
+   "explanation_zh": "“还是”放在两个选项中间。",
+   "tags": [
+    "还是",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-010",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "米饭",
+    "吃",
+    "我",
+    "或者",
+    "面条",
+    "想"
+   ],
+   "correct_answer": "我想吃米饭或者面条。",
+   "accepted_answers": [],
+   "answer_sentence": "我想吃米饭或者面条。",
+   "pinyin": "wǒ xiǎng chī mǐ fàn huò zhě miàn tiáo.",
+   "translation_vi": "Tôi muốn ăn cơm hoặc mì.",
+   "explanation_vi": "Trật tự: chủ ngữ + động từ + lựa chọn 1 + 或者 + lựa chọn 2. 或者 đứng giữa hai lựa chọn trong câu trần thuật.",
+   "explanation_zh": "“或者”放在两个选项中间。",
+   "tags": [
+    "或者",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-011",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "你去北京或者上海？",
+   "correct_answer": "你去北京还是上海？",
+   "accepted_answers": [],
+   "answer_sentence": "你去北京还是上海？",
+   "pinyin": "nǐ qù běi jīng hái shi shàng hǎi?",
+   "translation_vi": "Bạn đi Bắc Kinh hay Thượng Hải?",
+   "explanation_vi": "Lỗi: dùng 或者 trong câu hỏi lựa chọn. Cách sửa: đổi 或者 thành 还是. Lý do: câu hỏi hai lựa chọn dùng 还是, còn 或者 dùng trong câu trần thuật.",
+   "explanation_zh": "“选择疑问句”要用“还是”。",
+   "tags": [
+    "还是",
+    "或者",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-012",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "你可以用手机还是电脑看。",
+   "correct_answer": "你可以用手机或者电脑看。",
+   "accepted_answers": [],
+   "answer_sentence": "你可以用手机或者电脑看。",
+   "pinyin": "nǐ kě yǐ yòng shǒu jī huò zhě diàn nǎo kàn.",
+   "translation_vi": "Bạn có thể dùng điện thoại hoặc máy tính để xem.",
+   "explanation_vi": "Lỗi: dùng 还是 trong câu trần thuật. Cách sửa: đổi 还是 thành 或者. Lý do: câu này nêu hai khả năng đều được, không phải câu hỏi lựa chọn.",
+   "explanation_zh": "“陈述句”里用“或者”。",
+   "tags": [
+    "还是",
+    "或者",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-013",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "你想喝茶还是咖啡？"
+    },
+    {
+     "key": "B",
+     "text": "还是你想喝茶咖啡？"
+    },
+    {
+     "key": "C",
+     "text": "你想喝茶咖啡还是？"
+    },
+    {
+     "key": "D",
+     "text": "你想还是喝茶咖啡？"
+    }
+   ],
+   "correct_answer": "你想喝茶还是咖啡？",
+   "correct_key": "A",
+   "answer_sentence": "你想喝茶还是咖啡？",
+   "pinyin": "nǐ xiǎng hē chá hái shi kā fēi?",
+   "translation_vi": "Bạn muốn uống trà hay cà phê?",
+   "explanation_vi": "Đúng: 还是 đứng giữa hai lựa chọn 茶 và 咖啡. Câu 1 đặt 还是 ở cuối, câu 2 đặt 还是 trước động từ, câu 3 đặt 还是 ở đầu câu nên đều sai.",
+   "explanation_zh": "“还是”要放在两个选项中间。",
+   "tags": [
+    "还是",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-014",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "你可以或者坐火车坐飞机。"
+    },
+    {
+     "key": "B",
+     "text": "你可以坐火车或者坐飞机。"
+    },
+    {
+     "key": "C",
+     "text": "你可以坐火车坐飞机或者。"
+    },
+    {
+     "key": "D",
+     "text": "或者你可以坐火车坐飞机。"
+    }
+   ],
+   "correct_answer": "你可以坐火车或者坐飞机。",
+   "correct_key": "B",
+   "answer_sentence": "你可以坐火车或者坐飞机。",
+   "pinyin": "nǐ kě yǐ zuò huǒ chē huò zhě zuò fēi jī.",
+   "translation_vi": "Bạn có thể đi tàu hỏa hoặc đi máy bay.",
+   "explanation_vi": "Đúng: 或者 đứng giữa hai lựa chọn. Câu 1 đặt 或者 ở cuối, câu 2 đặt trước lựa chọn thứ nhất, câu 3 đặt ở đầu câu nên đều sai trật tự.",
+   "explanation_zh": "“或者”放在两个选项中间。",
+   "tags": [
+    "或者",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-18-015",
+   "grammar_id": "3-18",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-029"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "你是学生还是老师？"
+    },
+    {
+     "key": "B",
+     "text": "你是学生老师还是？"
+    },
+    {
+     "key": "C",
+     "text": "你还是是学生老师？"
+    },
+    {
+     "key": "D",
+     "text": "你是还是学生老师？"
+    }
+   ],
+   "correct_answer": "你是学生还是老师？",
+   "correct_key": "A",
+   "answer_sentence": "你是学生还是老师？",
+   "pinyin": "nǐ shì xué shēng hái shi lǎo shī?",
+   "translation_vi": "Bạn là học sinh hay thầy giáo?",
+   "explanation_vi": "Đúng: 还是 đứng giữa hai thân phận 学生 và 老师. Câu 1 đặt 还是 ở cuối, câu 2 và 3 đặt 还是 gần động từ 是 nên làm sai trật tự.",
+   "explanation_zh": "“A还是B”顺序固定。",
+   "tags": [
+    "还是",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

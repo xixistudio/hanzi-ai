@@ -1,0 +1,603 @@
+{
+ "schema": 1,
+ "grammar_id": "3-11",
+ "grammar_source": "hsk-grammar",
+ "title": "只 (chỉ)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-017"
+ ],
+ "batch": 3,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-11-001",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我___会说一点儿汉语。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一起"
+    },
+    {
+     "key": "B",
+     "text": "一边"
+    },
+    {
+     "key": "C",
+     "text": "一共"
+    },
+    {
+     "key": "D",
+     "text": "只"
+    }
+   ],
+   "correct_answer": "只",
+   "correct_key": "D",
+   "answer_sentence": "我只会说一点儿汉语。",
+   "pinyin": "wǒ zhǐ huì shuō yì diǎn ér hàn yǔ.",
+   "translation_vi": "Tôi chỉ biết nói một chút tiếng Trung.",
+   "explanation_vi": "只 giới hạn phạm vi, đặt trước động từ: 只会说 (chỉ biết nói). 一共 chỉ tổng số, 一起 chỉ cùng nhau, 一边 phải đi thành cặp nên không hợp.",
+   "explanation_zh": "“只＋动词”表示范围有限。",
+   "tags": [
+    "只",
+    "范围"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-002",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "教室里___有三个人。",
+   "options": [
+    {
+     "key": "A",
+     "text": "只"
+    },
+    {
+     "key": "B",
+     "text": "刚才"
+    },
+    {
+     "key": "C",
+     "text": "一起"
+    },
+    {
+     "key": "D",
+     "text": "一边"
+    }
+   ],
+   "correct_answer": "只",
+   "correct_key": "A",
+   "answer_sentence": "教室里只有三个人。",
+   "pinyin": "jiào shì lǐ zhǐ yǒu sān gè rén.",
+   "translation_vi": "Trong lớp chỉ có ba người.",
+   "explanation_vi": "只有 nghĩa là chỉ có, giới hạn số lượng ít. 一起 (cùng nhau) và 一边 (vừa… vừa) không đi trước 有 như vậy, còn 刚才 chỉ thời gian vừa qua, không giới hạn số lượng.",
+   "explanation_zh": "“只有”表示数量少、范围小。",
+   "tags": [
+    "只",
+    "数量"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-003",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“我只喝了一杯咖啡”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tôi uống tổng cộng ba cốc cà phê"
+    },
+    {
+     "key": "B",
+     "text": "Tôi vừa uống cà phê vừa đọc sách"
+    },
+    {
+     "key": "C",
+     "text": "Tôi chỉ uống một cốc cà phê"
+    },
+    {
+     "key": "D",
+     "text": "Tôi uống cà phê cùng bạn"
+    }
+   ],
+   "correct_answer": "Tôi chỉ uống một cốc cà phê",
+   "correct_key": "C",
+   "answer_sentence": "我只喝了一杯咖啡。",
+   "pinyin": "wǒ zhǐ hē le yì bēi kā fēi.",
+   "translation_vi": "Tôi chỉ uống một cốc cà phê.",
+   "explanation_vi": "只 trước động từ giới hạn số lượng ở mức ít: chỉ uống một cốc. Câu không nói tổng cộng ba cốc, không nói uống cùng ai và không nói vừa làm hai việc.",
+   "explanation_zh": "“只”表示限制范围或数量。",
+   "tags": [
+    "只",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-004",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他___是个孩子，别批评他。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一起"
+    },
+    {
+     "key": "B",
+     "text": "一边"
+    },
+    {
+     "key": "C",
+     "text": "一共"
+    },
+    {
+     "key": "D",
+     "text": "只"
+    }
+   ],
+   "correct_answer": "只",
+   "correct_key": "D",
+   "answer_sentence": "他只是个孩子，别批评他。",
+   "pinyin": "tā zhǐ shì gè hái zi, bié pī píng tā.",
+   "translation_vi": "Nó chỉ là một đứa trẻ thôi, đừng phê bình nó.",
+   "explanation_vi": "只是 nghĩa là chỉ là, hạ thấp mức độ để xin châm chước. 一起, 一边, 一共 không ghép với 是 theo nghĩa đó.",
+   "explanation_zh": "“只是”表示仅仅。",
+   "tags": [
+    "只",
+    "只是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-005",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "这个商店___卖水果，不卖蔬菜。",
+   "options": [
+    {
+     "key": "A",
+     "text": "只"
+    },
+    {
+     "key": "B",
+     "text": "一起"
+    },
+    {
+     "key": "C",
+     "text": "一边"
+    },
+    {
+     "key": "D",
+     "text": "刚才"
+    }
+   ],
+   "correct_answer": "只",
+   "correct_key": "A",
+   "answer_sentence": "这个商店只卖水果，不卖蔬菜。",
+   "pinyin": "zhè ge shāng diàn zhǐ mài shuǐ guǒ, bú mài shū cài.",
+   "translation_vi": "Cửa hàng này chỉ bán hoa quả, không bán rau.",
+   "explanation_vi": "Vế sau 不卖蔬菜 cho thấy phạm vi bán bị giới hạn, nên dùng 只卖. 一起 (cùng nhau), 一边 (vừa… vừa) và 刚才 (vừa nãy) đều không diễn tả sự giới hạn.",
+   "explanation_zh": "“只＋动词”后面常说明排除的部分。",
+   "tags": [
+    "只",
+    "范围"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-006",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "我___有一个弟弟，没有妹妹。",
+   "correct_answer": "只",
+   "accepted_answers": [
+    "就"
+   ],
+   "answer_sentence": "我只有一个弟弟，没有妹妹。",
+   "pinyin": "wǒ zhǐ yǒu yí gè dì di, méi yǒu mèi mei.",
+   "translation_vi": "Tôi chỉ có một em trai, không có em gái.",
+   "explanation_vi": "Vế sau 没有妹妹 cho thấy số người bị giới hạn, nên điền 只 trước 有. Trong khẩu ngữ 就 cũng có nghĩa tương tự.",
+   "explanation_zh": "“只有”表示只拥有这些。",
+   "tags": [
+    "只"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-007",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "他___会说英语，不会说汉语。",
+   "correct_answer": "只",
+   "accepted_answers": [],
+   "answer_sentence": "他只会说英语，不会说汉语。",
+   "pinyin": "tā zhǐ huì shuō yīng yǔ, bú huì shuō hàn yǔ.",
+   "translation_vi": "Anh ấy chỉ biết nói tiếng Anh, không biết nói tiếng Trung.",
+   "explanation_vi": "只会 giới hạn khả năng vào tiếng Anh, vế sau 不会说汉语 xác nhận ý đó.",
+   "explanation_zh": "“只会”表示能力有限。",
+   "tags": [
+    "只"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-008",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "桌子上___有一本书。",
+   "correct_answer": "只",
+   "accepted_answers": [
+    "就"
+   ],
+   "answer_sentence": "桌子上只有一本书。",
+   "pinyin": "zhuō zi shàng zhǐ yǒu yì běn shū.",
+   "translation_vi": "Trên bàn chỉ có một quyển sách.",
+   "explanation_vi": "Số lượng chỉ một quyển, dùng 只有 để nhấn mạnh lượng ít. Khẩu ngữ có thể dùng 就有.",
+   "explanation_zh": "“只有＋数量”表示数量少。",
+   "tags": [
+    "只",
+    "数量"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-009",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "苹果",
+    "吃",
+    "一个",
+    "了",
+    "只",
+    "弟弟"
+   ],
+   "correct_answer": "弟弟只吃了一个苹果。",
+   "accepted_answers": [],
+   "answer_sentence": "弟弟只吃了一个苹果。",
+   "pinyin": "dì di zhǐ chī le yí gè píng guǒ.",
+   "translation_vi": "Em trai chỉ ăn một quả táo.",
+   "explanation_vi": "Trật tự: chủ ngữ + 只 + động từ + 了 + số lượng + danh từ. 只 đứng trước động từ.",
+   "explanation_zh": "“只”放在动词前。",
+   "tags": [
+    "只",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-010",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "只",
+    "这里",
+    "两个",
+    "学生",
+    "有"
+   ],
+   "correct_answer": "这里只有两个学生。",
+   "accepted_answers": [],
+   "answer_sentence": "这里只有两个学生。",
+   "pinyin": "zhè lǐ zhǐ yǒu liǎng gè xué shēng.",
+   "translation_vi": "Ở đây chỉ có hai học sinh.",
+   "explanation_vi": "Trật tự: nơi chốn + 只有 + số lượng + danh từ. 只 đứng ngay trước 有.",
+   "explanation_zh": "“只”放在“有”前面。",
+   "tags": [
+    "只",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-011",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "她买了只一件衣服。",
+   "correct_answer": "她只买了一件衣服。",
+   "accepted_answers": [],
+   "answer_sentence": "她只买了一件衣服。",
+   "pinyin": "tā zhǐ mǎi le yí jiàn yī fu.",
+   "translation_vi": "Cô ấy chỉ mua một cái áo.",
+   "explanation_vi": "Lỗi: 只 đặt sau 了, chen vào giữa 买了 và 一件. Cách sửa: đưa 只 lên trước động từ 买. Lý do: 只 phải đứng trước động từ để giới hạn phạm vi của hành động.",
+   "explanation_zh": "“只”要放在动词前。",
+   "tags": [
+    "只",
+    "纠错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-012",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我昨天买书只了一本。",
+   "correct_answer": "我昨天只买了一本书。",
+   "accepted_answers": [
+    "昨天我只买了一本书。"
+   ],
+   "answer_sentence": "我昨天只买了一本书。",
+   "pinyin": "wǒ zuó tiān zhǐ mǎi le yì běn shū.",
+   "translation_vi": "Hôm qua tôi chỉ mua một quyển sách.",
+   "explanation_vi": "Lỗi: 只 đặt sau tân ngữ 书 và chen vào giữa 只了. Cách sửa: đưa 只 lên trước động từ 买, thành 只买了一本书. Lý do: 只 đứng trước động từ, số lượng 一本 đứng trước danh từ 书.",
+   "explanation_zh": "“只”放在动词前，数量词放在名词前。",
+   "tags": [
+    "只",
+    "纠错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-013",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我带了一本只书。"
+    },
+    {
+     "key": "B",
+     "text": "我带了只一本书。"
+    },
+    {
+     "key": "C",
+     "text": "我只带了一本书。"
+    },
+    {
+     "key": "D",
+     "text": "我带只了一本书。"
+    }
+   ],
+   "correct_answer": "我只带了一本书。",
+   "correct_key": "C",
+   "answer_sentence": "我只带了一本书。",
+   "pinyin": "wǒ zhǐ dài le yì běn shū.",
+   "translation_vi": "Tôi chỉ mang theo một quyển sách.",
+   "explanation_vi": "Đúng: 只 đứng trước động từ 带. Câu 1 chen 只 vào giữa 带 và 了, câu 2 đặt 只 trước danh từ 书, câu 3 đặt 只 sau 了 nên đều sai.",
+   "explanation_zh": "“只”放在动词前面。",
+   "tags": [
+    "只",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-014",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我家有三只口人。"
+    },
+    {
+     "key": "B",
+     "text": "我家只有三口人。"
+    },
+    {
+     "key": "C",
+     "text": "只我家有三口人。"
+    },
+    {
+     "key": "D",
+     "text": "我家有只三口人。"
+    }
+   ],
+   "correct_answer": "我家只有三口人。",
+   "correct_key": "B",
+   "answer_sentence": "我家只有三口人。",
+   "pinyin": "wǒ jiā zhǐ yǒu sān kǒu rén.",
+   "translation_vi": "Nhà tôi chỉ có ba người.",
+   "explanation_vi": "Đúng: 只有 đứng trước số lượng 三口人. Câu 1 chen 只 vào sau 有, câu 2 đặt 只 trước chủ ngữ, câu 3 viết sai lượng từ 口 thành 只口 nên đều sai.",
+   "explanation_zh": "“只有”是固定顺序。",
+   "tags": [
+    "只",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-11-015",
+   "grammar_id": "3-11",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-017"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他只是一个孩子。"
+    },
+    {
+     "key": "B",
+     "text": "他是一个只孩子。"
+    },
+    {
+     "key": "C",
+     "text": "他只是孩一个子。"
+    },
+    {
+     "key": "D",
+     "text": "他是只一个孩子。"
+    }
+   ],
+   "correct_answer": "他只是一个孩子。",
+   "correct_key": "A",
+   "answer_sentence": "他只是一个孩子。",
+   "pinyin": "tā zhǐ shì yí gè hái zi.",
+   "translation_vi": "Nó chỉ là một đứa trẻ.",
+   "explanation_vi": "Đúng: 只是 đi liền nhau trước 一个孩子. Câu 1 và câu 2 tách hoặc chen 只 vào sau 是, câu 3 làm đảo các chữ trong 一个孩子 nên đều sai.",
+   "explanation_zh": "“只是”要连在一起使用。",
+   "tags": [
+    "只",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

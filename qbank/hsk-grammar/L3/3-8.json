@@ -1,0 +1,608 @@
+{
+ "schema": 1,
+ "grammar_id": "3-8",
+ "grammar_source": "hsk-grammar",
+ "title": "总是 (luôn luôn)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-019"
+ ],
+ "batch": 3,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-8-001",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "他___迟到，老师常常提醒他。",
+   "options": [
+    {
+     "key": "A",
+     "text": "总是"
+    },
+    {
+     "key": "B",
+     "text": "一共"
+    },
+    {
+     "key": "C",
+     "text": "一起"
+    },
+    {
+     "key": "D",
+     "text": "一边"
+    }
+   ],
+   "correct_answer": "总是",
+   "correct_key": "A",
+   "answer_sentence": "他总是迟到，老师常常提醒他。",
+   "pinyin": "tā zǒng shì chí dào, lǎo shī cháng cháng tí xǐng tā.",
+   "translation_vi": "Anh ấy luôn đến muộn nên thầy giáo thường nhắc.",
+   "explanation_vi": "总是 đặt trước động từ để nói một việc lặp lại đều đặn, thường kèm ý phàn nàn: 总是迟到 (lúc nào cũng muộn). 一共 chỉ tổng số, 一起 nghĩa là cùng nhau, 一边 phải đi thành cặp 一边……一边……, nên đều không hợp.",
+   "explanation_zh": "“总是＋动词”表示经常重复，常带抱怨语气。",
+   "tags": [
+    "总是",
+    "频率"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-002",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我哥哥___早上六点起床。",
+   "options": [
+    {
+     "key": "A",
+     "text": "马上"
+    },
+    {
+     "key": "B",
+     "text": "刚才"
+    },
+    {
+     "key": "C",
+     "text": "一共"
+    },
+    {
+     "key": "D",
+     "text": "总是"
+    }
+   ],
+   "correct_answer": "总是",
+   "correct_key": "D",
+   "answer_sentence": "我哥哥总是早上六点起床。",
+   "pinyin": "wǒ gē ge zǒng shì zǎo shang liù diǎn qǐ chuáng.",
+   "translation_vi": "Anh trai tôi lúc nào cũng dậy lúc sáu giờ sáng.",
+   "explanation_vi": "Thói quen lặp lại mỗi ngày nên dùng 总是. 刚才 (vừa nãy) chỉ một thời điểm vừa qua, 一共 chỉ tổng số, 马上 (ngay lập tức) chỉ việc sắp xảy ra; không cái nào diễn tả thói quen.",
+   "explanation_zh": "“总是”表示习惯性的重复。",
+   "tags": [
+    "总是",
+    "习惯"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-003",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“他总是迟到”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Anh ấy chưa bao giờ đến muộn"
+    },
+    {
+     "key": "B",
+     "text": "Anh ấy luôn đến muộn"
+    },
+    {
+     "key": "C",
+     "text": "Anh ấy đã đến muộn xong rồi"
+    },
+    {
+     "key": "D",
+     "text": "Anh ấy chỉ đến muộn một lần"
+    }
+   ],
+   "correct_answer": "Anh ấy luôn đến muộn",
+   "correct_key": "B",
+   "answer_sentence": "他总是迟到。",
+   "pinyin": "tā zǒng shì chí dào.",
+   "translation_vi": "Anh ấy luôn đến muộn.",
+   "explanation_vi": "总是 nói việc lặp lại nhiều lần, gần như lần nào cũng vậy. Vì thế câu không nói một lần duy nhất, không phải là chưa bao giờ, và cũng không nói về việc đã hoàn thành.",
+   "explanation_zh": "“总是”表示多次重复，几乎每次都这样。",
+   "tags": [
+    "总是",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-004",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "妈妈每天___给我做早饭。",
+   "options": [
+    {
+     "key": "A",
+     "text": "马上"
+    },
+    {
+     "key": "B",
+     "text": "总是"
+    },
+    {
+     "key": "C",
+     "text": "突然"
+    },
+    {
+     "key": "D",
+     "text": "刚才"
+    }
+   ],
+   "correct_answer": "总是",
+   "correct_key": "B",
+   "answer_sentence": "妈妈每天总是给我做早饭。",
+   "pinyin": "mā ma měi tiān zǒng shì gěi wǒ zuò zǎo fàn.",
+   "translation_vi": "Mẹ ngày nào cũng làm bữa sáng cho tôi.",
+   "explanation_vi": "每天 cho thấy việc lặp lại đều đặn, hợp với 总是. 刚才 chỉ lúc vừa qua, 马上 chỉ sắp xảy ra, 突然 (đột nhiên) chỉ việc bất ngờ xảy ra một lần; đều mâu thuẫn với 每天.",
+   "explanation_zh": "与“每天”搭配表示经常性的动作。",
+   "tags": [
+    "总是",
+    "搭配"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-005",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "她___很忙，没有时间休息。",
+   "options": [
+    {
+     "key": "A",
+     "text": "总了是"
+    },
+    {
+     "key": "B",
+     "text": "是总"
+    },
+    {
+     "key": "C",
+     "text": "总是"
+    },
+    {
+     "key": "D",
+     "text": "总是了"
+    }
+   ],
+   "correct_answer": "总是",
+   "correct_key": "C",
+   "answer_sentence": "她总是很忙，没有时间休息。",
+   "pinyin": "tā zǒng shì hěn máng, méi yǒu shí jiān xiū xi.",
+   "translation_vi": "Cô ấy lúc nào cũng bận, không có thời gian nghỉ ngơi.",
+   "explanation_vi": "总是 gồm hai chữ theo đúng thứ tự 总 + 是, đứng trước tính từ hoặc động từ. 总是了 thêm 了 vào giữa cấu trúc, 是总 và 总了是 đảo hoặc chen chữ nên không phải từ có thật.",
+   "explanation_zh": "“总是”要按固定顺序，放在谓语前。",
+   "tags": [
+    "总是",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-006",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "他___迟到，真让人生气。",
+   "correct_answer": "总是",
+   "accepted_answers": [
+    "总",
+    "老是"
+   ],
+   "answer_sentence": "他总是迟到，真让人生气。",
+   "pinyin": "tā zǒng shì chí dào, zhēn ràng rén shēng qì.",
+   "translation_vi": "Anh ấy cứ luôn đến muộn, thật khiến người ta bực.",
+   "explanation_vi": "Câu mang ý phàn nàn về việc lặp lại nhiều lần nên điền 总是. Có thể dùng 总 hoặc 老是 với nghĩa gần như nhau.",
+   "explanation_zh": "表示抱怨经常发生的事用“总是”。",
+   "tags": [
+    "总是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-007",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我爸爸每天晚上___看新闻。",
+   "correct_answer": "总是",
+   "accepted_answers": [
+    "总",
+    "老是"
+   ],
+   "answer_sentence": "我爸爸每天晚上总是看新闻。",
+   "pinyin": "wǒ bà ba měi tiān wǎn shang zǒng shì kàn xīn wén.",
+   "translation_vi": "Bố tôi tối nào cũng xem tin tức.",
+   "explanation_vi": "每天晚上 cho thấy thói quen đều đặn, nên điền 总是 trước động từ 看.",
+   "explanation_zh": "“每天晚上”后面常用“总是”。",
+   "tags": [
+    "总是",
+    "习惯"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-008",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "她___在图书馆学习，很少出去玩。",
+   "correct_answer": "总是",
+   "accepted_answers": [
+    "总",
+    "老是"
+   ],
+   "answer_sentence": "她总是在图书馆学习，很少出去玩。",
+   "pinyin": "tā zǒng shì zài tú shū guǎn xué xí, hěn shǎo chū qù wán.",
+   "translation_vi": "Cô ấy lúc nào cũng học ở thư viện, rất ít khi đi chơi.",
+   "explanation_vi": "Vế sau 很少出去玩 cho thấy cô ấy thường xuyên ở thư viện, nên dùng 总是 trước 在图书馆学习.",
+   "explanation_zh": "“总是”强调几乎每次都这样。",
+   "tags": [
+    "总是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-009",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "爸爸",
+    "很",
+    "回家",
+    "晚",
+    "总是"
+   ],
+   "correct_answer": "爸爸总是很晚回家。",
+   "accepted_answers": [],
+   "answer_sentence": "爸爸总是很晚回家。",
+   "pinyin": "bà ba zǒng shì hěn wǎn huí jiā.",
+   "translation_vi": "Bố lúc nào cũng về nhà rất muộn.",
+   "explanation_vi": "Trật tự: chủ ngữ + 总是 + 很晚 + động từ. 总是 đứng ngay sau chủ ngữ, trước phần miêu tả việc lặp lại.",
+   "explanation_zh": "主语＋总是＋谓语。",
+   "tags": [
+    "总是",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-010",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "给",
+    "总是",
+    "做",
+    "妈妈",
+    "我",
+    "早饭"
+   ],
+   "correct_answer": "妈妈总是给我做早饭。",
+   "accepted_answers": [],
+   "answer_sentence": "妈妈总是给我做早饭。",
+   "pinyin": "mā ma zǒng shì gěi wǒ zuò zǎo fàn.",
+   "translation_vi": "Mẹ luôn làm bữa sáng cho tôi.",
+   "explanation_vi": "Trật tự: chủ ngữ + 总是 + 给我 + động từ + tân ngữ. 总是 đứng trước cụm 给我做早饭.",
+   "explanation_zh": "“总是”放在整个谓语前面。",
+   "tags": [
+    "总是",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-011",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "哥哥起床总是很早。",
+   "correct_answer": "哥哥总是很早起床。",
+   "accepted_answers": [],
+   "answer_sentence": "哥哥总是很早起床。",
+   "pinyin": "gē ge zǒng shì hěn zǎo qǐ chuáng.",
+   "translation_vi": "Anh trai lúc nào cũng dậy rất sớm.",
+   "explanation_vi": "Lỗi: 总是 đặt sau động từ 起床. Cách sửa: đưa 总是 lên trước cụm 很早起床. Lý do: 总是 là phó từ, phải đứng trước động từ mà nó bổ nghĩa.",
+   "explanation_zh": "“总是”要放在动词前面。",
+   "tags": [
+    "总是",
+    "纠错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-012",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "昨天他总是迟到了。",
+   "correct_answer": "昨天他迟到了。",
+   "accepted_answers": [
+    "昨天他又迟到了。"
+   ],
+   "answer_sentence": "昨天他迟到了。",
+   "pinyin": "zuó tiān tā chí dào le.",
+   "translation_vi": "Hôm qua anh ấy đã đến muộn.",
+   "explanation_vi": "Lỗi: 昨天 chỉ một lần cụ thể nhưng lại dùng 总是 (lặp lại nhiều lần). Cách sửa: bỏ 总是, nói 昨天他迟到了. Lý do: 总是 không đi với một sự việc xảy ra một lần.",
+   "explanation_zh": "一次性的事不能用“总是”。",
+   "tags": [
+    "总是",
+    "纠错",
+    "搭配限制"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-013",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "妈妈是总关心我。"
+    },
+    {
+     "key": "B",
+     "text": "妈妈总是关心我。"
+    },
+    {
+     "key": "C",
+     "text": "妈妈关心总是我。"
+    },
+    {
+     "key": "D",
+     "text": "总妈妈是关心我。"
+    }
+   ],
+   "correct_answer": "妈妈总是关心我。",
+   "correct_key": "B",
+   "answer_sentence": "妈妈总是关心我。",
+   "pinyin": "mā ma zǒng shì guān xīn wǒ.",
+   "translation_vi": "Mẹ luôn quan tâm tôi.",
+   "explanation_vi": "Đúng: chủ ngữ + 总是 + 关心我. Câu 1 đặt 总是 vào giữa động từ và tân ngữ, câu 2 chen 妈妈 vào giữa 总 và 是, câu 3 đảo 是 và 总 nên đều sai.",
+   "explanation_zh": "“总是”在动词前面。",
+   "tags": [
+    "总是",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-014",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "她总是图书馆在看书。"
+    },
+    {
+     "key": "B",
+     "text": "她总是在图书馆看书。"
+    },
+    {
+     "key": "C",
+     "text": "她在图书馆总是看书是。"
+    },
+    {
+     "key": "D",
+     "text": "她在总是图书馆看书。"
+    }
+   ],
+   "correct_answer": "她总是在图书馆看书。",
+   "correct_key": "B",
+   "answer_sentence": "她总是在图书馆看书。",
+   "pinyin": "tā zǒng shì zài tú shū guǎn kàn shū.",
+   "translation_vi": "Cô ấy luôn đọc sách ở thư viện.",
+   "explanation_vi": "Đúng: 她 + 总是 + 在图书馆 + 看书. Câu 1 chen 总是 vào giữa 在 và 图书馆, câu 2 đặt 在 sau 图书馆, câu 3 thêm 是 thừa ở cuối nên đều sai.",
+   "explanation_zh": "“总是”放在“在＋地点”前面。",
+   "tags": [
+    "总是",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-8-015",
+   "grammar_id": "3-8",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-019"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他总忘记是带钥匙。"
+    },
+    {
+     "key": "B",
+     "text": "他忘记总是带钥匙。"
+    },
+    {
+     "key": "C",
+     "text": "他忘记带总是钥匙。"
+    },
+    {
+     "key": "D",
+     "text": "他总是忘记带钥匙。"
+    }
+   ],
+   "correct_answer": "他总是忘记带钥匙。",
+   "correct_key": "D",
+   "answer_sentence": "他总是忘记带钥匙。",
+   "pinyin": "tā zǒng shì wàng jì dài yào shi.",
+   "translation_vi": "Anh ấy lúc nào cũng quên mang chìa khóa.",
+   "explanation_vi": "Đúng: 他 + 总是 + 忘记带钥匙. Ba câu còn lại đặt 总是 sau động từ, tách 总 và 是, hoặc chen vào giữa 带 và 钥匙 nên đều sai trật tự.",
+   "explanation_zh": "“总是”放在整个动词短语前。",
+   "tags": [
+    "总是",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

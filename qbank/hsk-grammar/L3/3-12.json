@@ -1,0 +1,608 @@
+{
+ "schema": 1,
+ "grammar_id": "3-12",
+ "grammar_source": "hsk-grammar",
+ "title": "先……再…… (trước … sau …)",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-018"
+ ],
+ "batch": 3,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-12-001",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "你___洗手，___吃饭。",
+   "options": [
+    {
+     "key": "A",
+     "text": "因为……所以……"
+    },
+    {
+     "key": "B",
+     "text": "虽然……但是……"
+    },
+    {
+     "key": "C",
+     "text": "先……再……"
+    },
+    {
+     "key": "D",
+     "text": "一边……一边……"
+    }
+   ],
+   "correct_answer": "先……再……",
+   "correct_key": "C",
+   "answer_sentence": "你先洗手，再吃饭。",
+   "pinyin": "nǐ xiān xǐ shǒu, zài chī fàn.",
+   "translation_vi": "Bạn rửa tay trước rồi hãy ăn cơm.",
+   "explanation_vi": "Hai việc có thứ tự trước sau nên dùng 先……再……. 一边……一边…… chỉ hai việc song song, 因为……所以…… chỉ nguyên nhân – kết quả, 虽然……但是…… chỉ sự chuyển ý; đều không diễn tả thứ tự.",
+   "explanation_zh": "“先……再……”表示动作的先后顺序。",
+   "tags": [
+    "先再",
+    "顺序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-002",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "出门前，我___关灯，再锁门。",
+   "options": [
+    {
+     "key": "A",
+     "text": "才"
+    },
+    {
+     "key": "B",
+     "text": "总"
+    },
+    {
+     "key": "C",
+     "text": "先"
+    },
+    {
+     "key": "D",
+     "text": "刚"
+    }
+   ],
+   "correct_answer": "先",
+   "correct_key": "C",
+   "answer_sentence": "出门前，我先关灯，再锁门。",
+   "pinyin": "chū mén qián, wǒ xiān guān dēng, zài suǒ mén.",
+   "translation_vi": "Trước khi ra khỏi nhà, tôi tắt đèn trước rồi mới khóa cửa.",
+   "explanation_vi": "Vế sau có 再锁门, cho thấy 关灯 là việc làm trước nên dùng 先. 才 và 总 không dẫn ra thứ tự trước – sau, còn 刚 (vừa mới) chỉ việc vừa xảy ra chứ không phải kế hoạch.",
+   "explanation_zh": "“先”和后面的“再”搭配。",
+   "tags": [
+    "先再",
+    "顺序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-003",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“我先吃饭，再看电视”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tôi xem tivi xong mới ăn cơm"
+    },
+    {
+     "key": "B",
+     "text": "Tôi vừa ăn cơm vừa xem tivi"
+    },
+    {
+     "key": "C",
+     "text": "Tôi ăn cơm vì xem tivi"
+    },
+    {
+     "key": "D",
+     "text": "Tôi ăn cơm trước rồi mới xem tivi"
+    }
+   ],
+   "correct_answer": "Tôi ăn cơm trước rồi mới xem tivi",
+   "correct_key": "D",
+   "answer_sentence": "我先吃饭，再看电视。",
+   "pinyin": "wǒ xiān chī fàn, zài kàn diàn shì.",
+   "translation_vi": "Tôi ăn cơm trước rồi mới xem tivi.",
+   "explanation_vi": "先A，再B nghĩa là làm A trước, B sau. Nghĩa “vừa… vừa…” là của 一边……一边……; phương án đảo thứ tự và phương án chỉ nguyên nhân đều không đúng.",
+   "explanation_zh": "“先A再B”表示先做A，后做B。",
+   "tags": [
+    "先再",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-004",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "下课以后，我们先去超市，___去公园。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一直"
+    },
+    {
+     "key": "B",
+     "text": "一共"
+    },
+    {
+     "key": "C",
+     "text": "总"
+    },
+    {
+     "key": "D",
+     "text": "再"
+    }
+   ],
+   "correct_answer": "再",
+   "correct_key": "D",
+   "answer_sentence": "下课以后，我们先去超市，再去公园。",
+   "pinyin": "xià kè yǐ hòu, wǒ men xiān qù chāo shì, zài qù gōng yuán.",
+   "translation_vi": "Tan học xong, chúng tôi đi siêu thị trước rồi mới đi công viên.",
+   "explanation_vi": "先 ở vế đầu cần 再 ở vế sau để chỉ việc làm tiếp theo sau. 总 (luôn), 一直 (liên tục) và 一共 (tổng cộng) không nối hai việc theo thứ tự.",
+   "explanation_zh": "“先……，再……”成对使用。",
+   "tags": [
+    "先再",
+    "搭配"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-005",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "你___把作业写完，再出去玩。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一共"
+    },
+    {
+     "key": "B",
+     "text": "才"
+    },
+    {
+     "key": "C",
+     "text": "先"
+    },
+    {
+     "key": "D",
+     "text": "总"
+    }
+   ],
+   "correct_answer": "先",
+   "correct_key": "C",
+   "answer_sentence": "你先把作业写完，再出去玩。",
+   "pinyin": "nǐ xiān bǎ zuò yè xiě wán, zài chū qù wán.",
+   "translation_vi": "Em làm xong bài tập trước rồi hãy đi chơi.",
+   "explanation_vi": "再出去玩 cho thấy 把作业写完 phải làm trước, nên dùng 先. 才 nhấn việc xảy ra muộn, 总 chỉ thói quen, 一共 chỉ tổng số; không cái nào chỉ thứ tự.",
+   "explanation_zh": "“先＋动作，再＋动作”。",
+   "tags": [
+    "先再",
+    "顺序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-006",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "先洗手，___吃饭。",
+   "correct_answer": "再",
+   "accepted_answers": [
+    "然后再"
+   ],
+   "answer_sentence": "先洗手，再吃饭。",
+   "pinyin": "xiān xǐ shǒu, zài chī fàn.",
+   "translation_vi": "Rửa tay trước rồi hãy ăn cơm.",
+   "explanation_vi": "Vế đầu có 先 nên vế sau dùng 再 để chỉ việc làm sau. Có thể nói 然后再 nhưng 再 là đủ.",
+   "explanation_zh": "“先……再……”是固定搭配。",
+   "tags": [
+    "先再"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-007",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "你___休息一下，___做作业吧。",
+   "correct_answer": [
+    "先",
+    "再"
+   ],
+   "accepted_answers": [],
+   "answer_sentence": "你先休息一下，再做作业吧。",
+   "pinyin": "nǐ xiān xiū xi yí xià, zài zuò zuò yè ba.",
+   "translation_vi": "Bạn nghỉ một lát trước rồi hãy làm bài tập nhé.",
+   "explanation_vi": "Điền 先 trước 休息 và 再 trước 做作业 để thể hiện thứ tự trước sau.",
+   "explanation_zh": "“先A再B”表示顺序。",
+   "tags": [
+    "先再"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-008",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "我___做饭，___洗碗。",
+   "correct_answer": [
+    "先",
+    "再"
+   ],
+   "accepted_answers": [],
+   "answer_sentence": "我先做饭，再洗碗。",
+   "pinyin": "wǒ xiān zuò fàn, zài xǐ wǎn.",
+   "translation_vi": "Tôi nấu cơm trước rồi mới rửa bát.",
+   "explanation_vi": "Hai chỗ trống lần lượt là 先 và 再: nấu cơm làm trước, rửa bát làm sau.",
+   "explanation_zh": "“先……再……”表示动作的先后。",
+   "tags": [
+    "先再"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-009",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "先",
+    "作业",
+    "玩游戏",
+    "我",
+    "写",
+    "再"
+   ],
+   "correct_answer": "我先写作业，再玩游戏。",
+   "accepted_answers": [],
+   "answer_sentence": "我先写作业，再玩游戏。",
+   "pinyin": "wǒ xiān xiě zuò yè, zài wán yóu xì.",
+   "translation_vi": "Tôi làm bài tập trước rồi mới chơi game.",
+   "explanation_vi": "Trật tự: chủ ngữ + 先 + việc 1, 再 + việc 2. 先 đứng trước việc làm trước, 再 đứng trước việc làm sau.",
+   "explanation_zh": "主语＋先＋动作1，再＋动作2。",
+   "tags": [
+    "先再",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-010",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "饭",
+    "电影",
+    "去",
+    "看",
+    "再",
+    "先",
+    "他们",
+    "吃"
+   ],
+   "correct_answer": "他们先吃饭，再去看电影。",
+   "accepted_answers": [],
+   "answer_sentence": "他们先吃饭，再去看电影。",
+   "pinyin": "tā men xiān chī fàn, zài qù kàn diàn yǐng.",
+   "translation_vi": "Họ ăn cơm trước rồi mới đi xem phim.",
+   "explanation_vi": "Trật tự giống nhau: 先 trước động từ thứ nhất, 再 trước cụm động từ thứ hai.",
+   "explanation_zh": "“先”和“再”分别放在两个动作前。",
+   "tags": [
+    "先再",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-011",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我再洗澡，先睡觉。",
+   "correct_answer": "我先洗澡，再睡觉。",
+   "accepted_answers": [],
+   "answer_sentence": "我先洗澡，再睡觉。",
+   "pinyin": "wǒ xiān xǐ zǎo, zài shuì jiào.",
+   "translation_vi": "Tôi tắm trước rồi mới đi ngủ.",
+   "explanation_vi": "Lỗi: 再 và 先 bị đặt sai chỗ nên thứ tự các việc bị đảo. Cách sửa: dùng 先 ở vế đầu và 再 ở vế sau. Lý do: 先 đi với việc làm trước, 再 đi với việc làm sau.",
+   "explanation_zh": "“先”在前，“再”在后。",
+   "tags": [
+    "先再",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-012",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "先你做作业，再出去玩。",
+   "correct_answer": "你先做作业，再出去玩。",
+   "accepted_answers": [
+    "你先做作业再出去玩。"
+   ],
+   "answer_sentence": "你先做作业，再出去玩。",
+   "pinyin": "nǐ xiān zuò zuò yè, zài chū qù wán.",
+   "translation_vi": "Em làm bài tập trước rồi hãy ra ngoài chơi.",
+   "explanation_vi": "Lỗi: 先 đứng trước chủ ngữ 你. Cách sửa: đặt 先 sau chủ ngữ, thành 你先做作业. Lý do: 先 là phó từ, phải đứng sau chủ ngữ và trước động từ.",
+   "explanation_zh": "“先”是副词，放在主语后、动词前。",
+   "tags": [
+    "先再",
+    "纠错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-013",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "你先坐下，再说慢慢。"
+    },
+    {
+     "key": "B",
+     "text": "先你坐下，再你慢慢说。"
+    },
+    {
+     "key": "C",
+     "text": "你坐下先，再慢慢说。"
+    },
+    {
+     "key": "D",
+     "text": "你先坐下，再慢慢说。"
+    }
+   ],
+   "correct_answer": "你先坐下，再慢慢说。",
+   "correct_key": "D",
+   "answer_sentence": "你先坐下，再慢慢说。",
+   "pinyin": "nǐ xiān zuò xià, zài màn màn shuō.",
+   "translation_vi": "Bạn ngồi xuống trước rồi hãy từ từ nói.",
+   "explanation_vi": "Đúng: 先 đứng trước 坐下 và 再 đứng trước 慢慢说. Câu 1 đặt 先 sau động từ, câu 2 đảo 说 và 慢慢, câu 3 đặt 先 và 再 trước chủ ngữ nên đều sai.",
+   "explanation_zh": "“先”“再”要放在动词前面。",
+   "tags": [
+    "先再",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-014",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "出门前，先关灯，锁再门。"
+    },
+    {
+     "key": "B",
+     "text": "出门前，先关灯，再锁门。"
+    },
+    {
+     "key": "C",
+     "text": "出门前，先关再灯，锁门。"
+    },
+    {
+     "key": "D",
+     "text": "出门前，关灯先，锁门再。"
+    }
+   ],
+   "correct_answer": "出门前，先关灯，再锁门。",
+   "correct_key": "B",
+   "answer_sentence": "出门前，先关灯，再锁门。",
+   "pinyin": "chū mén qián, xiān guān dēng, zài suǒ mén.",
+   "translation_vi": "Trước khi ra khỏi nhà, tắt đèn trước rồi khóa cửa.",
+   "explanation_vi": "Đúng: 先 + 关灯, 再 + 锁门. Câu 1 đặt 先 và 再 sau động từ, câu 2 chen 再 vào giữa 锁 và 门, câu 3 chen 再 vào giữa 关 và 灯 nên đều sai.",
+   "explanation_zh": "“先”“再”放在各自动词前。",
+   "tags": [
+    "先再",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-12-015",
+   "grammar_id": "3-12",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-018"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "下课后，我去先超市，再去公园。"
+    },
+    {
+     "key": "B",
+     "text": "下课后，我先去超市，再去公园。"
+    },
+    {
+     "key": "C",
+     "text": "下课后，我先去超市，去再公园。"
+    },
+    {
+     "key": "D",
+     "text": "下课后，先我去超市，再我去公园。"
+    }
+   ],
+   "correct_answer": "下课后，我先去超市，再去公园。",
+   "correct_key": "B",
+   "answer_sentence": "下课后，我先去超市，再去公园。",
+   "pinyin": "xià kè hòu, wǒ xiān qù chāo shì, zài qù gōng yuán.",
+   "translation_vi": "Tan học, tôi đi siêu thị trước rồi đi công viên.",
+   "explanation_vi": "Đúng: 我 + 先 + 去超市, 再 + 去公园. Câu 1 đặt 先 sau 去, câu 2 đặt 再 sau 去, câu 3 đặt 先 và 再 trước chủ ngữ nên đều sai.",
+   "explanation_zh": "“先”“再”放在动词前。",
+   "tags": [
+    "先再",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,599 @@
+{
+ "schema": 1,
+ "grammar_id": "3-16",
+ "grammar_source": "hsk-grammar",
+ "title": "跟……一样 (giống như)",
+ "hsk20_level": "3",
+ "hsk30_level": "2",
+ "official_ids": [
+  "o-2-026"
+ ],
+ "batch": 4,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-16-001",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我的手机___你的一样。",
+   "options": [
+    {
+     "key": "A",
+     "text": "把"
+    },
+    {
+     "key": "B",
+     "text": "比"
+    },
+    {
+     "key": "C",
+     "text": "被"
+    },
+    {
+     "key": "D",
+     "text": "跟"
+    }
+   ],
+   "correct_answer": "跟",
+   "correct_key": "D",
+   "answer_sentence": "我的手机跟你的一样。",
+   "pinyin": "wǒ de shǒu jī gēn nǐ de yí yàng.",
+   "translation_vi": "Điện thoại của tôi giống của bạn.",
+   "explanation_vi": "跟……一样 là cấu trúc so sánh sự giống nhau: A 跟 B 一样. 比 dùng để so sánh hơn kém (A 比 B + tính từ), 被 và 把 là giới từ trong câu bị động và câu 把, không dùng để so sánh sự giống nhau.",
+   "explanation_zh": "“A跟B一样”表示A和B相同。",
+   "tags": [
+    "跟一样",
+    "比较"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-002",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "她的汉语说得跟中国人___好。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一边"
+    },
+    {
+     "key": "B",
+     "text": "一起"
+    },
+    {
+     "key": "C",
+     "text": "一共"
+    },
+    {
+     "key": "D",
+     "text": "一样"
+    }
+   ],
+   "correct_answer": "一样",
+   "correct_key": "D",
+   "answer_sentence": "她的汉语说得跟中国人一样好。",
+   "pinyin": "tā de hàn yǔ shuō de gēn zhōng guó rén yí yàng hǎo.",
+   "translation_vi": "Cô ấy nói tiếng Trung giỏi như người Trung Quốc.",
+   "explanation_vi": "A 跟 B 一样 + tính từ diễn tả mức độ giống nhau: 一样好 (giỏi như nhau). 一起 chỉ cùng nhau, 一共 chỉ tổng số, 一边 phải đi cặp nên không dùng được.",
+   "explanation_zh": "“跟……一样＋形容词”表示程度相同。",
+   "tags": [
+    "跟一样",
+    "程度"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-003",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“这本书跟那本书一样”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quyển sách này giống quyển kia"
+    },
+    {
+     "key": "B",
+     "text": "Quyển sách này đắt hơn quyển kia"
+    },
+    {
+     "key": "C",
+     "text": "Quyển sách này không giống quyển kia"
+    },
+    {
+     "key": "D",
+     "text": "Quyển sách này là của quyển kia"
+    }
+   ],
+   "correct_answer": "Quyển sách này giống quyển kia",
+   "correct_key": "A",
+   "answer_sentence": "这本书跟那本书一样。",
+   "pinyin": "zhè běn shū gēn nà běn shū yí yàng.",
+   "translation_vi": "Quyển sách này giống quyển sách kia.",
+   "explanation_vi": "跟……一样 nghĩa là giống như. Câu không so sánh hơn kém, không phủ định và cũng không nói về quyền sở hữu.",
+   "explanation_zh": "“跟……一样”表示相同。",
+   "tags": [
+    "跟一样",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-004",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他的年龄___我一样大。",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "比"
+    },
+    {
+     "key": "C",
+     "text": "跟"
+    },
+    {
+     "key": "D",
+     "text": "向"
+    }
+   ],
+   "correct_answer": "跟",
+   "correct_key": "C",
+   "answer_sentence": "他的年龄跟我一样大。",
+   "pinyin": "tā de nián líng gēn wǒ yí yàng dà.",
+   "translation_vi": "Tuổi của anh ấy bằng tuổi tôi.",
+   "explanation_vi": "Cấu trúc đúng là 跟 + B + 一样 + tính từ. 比 dùng cho so sánh hơn kém và không đi với 一样, còn 对 và 向 chỉ đối tượng hoặc hướng của hành động.",
+   "explanation_zh": "“跟”引出比较的对象。",
+   "tags": [
+    "跟一样",
+    "搭配"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-005",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "这件衣服跟那件衣服___一样。",
+   "options": [
+    {
+     "key": "A",
+     "text": "别"
+    },
+    {
+     "key": "B",
+     "text": "不"
+    },
+    {
+     "key": "C",
+     "text": "非"
+    },
+    {
+     "key": "D",
+     "text": "没"
+    }
+   ],
+   "correct_answer": "不",
+   "correct_key": "B",
+   "answer_sentence": "这件衣服跟那件衣服不一样。",
+   "pinyin": "zhè jiàn yī fu gēn nà jiàn yī fu bù yí yàng.",
+   "translation_vi": "Cái áo này không giống cái áo kia.",
+   "explanation_vi": "Dạng phủ định của 一样 là 不一样. 没 dùng để phủ định 有 hoặc hành động đã xảy ra, 别 dùng trong câu cầu khiến, 非 không đi trước 一样 theo cách này.",
+   "explanation_zh": "“不一样”是“一样”的否定形式。",
+   "tags": [
+    "跟一样",
+    "否定"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-006",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "我的书包___你的一样。",
+   "correct_answer": "跟",
+   "accepted_answers": [
+    "和",
+    "与"
+   ],
+   "answer_sentence": "我的书包跟你的一样。",
+   "pinyin": "wǒ de shū bāo gēn nǐ de yí yàng.",
+   "translation_vi": "Cặp sách của tôi giống của bạn.",
+   "explanation_vi": "Chỗ trống cần giới từ nối hai đối tượng so sánh: 跟. 和 và 与 cũng dùng được với nghĩa tương tự.",
+   "explanation_zh": "“A跟B一样”是常用格式。",
+   "tags": [
+    "跟一样"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-007",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "他长得跟他爸爸___。",
+   "correct_answer": "一样",
+   "accepted_answers": [],
+   "answer_sentence": "他长得跟他爸爸一样。",
+   "pinyin": "tā zhǎng dé gēn tā bà ba yí yàng.",
+   "translation_vi": "Anh ấy trông giống bố.",
+   "explanation_vi": "Cấu trúc 跟 + B + 一样 ở cuối câu để nói hai người có ngoại hình giống nhau.",
+   "explanation_zh": "“跟……一样”放在句末。",
+   "tags": [
+    "跟一样"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-008",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "今天的天气跟昨天___冷。",
+   "correct_answer": "一样",
+   "accepted_answers": [],
+   "answer_sentence": "今天的天气跟昨天一样冷。",
+   "pinyin": "jīn tiān de tiān qì gēn zuó tiān yí yàng lěng.",
+   "translation_vi": "Thời tiết hôm nay lạnh như hôm qua.",
+   "explanation_vi": "跟昨天 + 一样 + 冷 diễn tả mức độ lạnh bằng nhau, nên điền 一样 trước tính từ.",
+   "explanation_zh": "“一样＋形容词”表示程度相同。",
+   "tags": [
+    "跟一样"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-009",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "一样",
+    "跟",
+    "这件",
+    "那件",
+    "衣服"
+   ],
+   "correct_answer": "这件衣服跟那件一样。",
+   "accepted_answers": [],
+   "answer_sentence": "这件衣服跟那件一样。",
+   "pinyin": "zhè jiàn yī fu gēn nà jiàn yí yàng.",
+   "translation_vi": "Cái áo này giống cái kia.",
+   "explanation_vi": "Trật tự: A + 跟 + B + 一样. 跟 đứng trước đối tượng được so sánh, 一样 đứng sau.",
+   "explanation_zh": "A＋跟＋B＋一样。",
+   "tags": [
+    "跟一样",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-010",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "的",
+    "妈妈",
+    "他",
+    "一样",
+    "眼睛",
+    "跟"
+   ],
+   "correct_answer": "他的眼睛跟妈妈一样。",
+   "accepted_answers": [],
+   "answer_sentence": "他的眼睛跟妈妈一样。",
+   "pinyin": "tā de yǎn jīng gēn mā ma yí yàng.",
+   "translation_vi": "Mắt của anh ấy giống mẹ.",
+   "explanation_vi": "Trật tự: A + 跟 + B + 一样. 跟 đứng trước 妈妈 và 一样 đứng cuối câu.",
+   "explanation_zh": "“跟”放在比较对象前。",
+   "tags": [
+    "跟一样",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-011",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我的电脑一样跟你的。",
+   "correct_answer": "我的电脑跟你的一样。",
+   "accepted_answers": [],
+   "answer_sentence": "我的电脑跟你的一样。",
+   "pinyin": "wǒ de diàn nǎo gēn nǐ de yí yàng.",
+   "translation_vi": "Máy tính của tôi giống của bạn.",
+   "explanation_vi": "Lỗi: 一样 đặt trước 跟. Cách sửa: 跟 đứng trước đối tượng so sánh, 一样 đứng cuối: 我的电脑跟你的一样. Lý do: trật tự cố định của cấu trúc là A + 跟 + B + 一样.",
+   "explanation_zh": "“一样”要放在最后。",
+   "tags": [
+    "跟一样",
+    "纠错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-012",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "他跟我一样的高。",
+   "correct_answer": "他跟我一样高。",
+   "accepted_answers": [],
+   "answer_sentence": "他跟我一样高。",
+   "pinyin": "tā gēn wǒ yí yàng gāo.",
+   "translation_vi": "Anh ấy cao bằng tôi.",
+   "explanation_vi": "Lỗi: dùng 的 giữa 一样 và 高. Cách sửa: bỏ 的, nói 跟我一样高. Lý do: tính từ đứng trực tiếp sau 一样 để chỉ mức độ giống nhau.",
+   "explanation_zh": "“一样”后面直接接形容词，不加“的”。",
+   "tags": [
+    "跟一样",
+    "纠错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-013",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我的包跟你的一样。"
+    },
+    {
+     "key": "B",
+     "text": "我的包跟你一样的的。"
+    },
+    {
+     "key": "C",
+     "text": "我的包一样跟你的。"
+    },
+    {
+     "key": "D",
+     "text": "我的包跟一样你的。"
+    }
+   ],
+   "correct_answer": "我的包跟你的一样。",
+   "correct_key": "A",
+   "answer_sentence": "我的包跟你的一样。",
+   "pinyin": "wǒ de bāo gēn nǐ de yí yàng.",
+   "translation_vi": "Túi của tôi giống của bạn.",
+   "explanation_vi": "Đúng: A + 跟 + B + 一样. Câu 1 đặt 一样 trước 跟, câu 2 chen 一样 vào giữa 跟 và 你的, câu 3 thêm 的 thừa ở cuối nên đều sai.",
+   "explanation_zh": "“一样”放在比较对象后面。",
+   "tags": [
+    "跟一样",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-014",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "这个跟那个不一样。"
+    },
+    {
+     "key": "B",
+     "text": "这个跟那个一样不。"
+    },
+    {
+     "key": "C",
+     "text": "这个跟不那个一样。"
+    },
+    {
+     "key": "D",
+     "text": "不这个跟那个一样。"
+    }
+   ],
+   "correct_answer": "这个跟那个不一样。",
+   "correct_key": "A",
+   "answer_sentence": "这个跟那个不一样。",
+   "pinyin": "zhè ge gēn nà ge bù yí yàng.",
+   "translation_vi": "Cái này không giống cái kia.",
+   "explanation_vi": "Đúng: 不一样 phải đứng liền nhau ở cuối câu. Câu 1 đặt 不 sau 一样, câu 2 chen 不 vào giữa 跟 và 那个, câu 3 đặt 不 ở đầu câu nên đều sai.",
+   "explanation_zh": "“不”放在“一样”前面。",
+   "tags": [
+    "跟一样",
+    "否定",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-16-015",
+   "grammar_id": "3-16",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-026"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他跟一样他哥哥高。"
+    },
+    {
+     "key": "B",
+     "text": "他一样跟他哥哥高。"
+    },
+    {
+     "key": "C",
+     "text": "他跟他哥哥一样高。"
+    },
+    {
+     "key": "D",
+     "text": "他跟他哥哥高一样。"
+    }
+   ],
+   "correct_answer": "他跟他哥哥一样高。",
+   "correct_key": "C",
+   "answer_sentence": "他跟他哥哥一样高。",
+   "pinyin": "tā gēn tā gē ge yí yàng gāo.",
+   "translation_vi": "Anh ấy cao bằng anh trai.",
+   "explanation_vi": "Đúng: 他 + 跟 + 他哥哥 + 一样 + 高. Câu 1 đặt 一样 sau 高, câu 2 đặt 一样 trước 跟, câu 3 chen 一样 vào giữa 跟 và 他哥哥 nên đều sai.",
+   "explanation_zh": "“一样”放在形容词前面。",
+   "tags": [
+    "跟一样",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

@@ -55,3 +55,23 @@ Thêm 5 điểm ngữ pháp HSK 3.0, mỗi điểm 15 câu (5 trắc nghiệm / 
 Ghi chú: grammar_id và official_ids lấy nguyên từ `HSK_G` / `HSK_GO.entries`. Với 3-3 và 3-7, liên kết sang mục chính thức trong dữ liệu gốc là liên kết tự động theo tên và cấp (`auto-name+level`), chưa được rà soát nội dung. Điểm 3-6 (lặp AA/AABB) được bỏ qua vì thiên về hình thái từ, khó ra đề trắc nghiệm rõ nghĩa.
 
 Kiểm tra: `python3 _tools/validate_qbank.py <thư_mục>` → 10 file, 150 câu, 0 lỗi, 12 cảnh báo (đều là cảnh báo mềm: câu hỏi nghĩa tiếng Việt, hai câu cố ý gần giống). Tất cả câu mới giữ `human_verified: false`; chưa có giáo viên hoặc người bản ngữ duyệt.
+
+---
+# Lô 3 (batch 3)
+
+Thêm 5 điểm HSK 3.0 cấp 3, mỗi điểm 15 câu (5/3/2/2/3), tổng 75 câu mới; ngân hàng 15 điểm, 225 câu.
+
+| grammar_id | Điểm | official_ids |
+|---|---|---|
+| 3-8 | 总是 (luôn luôn) | o-3-019 |
+| 3-9 | 终于 (cuối cùng cũng) | o-3-022 |
+| 3-10 | 才 (mới, muộn) | o-3-018, o-3-022 |
+| 3-11 | 只 (chỉ) | o-3-017 |
+| 3-12 | 先……再…… | o-3-018 |
+
+Kiểm tra: validator 0 lỗi; thử trên giao diện bằng cách làm cả 15 điểm (225 câu) đều chấm đúng. Câu mới giữ `human_verified: false`.
+
+## Lô 4 (5 điểm × 15 câu = 75 câu mới; tổng 300 câu)
+- 3-14 又……又……, 3-15 比较, 3-16 跟……一样, 3-17 没有 (so sánh), 3-18 还是 / 或者
+- Validator: 0 lỗi. Giải bài tự động trên UI: 300 câu, lệch 0, không lỗi JS.
+- Vẫn là bản nháp: review.human_verified = false, cần giáo viên duyệt.
