@@ -3758,6 +3758,43 @@ main>section,body.wide main>section{max-width:none!important}
 #review .rvn .x-gp[data-go]{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;gap:12px;align-items:center;margin-top:8px;color:var(--ink)}
 
 /* ===== hết Ôn luyện v2 ===== */
+
+/* ===== Sidebar chính bên trái ===== */
+@media(min-width:901px){
+ body{display:grid!important;grid-template-columns:252px minmax(0,1fr);align-items:start;column-gap:0}
+ body>.topbar{grid-column:1;grid-row:1/span 3;position:sticky!important;top:14px;height:calc(100vh - 28px);margin:14px 0 14px 14px!important;max-width:none!important;padding:22px 14px 14px!important;display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:14px!important;border:1px solid var(--line)!important;border-radius:26px!important;background:var(--card);box-shadow:var(--sh);overflow:hidden}
+ body>.topbar .brand{order:1;flex:none!important;flex-direction:row;align-items:center;gap:10px!important;padding:0 6px 14px!important;border-bottom:1px dashed var(--line)}
+ body>.topbar .brand img{width:46px!important;height:auto;flex:none}
+ body>.topbar .brand h1{font-size:1.15rem!important;display:flex;align-items:center;gap:6px;margin:0}
+ body>.topbar .brand small{display:block;font-size:.7rem!important;line-height:1.35;margin-top:3px}
+ body>.topbar #tabs{order:2;flex:1 1 auto!important;display:flex!important;flex-direction:column!important;overflow-y:auto!important;overflow-x:hidden;gap:4px!important;padding:2px!important}
+ body>.topbar #tabs button{width:100%;flex:none;font-size:1rem!important;padding:11px 14px!important;gap:14px!important;border-radius:14px!important;border:0!important;background:transparent}
+ body>.topbar #tabs button svg{width:22px!important;height:22px!important}
+ body>.topbar #tabs button:hover{background:var(--lav-s)}
+ body>.topbar #tabs button[aria-selected=true]{background:linear-gradient(135deg,#8f73ef,#6b4fd6)!important;color:#fff!important;font-weight:700;box-shadow:0 8px 18px rgba(107,79,214,.3)}
+ body>.topbar #tabs button[aria-selected=true] svg{stroke:#fff}
+ body>.topbar #tabs button[aria-selected=true] svg .fl{fill:#fff}
+ body>.topbar #theme{order:3;flex:none;align-self:flex-start;margin-left:6px}
+ body>.topbar::after{content:"";order:4;flex:none;height:120px;margin:0 -14px -14px;background:linear-gradient(180deg,transparent,var(--lav-s)),url(hz-panda.png) center bottom/auto 104px no-repeat;pointer-events:none}
+ body>.app,body>.mw{grid-column:2}
+ body>.app{max-width:1180px;width:100%;margin:0 auto;padding:14px 22px 0 20px}
+}
+
+@media(min-width:901px){
+ body>.topbar{background:var(--card)!important;background-image:none!important}
+ body>.topbar .brand{flex-direction:column!important;align-items:flex-start!important;gap:6px!important;padding:0 8px 14px!important;margin:0!important;width:100%}
+ body>.topbar .brand img{width:54px!important}
+ body>.topbar .brand h1{font-size:1.2rem!important;white-space:nowrap}
+ body>.topbar .brand h1 .hmk{font-size:.8rem!important;padding:1px 7px!important}
+ body>.topbar #tabs{margin:0!important;width:100%;padding:0!important}
+}
+@media(min-width:901px){body>.topbar::before{display:none!important}body>.topbar .brand img{width:56px!important}}
+@media(min-width:901px){body>.topbar::after{height:170px!important;margin:0 -10px -8px!important;background:url(assets/header/side-book.png) center bottom/contain no-repeat!important}:root[data-theme=dark] body>.topbar::after{filter:brightness(.8) saturate(.9)}}
+@media(min-width:901px){body>.topbar{background:linear-gradient(180deg,#e9e1ff 0%,#f3eeff 45%,#faf7ff 100%)!important}
+:root[data-theme=dark] body>.topbar{background:linear-gradient(180deg,#2b2350 0%,#221b42 55%,#1b1536 100%)!important}
+body>.topbar::after{height:190px!important;margin:0 -10px -8px!important;background:url(assets/header/side-book.png) center bottom/contain no-repeat!important}
+body>.topbar #tabs button:hover{background:rgba(143,115,239,.16)}}
+@media(min-width:901px){body>.topbar #tabs{background:transparent!important;box-shadow:none!important;border:0!important}:root[data-theme=dark] body>.topbar .brand h1 .hmk{color:#d9ccff}}
 </style>
 </head>
 <body>
