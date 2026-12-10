@@ -1,0 +1,40 @@
+# Báo cáo đợt 1 – ngân hàng bài tập ngữ pháp
+
+## 1. Điểm ngữ pháp đã làm
+Chọn 5 điểm đại diện cho các loại cấu trúc khác nhau, đều lấy từ danh sách `HSK_G` và nối với mã chính thức HSK 3.0.
+
+| grammar_id | Điểm ngữ pháp | Cấp | Số câu | Chọn đáp án / Điền / Sắp xếp / Sửa lỗi / Chọn câu đúng |
+|---|---|---|---:|---|
+| 3-0 | 把字句 | HSK 3.0 cấp 3 (HSK 2.0 cấp 3) | 15 | 5 / 3 / 2 / 2 / 3 |
+| 3-2 | 虽然……但是…… | HSK 3.0 cấp 2 (HSK 2.0 cấp 3) | 15 | 5 / 3 / 2 / 2 / 3 |
+| 3-13 | 一边……一边…… | HSK 3.0 cấp 3 (HSK 2.0 cấp 3) | 15 | 5 / 3 / 2 / 2 / 3 |
+| 3-31 | Bổ ngữ khả năng: V得了 / V不了 | HSK 3.0 cấp 4 (HSK 2.0 cấp 3) | 15 | 5 / 3 / 2 / 2 / 3 |
+| 4-0 | 只要……就…… / 只有……才…… | HSK 3.0 cấp 4 (HSK 2.0 cấp 4) | 15 | 5 / 3 / 2 / 2 / 3 |
+| | **Tổng** | | **75** | 25 / 15 / 10 / 10 / 15 |
+
+Loại cấu trúc: câu đặc biệt (把), liên từ nhượng bộ (虽然……但是……), phó từ song hành (一边……一边……), bổ ngữ khả năng (得了/不了), cặp điều kiện (只要……就…… / 只有……才……). Mỗi điểm theo đúng phân bổ 5/3/2/2/3 của đề bài.
+
+## 2. Kết quả kiểm định
+- Kiểm định tự động (`_tools/validate_qbank.py`): **75/75 câu đạt**, 0 lỗi. Gồm cấu trúc đủ trường, ID duy nhất, `grammar_id` và `official_ids` khớp dữ liệu gốc, đáp án nằm trong lựa chọn, câu điền ghép lại đúng `answer_sentence`, từ sắp xếp đủ và đã xáo trộn, số âm tiết pinyin bằng số chữ Hán, không có chữ phồn thể thường gặp, không trùng câu.
+- Tự đọc lại toàn bộ 75 câu một lượt (đáp án, độ tự nhiên, có hai đáp án đúng hay không, khớp giải thích, cấp độ từ vựng).
+- Chưa có người bản ngữ hoặc giáo viên duyệt, nên **không câu nào được đánh dấu verified** (`human_verified: false`).
+- 5 cảnh báo còn lại của script đều là dương tính giả: 3 câu hỏi về nghĩa hoặc cách đọc có phương án bằng tiếng Việt hoặc pinyin, 1 câu có hai chữ 我 giống nhau trong dạng sắp xếp, 1 giải thích đã nhắc các phương án sai bằng cách khác.
+
+## 3. Vấn đề phát hiện và đã xử lý trong lúc soạn
+- Phương án gây nhầm hai đáp án đúng: đã đổi các phương án nhiễu như 如果, 因为, 又, 也, 却 ở các câu trắc nghiệm 只要/只有, 一边, 虽然 vì chúng vẫn ghép được thành câu đúng. Các phương án còn lại đều sai về ngữ pháp hoặc vô nghĩa trong ngữ cảnh.
+- Câu trùng khung: đợt đầu có nhiều câu 一边 cùng cảnh ăn cơm, xem tivi, nghe nhạc. Đã đổi sang các cảnh khác nhau.
+- Từ vựng vượt cấp: đã thay các từ như 打碎, 搬, 危险, 辣, 广播, 笔记, 锻炼 bằng từ dễ hơn ở các điểm HSK 3. Còn 翻译 (câu 3-0-004), 出差 và 聚会 (điểm 3-31 thuộc HSK 3.0 cấp 4) hơi cao nhưng là từ rất thường gặp trong ví dụ.
+- Pinyin: tự sinh bằng pypinyin rồi sửa theo quy tắc, vì thư viện đọc sai 得了/不了 (liǎo), 得 trong “住得很远”, đổi điệu 一/不, thanh nhẹ của 妈妈, 喜欢, 衣服, 告诉, 对不起…. Đã đọc lại toàn bộ 75 dòng, nhưng vẫn nên để người bản ngữ xem.
+- Điểm 3-2 (虽然……但是……) nằm trong danh sách cấp 3 của HSK 2.0 nhưng ánh xạ sang HSK 3.0 là cấp 2 (`o-2-029`), nên `hsk_level` ghi 2 và `hsk20_level` ghi 3.
+- Điểm 4-0 gộp 只要……就…… và 只有……才…… trong một mục gốc nên mình soạn cả hai về một `grammar_id`. Mã chính thức liên kết của mục này (`o-4-013`) là nhóm phó từ 才/就, không phải một điểm riêng cho cặp điều kiện.
+- Đề dạng sắp xếp với từ lặp (一边 hai lần, 我 hai lần) và đề có thể đổi chỗ hai vế: đã khai báo thêm `accepted_answers`.
+
+## 4. Đề xuất điều chỉnh cấu trúc dữ liệu
+1. Khi làm Phân biệt, Gần nghĩa, Tự chọn: dùng `grammar_source` = `compare` / `synonym` / `own` và `grammar_id` là id gốc của bài (`own-yi`, id trong `HSK_CMP`/`HSK_SYN`), để cùng schema.
+2. Thêm `blank_count` hoặc để logic chấm suy ra từ số `___` (hiện đã nhất quán: mảng `correct_answer` bằng số chỗ trống).
+3. Với đề hỏi nghĩa hoặc cách đọc (3 câu hiện có), cân nhắc thêm `question_kind: "meaning" | "pronunciation"` để UI không coi chúng là điền từ.
+4. Giữ chung `accepted_answers` thay vì chấm bằng so khớp mờ; nên chuẩn hóa dấu câu và khoảng trắng trước khi so.
+5. Khi ngân hàng lớn hơn, tách file theo cấp (`L3`, `L4`) như hiện nay và chỉ nạp file của điểm đang luyện; `manifest.json` đủ nhẹ để nạp một lần.
+
+## 5. Điều kiện để mở rộng
+Chỉ nên làm toàn bộ ngân hàng sau khi một giáo viên hoặc người bản ngữ đọc 75 câu mẫu này, đặc biệt các câu chọn câu đúng, sửa lỗi và đề dạng nghĩa, rồi chốt schema ở mục 4.

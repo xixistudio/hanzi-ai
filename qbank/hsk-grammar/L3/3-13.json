@@ -1,0 +1,621 @@
+{
+ "schema": 1,
+ "grammar_id": "3-13",
+ "grammar_source": "hsk-grammar",
+ "title": "一边……一边……",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-020"
+ ],
+ "batch": 1,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-13-001",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "姐姐在房间里___看书，___听音乐。",
+   "options": [
+    {
+     "key": "A",
+     "text": "虽然……但是……"
+    },
+    {
+     "key": "B",
+     "text": "一边……一边……"
+    },
+    {
+     "key": "C",
+     "text": "越……越……"
+    },
+    {
+     "key": "D",
+     "text": "因为……所以……"
+    }
+   ],
+   "correct_answer": "一边……一边……",
+   "correct_key": "B",
+   "answer_sentence": "姐姐在房间里一边看书，一边听音乐。",
+   "pinyin": "jiě jiě zài fáng jiān lǐ yì biān kàn shū, yì biān tīng yīn yuè.",
+   "translation_vi": "Chị đang ở trong phòng vừa đọc sách vừa nghe nhạc.",
+   "explanation_vi": "Hai việc (đọc sách, nghe nhạc) diễn ra cùng lúc nên dùng 一边……一边……. 因为……所以…… chỉ nguyên nhân – kết quả, 虽然……但是…… chỉ sự chuyển ý, 越……越…… chỉ mức độ tăng dần theo nhau; đều không hợp nghĩa.",
+   "explanation_zh": "两个动作同时进行，用“一边……一边……”。",
+   "tags": [
+    "一边一边",
+    "同时"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-002",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他___回到家，___打开电视。",
+   "options": [
+    {
+     "key": "A",
+     "text": "虽然……但是……"
+    },
+    {
+     "key": "B",
+     "text": "越……越……"
+    },
+    {
+     "key": "C",
+     "text": "一边……一边……"
+    },
+    {
+     "key": "D",
+     "text": "一……就……"
+    }
+   ],
+   "correct_answer": "一……就……",
+   "correct_key": "D",
+   "answer_sentence": "他一回到家，就打开电视。",
+   "pinyin": "tā yì huí dào jiā, jiù dǎ kāi diàn shì.",
+   "translation_vi": "Vừa về đến nhà là anh ấy bật tivi ngay.",
+   "explanation_vi": "Về nhà rồi bật tivi là hai việc nối tiếp nhau, không kéo dài cùng lúc, nên dùng 一……就…… (vừa… là…). 一边……一边…… chỉ dùng cho hai hành động kéo dài đồng thời; 虽然……但是…… (tuy… nhưng…) và 越……越…… (càng… càng…) cũng không hợp nghĩa.",
+   "explanation_zh": "先后紧接的动作用“一……就……”，不用“一边……一边……”。",
+   "tags": [
+    "一边一边",
+    "辨析",
+    "一……就"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-003",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "我喜欢一边喝茶，___看书。",
+   "options": [
+    {
+     "key": "A",
+     "text": "但是"
+    },
+    {
+     "key": "B",
+     "text": "因为"
+    },
+    {
+     "key": "C",
+     "text": "一边"
+    },
+    {
+     "key": "D",
+     "text": "所以"
+    }
+   ],
+   "correct_answer": "一边",
+   "correct_key": "C",
+   "answer_sentence": "我喜欢一边喝茶，一边看书。",
+   "pinyin": "wǒ xǐ huan yì biān hē chá, yì biān kàn shū.",
+   "translation_vi": "Tôi thích vừa uống trà vừa đọc sách.",
+   "explanation_vi": "Cấu trúc cần lặp lại 一边 ở vế sau: 一边 + động từ 1, 一边 + động từ 2. 因为, 但是, 所以 là liên từ chỉ nguyên nhân hoặc chuyển ý, không thể thay cho 一边 ở vị trí này.",
+   "explanation_zh": "“一边”要成对出现。",
+   "tags": [
+    "一边一边"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-004",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他们一边走路，一边___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "聊天"
+    },
+    {
+     "key": "B",
+     "text": "出生"
+    },
+    {
+     "key": "C",
+     "text": "毕业"
+    },
+    {
+     "key": "D",
+     "text": "到达"
+    }
+   ],
+   "correct_answer": "聊天",
+   "correct_key": "A",
+   "answer_sentence": "他们一边走路，一边聊天。",
+   "pinyin": "tā men yì biān zǒu lù, yì biān liáo tiān.",
+   "translation_vi": "Họ vừa đi bộ vừa trò chuyện.",
+   "explanation_vi": "一边……一边…… dùng với hành động có thể kéo dài như 聊天 (trò chuyện). 毕业 (tốt nghiệp), 出生 (ra đời) và 到达 (đến nơi) là những việc xảy ra tức thời, không thể làm song song với đi bộ.",
+   "explanation_zh": "两个动作都要能持续，“聊天”可以持续。",
+   "tags": [
+    "一边一边",
+    "持续动作"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-005",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "“他一边打电话一边开车”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tuy gọi điện nhưng anh ấy lái xe"
+    },
+    {
+     "key": "B",
+     "text": "Anh ấy gọi điện xong rồi mới lái xe"
+    },
+    {
+     "key": "C",
+     "text": "Anh ấy làm hai việc cùng một lúc"
+    },
+    {
+     "key": "D",
+     "text": "Vì gọi điện nên anh ấy lái xe"
+    }
+   ],
+   "correct_answer": "Anh ấy làm hai việc cùng một lúc",
+   "correct_key": "C",
+   "answer_sentence": "他一边打电话一边开车。",
+   "pinyin": "tā yì biān dǎ diàn huà yì biān kāi chē.",
+   "translation_vi": "Anh ấy vừa gọi điện vừa lái xe.",
+   "explanation_vi": "一边……一边…… nghĩa là “vừa… vừa…”, hai hành động diễn ra đồng thời. Nó không diễn tả thứ tự trước sau, nguyên nhân hay sự chuyển ý.",
+   "explanation_zh": "“一边……一边……”表示两个动作同时进行。",
+   "tags": [
+    "一边一边",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-006",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "弟弟___做作业，一边吃苹果。",
+   "correct_answer": "一边",
+   "accepted_answers": [
+    "边"
+   ],
+   "answer_sentence": "弟弟一边做作业，一边吃苹果。",
+   "pinyin": "dì di yì biān zuò zuò yè, yì biān chī píng guǒ.",
+   "translation_vi": "Em trai vừa làm bài tập vừa ăn táo.",
+   "explanation_vi": "Vế đầu cũng cần 一边 đặt trước động từ: 一边做作业，一边吃苹果. Trong khẩu ngữ có thể rút gọn thành 边.",
+   "explanation_zh": "第一个动作前也要有“一边”。",
+   "tags": [
+    "一边一边"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-007",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "你不要___骑车___看手机，这样不好。",
+   "correct_answer": [
+    "一边",
+    "一边"
+   ],
+   "accepted_answers": [
+    [
+     "边",
+     "边"
+    ]
+   ],
+   "answer_sentence": "你不要一边骑车一边看手机，这样不好。",
+   "pinyin": "nǐ bú yào yì biān qí chē yì biān kàn shǒu jī, zhè yàng bù hǎo.",
+   "translation_vi": "Bạn đừng vừa đạp xe vừa xem điện thoại, làm vậy không tốt.",
+   "explanation_vi": "Hai hành động đồng thời (đạp xe, xem điện thoại) dùng 一边……一边……. Câu cầu khiến 不要 đặt ở đầu và áp dụng cho cả hai hành động.",
+   "explanation_zh": "“不要一边……一边……”表示不要同时做两件事。",
+   "tags": [
+    "一边一边",
+    "否定劝告"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-008",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "孩子们___唱歌___跳舞，玩得很高兴。",
+   "correct_answer": [
+    "一边",
+    "一边"
+   ],
+   "accepted_answers": [
+    [
+     "边",
+     "边"
+    ]
+   ],
+   "answer_sentence": "孩子们一边唱歌一边跳舞，玩得很高兴。",
+   "pinyin": "hái zi men yì biān chàng gē yì biān tiào wǔ, wán de hěn gāo xìng.",
+   "translation_vi": "Bọn trẻ vừa hát vừa nhảy, chơi rất vui.",
+   "explanation_vi": "Hai hành động kéo dài cùng lúc (hát, nhảy) → 一边……一边……. Chủ ngữ 孩子们 dùng chung cho cả hai động từ.",
+   "explanation_zh": "两个持续动作同时进行。",
+   "tags": [
+    "一边一边"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-009",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "一边",
+    "他",
+    "一边",
+    "看手机",
+    "吃饭"
+   ],
+   "correct_answer": "他一边吃饭一边看手机。",
+   "accepted_answers": [
+    "他一边看手机一边吃饭。"
+   ],
+   "answer_sentence": "他一边吃饭一边看手机。",
+   "pinyin": "tā yì biān chī fàn yì biān kàn shǒu jī.",
+   "translation_vi": "Anh ấy vừa ăn cơm vừa xem điện thoại.",
+   "explanation_vi": "Trật tự: chủ ngữ + 一边 + động từ 1 + 一边 + động từ 2. Hai hành động có thể đổi chỗ cho nhau mà nghĩa vẫn giữ nguyên.",
+   "explanation_zh": "主语＋一边＋动作1＋一边＋动作2。",
+   "tags": [
+    "一边一边"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-010",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "一边",
+    "听",
+    "学生们",
+    "一边",
+    "写",
+    "汉字"
+   ],
+   "correct_answer": "学生们一边听一边写汉字。",
+   "accepted_answers": [
+    "学生们一边写汉字一边听。"
+   ],
+   "answer_sentence": "学生们一边听一边写汉字。",
+   "pinyin": "xué shēng men yì biān tīng yì biān xiě hàn zì.",
+   "translation_vi": "Các học sinh vừa nghe vừa viết chữ Hán.",
+   "explanation_vi": "Mỗi 一边 đứng ngay trước một động từ: 一边听, 一边写汉字. Tân ngữ 汉字 đi sau động từ 写.",
+   "explanation_zh": "“一边”放在动词前，宾语放在动词后。",
+   "tags": [
+    "一边一边"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-011",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "她一边洗衣服，听新闻。",
+   "correct_answer": "她一边洗衣服，一边听新闻。",
+   "accepted_answers": [
+    "她一边洗衣服一边听新闻。"
+   ],
+   "answer_sentence": "她一边洗衣服，一边听新闻。",
+   "pinyin": "tā yì biān xǐ yī fu, yì biān tīng xīn wén.",
+   "translation_vi": "Cô ấy vừa giặt quần áo vừa nghe tin tức.",
+   "explanation_vi": "Lỗi: thiếu 一边 ở động từ thứ hai. Cấu trúc phải có hai 一边: 一边洗衣服，一边听新闻.",
+   "explanation_zh": "两个动作前都要加“一边”。",
+   "tags": [
+    "一边一边",
+    "改错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-012",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "他洗澡一边唱歌一边。",
+   "correct_answer": "他一边洗澡一边唱歌。",
+   "accepted_answers": [
+    "他一边唱歌一边洗澡。"
+   ],
+   "answer_sentence": "他一边洗澡一边唱歌。",
+   "pinyin": "tā yì biān xǐ zǎo yì biān chàng gē.",
+   "translation_vi": "Anh ấy vừa tắm vừa hát.",
+   "explanation_vi": "Lỗi: 一边 phải đứng trước động từ, không đứng sau động từ hay ở cuối câu. Sửa: 一边 + 洗澡, 一边 + 唱歌.",
+   "explanation_zh": "“一边”必须放在动词前面。",
+   "tags": [
+    "一边一边",
+    "改错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-013",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我一边知道答案一边回答。"
+    },
+    {
+     "key": "B",
+     "text": "我一边有钱一边买东西。"
+    },
+    {
+     "key": "C",
+     "text": "我一边写作业一边是学生。"
+    },
+    {
+     "key": "D",
+     "text": "我一边写作业一边喝牛奶。"
+    }
+   ],
+   "correct_answer": "我一边写作业一边喝牛奶。",
+   "correct_key": "D",
+   "answer_sentence": "我一边写作业一边喝牛奶。",
+   "pinyin": "wǒ yì biān xiě zuò yè yì biān hē niú nǎi.",
+   "translation_vi": "Tôi vừa làm bài tập vừa uống sữa.",
+   "explanation_vi": "一边……一边…… cần động từ chỉ hành động (写作业, 喝牛奶). 是, 有, 知道 là động từ chỉ trạng thái hoặc nhận thức, không thể “vừa… vừa…”.",
+   "explanation_zh": "“是、有、知道”不是持续动作，不能用在这个结构里。",
+   "tags": [
+    "一边一边",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-014",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "孩子一边到家一边洗澡。"
+    },
+    {
+     "key": "B",
+     "text": "孩子一边喜欢音乐一边唱歌。"
+    },
+    {
+     "key": "C",
+     "text": "孩子一边画画一边听故事。"
+    },
+    {
+     "key": "D",
+     "text": "孩子一边明天去北京一边买票。"
+    }
+   ],
+   "correct_answer": "孩子一边画画一边听故事。",
+   "correct_key": "C",
+   "answer_sentence": "孩子一边画画一边听故事。",
+   "pinyin": "hái zi yì biān huà huà yì biān tīng gù shì.",
+   "translation_vi": "Đứa trẻ vừa vẽ tranh vừa nghe kể chuyện.",
+   "explanation_vi": "画画 và 听故事 đều là hành động kéo dài, làm cùng lúc được. 到家 xảy ra tức thời, 喜欢 là trạng thái, còn 明天去北京 là kế hoạch tương lai, không hợp với cấu trúc này.",
+   "explanation_zh": "两个动作必须是能同时持续的动作。",
+   "tags": [
+    "一边一边",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-13-015",
+   "grammar_id": "3-13",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-020"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "妈妈做饭一边，爸爸看电视一边。"
+    },
+    {
+     "key": "B",
+     "text": "妈妈一边做饭，一边爸爸看电视。"
+    },
+    {
+     "key": "C",
+     "text": "一边妈妈做饭，一边爸爸看电视。"
+    },
+    {
+     "key": "D",
+     "text": "妈妈一边做饭，爸爸一边看电视。"
+    }
+   ],
+   "correct_answer": "妈妈一边做饭，爸爸一边看电视。",
+   "correct_key": "D",
+   "answer_sentence": "妈妈一边做饭，爸爸一边看电视。",
+   "pinyin": "mā ma yì biān zuò fàn, bà ba yì biān kàn diàn shì.",
+   "translation_vi": "Mẹ vừa nấu cơm, bố vừa xem tivi.",
+   "explanation_vi": "Hai vế có thể có chủ ngữ khác nhau, miễn là mỗi 一边 đứng ngay trước động từ của vế đó: 妈妈一边做饭，爸爸一边看电视. Các câu còn lại đặt 一边 trước chủ ngữ hoặc sau động từ nên sai vị trí.",
+   "explanation_zh": "“一边”放在各自动词前，主语可以不同。",
+   "tags": [
+    "一边一边",
+    "选正确句",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

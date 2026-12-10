@@ -1,0 +1,644 @@
+{
+ "schema": 1,
+ "grammar_id": "3-0",
+ "grammar_source": "hsk-grammar",
+ "title": "把字句",
+ "hsk20_level": "3",
+ "hsk30_level": "3",
+ "official_ids": [
+  "o-3-067",
+  "o-3-068",
+  "o-3-069"
+ ],
+ "batch": 1,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-0-001",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "请你___门关上，外面太吵了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "把"
+    },
+    {
+     "key": "B",
+     "text": "从"
+    },
+    {
+     "key": "C",
+     "text": "被"
+    },
+    {
+     "key": "D",
+     "text": "向"
+    }
+   ],
+   "correct_answer": "把",
+   "correct_key": "A",
+   "answer_sentence": "请你把门关上，外面太吵了。",
+   "pinyin": "qǐng nǐ bǎ mén guān shàng, wài miàn tài chǎo le.",
+   "translation_vi": "Bạn đóng cửa lại giúp, bên ngoài ồn quá.",
+   "explanation_vi": "Câu này cần nói rõ việc “xử lý” cánh cửa, nên dùng 把 đưa tân ngữ 门 lên trước động từ: 把 + 门 + 关上. 被 dùng cho câu bị động (người làm đứng sau 被), còn 从 (từ) và 向 (hướng về) không tạo ra cấu trúc xử lý tân ngữ.",
+   "explanation_zh": "“把”字句把宾语提到动词前，强调对宾语的处置：把＋门＋关上。",
+   "tags": [
+    "把字句",
+    "结果补语"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-002",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "请把这封信交___王老师。",
+   "options": [
+    {
+     "key": "A",
+     "text": "过"
+    },
+    {
+     "key": "B",
+     "text": "给"
+    },
+    {
+     "key": "C",
+     "text": "在"
+    },
+    {
+     "key": "D",
+     "text": "着"
+    }
+   ],
+   "correct_answer": "给",
+   "correct_key": "B",
+   "answer_sentence": "请把这封信交给王老师。",
+   "pinyin": "qǐng bǎ zhè fēng xìn jiāo gěi wáng lǎo shī.",
+   "translation_vi": "Xin hãy giao lá thư này cho thầy Vương.",
+   "explanation_vi": "Mẫu 把 + vật + V + 给 + người nhận diễn tả việc chuyển giao: 交给王老师 (giao cho thầy Vương). 在 chỉ vị trí (放在桌子上), còn 着 và 过 là trợ từ thể, không dẫn ra người nhận.",
+   "explanation_zh": "“把＋宾语1＋动词＋给＋宾语2”表示把东西交给某人。",
+   "tags": [
+    "把字句",
+    "动词+给"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-003",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "我的手机___朋友借走了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "对"
+    },
+    {
+     "key": "B",
+     "text": "向"
+    },
+    {
+     "key": "C",
+     "text": "被"
+    },
+    {
+     "key": "D",
+     "text": "把"
+    }
+   ],
+   "correct_answer": "被",
+   "correct_key": "C",
+   "answer_sentence": "我的手机被朋友借走了。",
+   "pinyin": "wǒ de shǒu jī bèi péng yǒu jiè zǒu le.",
+   "translation_vi": "Điện thoại của tôi bị bạn mượn đi rồi.",
+   "explanation_vi": "Chủ ngữ 我的手机 là vật chịu tác động, người gây ra là 朋友, nên đây là câu bị động và dùng 被. Nếu muốn dùng 把 thì phải đổi chủ ngữ: 朋友把我的手机借走了. 对 và 向 chỉ đối tượng hoặc hướng, không tạo nghĩa bị động.",
+   "explanation_zh": "受事做主语、施事在后用“被”；用“把”要说“朋友把我的手机借走了”。",
+   "tags": [
+    "把字句",
+    "被字句",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-004",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "请把这句话翻译___英语。",
+   "options": [
+    {
+     "key": "A",
+     "text": "到"
+    },
+    {
+     "key": "B",
+     "text": "在"
+    },
+    {
+     "key": "C",
+     "text": "给"
+    },
+    {
+     "key": "D",
+     "text": "成"
+    }
+   ],
+   "correct_answer": "成",
+   "correct_key": "D",
+   "answer_sentence": "请把这句话翻译成英语。",
+   "pinyin": "qǐng bǎ zhè jù huà fān yì chéng yīng yǔ.",
+   "translation_vi": "Hãy dịch câu này sang tiếng Anh.",
+   "explanation_vi": "V + 成 biểu thị sự chuyển thành, biến thành: 翻译成英语 = dịch thành tiếng Anh. 在 chỉ nơi chốn, 给 chỉ người nhận, 到 chỉ điểm đến hoặc mức độ; không dùng 3 từ này để nói “dịch sang một ngôn ngữ”.",
+   "explanation_zh": "“把＋宾语＋动词＋成＋结果”表示变成某种形式。",
+   "tags": [
+    "把字句",
+    "动词+成"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-005",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "屋里太热了，请把窗户打___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "过"
+    },
+    {
+     "key": "B",
+     "text": "着"
+    },
+    {
+     "key": "C",
+     "text": "开"
+    },
+    {
+     "key": "D",
+     "text": "的"
+    }
+   ],
+   "correct_answer": "开",
+   "correct_key": "C",
+   "answer_sentence": "屋里太热了，请把窗户打开。",
+   "pinyin": "wū lǐ tài rè le, qǐng bǎ chuāng hu dǎ kāi.",
+   "translation_vi": "Trong phòng nóng quá, hãy mở cửa sổ ra.",
+   "explanation_vi": "Sau động từ trong câu 把 phải có thành phần khác; ở đây là bổ ngữ kết quả 开: 打开窗户 = mở cửa sổ ra. 着 và 过 là trợ từ thể, không biểu thị kết quả của hành động mở; 的 là trợ từ kết cấu.",
+   "explanation_zh": "“把”字句的动词后要有结果补语等成分，如“打开”。",
+   "tags": [
+    "把字句",
+    "结果补语"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-006",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "他把杯子里的水___了。",
+   "correct_answer": "喝完",
+   "accepted_answers": [
+    "喝光",
+    "喝掉"
+   ],
+   "answer_sentence": "他把杯子里的水喝完了。",
+   "pinyin": "tā bǎ bēi zi lǐ de shuǐ hē wán le.",
+   "translation_vi": "Anh ấy đã uống hết nước trong cốc.",
+   "explanation_vi": "Sau 把 + tân ngữ, động từ cần có bổ ngữ kết quả để cho thấy tân ngữ đã bị xử lý xong. 喝完 (uống hết) hợp nhất; 喝光 và 喝掉 cũng cùng ý. Chỉ để 喝 trơ trọi thì câu 把 không hoàn chỉnh.",
+   "explanation_zh": "“把”字句的动词不能单独出现，后面常带结果补语，如“喝完”。",
+   "tags": [
+    "把字句",
+    "结果补语"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-007",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "A：你的作业呢？　B：对不起，我没___作业带来。",
+   "correct_answer": "把",
+   "accepted_answers": [],
+   "answer_sentence": "对不起，我没把作业带来。",
+   "pinyin": "duì bu qǐ, wǒ méi bǎ zuò yè dài lái.",
+   "translation_vi": "Xin lỗi, tôi chưa mang bài tập đến.",
+   "explanation_vi": "Trong câu 把, từ phủ định (没, 不) đặt trước 把, không đặt sau tân ngữ: 没把作业带来. Không nói 把作业没带来.",
+   "explanation_zh": "否定词放在“把”之前：没把作业带来。",
+   "tags": [
+    "把字句",
+    "否定"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-008",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "请你把这些书拿___楼上去。",
+   "correct_answer": "到",
+   "accepted_answers": [],
+   "answer_sentence": "请你把这些书拿到楼上去。",
+   "pinyin": "qǐng nǐ bǎ zhè xiē shū ná dào lóu shàng qù.",
+   "translation_vi": "Phiền bạn mang những cuốn sách này lên tầng trên.",
+   "explanation_vi": "Mẫu 把 + vật + V + 到 + nơi chốn biểu thị đưa vật đến một địa điểm: 拿到楼上 = mang lên tầng trên. 到 nhấn vào điểm đến của chuyển động.",
+   "explanation_zh": "“把＋宾语＋动词＋到＋处所”表示把东西移到某地。",
+   "tags": [
+    "把字句",
+    "动词+到"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-009",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "把",
+    "在",
+    "了",
+    "放",
+    "桌子上",
+    "他",
+    "手机"
+   ],
+   "correct_answer": "他把手机放在桌子上了。",
+   "accepted_answers": [],
+   "answer_sentence": "他把手机放在桌子上了。",
+   "pinyin": "tā bǎ shǒu jī fàng zài zhuō zi shàng le.",
+   "translation_vi": "Anh ấy đã đặt điện thoại lên bàn.",
+   "explanation_vi": "Trật tự: Chủ ngữ + 把 + tân ngữ + động từ + 在 + nơi chốn + 了. 放在桌子上 chỉ vị trí cuối cùng của điện thoại, 了 đặt cuối câu cho thấy việc đã xảy ra.",
+   "explanation_zh": "主语＋把＋宾语＋动词＋在＋处所＋了。",
+   "tags": [
+    "把字句",
+    "动词+在"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-010",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 3,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "把",
+    "想",
+    "我",
+    "告诉",
+    "好消息",
+    "妈妈",
+    "这个"
+   ],
+   "correct_answer": "我想把这个好消息告诉妈妈。",
+   "accepted_answers": [],
+   "answer_sentence": "我想把这个好消息告诉妈妈。",
+   "pinyin": "wǒ xiǎng bǎ zhè ge hǎo xiāo xi gào su mā ma.",
+   "translation_vi": "Tôi muốn nói tin vui này cho mẹ.",
+   "explanation_vi": "Động từ năng nguyện như 想, 要, 能, 会 đứng trước 把: 想 + 把 + tân ngữ + động từ. Cuối câu là 告诉妈妈 nói rõ người nhận tin.",
+   "explanation_zh": "能愿动词放在“把”前：我想把……告诉妈妈。",
+   "tags": [
+    "把字句",
+    "能愿动词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-011",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我把那本书看。",
+   "correct_answer": "我把那本书看完了。",
+   "accepted_answers": [
+    "我把那本书看了。",
+    "我把那本书看完。"
+   ],
+   "answer_sentence": "我把那本书看完了。",
+   "pinyin": "wǒ bǎ nà běn shū kàn wán le.",
+   "translation_vi": "Tôi đã đọc xong cuốn sách đó.",
+   "explanation_vi": "Lỗi: động từ 看 đứng trơ trọi sau tân ngữ. Câu 把 cần thêm thành phần sau động từ như 了, bổ ngữ kết quả (看完) hoặc bổ ngữ xu hướng. Sửa thành 看完了 để nói rõ kết quả.",
+   "explanation_zh": "“把”字句的动词后必须有其他成分，如“看完了”。",
+   "tags": [
+    "把字句",
+    "改错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-012",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "我把这个问题知道了。",
+   "correct_answer": "我知道这个问题了。",
+   "accepted_answers": [
+    "这个问题我知道了。"
+   ],
+   "answer_sentence": "我知道这个问题了。",
+   "pinyin": "wǒ zhī dào zhè ge wèn tí le.",
+   "translation_vi": "Tôi đã biết vấn đề này rồi.",
+   "explanation_vi": "Lỗi: 知道 là động từ chỉ nhận thức, không “xử lý” hay tác động lên tân ngữ nên không dùng trong câu 把. Những động từ tương tự: 是, 有, 喜欢, 觉得, 希望, 同意. Nói thẳng: 我知道这个问题了.",
+   "explanation_zh": "“知道”不表示对宾语的处置，不能用“把”字句。",
+   "tags": [
+    "把字句",
+    "改错",
+    "不能用把的动词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-013",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我把汉字写错了。"
+    },
+    {
+     "key": "B",
+     "text": "她把喜欢那个人。"
+    },
+    {
+     "key": "C",
+     "text": "我把去图书馆了。"
+    },
+    {
+     "key": "D",
+     "text": "他把买了书。"
+    }
+   ],
+   "correct_answer": "我把汉字写错了。",
+   "correct_key": "A",
+   "answer_sentence": "我把汉字写错了。",
+   "pinyin": "wǒ bǎ hàn zì xiě cuò le.",
+   "translation_vi": "Tôi viết sai chữ Hán rồi.",
+   "explanation_vi": "Đúng: 我把汉字写错了 (tân ngữ xác định 汉字 + động từ 写 + bổ ngữ kết quả 错 + 了). Sai: 他把买了书 vì sau 把 phải là tân ngữ rồi mới đến động từ; 她把喜欢那个人 vì 喜欢 không xử lý tân ngữ; 我把去图书馆了 vì 图书馆 là nơi chốn, không phải đối tượng bị xử lý.",
+   "explanation_zh": "“把”后先接宾语，再接带补语的动词：我把汉字写错了。",
+   "tags": [
+    "把字句",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-014",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "我把没作业做完。"
+    },
+    {
+     "key": "B",
+     "text": "我没作业把做完。"
+    },
+    {
+     "key": "C",
+     "text": "我把作业没做完。"
+    },
+    {
+     "key": "D",
+     "text": "我没把作业做完。"
+    }
+   ],
+   "correct_answer": "我没把作业做完。",
+   "correct_key": "D",
+   "answer_sentence": "我没把作业做完。",
+   "pinyin": "wǒ méi bǎ zuò yè zuò wán.",
+   "translation_vi": "Tôi chưa làm xong bài tập.",
+   "explanation_vi": "Từ phủ định 没 đặt trước 把: 我没把作业做完. Các câu còn lại đặt 没 sai chỗ (sau 把, sau tân ngữ) hoặc làm vỡ trật tự 把 + tân ngữ + động từ.",
+   "explanation_zh": "否定词要放在“把”前面。",
+   "tags": [
+    "把字句",
+    "否定",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-0-015",
+   "grammar_id": "3-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-3-067",
+    "o-3-068",
+    "o-3-069"
+   ],
+   "hsk_level": "3",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他把电脑被弟弟弄坏了。"
+    },
+    {
+     "key": "B",
+     "text": "弟弟把电脑弄。"
+    },
+    {
+     "key": "C",
+     "text": "弟弟把电脑弄坏了。"
+    },
+    {
+     "key": "D",
+     "text": "弟弟弄坏把电脑了。"
+    }
+   ],
+   "correct_answer": "弟弟把电脑弄坏了。",
+   "correct_key": "C",
+   "answer_sentence": "弟弟把电脑弄坏了。",
+   "pinyin": "dì di bǎ diàn nǎo nòng huài le.",
+   "translation_vi": "Em trai làm hỏng máy tính rồi.",
+   "explanation_vi": "Đúng: 弟弟把电脑弄坏了 (người làm + 把 + vật + động từ + bổ ngữ kết quả 坏 + 了). Sai: 把 và 被 không dùng chung trong một câu; 弄 đứng trơ trọi không có thành phần sau; 弄坏 không được đặt trước 把.",
+   "explanation_zh": "“把”和“被”不能同时用在一个句子里。",
+   "tags": [
+    "把字句",
+    "被字句",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

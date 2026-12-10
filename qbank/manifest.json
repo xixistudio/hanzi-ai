@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "note": "Mục lục ngân hàng bài tập. Tải theo nhu cầu: chỉ nạp file của điểm ngữ pháp được chọn.",
+ "batch": 1,
+ "sources": {
+  "hsk-grammar": {
+   "desc": "Điểm ngữ pháp trong HSK_G (hsk-grammar.js), grammar_id = khóa \"cấp-chỉ số\" gốc",
+   "items": [
+    {
+     "grammar_id": "3-0",
+     "title": "把字句",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-0.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-2",
+     "title": "虽然……但是……",
+     "hsk30_level": "2",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-2.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-13",
+     "title": "一边……一边……",
+     "hsk30_level": "3",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-13.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "3-31",
+     "title": "Bổ ngữ khả năng: V得了 / V不了",
+     "hsk30_level": "4",
+     "hsk20_level": "3",
+     "file": "hsk-grammar/L3/3-31.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    },
+    {
+     "grammar_id": "4-0",
+     "title": "只要……就…… / 只有……才……",
+     "hsk30_level": "4",
+     "hsk20_level": "4",
+     "file": "hsk-grammar/L4/4-0.json",
+     "count": 15,
+     "types": {
+      "choose_answer": 5,
+      "fill_blank": 3,
+      "reorder": 2,
+      "fix_error": 2,
+      "choose_sentence": 3
+     }
+    }
+   ]
+  }
+ },
+ "total": 75
+}

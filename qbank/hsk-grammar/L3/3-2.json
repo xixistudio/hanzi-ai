@@ -1,0 +1,612 @@
+{
+ "schema": 1,
+ "grammar_id": "3-2",
+ "grammar_source": "hsk-grammar",
+ "title": "虽然……但是……",
+ "hsk20_level": "3",
+ "hsk30_level": "2",
+ "official_ids": [
+  "o-2-029"
+ ],
+ "batch": 1,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-2-001",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "___天气不好，我们还是去公园了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "而且"
+    },
+    {
+     "key": "B",
+     "text": "因为"
+    },
+    {
+     "key": "C",
+     "text": "所以"
+    },
+    {
+     "key": "D",
+     "text": "虽然"
+    }
+   ],
+   "correct_answer": "虽然",
+   "correct_key": "D",
+   "answer_sentence": "虽然天气不好，我们还是去公园了。",
+   "pinyin": "suī rán tiān qì bù hǎo, wǒ men hái shi qù gōng yuán le.",
+   "translation_vi": "Tuy thời tiết không tốt, chúng tôi vẫn đi công viên.",
+   "explanation_vi": "Vế sau (还是去公园了) trái với điều ta mong đợi sau vế trước (thời tiết xấu), nên vế trước cần 虽然 (tuy). 因为 và 所以 chỉ quan hệ nguyên nhân – kết quả, 而且 chỉ sự bổ sung, đều không diễn đạt ý “dù vậy vẫn”.",
+   "explanation_zh": "前后意思相反，前一句用“虽然”表示让步。",
+   "tags": [
+    "虽然但是",
+    "让步"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-002",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "这件衣服虽然很贵，___我还是买了。",
+   "options": [
+    {
+     "key": "A",
+     "text": "但是"
+    },
+    {
+     "key": "B",
+     "text": "因为"
+    },
+    {
+     "key": "C",
+     "text": "而且"
+    },
+    {
+     "key": "D",
+     "text": "所以"
+    }
+   ],
+   "correct_answer": "但是",
+   "correct_key": "A",
+   "answer_sentence": "这件衣服虽然很贵，但是我还是买了。",
+   "pinyin": "zhè jiàn yī fu suī rán hěn guì, dàn shì wǒ hái shi mǎi le.",
+   "translation_vi": "Cái áo này tuy rất đắt nhưng tôi vẫn mua.",
+   "explanation_vi": "虽然 ở vế đầu thường đi cùng 但是 ở vế sau để chuyển ý: tuy đắt nhưng vẫn mua. 所以 và 因为 chỉ nguyên nhân – kết quả, 而且 chỉ sự thêm vào; không đi cặp với 虽然.",
+   "explanation_zh": "“虽然……但是……”成对使用。",
+   "tags": [
+    "虽然但是",
+    "关联词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-003",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他虽然很累，___在工作。",
+   "options": [
+    {
+     "key": "A",
+     "text": "而且"
+    },
+    {
+     "key": "B",
+     "text": "所以"
+    },
+    {
+     "key": "C",
+     "text": "还是"
+    },
+    {
+     "key": "D",
+     "text": "因为"
+    }
+   ],
+   "correct_answer": "还是",
+   "correct_key": "C",
+   "answer_sentence": "他虽然很累，还是在工作。",
+   "pinyin": "tā suī rán hěn lèi, hái shi zài gōng zuò.",
+   "translation_vi": "Anh ấy tuy rất mệt nhưng vẫn đang làm việc.",
+   "explanation_vi": "Ở vế sau của 虽然 có thể dùng 还是 (vẫn) thay cho 但是 để nhấn mạnh tình huống không đổi: 虽然很累，还是在工作. 因为 và 所以 không hợp nghĩa, 而且 mang nghĩa bổ sung chứ không phải chuyển ý.",
+   "explanation_zh": "后一分句可用“还是”表示尽管如此仍然……。",
+   "tags": [
+    "虽然但是",
+    "还是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-004",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "虽然我很喜欢这个手机，___太贵了，我不买。",
+   "options": [
+    {
+     "key": "A",
+     "text": "于是"
+    },
+    {
+     "key": "B",
+     "text": "因此"
+    },
+    {
+     "key": "C",
+     "text": "所以"
+    },
+    {
+     "key": "D",
+     "text": "不过"
+    }
+   ],
+   "correct_answer": "不过",
+   "correct_key": "D",
+   "answer_sentence": "虽然我很喜欢这个手机，不过太贵了，我不买。",
+   "pinyin": "suī rán wǒ hěn xǐ huan zhè ge shǒu jī, bú guò tài guì le, wǒ bù mǎi.",
+   "translation_vi": "Tuy tôi rất thích chiếc điện thoại này, nhưng đắt quá nên tôi không mua.",
+   "explanation_vi": "不过 (khẩu ngữ) cũng là từ chuyển ý như 但是, nhẹ hơn một chút, hợp với 虽然: tuy thích nhưng đắt quá. 所以, 于是, 因此 đều chỉ kết quả nên làm câu mất logic.",
+   "explanation_zh": "“不过”可以代替“但是”，语气较轻。",
+   "tags": [
+    "虽然但是",
+    "不过"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-005",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "天气很冷，___他只穿了一件衣服。",
+   "options": [
+    {
+     "key": "A",
+     "text": "如果"
+    },
+    {
+     "key": "B",
+     "text": "因为"
+    },
+    {
+     "key": "C",
+     "text": "所以"
+    },
+    {
+     "key": "D",
+     "text": "但是"
+    }
+   ],
+   "correct_answer": "但是",
+   "correct_key": "D",
+   "answer_sentence": "天气很冷，但是他只穿了一件衣服。",
+   "pinyin": "tiān qì hěn lěng, dàn shì tā zhǐ chuān le yí jiàn yī fu.",
+   "translation_vi": "Trời rất lạnh nhưng anh ấy chỉ mặc một cái áo.",
+   "explanation_vi": "Không có 虽然 vẫn dùng được 但是 để chuyển ý: trời lạnh nhưng mặc ít (trái với lẽ thường). 所以 chỉ kết quả hợp lý nên “lạnh nên mặc ít” là phi lý; 因为 và 如果 không hợp vị trí này.",
+   "explanation_zh": "没有“虽然”时，“但是”也能表示转折。",
+   "tags": [
+    "虽然但是",
+    "转折"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-006",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "___他住得很远，但是每天都来得很早。",
+   "correct_answer": "虽然",
+   "accepted_answers": [
+    "尽管"
+   ],
+   "answer_sentence": "虽然他住得很远，但是每天都来得很早。",
+   "pinyin": "suī rán tā zhù de hěn yuǎn, dàn shì měi tiān dōu lái de hěn zǎo.",
+   "translation_vi": "Tuy nhà anh ấy ở rất xa nhưng ngày nào cũng đến rất sớm.",
+   "explanation_vi": "Vế sau có 但是 chuyển ý, vế đầu cần 虽然 (tuy). 尽管 là cách nói trang trọng hơn, cùng nghĩa.",
+   "explanation_zh": "“虽然”引出让步的前一半。",
+   "tags": [
+    "虽然但是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-007",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "虽然这个菜很难吃，我___吃完了。",
+   "correct_answer": "还是",
+   "accepted_answers": [
+    "仍然"
+   ],
+   "answer_sentence": "虽然这个菜很难吃，我还是吃完了。",
+   "pinyin": "suī rán zhè ge cài hěn nán chī, wǒ hái shi chī wán le.",
+   "translation_vi": "Tuy món này rất khó ăn, tôi vẫn ăn hết.",
+   "explanation_vi": "Sau chủ ngữ 我 không thể dùng 但是 trực tiếp, nhưng có thể dùng 还是 (vẫn) hoặc 仍然 để diễn đạt “dù vậy vẫn”. Cách này tự nhiên và rất hay gặp trong khẩu ngữ.",
+   "explanation_zh": "主语后用“还是”表示尽管如此仍然。",
+   "tags": [
+    "虽然但是",
+    "还是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-008",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "这个房间虽然小，___很干净。",
+   "correct_answer": "但是",
+   "accepted_answers": [
+    "可是",
+    "不过",
+    "但",
+    "却"
+   ],
+   "answer_sentence": "这个房间虽然小，但是很干净。",
+   "pinyin": "zhè ge fáng jiān suī rán xiǎo, dàn shì hěn gān jìng.",
+   "translation_vi": "Căn phòng này tuy nhỏ nhưng rất sạch sẽ.",
+   "explanation_vi": "Vế sau nói điều trái ngược với kỳ vọng (nhỏ nhưng sạch) nên cần từ chuyển ý: 但是, 可是, 不过. Không dùng 所以 hay 因为.",
+   "explanation_zh": "转折词：但是、可是、不过。",
+   "tags": [
+    "虽然但是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-009",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 1,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "虽然",
+    "很高兴",
+    "我",
+    "但是",
+    "我",
+    "很累"
+   ],
+   "correct_answer": "虽然我很累，但是我很高兴。",
+   "accepted_answers": [],
+   "answer_sentence": "虽然我很累，但是我很高兴。",
+   "pinyin": "suī rán wǒ hěn lèi, dàn shì wǒ hěn gāo xìng.",
+   "translation_vi": "Tuy tôi rất mệt nhưng tôi rất vui.",
+   "explanation_vi": "Vế 1: 虽然 + chủ ngữ + vế nhượng bộ (很累). Vế 2: 但是 + chủ ngữ + kết quả trái ngược (很高兴). Hai vế cách nhau bằng dấu phẩy.",
+   "explanation_zh": "虽然＋让步分句，但是＋转折分句。",
+   "tags": [
+    "虽然但是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-010",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "虽然",
+    "还是",
+    "开始了",
+    "外面",
+    "下雨了",
+    "比赛",
+    "但是"
+   ],
+   "correct_answer": "虽然外面下雨了，但是比赛还是开始了。",
+   "accepted_answers": [],
+   "answer_sentence": "虽然外面下雨了，但是比赛还是开始了。",
+   "pinyin": "suī rán wài miàn xià yǔ le, dàn shì bǐ sài hái shi kāi shǐ le.",
+   "translation_vi": "Tuy bên ngoài đang mưa nhưng trận đấu vẫn bắt đầu.",
+   "explanation_vi": "Vế 1: 虽然外面下雨了. Vế 2: 但是 + 比赛 + 还是 + 开始了. 还是 đứng ngay trước động từ để nhấn mạnh “vẫn”.",
+   "explanation_zh": "“还是”放在动词前，表示结果没变。",
+   "tags": [
+    "虽然但是",
+    "还是"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-011",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 1,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "虽然他很忙，所以他还是来了。",
+   "correct_answer": "虽然他很忙，但是他还是来了。",
+   "accepted_answers": [
+    "虽然他很忙，可是他还是来了。",
+    "虽然他很忙，不过他还是来了。"
+   ],
+   "answer_sentence": "虽然他很忙，但是他还是来了。",
+   "pinyin": "suī rán tā hěn máng, dàn shì tā hái shi lái le.",
+   "translation_vi": "Tuy anh ấy rất bận nhưng vẫn đến.",
+   "explanation_vi": "Lỗi: 所以 chỉ kết quả, không đi cặp với 虽然. Phải dùng từ chuyển ý ở vế sau: 但是, 可是 hoặc 不过.",
+   "explanation_zh": "“虽然”后面不能接“所以”，要用“但是/可是/不过”。",
+   "tags": [
+    "虽然但是",
+    "改错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-012",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "因为天气很冷，但是他穿得很少。",
+   "correct_answer": "虽然天气很冷，但是他穿得很少。",
+   "accepted_answers": [
+    "天气很冷，但是他穿得很少。"
+   ],
+   "answer_sentence": "虽然天气很冷，但是他穿得很少。",
+   "pinyin": "suī rán tiān qì hěn lěng, dàn shì tā chuān de hěn shǎo.",
+   "translation_vi": "Tuy trời rất lạnh nhưng anh ấy mặc rất ít.",
+   "explanation_vi": "Lỗi: 因为 (vì) đi với 所以, không đi với 但是. Câu có ý trái ngược (lạnh nhưng mặc ít) nên vế đầu phải dùng 虽然, hoặc bỏ hẳn từ mở đầu và chỉ giữ 但是.",
+   "explanation_zh": "“因为”和“但是”不能搭配。",
+   "tags": [
+    "虽然但是",
+    "改错",
+    "因为所以"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-013",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 1,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "因为很贵，但是我买了。"
+    },
+    {
+     "key": "B",
+     "text": "虽然很贵，所以我买了。"
+    },
+    {
+     "key": "C",
+     "text": "虽然很贵，但是我买了。"
+    },
+    {
+     "key": "D",
+     "text": "虽然很贵，因为我买了。"
+    }
+   ],
+   "correct_answer": "虽然很贵，但是我买了。",
+   "correct_key": "C",
+   "answer_sentence": "虽然很贵，但是我买了。",
+   "pinyin": "suī rán hěn guì, dàn shì wǒ mǎi le.",
+   "translation_vi": "Tuy rất đắt nhưng tôi vẫn mua.",
+   "explanation_vi": "Chỉ 虽然……但是…… là cặp hợp lệ để nói “tuy… nhưng…”. Các câu còn lại ghép sai cặp: 虽然…所以, 因为…但是, 虽然…因为.",
+   "explanation_zh": "正确搭配是“虽然……但是……”。",
+   "tags": [
+    "虽然但是",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-014",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "因为他很聪明，但是不努力。"
+    },
+    {
+     "key": "B",
+     "text": "虽然他很聪明，但是不努力。"
+    },
+    {
+     "key": "C",
+     "text": "虽然他很聪明，所以不努力。"
+    },
+    {
+     "key": "D",
+     "text": "他虽然很聪明，因为不努力。"
+    }
+   ],
+   "correct_answer": "虽然他很聪明，但是不努力。",
+   "correct_key": "B",
+   "answer_sentence": "虽然他很聪明，但是不努力。",
+   "pinyin": "suī rán tā hěn cōng ming, dàn shì bù nǔ lì.",
+   "translation_vi": "Tuy anh ấy rất thông minh nhưng không chăm chỉ.",
+   "explanation_vi": "Thông minh mà không chăm chỉ là hai điều trái ngược, dùng 虽然……但是……. Ba câu còn lại trộn 所以/因为 với quan hệ chuyển ý nên sai logic.",
+   "explanation_zh": "前后意思相反，用“虽然……但是……”。",
+   "tags": [
+    "虽然但是",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-2-015",
+   "grammar_id": "3-2",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-2-029"
+   ],
+   "hsk_level": "2",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "他很忙虽然，但是每天跑步。"
+    },
+    {
+     "key": "B",
+     "text": "他虽然很忙，但是每天跑步。"
+    },
+    {
+     "key": "C",
+     "text": "他但是虽然很忙，每天跑步。"
+    },
+    {
+     "key": "D",
+     "text": "虽然他，很忙但是每天跑步。"
+    }
+   ],
+   "correct_answer": "他虽然很忙，但是每天跑步。",
+   "correct_key": "B",
+   "answer_sentence": "他虽然很忙，但是每天跑步。",
+   "pinyin": "tā suī rán hěn máng, dàn shì měi tiān pǎo bù.",
+   "translation_vi": "Anh ấy tuy rất bận nhưng ngày nào cũng chạy bộ.",
+   "explanation_vi": "虽然 có thể đứng trước chủ ngữ (虽然他很忙) hoặc ngay sau chủ ngữ (他虽然很忙) nhưng luôn đứng trước vị ngữ của vế đầu; 但是 mở đầu vế sau. Các câu còn lại đặt 虽然 hoặc 但是 sai vị trí.",
+   "explanation_zh": "“虽然”可在主语前或后，“但是”引出后一分句。",
+   "tags": [
+    "虽然但是",
+    "语序",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "schema": 1,
+ "grammar_id": "3-31",
+ "grammar_source": "hsk-grammar",
+ "title": "Bổ ngữ khả năng: V得了 / V不了",
+ "hsk20_level": "3",
+ "hsk30_level": "4",
+ "official_ids": [
+  "o-4-052"
+ ],
+ "batch": 1,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-3-31-001",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "他的腿受伤了，今天踢___球。",
+   "options": [
+    {
+     "key": "A",
+     "text": "不起"
+    },
+    {
+     "key": "B",
+     "text": "不掉"
+    },
+    {
+     "key": "C",
+     "text": "不了"
+    },
+    {
+     "key": "D",
+     "text": "不上"
+    }
+   ],
+   "correct_answer": "不了",
+   "correct_key": "C",
+   "answer_sentence": "他的腿受伤了，今天踢不了球。",
+   "pinyin": "tā de tuǐ shòu shāng le, jīn tiān tī bu liǎo qiú.",
+   "translation_vi": "Chân anh ấy bị thương, hôm nay không thể đá bóng.",
+   "explanation_vi": "V + 不了 (liǎo) nói “không thể làm được” do điều kiện hoặc sức lực: chân bị thương nên 踢不了球. 不上, 不起, 不掉 là các bổ ngữ khả năng khác (không lên được, không đủ khả năng chi trả, không bỏ được) và không hợp ngữ cảnh.",
+   "explanation_zh": "“动词＋不了”表示由于条件限制做不到。",
+   "tags": [
+    "可能补语",
+    "得了不了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-002",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "明天我有事，我去___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "不好"
+    },
+    {
+     "key": "B",
+     "text": "不要"
+    },
+    {
+     "key": "C",
+     "text": "没了"
+    },
+    {
+     "key": "D",
+     "text": "不了"
+    }
+   ],
+   "correct_answer": "不了",
+   "correct_key": "D",
+   "answer_sentence": "明天我有事，我去不了。",
+   "pinyin": "míng tiān wǒ yǒu shì, wǒ qù bu liǎo.",
+   "translation_vi": "Ngày mai tôi có việc, tôi không đi được.",
+   "explanation_vi": "去不了 = không thể đi được (vì có việc bận). 没了 nghĩa là hết rồi, 不要 là không muốn hoặc đừng, 不好 là không tốt; đều không diễn tả khả năng.",
+   "explanation_zh": "“去不了”表示因为客观原因不能去。",
+   "tags": [
+    "可能补语",
+    "得了不了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-003",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "这件事我一辈子都忘___。",
+   "options": [
+    {
+     "key": "A",
+     "text": "不了"
+    },
+    {
+     "key": "B",
+     "text": "不成"
+    },
+    {
+     "key": "C",
+     "text": "不开"
+    },
+    {
+     "key": "D",
+     "text": "不上"
+    }
+   ],
+   "correct_answer": "不了",
+   "correct_key": "A",
+   "answer_sentence": "这件事我一辈子都忘不了。",
+   "pinyin": "zhè jiàn shì wǒ yí bèi zi dōu wàng bu liǎo.",
+   "translation_vi": "Chuyện này cả đời tôi cũng không quên được.",
+   "explanation_vi": "忘不了 là cách nói rất thường gặp: không thể quên. 了 ở đây đọc liǎo và 不了 diễn tả “không thể”. Các lựa chọn 忘不上, 忘不成, 忘不开 không phải cụm quen dùng với 忘.",
+   "explanation_zh": "“忘不了”表示不可能忘记。",
+   "tags": [
+    "可能补语",
+    "得了不了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-004",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "“他明天来不了”中的“了”怎么读？",
+   "options": [
+    {
+     "key": "A",
+     "text": "lǎo"
+    },
+    {
+     "key": "B",
+     "text": "le"
+    },
+    {
+     "key": "C",
+     "text": "liǎo"
+    },
+    {
+     "key": "D",
+     "text": "liào"
+    }
+   ],
+   "correct_answer": "liǎo",
+   "correct_key": "C",
+   "answer_sentence": "他明天来不了。",
+   "pinyin": "tā míng tiān lái bu liǎo.",
+   "translation_vi": "Ngày mai anh ấy không đến được.",
+   "explanation_vi": "Trong 得了 / 不了 biểu thị khả năng, chữ 了 đọc là liǎo (thanh 3), không đọc le như trợ từ hoàn thành. Vì vậy 来不了 đọc là lái bu liǎo. Các âm liào và lǎo không phải cách đọc của 了 trong cấu trúc này.",
+   "explanation_zh": "可能补语“得了／不了”里的“了”读 liǎo。",
+   "tags": [
+    "可能补语",
+    "发音"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-005",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "“我今天来不了”的意思是什么？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hôm nay tôi đã đến rồi"
+    },
+    {
+     "key": "B",
+     "text": "Hôm nay tôi chưa đến"
+    },
+    {
+     "key": "C",
+     "text": "Hôm nay tôi không thể đến được"
+    },
+    {
+     "key": "D",
+     "text": "Hôm nay tôi không muốn đến"
+    }
+   ],
+   "correct_answer": "Hôm nay tôi không thể đến được",
+   "correct_key": "C",
+   "answer_sentence": "我今天来不了。",
+   "pinyin": "wǒ jīn tiān lái bu liǎo.",
+   "translation_vi": "Hôm nay tôi không thể đến được.",
+   "explanation_vi": "来不了 diễn tả không có khả năng đến do hoàn cảnh (bận, ốm, kẹt xe...). Nó khác với 没来 (chưa/không đến), 不想来 (không muốn đến) và 来了 (đã đến).",
+   "explanation_zh": "“来不了”表示客观上没办法来。",
+   "tags": [
+    "可能补语",
+    "得了不了",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-006",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "下周我要出差，周三的会议我参加不___。",
+   "correct_answer": "了",
+   "accepted_answers": [],
+   "answer_sentence": "下周我要出差，周三的会议我参加不了。",
+   "pinyin": "xià zhōu wǒ yào chū chāi, zhōu sān de huì yì wǒ cān jiā bu liǎo.",
+   "translation_vi": "Tuần sau tôi đi công tác, cuộc họp thứ tư tôi không thể tham dự.",
+   "explanation_vi": "参加不了 = không thể tham dự. Lý do khách quan (đi công tác) khiến việc không làm được, dùng V + 不了. Lưu ý 了 đọc liǎo.",
+   "explanation_zh": "“参加不了”表示因为出差，没办法参加。",
+   "tags": [
+    "可能补语",
+    "得了不了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-007",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 3,
+   "question": "你一个人拿___了这么多东西吗？",
+   "correct_answer": "得",
+   "accepted_answers": [],
+   "answer_sentence": "你一个人拿得了这么多东西吗？",
+   "pinyin": "nǐ yí gè rén ná de liǎo zhè me duō dōng xi ma?",
+   "translation_vi": "Một mình bạn xách nổi chừng này đồ sao?",
+   "explanation_vi": "Dạng khẳng định của bổ ngữ khả năng là V + 得了: 拿得了 = xách nổi. Câu hỏi 吗 hỏi về khả năng của người nghe. 了 đọc liǎo.",
+   "explanation_zh": "肯定式是“动词＋得了”。",
+   "tags": [
+    "可能补语",
+    "得了不了"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-008",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "这碗饭太多了，我一个人吃___。",
+   "correct_answer": "不了",
+   "accepted_answers": [
+    "不完",
+    "不下"
+   ],
+   "answer_sentence": "这碗饭太多了，我一个人吃不了。",
+   "pinyin": "zhè wǎn fàn tài duō le, wǒ yí gè rén chī bu liǎo.",
+   "translation_vi": "Bát cơm này nhiều quá, một mình tôi ăn không hết nổi.",
+   "explanation_vi": "Số lượng quá nhiều so với sức ăn nên dùng 吃不了 (không ăn nổi). 吃不完 (ăn không hết) và 吃不下 (ăn không vào nữa) cũng hợp nghĩa.",
+   "explanation_zh": "数量太多，“吃不了／吃不完”表示吃不下。",
+   "tags": [
+    "可能补语",
+    "得了不了",
+    "数量"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-009",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "我",
+    "参加",
+    "明天",
+    "不了",
+    "聚会"
+   ],
+   "correct_answer": "我明天参加不了聚会。",
+   "accepted_answers": [
+    "明天我参加不了聚会。"
+   ],
+   "answer_sentence": "我明天参加不了聚会。",
+   "pinyin": "wǒ míng tiān cān jiā bu liǎo jù huì.",
+   "translation_vi": "Ngày mai tôi không thể tham dự buổi tụ họp.",
+   "explanation_vi": "不了 phải dính liền sau động từ: 参加不了. Tân ngữ 聚会 đứng sau cả cụm 参加不了. Từ chỉ thời gian 明天 có thể đứng trước hoặc sau chủ ngữ.",
+   "explanation_zh": "“不了”紧跟动词，宾语放在后面。",
+   "tags": [
+    "可能补语",
+    "得了不了",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-010",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "reorder",
+   "difficulty": 3,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "明天",
+    "来",
+    "得了",
+    "你",
+    "吗"
+   ],
+   "correct_answer": "你明天来得了吗？",
+   "accepted_answers": [
+    "明天你来得了吗？"
+   ],
+   "answer_sentence": "你明天来得了吗？",
+   "pinyin": "nǐ míng tiān lái de liǎo ma?",
+   "translation_vi": "Ngày mai bạn đến được không?",
+   "explanation_vi": "Dạng hỏi khả năng: chủ ngữ + thời gian + V得了 + 吗. 得了 phải dính liền sau động từ 来.",
+   "explanation_zh": "“来得了吗”询问有没有可能来。",
+   "tags": [
+    "可能补语",
+    "得了不了",
+    "疑问句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-011",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "这么多菜，我一个人没吃了。",
+   "correct_answer": "这么多菜，我一个人吃不了。",
+   "accepted_answers": [
+    "这么多菜，我一个人吃不完。"
+   ],
+   "answer_sentence": "这么多菜，我一个人吃不了。",
+   "pinyin": "zhè me duō cài, wǒ yí gè rén chī bu liǎo.",
+   "translation_vi": "Nhiều món thế này, một mình tôi ăn không hết nổi.",
+   "explanation_vi": "Lỗi: 没 (phủ định hành động đã xảy ra) không dùng để nói “không có khả năng”. Muốn nói không thể ăn hết, dùng bổ ngữ khả năng 吃不了 hoặc 吃不完.",
+   "explanation_zh": "表示没有能力完成，要用“吃不了／吃不完”，不用“没吃了”。",
+   "tags": [
+    "可能补语",
+    "改错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-012",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "fix_error",
+   "difficulty": 3,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "他病了，今天来了不。",
+   "correct_answer": "他病了，今天来不了。",
+   "accepted_answers": [
+    "他病了，今天不能来。"
+   ],
+   "answer_sentence": "他病了，今天来不了。",
+   "pinyin": "tā bìng le, jīn tiān lái bu liǎo.",
+   "translation_vi": "Anh ấy bị ốm, hôm nay không đến được.",
+   "explanation_vi": "Lỗi: 不了 phải đứng ngay sau động từ (来不了), không đảo thành 来了不. Cũng có thể dùng 不能来 để nói không thể đến.",
+   "explanation_zh": "“不了”要紧跟动词：来不了。",
+   "tags": [
+    "可能补语",
+    "改错",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-013",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "下大雨了，我们今天出得了门。"
+    },
+    {
+     "key": "B",
+     "text": "下大雨了，我们今天出不了门。"
+    },
+    {
+     "key": "C",
+     "text": "下大雨了，我们今天不出得了门。"
+    },
+    {
+     "key": "D",
+     "text": "下大雨了，我们今天出了不门。"
+    }
+   ],
+   "correct_answer": "下大雨了，我们今天出不了门。",
+   "correct_key": "B",
+   "answer_sentence": "下大雨了，我们今天出不了门。",
+   "pinyin": "xià dà yǔ le, wǒ men jīn tiān chū bu liǎo mén.",
+   "translation_vi": "Mưa to quá, hôm nay chúng tôi không ra khỏi nhà được.",
+   "explanation_vi": "Mưa to nên không thể ra ngoài: 出不了门. 出得了门 nghĩa là ra được, ngược với ý câu; 出了不门 và 不出得了门 sai trật tự của bổ ngữ khả năng.",
+   "explanation_zh": "下大雨所以出不了门，否定式用“不了”。",
+   "tags": [
+    "可能补语",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-014",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "你吃得了这么多吗？"
+    },
+    {
+     "key": "B",
+     "text": "你吃了得这么多吗？"
+    },
+    {
+     "key": "C",
+     "text": "你了吃得这么多吗？"
+    },
+    {
+     "key": "D",
+     "text": "你吃这么多得了吗？"
+    }
+   ],
+   "correct_answer": "你吃得了这么多吗？",
+   "correct_key": "A",
+   "answer_sentence": "你吃得了这么多吗？",
+   "pinyin": "nǐ chī de liǎo zhè me duō ma?",
+   "translation_vi": "Bạn ăn nổi chừng này sao?",
+   "explanation_vi": "Bổ ngữ khả năng khẳng định: 动词 + 得了 → 吃得了 (ăn nổi). 得 và 了 phải đứng liền sau động từ, theo đúng thứ tự 得 rồi 了. Các câu còn lại tách 得了 khỏi động từ, xếp lộn 得, 了 hoặc đặt 了 sai vị trí.",
+   "explanation_zh": "肯定式“吃得了”，“得了”紧跟动词。",
+   "tags": [
+    "可能补语",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-3-31-015",
+   "grammar_id": "3-31",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-052"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "3",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "天气太热了，我受了不。"
+    },
+    {
+     "key": "B",
+     "text": "天气太热了，我受不了。"
+    },
+    {
+     "key": "C",
+     "text": "天气太热了，我不受了。"
+    },
+    {
+     "key": "D",
+     "text": "天气太热了，我受得不了。"
+    }
+   ],
+   "correct_answer": "天气太热了，我受不了。",
+   "correct_key": "B",
+   "answer_sentence": "天气太热了，我受不了。",
+   "pinyin": "tiān qì tài rè le, wǒ shòu bu liǎo.",
+   "translation_vi": "Trời nóng quá, tôi chịu không nổi.",
+   "explanation_vi": "受不了 là cách nói thường dùng: không chịu nổi. Các dạng 受了不, 不受了, 受得不了 đều sai về cấu trúc bổ ngữ khả năng.",
+   "explanation_zh": "“受不了”表示忍受不了。",
+   "tags": [
+    "可能补语",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}

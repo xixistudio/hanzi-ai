@@ -1,0 +1,604 @@
+{
+ "schema": 1,
+ "grammar_id": "4-0",
+ "grammar_source": "hsk-grammar",
+ "title": "只要……就…… / 只有……才……",
+ "hsk20_level": "4",
+ "hsk30_level": "4",
+ "official_ids": [
+  "o-4-013"
+ ],
+ "batch": 1,
+ "review_status": "draft",
+ "authoring": "Claude (Anthropic) biên soạn thủ công cho Hanzi AI; chưa có giáo viên bản ngữ duyệt",
+ "questions": [
+  {
+   "id": "qb-4-0-001",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "___你努力学习，就一定能进步。",
+   "options": [
+    {
+     "key": "A",
+     "text": "虽然"
+    },
+    {
+     "key": "B",
+     "text": "所以"
+    },
+    {
+     "key": "C",
+     "text": "只有"
+    },
+    {
+     "key": "D",
+     "text": "只要"
+    }
+   ],
+   "correct_answer": "只要",
+   "correct_key": "D",
+   "answer_sentence": "只要你努力学习，就一定能进步。",
+   "pinyin": "zhǐ yào nǐ nǔ lì xué xí, jiù yí dìng néng jìn bù.",
+   "translation_vi": "Chỉ cần bạn chăm chỉ học tập là nhất định sẽ tiến bộ.",
+   "explanation_vi": "Vế sau có 就 nên vế trước dùng 只要 (chỉ cần) – điều kiện đủ. 只有 đi cặp với 才, 虽然 đi cặp với 但是, còn 所以 chỉ kết quả, không dùng để mở đầu điều kiện.",
+   "explanation_zh": "“只要……就……”表示充分条件。",
+   "tags": [
+    "只要就",
+    "条件"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-002",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "choose_answer",
+   "difficulty": 1,
+   "question": "___坚持锻炼，身体才会好。",
+   "options": [
+    {
+     "key": "A",
+     "text": "只有"
+    },
+    {
+     "key": "B",
+     "text": "所以"
+    },
+    {
+     "key": "C",
+     "text": "虽然"
+    },
+    {
+     "key": "D",
+     "text": "只要"
+    }
+   ],
+   "correct_answer": "只有",
+   "correct_key": "A",
+   "answer_sentence": "只有坚持锻炼，身体才会好。",
+   "pinyin": "zhǐ yǒu jiān chí duàn liàn, shēn tǐ cái huì hǎo.",
+   "translation_vi": "Chỉ có kiên trì tập luyện thì sức khỏe mới tốt.",
+   "explanation_vi": "Vế sau có 才 nên vế trước dùng 只有 (chỉ có) – điều kiện cần, duy nhất. 只要 phải đi cặp với 就, không cặp với 才.",
+   "explanation_zh": "“只有……才……”表示必要条件。",
+   "tags": [
+    "只有才",
+    "条件"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-003",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "只要明天不下雨，我们___去爬山。",
+   "options": [
+    {
+     "key": "A",
+     "text": "才"
+    },
+    {
+     "key": "B",
+     "text": "就"
+    },
+    {
+     "key": "C",
+     "text": "所以"
+    },
+    {
+     "key": "D",
+     "text": "但"
+    }
+   ],
+   "correct_answer": "就",
+   "correct_key": "B",
+   "answer_sentence": "只要明天不下雨，我们就去爬山。",
+   "pinyin": "zhǐ yào míng tiān bú xià yǔ, wǒ men jiù qù pá shān.",
+   "translation_vi": "Chỉ cần ngày mai không mưa là chúng ta đi leo núi.",
+   "explanation_vi": "只要 luôn đi cặp với 就 ở vế sau, vì vậy 只要明天不下雨…… cần 就. 才 là cặp của 只有, 但 là từ chuyển ý và 所以 chỉ kết quả, không hợp với 只要.",
+   "explanation_zh": "“只要”后面搭配“就”。",
+   "tags": [
+    "只要就",
+    "关联词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-004",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "choose_answer",
+   "difficulty": 2,
+   "question": "只有认真复习，你___能通过考试。",
+   "options": [
+    {
+     "key": "A",
+     "text": "才"
+    },
+    {
+     "key": "B",
+     "text": "就"
+    },
+    {
+     "key": "C",
+     "text": "所以"
+    },
+    {
+     "key": "D",
+     "text": "但"
+    }
+   ],
+   "correct_answer": "才",
+   "correct_key": "A",
+   "answer_sentence": "只有认真复习，你才能通过考试。",
+   "pinyin": "zhǐ yǒu rèn zhēn fù xí, nǐ cái néng tōng guò kǎo shì.",
+   "translation_vi": "Chỉ có ôn tập nghiêm túc thì bạn mới thi đỗ.",
+   "explanation_vi": "只有 đi cặp với 才: chỉ khi có điều kiện này thì kết quả mới xảy ra. 就 là cặp của 只要; 但 chỉ chuyển ý, 所以 chỉ kết quả nên không hợp với 只有.",
+   "explanation_zh": "“只有”后面搭配“才”。",
+   "tags": [
+    "只有才",
+    "关联词"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-005",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "choose_answer",
+   "difficulty": 3,
+   "question": "“只有大家一起努力，这件事才能成功”是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mọi người nỗ lực nên chắc chắn thành công"
+    },
+    {
+     "key": "B",
+     "text": "Tuy mọi người nỗ lực nhưng việc này không thành công"
+    },
+    {
+     "key": "C",
+     "text": "Phải có mọi người cùng nỗ lực thì việc này mới thành công"
+    },
+    {
+     "key": "D",
+     "text": "Chỉ cần ai đó nỗ lực là việc này thành công"
+    }
+   ],
+   "correct_answer": "Phải có mọi người cùng nỗ lực thì việc này mới thành công",
+   "correct_key": "C",
+   "answer_sentence": "只有大家一起努力，这件事才能成功。",
+   "pinyin": "zhǐ yǒu dà jiā yì qǐ nǔ lì, zhè jiàn shì cái néng chéng gōng.",
+   "translation_vi": "Chỉ có mọi người cùng nỗ lực thì việc này mới thành công.",
+   "explanation_vi": "只有……才…… nêu điều kiện bắt buộc: thiếu điều kiện đó thì không thành. Vì vậy câu này có nghĩa là mọi người phải cùng nỗ lực. Nó không nói “chỉ cần ai đó” và cũng không phải quan hệ nhượng bộ hay nguyên nhân – kết quả.",
+   "explanation_zh": "“只有……才……”强调没有这个条件就不行。",
+   "tags": [
+    "只有才",
+    "理解"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-006",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "fill_blank",
+   "difficulty": 1,
+   "question": "___你有时间，我们就一起去。",
+   "correct_answer": "只要",
+   "accepted_answers": [],
+   "answer_sentence": "只要你有时间，我们就一起去。",
+   "pinyin": "zhǐ yào nǐ yǒu shí jiān, wǒ men jiù yì qǐ qù.",
+   "translation_vi": "Chỉ cần bạn có thời gian, chúng ta sẽ đi cùng nhau.",
+   "explanation_vi": "Vế sau có 就 nên vế đầu dùng 只要: chỉ cần bạn có thời gian là đủ để cùng đi.",
+   "explanation_zh": "“就”前面用“只要”。",
+   "tags": [
+    "只要就"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-007",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "只有会开车的人，___能租这辆车。",
+   "correct_answer": "才",
+   "accepted_answers": [],
+   "answer_sentence": "只有会开车的人，才能租这辆车。",
+   "pinyin": "zhǐ yǒu huì kāi chē de rén, cái néng zū zhè liàng chē.",
+   "translation_vi": "Chỉ người biết lái xe mới được thuê chiếc xe này.",
+   "explanation_vi": "只有 nêu điều kiện duy nhất (biết lái xe), vế sau dùng 才 để nhấn mạnh “mới”. Nếu viết 就 thì phải đổi thành 只要.",
+   "explanation_zh": "“只有……才……”：只有会开车的人才能租。",
+   "tags": [
+    "只有才"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-008",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "fill_blank",
+   "difficulty": 2,
+   "question": "只要多听多说，你的汉语___会越来越好。",
+   "correct_answer": "就",
+   "accepted_answers": [],
+   "answer_sentence": "只要多听多说，你的汉语就会越来越好。",
+   "pinyin": "zhǐ yào duō tīng duō shuō, nǐ de hàn yǔ jiù huì yuè lái yuè hǎo.",
+   "translation_vi": "Chỉ cần nghe nhiều nói nhiều, tiếng Trung của bạn sẽ ngày càng tốt hơn.",
+   "explanation_vi": "Điều kiện chỉ cần đủ (多听多说) dẫn đến kết quả tốt, dùng 只要……就……. Không dùng 才 vì 才 thuộc cặp 只有.",
+   "explanation_zh": "“只要……就……”表示条件充分。",
+   "tags": [
+    "只要就"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-009",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "能",
+    "听",
+    "你",
+    "听懂",
+    "认真",
+    "只要",
+    "就"
+   ],
+   "correct_answer": "只要你认真听，就能听懂。",
+   "accepted_answers": [
+    "你只要认真听，就能听懂。"
+   ],
+   "answer_sentence": "只要你认真听，就能听懂。",
+   "pinyin": "zhǐ yào nǐ rèn zhēn tīng, jiù néng tīng dǒng.",
+   "translation_vi": "Chỉ cần bạn chú ý nghe thì sẽ nghe hiểu.",
+   "explanation_vi": "Vế 1: 只要 + chủ ngữ + điều kiện (认真听). Vế 2: 就 + kết quả (能听懂). Chủ ngữ 你 có thể đứng trước hoặc sau 只要.",
+   "explanation_zh": "只要＋条件，就＋结果。",
+   "tags": [
+    "只要就",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-010",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "reorder",
+   "difficulty": 2,
+   "question": "Sắp xếp các từ sau thành câu hoàn chỉnh.",
+   "words": [
+    "汉语",
+    "能",
+    "说好",
+    "才",
+    "只有",
+    "练习",
+    "多"
+   ],
+   "correct_answer": "只有多练习，才能说好汉语。",
+   "accepted_answers": [],
+   "answer_sentence": "只有多练习，才能说好汉语。",
+   "pinyin": "zhǐ yǒu duō liàn xí, cái néng shuō hǎo hàn yǔ.",
+   "translation_vi": "Chỉ có luyện tập nhiều mới nói giỏi tiếng Trung được.",
+   "explanation_vi": "Vế 1: 只有 + điều kiện (多练习). Vế 2: 才 + 能 + kết quả (说好汉语). 才 đứng trước động từ năng nguyện 能.",
+   "explanation_zh": "只有＋条件，才＋结果。",
+   "tags": [
+    "只有才",
+    "语序"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-011",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "fix_error",
+   "difficulty": 2,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "只要你努力，才能成功。",
+   "correct_answer": "只要你努力，就能成功。",
+   "accepted_answers": [
+    "只有你努力，才能成功。"
+   ],
+   "answer_sentence": "只要你努力，就能成功。",
+   "pinyin": "zhǐ yào nǐ nǔ lì, jiù néng chéng gōng.",
+   "translation_vi": "Chỉ cần bạn nỗ lực là có thể thành công.",
+   "explanation_vi": "Lỗi: 只要 phải đi cặp với 就, không đi với 才. Có thể sửa thành 只要……就…… (chỉ cần) hoặc 只有……才…… (chỉ có), nghĩa sẽ hơi khác.",
+   "explanation_zh": "“只要”搭配“就”，“只有”搭配“才”。",
+   "tags": [
+    "只要就",
+    "改错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-012",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "fix_error",
+   "difficulty": 3,
+   "question": "Tìm và sửa lỗi sai trong câu sau.",
+   "wrong_sentence": "只有你来了，就开会。",
+   "correct_answer": "只有你来了，才开会。",
+   "accepted_answers": [
+    "只要你来了，就开会。"
+   ],
+   "answer_sentence": "只有你来了，才开会。",
+   "pinyin": "zhǐ yǒu nǐ lái le, cái kāi huì.",
+   "translation_vi": "Chỉ khi bạn đến thì mới họp.",
+   "explanation_vi": "Lỗi: 只有 phải đi cặp với 才. Sửa thành 只有……才…… (khi bạn đến mới họp) hoặc đổi cả cặp thành 只要……就…… (hễ bạn đến là họp).",
+   "explanation_zh": "“只有”后面不能接“就”。",
+   "tags": [
+    "只有才",
+    "改错"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-013",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "choose_sentence",
+   "difficulty": 2,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "只有你喜欢，我但买给你。"
+    },
+    {
+     "key": "B",
+     "text": "只有你喜欢，我就买给你。"
+    },
+    {
+     "key": "C",
+     "text": "只要你喜欢，我才买给你。"
+    },
+    {
+     "key": "D",
+     "text": "只要你喜欢，我就买给你。"
+    }
+   ],
+   "correct_answer": "只要你喜欢，我就买给你。",
+   "correct_key": "D",
+   "answer_sentence": "只要你喜欢，我就买给你。",
+   "pinyin": "zhǐ yào nǐ xǐ huan, wǒ jiù mǎi gěi nǐ.",
+   "translation_vi": "Chỉ cần em thích, anh sẽ mua cho em.",
+   "explanation_vi": "Cặp đúng là 只要……就……. Các câu còn lại ghép sai: 只要……才……, 只有……就……, 只有……但…… . 只要 chỉ đi với 就, còn 只有 chỉ đi với 才.",
+   "explanation_zh": "正确搭配：只要……就……。",
+   "tags": [
+    "只要就",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-014",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "下面哪一句是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "只有他去，我就去。"
+    },
+    {
+     "key": "B",
+     "text": "只要他去，我才去。"
+    },
+    {
+     "key": "C",
+     "text": "只要他去，我也才去。"
+    },
+    {
+     "key": "D",
+     "text": "只有他去，我才去。"
+    }
+   ],
+   "correct_answer": "只有他去，我才去。",
+   "correct_key": "D",
+   "answer_sentence": "只有他去，我才去。",
+   "pinyin": "zhǐ yǒu tā qù, wǒ cái qù.",
+   "translation_vi": "Chỉ khi anh ấy đi tôi mới đi.",
+   "explanation_vi": "Chỉ có 只有……才…… là một cặp hoàn chỉnh. Ba câu còn lại trộn 只有/只要 với 就/才/也才 nên sai cặp.",
+   "explanation_zh": "只有……才……。",
+   "tags": [
+    "只有才",
+    "选正确句"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  },
+  {
+   "id": "qb-4-0-015",
+   "grammar_id": "4-0",
+   "grammar_source": "hsk-grammar",
+   "official_ids": [
+    "o-4-013"
+   ],
+   "hsk_level": "4",
+   "hsk20_level": "4",
+   "question_type": "choose_sentence",
+   "difficulty": 3,
+   "question": "哪一句表示“没有这个条件就不行”？",
+   "options": [
+    {
+     "key": "A",
+     "text": "只要你同意，这件事就可以做。"
+    },
+    {
+     "key": "B",
+     "text": "只有你同意，这件事才可以做。"
+    },
+    {
+     "key": "C",
+     "text": "虽然你同意，这件事不可以做。"
+    },
+    {
+     "key": "D",
+     "text": "你不同意，这件事也可以做。"
+    }
+   ],
+   "correct_answer": "只有你同意，这件事才可以做。",
+   "correct_key": "B",
+   "answer_sentence": "只有你同意，这件事才可以做。",
+   "pinyin": "zhǐ yǒu nǐ tóng yì, zhè jiàn shì cái kě yǐ zuò.",
+   "translation_vi": "Chỉ khi bạn đồng ý thì việc này mới có thể làm.",
+   "explanation_vi": "只有……才…… nhấn mạnh điều kiện bắt buộc: không có sự đồng ý thì không làm được. 只要……就…… chỉ nói đồng ý là đủ. Hai câu còn lại nói ngược hoặc không liên quan đến điều kiện bắt buộc.",
+   "explanation_zh": "“只有……才……”表示必要条件。",
+   "tags": [
+    "只有才",
+    "选正确句",
+    "辨析"
+   ],
+   "review": {
+    "auto_checked": true,
+    "human_verified": false
+   }
+  }
+ ]
+}
