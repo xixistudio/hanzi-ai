@@ -180,22 +180,24 @@ const STAGE_SLUG={1:'discovery',2:'strokes',3:'radicals',4:'structure',5:'pronun
 const pic=(f,cls)=>`<img class="${cls||''}" src="${AS}${f}" alt="" loading="lazy">`;
 let V={view:'home',id:null,items:[],ans:{},stage:1};
 const doneN=()=>C.lessons.filter(l=>lessonDone(l.id)).length;
+const NUMH=['','壹','貳','參','肆','伍','陸'];
 const stageOf=n=>C.stages.find(s=>s.n===n);
 function lessonRow(l){const b=(ST.ls[l.id]||{}).best,d=lessonDone(l.id);
-  return `<li><button type="button" class="cls-les${d?' is-done':''}" data-c-lesson="${l.id}"><span class="cls-badge">${l.id}</span><span class="cls-les-t">${esc(l.title)}</span><span class="cls-les-s">${d?pic('badges/badge-complete.webp','cls-ico')+' '+b+'%':(b==null?'Chưa học':'Đang học '+b+'%')}</span></button></li>`}
+  return `<li><button type="button" class="cls-les${d?' is-done':''}" data-c-lesson="${l.id}"><span class="cls-badge">${l.id}</span><span class="cls-les-t">${esc(l.title)}</span><i class="k-dots" aria-hidden="true"></i><span class="cls-les-s">${d?pic('badges/badge-complete.webp','cls-ico')+' '+b+'%':(b==null?'Chưa học':'Đang học '+b+'%')}</span></button></li>`}
 function ensureFonts(){if(typeof document==='undefined'||document.getElementById('hzcur-fonts'))return;
   const mk=(id,h)=>{const l=document.createElement('link');l.id=id;l.rel='stylesheet';l.href=h;document.head.appendChild(l)};
   mk('hzcur-fonts','https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@600;700;800&display=swap');
+  mk('hzcur-fonts-serif','https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap');
   mk('hzcur-fonts-hz','https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&text=%E5%AD%B8%E6%BC%A2&display=swap')}
 function topHTML(){ensureFonts();const d=doneN(),n=C.lessons.length,p=Math.round(100*d/n);
   const cur=C.stages.find(s=>!stageAllDone(s.n)),stamps=C.stages.map(s=>{const ok=stageAllDone(s.n),now=cur&&cur.n===s.n;return `<span class="cls-st${ok?' is-ok':now?' is-now':''}" title="${esc(s.title)}">${s.n}</span>`}).join('');
   return `<header class="cls-hd">${pic('mascot/panda-teacher-'+teacherImg()+'.webp','cls-hd-mas')}${pic('decor/decor-calligraphy-brush.webp','cls-hd-brush')}<div class="cls-scroll"><i class="cls-roll cls-roll-l"></i><i class="cls-roll cls-roll-r"></i><i class="cls-wt cls-wt-l"></i><i class="cls-wt cls-wt-r"></i><div class="cls-kick2">LỚP HỌC CHỮ HÁN</div><h2 class="cls-h2">Hành trình học chữ Hán</h2><div class="cls-pg"><div class="cls-pg-row"><span>Tiến độ tổng thể · ${d} / ${n} bài</span><b>${p}%</b></div><div class="cls-trk"><i class="cls-trk-bg"></i><i class="cls-trk-fill" style="width:max(14px,${p}%)"></i></div><div class="cls-sts">${stamps}</div></div><span class="cls-seal" aria-hidden="true">學<br>漢</span></div></header>`}
-function easelHTML(){return `<aside class="cls-easel"><div class="cls-easel-in"><h3 class="cls-h3">6 Giai đoạn học</h3><ol class="cls-stages">${C.stages.map(s=>{const ls=stageLessons(s.n),dn=ls.filter(l=>lessonDone(l.id)).length,ok=stageAllDone(s.n),sel=V.stage===s.n;
-  return `<li><button type="button" class="cls-stage${sel?' is-sel':''}" data-c-stage="${s.n}" aria-pressed="${sel}">${pic('stages/stage-'+s.n+'-'+STAGE_SLUG[s.n]+'.webp','cls-stage-i')}<span class="cls-stage-t"><b>${s.n}. ${esc(s.title)}</b><small>${ls[0].id}–${ls[ls.length-1].id} · ${dn}/${ls.length} bài</small></span>${ok?pic('icons/icon-star.webp','cls-ico'):''}</button></li>`}).join('')}</ol></div></aside>`}
+function easelHTML(){return `<aside class="cls-easel"><div class="cls-easel-in"><h3 class="cls-h3 k-toc">Mục lục<small>6 giai đoạn</small></h3><ol class="cls-stages">${C.stages.map(s=>{const ls=stageLessons(s.n),dn=ls.filter(l=>lessonDone(l.id)).length,ok=stageAllDone(s.n),sel=V.stage===s.n;
+  return `<li><button type="button" class="cls-stage${sel?' is-sel':''}" data-c-stage="${s.n}" aria-pressed="${sel}"><span class="k-num" aria-hidden="true">${NUMH[s.n]}</span><span class="cls-stage-t"><b>${s.n}. ${esc(s.title)}</b><small>${ls[0].id}–${ls[ls.length-1].id} · ${dn}/${ls.length} bài</small><i class="k-mini"><u style="width:${Math.round(100*dn/ls.length)}%"></u></i></span>${ok?'<em class="k-ok" aria-hidden="true">完</em>':''}</button></li>`}).join('')}</ol></div></aside>`}
 function backBar(){return `<div class="cls-backrow"><button type="button" class="cls-back" data-c-home="1">${pic('icons/icon-back.webp','cls-ico20')} Quay lại mục lục</button></div>`}
 function homePanel(){if(!V.hideDone&&doneN()===C.lessons.length)return finishPanel();const s=stageOf(V.stage),ls=stageLessons(V.stage),ok=stageAllDone(V.stage),tb=ST.ts[s.test]||{},dn=ls.filter(l=>lessonDone(l.id)).length;
   const tstate=ok?(tb.best==null?'Chưa làm':(testDone(s.test)?'Đạt ':'Chưa đạt ')+tb.best+'%'):'Mở khi xong mọi bài';
-  return `<h3 class="cls-h3">Giai đoạn ${s.n}: ${esc(s.title)}</h3><p class="cls-sub">${dn}/${ls.length} bài hoàn thành</p>`+
+  return `<h3 class="cls-h3 k-chap"><span class="k-seal" aria-hidden="true">${NUMH[s.n]}</span>Giai đoạn ${s.n}: ${esc(s.title)}</h3><p class="cls-sub">${dn}/${ls.length} bài hoàn thành</p>`+
    (ok?`<div class="cls-done">${pic('mascot/panda-teacher-celebrate.webp','cls-mas44')}<span>Bạn đã hoàn thành giai đoạn này.</span></div>`:'')+
    `<ul class="cls-list">${ls.map(lessonRow).join('')}</ul><ul class="cls-list"><li><button type="button" class="cls-les cls-test" data-c-test="${s.test}" ${ok?'':'disabled'}><span class="cls-badge">${s.test}</span><span class="cls-les-t">Kiểm tra cuối giai đoạn ${s.n}</span><span class="cls-les-s">${tstate}</span></button></li></ul>`+
    (doneN()===C.lessons.length?`<div class="cls-done">${pic('icons/icon-trophy.webp','cls-ico48')}<span>Bạn đã hoàn thành cả 32 bài!</span></div>`:'')+
@@ -355,6 +357,83 @@ const CSS=`.hzcur{padding:14px;text-align:left}.hzcur h3,.hzcur h4{margin:.6em 0
 .cls-hd-brush{display:none}
 .cls-wt{display:none}
 }
+/* ===== Thư pháp: lớp giao diện (chỉ đổi màu/kiểu, không đổi dữ liệu) ===== */
+.cls{--k-paper:#F5F0E6;--k-cream:#EAE1D1;--k-ink:#282720;--k-wood:#76543B;--k-red:#A83C32;--k-jade:#647B70;--k-gold:#B69A65;--k-sub:#6a6253;--k-line:#d6c9b0;--k-wash:rgba(168,60,50,.09);--k-jwash:rgba(100,123,112,.14);--c-ink:var(--k-ink);--c-sub:var(--k-sub);--c-paper:var(--k-paper);--c-line:var(--k-line);--c-lav:var(--k-cream);--c-yel:var(--k-cream);--c-mint:var(--k-jwash);--c-pink:var(--k-wash);
+background:var(--k-cream);box-shadow:none;border-radius:14px;font-family:'Nunito',system-ui,sans-serif;color:var(--k-ink)}
+:root[data-theme="dark"] .cls{--k-paper:#2b2924;--k-cream:#1d1c18;--k-ink:#eee5d0;--k-wood:#9a7455;--k-red:#d4574b;--k-jade:#8fb0a0;--k-gold:#c9ae78;--k-sub:#b9ae97;--k-line:#4a4538;--k-wash:rgba(212,87,75,.16);--k-jwash:rgba(143,176,160,.16);box-shadow:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cls{--k-paper:#2b2924;--k-cream:#1d1c18;--k-ink:#eee5d0;--k-wood:#9a7455;--k-red:#d4574b;--k-jade:#8fb0a0;--k-gold:#c9ae78;--k-sub:#b9ae97;--k-line:#4a4538;--k-wash:rgba(212,87,75,.16);--k-jwash:rgba(143,176,160,.16);box-shadow:none}}
+.cls-decor{display:none}
+.cls-h3,.cls-h4{font-family:'Noto Serif SC','Songti SC','Source Han Serif SC',serif;font-weight:700;color:var(--k-ink)}
+.cls-h3{font-size:19px}
+.cls-panel{background:var(--k-paper);border:1px solid var(--k-line);border-radius:6px;box-shadow:0 1px 0 var(--k-line),0 8px 18px -12px rgba(40,39,32,.45);background-image:linear-gradient(90deg,rgba(118,84,59,.1),transparent 14px)}
+/* mục lục */
+.cls-easel{background:var(--k-paper);aspect-ratio:auto;max-width:340px;border:1px solid var(--k-line);border-radius:6px;box-shadow:0 8px 18px -12px rgba(40,39,32,.45)}
+.cls-easel-in{position:static;width:auto;height:auto;overflow:visible;padding:14px 12px 10px}
+.k-toc{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--k-ink);padding-bottom:6px;margin:0 0 8px}
+.k-toc small{font:700 11px 'Nunito',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k-sub)}
+.cls-stages{gap:2px}
+.cls-stage{gap:10px;padding:8px 8px;border:0;border-bottom:1px dotted var(--k-line);border-radius:4px;background:transparent;color:var(--k-ink)}
+.cls-stage.is-sel{background:linear-gradient(100deg,var(--k-wash),transparent 95%);border-color:transparent;box-shadow:inset 3px 0 0 var(--k-red)}
+.k-num{flex:0 0 auto;display:grid;place-items:center;width:32px;height:32px;border:2px solid var(--k-red);border-radius:5px;color:var(--k-red);font:700 17px/1 'Noto Serif SC','Songti SC',serif;transform:rotate(-3deg)}
+.cls-stage.is-sel .k-num{background:var(--k-red);color:var(--k-paper)}
+.cls-stage-t small{color:var(--k-sub)}.cls-stage-t{font-size:13px}.cls-stage-t b{font-family:'Noto Serif SC','Songti SC',serif;font-weight:700}
+.k-mini{display:block;height:3px;margin-top:4px;background:var(--k-line);border-radius:2px;overflow:hidden}.k-mini u{display:block;height:100%;background:var(--k-red);text-decoration:none}
+.k-ok{font:700 13px 'Noto Serif SC',serif;font-style:normal;color:var(--k-jade);border:1.5px solid var(--k-jade);border-radius:4px;padding:0 3px}
+/* danh sách bài: đường chấm như mục lục */
+.cls-list{gap:0}
+.cls-les{gap:8px;padding:9px 4px;border:0;border-bottom:1px solid transparent;border-radius:4px;background:transparent}
+.cls-les:hover:not(:disabled){background:var(--k-wash)}
+.cls-les.is-done{background:transparent;border-color:transparent}
+.cls-les .cls-badge{background:none;min-width:34px;height:auto;padding:0;color:var(--k-red);font:700 15px 'Noto Serif SC',serif}
+.cls-les-t{flex:0 1 auto;font-size:14px;font-weight:600}
+.k-dots{flex:1 1 20px;min-width:14px;align-self:flex-end;height:1px;margin-bottom:5px;border-bottom:2px dotted var(--k-gold)}
+.cls-les-s{color:var(--k-sub);font-size:12px}
+.cls-les.is-done .cls-les-s{color:var(--k-jade);font-weight:700}
+.cls-les.cls-test{margin-top:6px;border-top:1px solid var(--k-line)}
+.cls-les.cls-test .cls-badge{color:var(--k-wood)}
+.k-chap{display:flex;align-items:center;gap:10px;margin-bottom:2px}
+.k-seal{display:grid;place-items:center;flex:0 0 auto;width:38px;height:38px;border-radius:5px;background:var(--k-red);color:var(--k-paper);font:700 20px/1 'Noto Serif SC',serif;transform:rotate(-3deg)}
+.cls-done{background:var(--k-jwash);border-left:3px solid var(--k-jade);border-radius:3px}
+.cls-src-note{border-top:1px dotted var(--k-line);padding-top:8px}
+/* trang bài */
+.cls-head .cls-badge{background:none;min-width:0;height:auto;padding:2px 10px;border:2px solid var(--k-red);border-radius:5px;color:var(--k-red);font:700 14px 'Noto Serif SC',serif;transform:rotate(-2deg)}
+.cls-head{border-bottom:2px solid var(--k-ink);padding-bottom:8px}
+.cls-goal{background:var(--k-cream);border-left:3px solid var(--k-gold);border-radius:3px}
+.cls-block{background:transparent;border:0;border-top:1px dotted var(--k-line);border-radius:0;padding:10px 2px}
+.cls-h4{font-size:16px;border-bottom:0}
+.hzcur-t{font-size:.9rem}.hzcur-t th{font:700 12px 'Nunito',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--k-sub);border-bottom:2px solid var(--k-ink)}
+.hzcur-t td,.hzcur-t th{border-bottom-color:var(--k-line)}
+.hzcur-ch{position:relative;font-family:'Noto Serif SC','Songti SC','Source Han Serif SC',serif;font-size:1.7rem;line-height:1;min-width:52px;height:52px;padding:0;border:2px solid var(--k-red);border-radius:3px;color:var(--k-ink);
+background:linear-gradient(to bottom right,transparent calc(50% - .5px),rgba(168,60,50,.35) 50%,transparent calc(50% + .5px)),linear-gradient(to bottom left,transparent calc(50% - .5px),rgba(168,60,50,.35) 50%,transparent calc(50% + .5px)),linear-gradient(to right,transparent calc(50% - .5px),rgba(168,60,50,.35) 50%,transparent calc(50% + .5px)),linear-gradient(to bottom,transparent calc(50% - .5px),rgba(168,60,50,.35) 50%,transparent calc(50% + .5px)),var(--k-paper)}
+.hzcur-q .hzcur-ch{min-width:40px;height:40px;font-size:1.3rem}
+.hzcur-t .hzcur-ch{min-width:44px;height:44px;font-size:1.4rem}
+/* câu hỏi */
+.hzcur-q{background:var(--k-paper);border:1px solid var(--k-line);border-left:3px solid var(--k-gold);border-radius:3px;padding:12px}
+.hzcur-q:has(.hzcur-ok:disabled){}
+.hzcur-q:has(.hzcur-bad){border-left-color:var(--k-red)}
+.hzcur-q:has(.hzcur-ok):not(:has(.hzcur-bad)){border-left-color:var(--k-jade)}
+.hzcur-o .btn,.hzcur-o button{border:1.5px solid var(--k-line);border-radius:4px;background:var(--k-paper);color:var(--k-ink);font:600 14px 'Nunito',sans-serif}
+.hzcur-o button:hover:not(:disabled){border-color:var(--k-wood)}
+.hzcur-o .hzcur-ok{outline:0;border-color:var(--k-jade);background:var(--k-jwash);color:var(--k-ink);box-shadow:inset 0 0 0 1px var(--k-jade)}
+.hzcur-o .hzcur-bad{outline:0;border-color:var(--k-red);background:var(--k-wash);color:var(--k-ink);box-shadow:inset 0 0 0 1px var(--k-red)}
+.hzcur-fb{color:var(--k-sub)}
+.hzcur-q:has(.hzcur-bad) .hzcur-fb{color:var(--k-red)}.hzcur-q:has(.hzcur-ok):not(:has(.hzcur-bad)) .hzcur-fb{color:var(--k-jade)}
+.hzcur-res{font-family:'Noto Serif SC',serif;border-top:2px solid var(--k-ink);padding-top:8px}
+.cls-back,.cls-nav{border:1.5px solid var(--k-wood);border-radius:4px;background:transparent;color:var(--k-wood);font-weight:700}
+.cls-back:hover,.cls-nav:hover{background:var(--k-wash)}
+.cls-baby{width:56px;opacity:.95}
+/* hoàn thành */
+.cls-fin{background:var(--k-paper);border:1px solid var(--k-line);border-radius:6px;padding:34px 16px 22px;position:relative}
+.k-wm{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:400 120px/1.05 'Ma Shan Zheng','Noto Serif SC',serif;color:var(--k-red);opacity:.07;pointer-events:none}
+.k-fin-seal{position:relative;display:grid;place-items:center;width:92px;height:92px;margin:0 auto 10px;border:4px solid var(--k-red);border-radius:8px;color:var(--k-red);font:700 54px/1 'Noto Serif SC',serif;transform:rotate(-4deg);background:var(--k-wash)}
+.cls-fin .cls-h3{position:relative;font-family:'Dancing Script','Noto Serif SC',cursive;font-size:30px}
+.cls-fin .cls-sub,.cls-fin-stats,.cls-fin-act{position:relative}
+.cls-fin-stats span{background:transparent;border:1px solid var(--k-gold);border-radius:3px}
+@media (max-width:760px){
+.cls-easel{border-radius:6px;padding:0}
+.cls-stages{flex-direction:column;overflow:visible}.cls-stages li{flex:1 1 auto}
+.k-fin-seal{width:76px;height:76px;font-size:44px}.cls-fin .cls-h3{font-size:25px}.k-wm{font-size:90px}
+}
 `;
 const DECOR=`<div class="cls-decor" aria-hidden="true">${pic('decor/decor-cloud.webp','cls-d1')}${pic('decor/decor-green-leaves.webp','cls-d2')}${pic('decor/decor-purple-flower.webp','cls-d3')}${pic('decor/decor-gold-star.webp','cls-d4')}</div>`;
 function viewHTML(){const p=V.view==='home'?homePanel():V.view==='test'?testPanel():lessonPanel();
@@ -370,7 +449,7 @@ function moodNow(){let prev=null;try{prev=+localStorage.getItem(SEEN_KEY)||null}
   if(!prev)return doneN()===0?'welcome':null;
   return(now-prev>3*864e5&&doneN()<C.lessons.length)?'sleepy':null}
 function finishPanel(){const sd=C.stages.filter(s=>stageAllDone(s.n)).length;
-  return `<div class="cls-fin">${pic('decor/decor-gold-star.webp','cls-fx cls-fx1')}${pic('decor/decor-pink-heart.webp','cls-fx cls-fx2')}${pic('decor/decor-purple-star.webp','cls-fx cls-fx3')}${pic('decor/decor-pink-rose.webp','cls-fx cls-fx4')}${pic('mascot/panda-teacher-celebrate.webp','cls-mas-lg')}<h3 class="cls-h3">Hoàn thành hành trình học chữ Hán!</h3><p class="cls-sub">Bạn đã đi qua đủ ${C.lessons.length} bài trong ${C.stages.length} giai đoạn. Hãy quay lại ôn bất cứ lúc nào.</p><div class="cls-fin-rew">${pic('badges/badge-complete.webp','cls-mas-sm')}${pic('icons/icon-trophy.webp','cls-mas-sm')}</div><div class="cls-fin-stats"><span><b>${doneN()}/${C.lessons.length}</b> bài</span><span><b>${sd}/${C.stages.length}</b> giai đoạn</span></div><div class="cls-fin-act"><button type="button" class="cls-nav" data-c-review="1">Xem lại bài học</button><button type="button" class="cls-nav" data-c-list="1">Quay lại danh sách giai đoạn</button></div></div>`}
+  return `<div class="cls-fin"><span class="k-wm" aria-hidden="true">學<br>漢</span><span class="k-fin-seal" aria-hidden="true">完</span><h3 class="cls-h3">Hoàn thành hành trình học chữ Hán!</h3><p class="cls-sub">Bạn đã đi qua đủ ${C.lessons.length} bài trong ${C.stages.length} giai đoạn. Hãy quay lại ôn bất cứ lúc nào.</p><div class="cls-fin-stats"><span><b>${doneN()}/${C.lessons.length}</b> bài</span><span><b>${sd}/${C.stages.length}</b> giai đoạn</span></div><div class="cls-fin-act"><button type="button" class="cls-nav" data-c-review="1">Xem lại bài học</button><button type="button" class="cls-nav" data-c-list="1">Quay lại danh sách giai đoạn</button></div></div>`}
 function render(){EL.innerHTML=viewHTML();if(!document.getElementById('hzcur-style')){const s=document.createElement('style');s.id='hzcur-style';s.textContent=CSS;document.head.appendChild(s)}}
 function openProfile(c){if(typeof window.openHz==='function')window.openHz(c,'cur')}
 function start(view,id){V.mood=null;V.view=view;V.id=id;V.ans={};V.items=view==='test'?buildTest(id):buildQuiz(C.lessons.find(l=>l.id===id));render();window.scrollTo(0,0)}
