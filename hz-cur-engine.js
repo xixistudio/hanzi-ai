@@ -183,8 +183,13 @@ const doneN=()=>C.lessons.filter(l=>lessonDone(l.id)).length;
 const stageOf=n=>C.stages.find(s=>s.n===n);
 function lessonRow(l){const b=(ST.ls[l.id]||{}).best,d=lessonDone(l.id);
   return `<li><button type="button" class="cls-les${d?' is-done':''}" data-c-lesson="${l.id}"><span class="cls-badge">${l.id}</span><span class="cls-les-t">${esc(l.title)}</span><span class="cls-les-s">${d?pic('badges/badge-complete.webp','cls-ico')+' '+b+'%':(b==null?'Chưa học':'Đang học '+b+'%')}</span></button></li>`}
-function topHTML(){const d=doneN(),n=C.lessons.length,p=Math.round(100*d/n);
-  return `<header class="cls-top">${pic('mascot/panda-teacher-'+teacherImg()+'.webp','cls-teacher')}<div class="cls-board"><div class="cls-board-in"><div class="cls-kr"><span class="cls-kick"><svg class="cls-cap" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 2 9l10 5 10-5-10-5z"/><path d="M6 11v4c0 1.5 2.7 3 6 3s6-1.5 6-3v-4l-6 3-6-3z"/></svg>LỚP HỌC CHỮ HÁN</span></div><div class="cls-tr"><h2>Học chữ Hán – Chiết tự<i class="cls-ul"></i></h2></div>${pic('decor/decor-gold-star.webp','cls-bdec cls-bd-star')}${pic('decor/decor-pink-heart.webp','cls-bdec cls-bd-heart')}${pic('icons/icon-book-open.webp','cls-bdec cls-bd-book')}</div></div></header><div class="cls-prog">${pic('mascot/panda-teacher-small.webp','cls-mas-prog')}<div><b>Tiến độ tổng thể</b><span>${d} / ${n} bài · ${p}%</span><i class="cls-bar"><u style="width:${p}%"></u></i></div></div>`}
+function ensureFonts(){if(typeof document==='undefined'||document.getElementById('hzcur-fonts'))return;
+  const mk=(id,h)=>{const l=document.createElement('link');l.id=id;l.rel='stylesheet';l.href=h;document.head.appendChild(l)};
+  mk('hzcur-fonts','https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@600;700;800&display=swap');
+  mk('hzcur-fonts-hz','https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&text=%E5%AD%B8%E6%BC%A2&display=swap')}
+function topHTML(){ensureFonts();const d=doneN(),n=C.lessons.length,p=Math.round(100*d/n);
+  const cur=C.stages.find(s=>!stageAllDone(s.n)),stamps=C.stages.map(s=>{const ok=stageAllDone(s.n),now=cur&&cur.n===s.n;return `<span class="cls-st${ok?' is-ok':now?' is-now':''}" title="${esc(s.title)}">${s.n}</span>`}).join('');
+  return `<header class="cls-hd">${pic('mascot/panda-teacher-'+teacherImg()+'.webp','cls-hd-mas')}${pic('decor/decor-calligraphy-brush.webp','cls-hd-brush')}<div class="cls-scroll"><i class="cls-roll cls-roll-l"></i><i class="cls-roll cls-roll-r"></i><i class="cls-wt cls-wt-l"></i><i class="cls-wt cls-wt-r"></i><div class="cls-kick2">LỚP HỌC CHỮ HÁN</div><h2 class="cls-h2">Hành trình học chữ Hán</h2><div class="cls-pg"><div class="cls-pg-row"><span>Tiến độ tổng thể · ${d} / ${n} bài</span><b>${p}%</b></div><div class="cls-trk"><i class="cls-trk-bg"></i><i class="cls-trk-fill" style="width:max(14px,${p}%)"></i></div><div class="cls-sts">${stamps}</div></div><span class="cls-seal" aria-hidden="true">學<br>漢</span></div></header>`}
 function easelHTML(){return `<aside class="cls-easel"><div class="cls-easel-in"><h3 class="cls-h3">6 Giai đoạn học</h3><ol class="cls-stages">${C.stages.map(s=>{const ls=stageLessons(s.n),dn=ls.filter(l=>lessonDone(l.id)).length,ok=stageAllDone(s.n),sel=V.stage===s.n;
   return `<li><button type="button" class="cls-stage${sel?' is-sel':''}" data-c-stage="${s.n}" aria-pressed="${sel}">${pic('stages/stage-'+s.n+'-'+STAGE_SLUG[s.n]+'.webp','cls-stage-i')}<span class="cls-stage-t"><b>${s.n}. ${esc(s.title)}</b><small>${ls[0].id}–${ls[ls.length-1].id} · ${dn}/${ls.length} bài</small></span>${ok?pic('icons/icon-star.webp','cls-ico'):''}</button></li>`}).join('')}</ol></div></aside>`}
 function backBar(){return `<div class="cls-backrow"><button type="button" class="cls-back" data-c-home="1">${pic('icons/icon-back.webp','cls-ico20')} Quay lại mục lục</button></div>`}
@@ -316,6 +321,40 @@ const CSS=`.hzcur{padding:14px;text-align:left}.hzcur h3,.hzcur h4{margin:.6em 0
  .cls-decor{display:none}
  .cls-panel{padding:12px}
 }
+
+.cls-hd{position:relative;z-index:1;display:block;margin:0 0 10px;min-height:270px;padding:30px 290px 30px 70px;border-radius:22px;overflow:hidden;background:linear-gradient(#8a5a33,#734624);box-shadow:inset 0 0 60px rgba(25,12,4,.55);font-family:'Nunito',system-ui,sans-serif}
+.cls-hd::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(178deg,rgba(40,20,8,0) 0 5px,rgba(40,20,8,.22) 5px 6px,rgba(40,20,8,0) 6px 11px,rgba(255,225,180,.10) 11px 12px),repeating-linear-gradient(179deg,rgba(40,20,8,0) 0 17px,rgba(40,20,8,.18) 17px 19px,rgba(40,20,8,0) 19px 31px),repeating-linear-gradient(177deg,rgba(255,225,180,.07) 0 3px,rgba(0,0,0,0) 3px 23px),radial-gradient(ellipse 90px 16px at 22% 38%,rgba(40,20,8,.35),transparent 70%),radial-gradient(ellipse 120px 14px at 70% 62%,rgba(40,20,8,.3),transparent 70%),radial-gradient(ellipse 70px 12px at 88% 22%,rgba(40,20,8,.3),transparent 70%),repeating-linear-gradient(90deg,transparent 0 238px,rgba(30,15,5,.55) 238px 241px,rgba(255,220,170,.12) 241px 243px)}
+.cls-scroll{position:relative;z-index:1;min-height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px 24px;border-radius:3px;color:#1f1a17;background-color:#fbf5e9;background-image:radial-gradient(circle at 18% 25%,rgba(210,180,130,.25),transparent 45%),radial-gradient(circle at 88% 80%,rgba(210,180,130,.22),transparent 40%);box-shadow:0 12px 24px rgba(30,20,10,.4)}
+.cls-roll{position:absolute;top:-6px;bottom:-6px;width:20px;border-radius:10px;background:linear-gradient(90deg,#e0cfa6,#fbf5e9,#d9c597);box-shadow:0 4px 8px rgba(30,20,10,.3)}
+.cls-roll-l{left:-18px}.cls-roll-r{right:-18px}
+.cls-wt{position:absolute;top:-8px;width:44px;height:14px;border-radius:4px;background:linear-gradient(#6b4220,#4a2c12);box-shadow:0 4px 6px rgba(0,0,0,.4)}
+.cls-wt-l{left:26px}.cls-wt-r{right:26px}
+.cls-kick2{font:700 13px 'Nunito',sans-serif;letter-spacing:.3em;color:#8a6a3c}
+.cls-h2{margin:4px 0 0;font-family:'Dancing Script','Charm',cursive;font-weight:700;font-size:clamp(40px,5vw,68px);line-height:1.05;color:#1f1a17;text-shadow:0 0 1px rgba(31,26,23,.5)}
+.cls-pg{width:min(430px,86%);margin-top:14px}
+.cls-pg-row{display:flex;align-items:baseline;justify-content:space-between;font:800 13px 'Nunito',sans-serif;color:#7a5a30;margin-bottom:4px}
+.cls-pg-row b{font:800 20px 'Nunito',sans-serif;color:#b3261e}
+.cls-trk{position:relative;height:16px}
+.cls-trk-bg{position:absolute;inset:3px 0;border-radius:50% 60% 55% 45%/100% 100% 60% 60%;background:linear-gradient(90deg,#e8dcc2,#efe5cf);box-shadow:inset 0 1px 2px rgba(120,90,40,.25)}
+.cls-trk-fill{position:absolute;left:0;top:1px;height:14px;max-width:100%;border-radius:50% 70% 60% 40%/100% 100% 60% 60%;background:linear-gradient(90deg,#b3261e,#d9473c);box-shadow:0 1px 3px rgba(179,38,30,.4)}
+.cls-sts{display:flex;justify-content:space-between;margin-top:6px}
+.cls-st{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:2px dashed #cdbb98;font:800 11px 'Nunito',sans-serif;color:#b8a782}
+.cls-st.is-now{border:2px solid #b3261e;color:#b3261e}
+.cls-st.is-ok{background:#b3261e;border:2px solid #b3261e;color:#fff}
+.cls-seal{position:absolute;right:22px;top:18px;width:42px;height:42px;display:grid;place-items:center;text-align:center;border:3px solid #b3261e;border-radius:6px;color:#b3261e;font:400 16px/1.05 'Ma Shan Zheng','Noto Serif CJK SC',serif;transform:rotate(6deg);background:rgba(179,38,30,.07)}
+.cls-hd-mas{position:absolute;right:26px;bottom:0;width:205px;z-index:2;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.cls-hd-brush{position:absolute;right:236px;top:40px;width:70px;transform:rotate(24deg);z-index:2;pointer-events:none}
+@media (max-width:760px){
+.cls-hd{min-height:0;padding:26px 14px 150px 34px}
+.cls-scroll{min-height:170px;padding:12px 10px}
+.cls-kick2{font-size:10px}
+.cls-h2{font-size:38px}
+.cls-pg{width:100%;margin-top:8px}.cls-sts{display:none}
+.cls-seal{width:32px;height:32px;right:8px;top:8px;font-size:12px;border-width:2px}
+.cls-hd-mas{width:150px;right:12px}
+.cls-hd-brush{display:none}
+.cls-wt{display:none}
+}
 `;
 const DECOR=`<div class="cls-decor" aria-hidden="true">${pic('decor/decor-cloud.webp','cls-d1')}${pic('decor/decor-green-leaves.webp','cls-d2')}${pic('decor/decor-purple-flower.webp','cls-d3')}${pic('decor/decor-gold-star.webp','cls-d4')}</div>`;
 function viewHTML(){const p=V.view==='home'?homePanel():V.view==='test'?testPanel():lessonPanel();
@@ -325,7 +364,7 @@ function resultHTML(){const n=V.items.length,k=Object.keys(V.ans).length;if(!n||
   return `<p class="hzcur-res"><b>Kết quả: ${ok}/${n} (${pct}%)</b> · ${pct>=need?'Đạt':'Chưa đạt'} (mức đạt ${need}%).</p>`}
 const TEACH={lesson:'point',test:'thinking'},BABY={home:'baby-wave',lesson:'baby-read',test:'baby-study'};
 const SEEN_KEY='hanziai.hz.cur.seen';
-function teacherImg(){return TEACH[V.view]||(V.view==='home'&&V.mood)||'main'}
+function teacherImg(){return TEACH[V.view]||(V.view==='home'&&V.mood)||'writing'}
 function babyHTML(){if(V.view==='home'&&!V.hideDone&&doneN()===C.lessons.length)return '';return pic('mascot/panda-'+BABY[V.view]+'.webp','cls-baby')}
 function moodNow(){let prev=null;try{prev=+localStorage.getItem(SEEN_KEY)||null}catch(e){}const now=Date.now();try{localStorage.setItem(SEEN_KEY,String(now))}catch(e){}
   if(!prev)return doneN()===0?'welcome':null;
