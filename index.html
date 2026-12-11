@@ -3868,6 +3868,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
   <div class="brand"><img src="hz-lotus.png" alt="" width="96" height="51"><div><h1>HANZI AI<span class="hmk zh" aria-hidden="true">汉字</span></h1><small>Học thêm một <b>ngôn ngữ</b>, sống thêm một <b>cuộc đời</b>.</small></div></div>
   <nav role="tablist" id="tabs" aria-label="Các mục học"><button role="tab" data-t="vocab" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 10h.01M16 10h.01M8.5 14.5c2 1.5 5 1.5 7 0"/></svg><span>Từ vựng</span></button>
     <button role="tab" data-t="grammar" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Ngữ pháp</span></button>
+    <button role="tab" data-t="cur" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/></svg><span>Bài học</span></button>
     <button role="tab" data-t="hz" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fl" d="M12 2 6.2 9.2h3.3L4.6 15.6h5.7V22h3.4v-6.4h5.7l-4.9-6.4h3.3z"/></svg><span>Chiết tự</span></button>
     <button role="tab" data-t="trans" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h5M9.5 9c0 3-1.5 5-3 6M8 12.5c1 1.2 2.3 2 4 2.5"/><path d="M13.5 17l2.5-6 2.5 6M14.3 15h3.4"/></svg><span>Luyện dịch</span></button>
     <button role="tab" data-t="dict" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Luyện nghe</span></button>
@@ -4280,6 +4281,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
 </section>
 
 
+<section id="cur" hidden><div id="curbody"></div></section>
 <section id="hz" hidden>
   <div class="hztop"><div class="hzt-deco" aria-hidden="true"><svg class="hzt-fl" width="100%" height="40" preserveAspectRatio="none"><defs><pattern id="hzflp" width="136" height="40" patternUnits="userSpaceOnUse"><polygon points="0,0 34,0 17,38" fill="#ff9fc8"/><polygon points="34,0 68,0 51,38" fill="#c9b8f2"/><polygon points="68,0 102,0 85,38" fill="#ffd37a"/><polygon points="102,0 136,0 119,38" fill="#9fe3c4"/></pattern></defs><rect width="100%" height="40" fill="url(#hzflp)"/></svg><img class="hzt-cl" src="assets/phan-biet/decor_clouds.png" alt=""><img class="hzt-pg" src="assets/phan-biet/illustration_pagoda.png" alt=""><span class="hzt-ln l1"><i>字</i></span><span class="hzt-ln l2"><i>拆</i></span><span class="hzt-ln l3"><i>学</i></span><span class="hzt-ln l4"><i>好</i></span><span class="hzt-st" style="left:30%;top:64px">✦</span><span class="hzt-st" style="right:24%;top:96px">✧</span></div>
 <header class="hah"><div class="hah-t"><span class="hah-k">Chiết tự · 拆字</span><h2>Bảo tàng chữ Hán</h2><p class="slg">Trong một con chữ, ẩn ngàn câu chuyện.</p></div><div class="hah-m" id="hzmeta" aria-live="polite"></div><div class="hah-pw"><img class="hah-p" src="assets/grammar/pandas-256/panda-thinking.png" alt="" width="170" height="170"><img class="hah-lp" src="assets/phan-biet/icon_magnifier.png" alt="" width="64" height="64"></div></header>
@@ -4367,7 +4369,7 @@ const th=localStorage.getItem('hanziai.theme');if(th)document.documentElement.da
 $('#theme').onclick=()=>{const dark=document.documentElement.dataset.theme?document.documentElement.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;const n=dark?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('hanziai.theme',n)}catch(e){}};
 
 /* Tabs */
-const HERO={vocab:['Từ vựng','Một chữ trong tay, ngàn lời muốn nói.'],hsk:['Kho HSK','Duyệt từ vựng HSK theo từng cấp và thêm vào sổ ôn'],grammar:['Ngữ pháp','Sắp chữ thành câu, ghép câu thành ý.'],trans:['Luyện dịch','Qua một ngôn ngữ, chạm một tâm tình.'],hz:['Chiết tự','Trong một con chữ, ẩn ngàn câu chuyện.'],copy:['Luyện chép','Mực chạm trang giấy, chữ đọng trong tâm.'],dict:['Luyện nghe','Một lời vừa đến, vạn ý dần thông.'],speak:['Luyện nói','Từng câu cất tiếng, từng chút tự tin.'],review:['Ôn luyện','Ôn điều đã nhớ, nhớ điều từng quên.'],data:['Dữ liệu','Sao lưu và khôi phục dữ liệu học tập của bạn']};
+const HERO={vocab:['Từ vựng','Một chữ trong tay, ngàn lời muốn nói.'],hsk:['Kho HSK','Duyệt từ vựng HSK theo từng cấp và thêm vào sổ ôn'],grammar:['Ngữ pháp','Sắp chữ thành câu, ghép câu thành ý.'],cur:['Bài học','Học chữ Hán từng bước, từ một nét đến cả chữ.'],trans:['Luyện dịch','Qua một ngôn ngữ, chạm một tâm tình.'],hz:['Chiết tự','Trong một con chữ, ẩn ngàn câu chuyện.'],copy:['Luyện chép','Mực chạm trang giấy, chữ đọng trong tâm.'],dict:['Luyện nghe','Một lời vừa đến, vạn ý dần thông.'],speak:['Luyện nói','Từng câu cất tiếng, từng chút tự tin.'],review:['Ôn luyện','Ôn điều đã nhớ, nhớ điều từng quên.'],data:['Dữ liệu','Sao lưu và khôi phục dữ liệu học tập của bạn']};
 function setHero(t){const h=HERO[t]||HERO.vocab;$('#heroT').textContent=h[0];$('#heroP').textContent=h[1];
   const I={vocab:'vocabulary',hsk:'hsk-library',grammar:'grammar',trans:'translation',hz:'character-analysis',copy:'copywriting',dict:'dictation',review:'review'}[t];
   $('#heroIco').hidden=!I;$('#heroIco').innerHTML=I?'<img src="tab-'+I+'.webp" alt="" width="96" height="96">':''}
@@ -4377,7 +4379,7 @@ document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{setHero(b.da
   document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==b.dataset.t);
   /* Tab Ôn tập: ẩn widget Điểm danh/Tiến độ học chung, hiện khung cổ vũ thay vào chỗ đó (chỉ đổi hiển thị, không đụng dữ liệu/logic) */
   document.body.classList.toggle('t-review',b.dataset.t==='review');
-  if(b.dataset.t==='hz')hzTab();window.scrollTo(0,0);if(b.dataset.t==='review')rstart();if(b.dataset.t==='vocab'&&$('#vmain').hidden){vShow('vmain');vlist()}if(b.dataset.t==='grammar')grender();if(b.dataset.t==='dict')dictTab();if(b.dataset.t==='speak'&&window.spkTab)spkTab();
+  if(b.dataset.t==='hz')hzTab();if(b.dataset.t==='cur')hzCurOpen();window.scrollTo(0,0);if(b.dataset.t==='review')rstart();if(b.dataset.t==='vocab'&&$('#vmain').hidden){vShow('vmain');vlist()}if(b.dataset.t==='grammar')grender();if(b.dataset.t==='dict')dictTab();if(b.dataset.t==='speak'&&window.spkTab)spkTab();
 });
 
 /* Vocab – Sổ từ của tôi (dữ liệu: S.words trong hanziai.v1; không đổi cấu trúc, chỉ thêm trường tuỳ chọn lapse/rv) */
@@ -5931,7 +5933,7 @@ function hzIndexHTML(){const {out,lvs}=hzIndexList(),shown=out.slice(0,HZIX.n),Z
 function hzMeta(){const el=$('#hzmeta');if(!el)return;const n=window.HZ&&window.HZ.c?Object.keys(window.HZ.c).length:0;el.innerHTML=n?`<span class="k">Số hồ sơ chữ trong dữ liệu</span><b>${n.toLocaleString('vi-VN')}</b>`:''}
 function hzCurOpen(){hzLoadJs('hz-cur-content.js',1).then(()=>hzLoadJs('hz-cur-engine.js',1)).then(()=>{if(window.HZ_CUR&&window.HZ_CUR_OPEN){window.HZ_CUR_OPEN();return}toast('Chưa tải được giáo trình.')})}
 function hzCourseOpen(){hzLoadJs('hz-course.js',1).then(()=>{if(window.HZ_COURSE_RENDER){window.HZ_COURSE_RENDER($('#hzbody'));return}toast('Chưa tải được bài học thử.')})}
-function hzEmpty(){const had=!!window.HZ;$('#hzbody').innerHTML=hzMissNote()+'<div class="hzempty"><p>Nhập một chữ Hán vào ô tra cứu để mở hồ sơ cấu tạo, nguồn gốc và cách ghi nhớ, hoặc chọn từ mục lục bên dưới.</p><p><button type="button" class="btn ghost" data-hzcourse="1">Bài học thử: bộ thủ và thành phần (HSK5)</button> <button type="button" class="btn" data-hzcur="1">Giáo trình 32 bài: Học chữ Hán</button></p><div class="hzq">'+[...'森明好学休'].map(c=>`<button class="zh" data-hz="${c}" aria-label="Xem chữ ${c}">${c}</button>`).join('')+'</div></div>'+hzIndexHTML();loadHz(()=>{hzMeta();if(!had){const ix=$('#hzbody .hix');if(ix)ix.outerHTML=hzIndexHTML()}})}
+function hzEmpty(){const had=!!window.HZ;$('#hzbody').innerHTML=hzMissNote()+'<div class="hzempty"><p>Nhập một chữ Hán vào ô tra cứu để mở hồ sơ cấu tạo, nguồn gốc và cách ghi nhớ, hoặc chọn từ mục lục bên dưới.</p><p><button type="button" class="btn ghost" data-hzcourse="1">Bài học thử: bộ thủ và thành phần (HSK5)</button></p><div class="hzq">'+[...'森明好学休'].map(c=>`<button class="zh" data-hz="${c}" aria-label="Xem chữ ${c}">${c}</button>`).join('')+'</div></div>'+hzIndexHTML();loadHz(()=>{hzMeta();if(!had){const ix=$('#hzbody .hix');if(ix)ix.outerHTML=hzIndexHTML()}})}
 /* IDS → cây thành phần (chỉ dùng để vẽ sơ đồ; chuỗi IDS gốc không đổi) */
 const HZAR={'⿰':2,'⿱':2,'⿴':2,'⿵':2,'⿶':2,'⿷':2,'⿸':2,'⿹':2,'⿺':2,'⿻':2,'⿲':3,'⿳':3};
 function hzParse(s){const a=[...s];let i=0;function node(){const c=a[i++];if(c===undefined)return null;if(HZAR[c]){const k=[];for(let j=0;j<HZAR[c];j++){const n=node();if(n)k.push(n)}return {op:c,kids:k}}return c}
@@ -6084,7 +6086,7 @@ function showHz(ch,from){const XX=(window.HZ_EXTRA||{})[ch]||null;
   else{if($('#hzs')&&!SN)$('#hzs').textContent='chưa có (cần mạng)';if($('#hzanim'))$('#hzanim').remove()}
 }
 $('#hzex').addEventListener('click',e=>{const b=e.target.closest('[data-hz]');if(b)openHz(b.dataset.hz,'')});
-$('#hzbody').addEventListener('click',e=>{if(e.target.closest('[data-hzcourse]')){hzCourseOpen();return}if(e.target.closest('[data-hzcur]')){hzCurOpen();return}const s=e.target.closest('[data-say]');if(s){speak(s.dataset.say);return}
+$('#hzbody').addEventListener('click',e=>{if(e.target.closest('[data-hzcourse]')){hzCourseOpen();return}const s=e.target.closest('[data-say]');if(s){speak(s.dataset.say);return}
   const fl=e.target.closest('[data-ixlv]');if(fl){HZIX.lv=fl.dataset.ixlv;HZIX.n=60;hzEmpty();return}if(e.target.closest('#ixmore')){HZIX.n+=60;hzEmpty();return}
   const gt=e.target.closest('[data-goto]');if(gt){const t=document.getElementById(gt.dataset.goto);if(t)t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});return}
   const b=e.target.closest('[data-hz]');if(b){openHz(b.dataset.hz,'');return}
