@@ -187,6 +187,7 @@ function lessonRow(l){const b=(ST.ls[l.id]||{}).best,d=lessonDone(l.id);
 function ensureFonts(){if(typeof document==='undefined'||document.getElementById('hzcur-fonts'))return;
   const mk=(id,h)=>{const l=document.createElement('link');l.id=id;l.rel='stylesheet';l.href=h;document.head.appendChild(l)};
   mk('hzcur-fonts','https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@600;700;800&display=swap');
+  mk('hzcur-fonts-brush','https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&display=swap');
   mk('hzcur-fonts-serif','https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap');
   mk('hzcur-fonts-hz','https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&text=%E5%AD%B8%E6%BC%A2&display=swap')}
 function topHTML(){ensureFonts();const d=doneN(),n=C.lessons.length,p=Math.round(100*d/n);
@@ -457,7 +458,108 @@ background:linear-gradient(to bottom right,transparent calc(50% - .5px),rgba(168
 .k-chip.ok{color:var(--k-jade);border-color:var(--k-jade);background:var(--k-jwash)}.k-chip.bad{color:var(--k-red);border-color:var(--k-red);background:var(--k-wash)}
 `;
 const DECOR=`<div class="cls-decor" aria-hidden="true">${pic('decor/decor-cloud.webp','cls-d1')}${pic('decor/decor-green-leaves.webp','cls-d2')}${pic('decor/decor-purple-flower.webp','cls-d3')}${pic('decor/decor-gold-star.webp','cls-d4')}</div>`;
-function viewHTML(){const p=V.view==='home'?homePanel():V.view==='test'?testPanel():V.view==='topics'?'<div id="hzfam-root"><p class="fine">Đang tải chuyên đề…</p></div>':lessonPanel();
+/* ===== Tab Bài học: thư viện (giáo trình + hai khu chuyên đề), tìm kiếm và lọc HSK ===== */
+const LIBT=[
+ {id:'phon',g:1,f:'hz-phonetic.js',D:'HZ_PHON',vi:'Họ chữ cùng thanh phù',zh:'声旁家族',d:'Các chữ chung phần gợi âm.',u:'họ',pr:famN},
+ {id:'sem',g:1,f:'hz-semantic.js',D:'HZ_SEMF',vi:'Họ chữ cùng hình phù',zh:'形旁家族',d:'Các chữ chung phần gợi nghĩa.',u:'họ',pr:semN},
+ {id:'conf',g:1,f:'hz-confuse.js',D:'HZ_CONF',vi:'Nhóm chữ Hán dễ nhầm lẫn',zh:'易混淆汉字',d:'Phân biệt các chữ giống nhau.',u:'nhóm',pr:confN},
+ {id:'poly',g:1,f:'hz-poly.js',D:'HZ_POLY',vi:'Chữ Hán đa âm',zh:'多音字',d:'Một chữ, nhiều cách đọc.',u:'chữ',pr:polyN},
+ {id:'words',g:2,f:'hz-words.js',D:'HZ_WORDS',vi:'Từ vựng tiếng Trung dễ nhầm lẫn',zh:'易混淆词语',d:'So sánh các từ hay dùng lẫn.',u:'nhóm',pr:wordsN},
+ {id:'idioms',g:2,f:'hz-idioms.js',D:'HZ_IDIOMS',vi:'Thành ngữ và cụm từ cố định',zh:'成语与固定搭配',d:'Thành ngữ và cụm cố định.',u:'mục',pr:idiomN},
+ {id:'synonyms',g:2,f:'hz-synonyms.js',D:'HZ_SYNONYMS',vi:'Từ đồng nghĩa và trái nghĩa',zh:'同义词与反义词',d:'Nhóm từ gần nghĩa và đối nghĩa.',u:'nhóm',pr:synN},
+ {id:'onomatopoeia',g:2,f:'hz-onomatopoeia.js',D:'HZ_ONOMATOPOEIA',vi:'Từ tượng thanh, từ trạng thái và từ lặp',zh:'象声词、状态词与重叠词',d:'Âm thanh, trạng thái, từ láy.',u:'mục',pr:onomN}
+];
+const LIBHSK=[['all','Tất cả'],['1-3','HSK 1–3'],['4','HSK 4'],['5-6','HSK 5–6'],['7-9','HSK 7–9']];
+const NUMZH=['','一','二','三','四','五','六'];
+let LIBIDX=null,LIBP=null;
+const nrm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[đĐ]/g,'d').toLowerCase();
+function libWalk(o,acc){if(o==null)return;if(typeof o==='string'){if(!/^(tat|flo)-\d/.test(o))acc.s.push(o);return}if(typeof o!=='object')return;
+  if(Array.isArray(o)){o.forEach(x=>libWalk(x,acc));return}
+  for(const k in o){const v=o[k];if(k==='lv'){if(typeof v==='number')acc.lv.add(v);continue}libWalk(v,acc)}}
+function libBuild(){const out={};LIBT.forEach(t=>{const D=window[t.D];if(!D)return;const arr=Array.isArray(D)?D:Object.values(D),items=[];
+  arr.forEach(g=>{const list=g&&Array.isArray(g.items)?g.items:[g];list.forEach(it=>{const acc={s:[],lv:new Set()};libWalk(it,acc);items.push({s:nrm(acc.s.join(' ')),lv:acc.lv})})});
+  out[t.id]={groups:arr.length,items}});return out}
+function libLoad(){if(LIBIDX||LIBP||typeof window.hzLoadJs!=='function')return;
+  LIBP=Promise.all(LIBT.map(t=>window.hzLoadJs('chuyen-de/'+t.f,1))).then(()=>{LIBIDX=libBuild();LIBP=null;libRefresh()})}
+function hskOK(it,h){if(h==='all')return true;const a=[...it.lv];return h==='1-3'?a.some(v=>v>=1&&v<=3):h==='4'?a.includes(4):h==='5-6'?a.some(v=>v===5||v===6):a.includes(7)}
+function libMatch(t){const q=nrm(V.q||'').trim(),h=V.hsk||'all',I=LIBIDX&&LIBIDX[t.id];if(!I)return null;
+  const toks=q?q.split(/\s+/):[],nm=nrm(t.vi+' '+t.zh+' '+t.d),byName=toks.length&&toks.every(k=>nm.includes(k));
+  return I.items.filter(it=>hskOK(it,h)&&(!toks.length||byName||toks.every(k=>it.s.includes(k)))).length}
+function libRow(t,i){const n=t.pr(),I=LIBIDX&&LIBIDX[t.id],m=libMatch(t),act=(V.q||'').trim()||(V.hsk||'all')!=='all';
+  const tot=I?I.items.length:null,cnt=tot==null?'':(act&&m!=null?m+'/'+tot:tot)+' '+t.u,pg=n?(I?n+'/'+I.groups+' '+(t.u==='họ'||t.u==='chữ'?t.u:'nhóm')+' đã đạt':n+' đã đạt'):'Mới';
+  return `<button type="button" class="lib-row" data-c-topics="${t.id}"><span class="lib-n br" aria-hidden="true">${NUMZH[i+1]}</span><span class="lib-rt"><b>${esc(t.vi)}</b><span class="lib-zh">${esc(t.zh)}</span><span class="lib-d">${esc(t.d)}</span></span><span class="lib-rc"><em>${cnt}</em><small>${pg}</small></span></button>`}
+function libSec(g,ttl,ch,ghost,sub){const ts=LIBT.filter(t=>t.g===g),act=(V.q||'').trim()||(V.hsk||'all')!=='all';
+  const shown=ts.map((t,i)=>({t,i})).filter(x=>{if(!act||!LIBIDX)return true;return libMatch(x.t)>0});
+  return `<div class="lib-col"><div class="lib-sec"><span class="lib-ghost br" aria-hidden="true">${ghost}</span><span class="lib-seal">${pic('calligraphy/seal.svg','')}<b class="br">${ch}</b></span><h3 class="lib-h3">${ttl}</h3></div><p class="lib-sd">${sub}</p>`+
+   (shown.length?shown.map(x=>libRow(x.t,x.i)).join(''):'<p class="lib-empty">Không có chuyên đề phù hợp ở nhóm này.</p>')+`</div>`}
+function libTopics(){const act=(V.q||'').trim()||(V.hsk||'all')!=='all';
+  return (act&&!LIBIDX?'<p class="lib-note">Đang tải dữ liệu để tìm kiếm…</p>':'')+(act&&LIBIDX&&(V.hsk||'all')!=='all'?'<p class="lib-note">Mục ngoài danh sách HSK không có cấp nên chỉ hiện ở “Tất cả”.</p>':'')+
+   `<div class="lib-two">${libSec(1,'Cấu tạo và nhận diện chữ Hán','構','構','Hiểu chữ được ghép từ đâu và đọc cho đúng.')}${libSec(2,'Mở rộng từ vựng','詞','詞','Dùng từ chính xác, tự nhiên hơn.')}</div>`}
+function libChips(){return LIBHSK.map(([k,l])=>`<button type="button" class="lib-chip${(V.hsk||'all')===k?' is-on':''}" data-c-hsk="${k}" aria-pressed="${(V.hsk||'all')===k}">${l}</button>`).join('')}
+function libRefresh(){const a=EL&&EL.querySelector('#lib-topics'),c=EL&&EL.querySelector('#lib-chips');if(a)a.innerHTML=libTopics();if(c)c.innerHTML=libChips()}
+function libRoad(){return `<div class="lib-road"><svg class="lib-line" viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true"><path d="M50 15 C130 6 180 24 250 14 C330 4 380 24 450 14 C500 8 530 16 550 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`+C.stages.map(s=>{const ls=stageLessons(s.n),dn=ls.filter(l=>lessonDone(l.id)).length,ok=stageAllDone(s.n),tb=ST.ts[s.test]||{},sel=V.stage===s.n;
+  return `<button type="button" class="lib-nd${sel?' is-sel':''}${ok?' is-ok':''}" data-c-stage="${s.n}" aria-pressed="${sel}"><i class="lib-sn br">${NUMZH[s.n]}</i><b>${esc(s.title)}</b><small>${dn}/${ls.length} bài</small><em>kiểm tra${tb.best!=null?' '+tb.best+'%':''}</em></button>`}).join('')+`</div>`}
+function libStage(){if(!V.hideDone&&doneN()===C.lessons.length)return finishPanel();
+  const s=stageOf(V.stage),ls=stageLessons(V.stage),ok=stageAllDone(V.stage),tb=ST.ts[s.test]||{},dn=ls.filter(l=>lessonDone(l.id)).length;
+  const tstate=ok?(tb.best==null?'Chưa làm':(testDone(s.test)?'Đạt ':'Chưa đạt ')+tb.best+'%'):'Mở khi xong mọi bài';
+  return `<h3 class="cls-h3 k-chap"><span class="k-seal" aria-hidden="true">${NUMH[s.n]}</span>Giai đoạn ${s.n}: ${esc(s.title)}</h3><p class="cls-sub">${dn}/${ls.length} bài hoàn thành</p>`+
+   (ok?`<div class="cls-done">${pic('mascot/panda-teacher-celebrate.webp','cls-mas44')}<span>Bạn đã hoàn thành giai đoạn này.</span></div>`:'')+
+   `<ul class="cls-list">${ls.map(lessonRow).join('')}</ul><ul class="cls-list"><li><button type="button" class="cls-les cls-test" data-c-test="${s.test}" ${ok?'':'disabled'}><span class="cls-badge">${s.test}</span><span class="cls-les-t">Kiểm tra cuối giai đoạn ${s.n}</span><span class="cls-les-s">${tstate}</span></button></li></ul>`}
+function libHTML(){return `<div class="lib">
+ <div class="lib-bar"><input id="lib-q" class="lib-q" type="search" value="${esc(V.q||'')}" placeholder="Tìm chữ Hán, pinyin, nghĩa hoặc tên chuyên đề" aria-label="Tìm trong chuyên đề"><div id="lib-chips" class="lib-chips" role="group" aria-label="Lọc theo cấp HSK">${libChips()}</div></div>
+ <div class="lib-sec"><span class="lib-ghost br" aria-hidden="true">教</span><span class="lib-seal">${pic('calligraphy/seal.svg','')}<b class="br">教</b></span><h3 class="lib-h3">Giáo trình Hán ngữ</h3><small class="lib-meta">${C.lessons.length} bài · ${C.stages.length} giai đoạn · ${C.stages.length} bài kiểm tra</small></div>
+ <div class="lib-main"><div class="lib-roadbox">${libRoad()}</div><div class="lib-side">${pic('mascot/panda-teacher-welcome.webp','lib-panda')}<p>Học tuần tự từ giai đoạn một.</p><button type="button" class="lib-btn" data-c-detail="1">Vào giáo trình</button></div></div>
+ <section class="lib-detail" id="lib-detail">${libStage()}</section>
+ <div id="lib-topics">${libTopics()}</div>
+ <div class="lib-foot">${pic('calligraphy/inkstone.svg','lib-deco')}${pic('calligraphy/brush.svg','lib-deco')}${pic('calligraphy/scroll.svg','lib-deco')}<div class="cls-src-note"><span class="vt u">Lưu ý nguồn</span> Mọi nội dung chỉ ở mức “Tham khảo”; chưa có mục nào ở mức “Đã xác minh”. Danh sách HSK lấy từ hsk-data.js, giấy phép chưa xác minh.</div></div></div>`}
+const LIBCSS=`
+.lib{--l-paper:#F5F0E6;--l-cream:#EAE1D1;--l-ink:#282720;--l-wood:#76543B;--l-red:#A83C32;--l-jade:#647B70;--l-gold:#B69A65;--l-line:rgba(118,84,59,.3);--l-sub:#5b5446;--l-ghost:rgba(40,39,32,.05);--l-onred:#F5F0E6;color:var(--l-ink);margin-top:14px;background:var(--l-paper);border:1px solid var(--l-line);border-radius:12px;padding:18px 22px;position:relative;overflow:hidden}
+:root[data-theme="dark"] .lib{--l-paper:#1d1b17;--l-cream:#2a2720;--l-ink:#ece4d3;--l-wood:#c9a27a;--l-red:#d8665b;--l-jade:#8fb0a0;--l-gold:#cdb27c;--l-line:rgba(201,162,122,.3);--l-sub:#b3a994;--l-ghost:rgba(236,228,211,.06);--l-onred:#1d1b17}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lib{--l-paper:#1d1b17;--l-cream:#2a2720;--l-ink:#ece4d3;--l-wood:#c9a27a;--l-red:#d8665b;--l-jade:#8fb0a0;--l-gold:#cdb27c;--l-line:rgba(201,162,122,.3);--l-sub:#b3a994;--l-ghost:rgba(236,228,211,.06);--l-onred:#1d1b17}}
+.lib .br{font-family:'Ma Shan Zheng','Noto Serif SC','STKaiti','KaiTi',serif;font-weight:400}
+.lib-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 22px}
+.lib-q{flex:1;min-width:200px;height:38px;box-sizing:border-box;padding:0 12px;background:var(--l-cream);border:1px solid var(--l-line);border-radius:6px;color:var(--l-ink);font:inherit;font-size:14px}
+.lib-chips{display:flex;gap:6px;flex-wrap:wrap}
+.lib-chip{font:inherit;font-size:13px;padding:7px 11px;border:1px solid var(--l-line);border-radius:4px;background:transparent;color:var(--l-sub);cursor:pointer;min-height:38px}
+.lib-chip.is-on{background:var(--l-ink);color:var(--l-paper);border-color:var(--l-ink)}
+.lib-sec{position:relative;display:flex;align-items:center;gap:12px;margin:0 0 6px}
+.lib-ghost{position:absolute;left:-4px;top:-26px;font-size:92px;color:var(--l-ghost);pointer-events:none;line-height:1}
+.lib-seal{position:relative;width:40px;height:40px;flex:none}.lib-seal img{width:40px;height:40px;display:block}
+.lib-seal b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--l-onred);font-size:22px}
+.lib-h3{position:relative;z-index:1;font:700 18px/1.3 'Noto Serif SC','Songti SC',Georgia,serif;margin:0;color:var(--l-ink)}
+.lib-meta{margin-left:auto;font-size:12px;color:var(--l-sub);position:relative}
+.lib-sd{margin:0 0 8px;font-size:12.5px;color:var(--l-sub)}
+.lib-main{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:18px;align-items:center;background:var(--l-cream);border:1px solid var(--l-line);border-radius:10px;padding:16px 18px;margin:10px 0 16px}
+.lib-road{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.lib-line{position:absolute;left:0;top:10px;width:100%;height:30px;color:var(--l-wood);opacity:.6;pointer-events:none}
+.lib-nd{position:relative;background:none;border:0;padding:0 3px;font:inherit;color:var(--l-ink);text-align:center;cursor:pointer}
+.lib-sn{font-style:normal;width:40px;height:40px;background:var(--l-paper);border:1.2px solid var(--l-ink);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:24px}
+.lib-nd.is-sel .lib-sn{background:var(--l-red);border-color:var(--l-red);color:var(--l-onred)}
+.lib-nd.is-ok .lib-sn{border-color:var(--l-jade);color:var(--l-jade)}.lib-nd.is-ok.is-sel .lib-sn{color:var(--l-onred)}
+.lib-nd b{display:block;font-size:12px;font-weight:600;margin-top:6px;line-height:1.3}.lib-nd small{display:block;font-size:11px;color:var(--l-sub)}
+.lib-nd em{display:inline-block;font-style:normal;font-size:10.5px;color:var(--l-red);border:1px solid var(--l-red);padding:0 5px;margin-top:3px;border-radius:2px}
+.lib-side{text-align:center}.lib-panda{width:92px;height:auto;display:block;margin:0 auto}.lib-side p{margin:2px 0 8px;font-size:12px;color:var(--l-sub)}
+.lib-btn{font:inherit;font-size:13px;background:var(--l-red);color:var(--l-onred);border:0;border-radius:4px;padding:8px 14px;cursor:pointer;min-height:38px}
+.lib-detail{margin:0 0 30px}
+.lib-note{font-size:12px;color:var(--l-sub);margin:0 0 8px}
+.lib-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.lib-row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--l-ink);background:none;border:0;border-bottom:1px solid var(--l-line);padding:10px 0;cursor:pointer;min-height:44px}
+.lib-row:hover{background:var(--l-cream)}
+.lib-row .lib-n{font-size:26px;color:var(--l-gold);text-align:center;line-height:1}
+.lib-rt{min-width:0}.lib-rt b{display:block;font-size:13.5px;font-weight:600}
+.lib-zh{display:block;font:15px 'Noto Serif SC','Songti SC',serif;color:var(--l-wood);margin-top:1px}
+.lib-d{display:block;font-size:12px;color:var(--l-sub);margin-top:2px}
+.lib-rc{text-align:right;white-space:nowrap}.lib-rc em{display:block;font-style:normal;font-size:12px;color:var(--l-jade)}.lib-rc small{display:block;font-size:11px;color:var(--l-sub)}
+.lib-empty{font-size:12.5px;color:var(--l-sub)}
+.lib-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px;border-top:1px solid var(--l-line);padding-top:12px}
+.lib-deco{width:40px;height:40px;flex:none}.lib-foot .cls-src-note{flex:1;min-width:220px;margin:0}
+.lib .cls-list,.lib .cls-h3{max-width:none}
+@media (max-width:760px){.lib{padding:14px}.lib-main{grid-template-columns:1fr;padding:12px}.lib-two{grid-template-columns:1fr;gap:22px}
+ .lib-road{grid-template-columns:1fr}.lib-line{display:none}
+ .lib-nd{display:grid;grid-template-columns:40px 1fr auto;gap:0 10px;text-align:left;padding:6px 0;align-items:center}.lib-nd .lib-sn{grid-row:span 2}.lib-nd b{margin:0}.lib-nd em{grid-row:span 2;grid-column:3;margin:0}
+ .lib .cls-les{min-width:0;max-width:100%;box-sizing:border-box}.lib .cls-les-t{min-width:0}.lib .cls-les-s{white-space:normal;text-align:right;max-width:38%;flex:none}.lib-q{min-width:0;width:100%;flex-basis:100%}.lib-meta{display:none}.lib-rc small{white-space:normal;max-width:96px}}
+`;
+function viewHTML(){if(V.view==='home')return `<div class="hzcur cls">${DECOR}${topHTML()}${libHTML()}</div>`;const p=V.view==='home'?homePanel():V.view==='test'?testPanel():V.view==='topics'?'<div id="hzfam-root"><p class="fine">Đang tải chuyên đề…</p></div>':lessonPanel();
   return `<div class="hzcur cls">${DECOR}${topHTML()}<div class="cls-main">${easelHTML()}<section class="cls-panel">${babyHTML()}${p}</section></div></div>`}
 function qHTML(){return V.items.map((q,i)=>{const a=V.ans[i];return `<div class="hzcur-q" data-qi="${i}">${q.h?`<div class="hzcur-qh">${q.h}</div>`:''}<p><b>${i+1}. ${esc(q.p)}</b>${q.ch&&a?` <button type="button" class="hzcur-ch zh" data-copen="${esc(q.ch)}" aria-label="Mở hồ sơ chữ ${esc(q.ch)}">${esc(q.ch)}</button>`:''}</p><div class="hzcur-o">${q.o.map((o,j)=>{let cl='btn ghost';if(a){if(o===q.a)cl+=' hzcur-ok';else if(a.pick===j)cl+=' hzcur-bad'}return `<button type="button" class="${cl}" data-c-opt="${i}|${j}" ${a?'disabled':''}>${esc(o)}</button>`}).join('')}</div><p class="hzcur-fb fine" aria-live="polite">${a?(a.ok?'Đúng. ':'Chưa đúng. Đáp án: '+esc(q.a)+'. ')+esc(q.b):''}</p></div>`}).join('')}
 function resultHTML(){const n=V.items.length,k=Object.keys(V.ans).length;if(!n||k<n)return `<p class="fine">Đã trả lời ${k}/${n}.</p>`;const ok=Object.values(V.ans).filter(a=>a.ok).length,pct=Math.round(100*ok/n);const isT=V.view==='test';const need=isT?80:70;
@@ -472,11 +574,14 @@ function moodNow(){let prev=null;try{prev=+localStorage.getItem(SEEN_KEY)||null}
   return(now-prev>3*864e5&&doneN()<C.lessons.length)?'sleepy':null}
 function finishPanel(){const sd=C.stages.filter(s=>stageAllDone(s.n)).length;
   return `<div class="cls-fin"><span class="k-wm" aria-hidden="true">學<br>漢</span><span class="k-fin-seal" aria-hidden="true">完</span><h3 class="cls-h3">Hoàn thành hành trình học chữ Hán!</h3><p class="cls-sub">Bạn đã đi qua đủ ${C.lessons.length} bài trong ${C.stages.length} giai đoạn. Hãy quay lại ôn bất cứ lúc nào.</p><div class="cls-fin-stats"><span><b>${doneN()}/${C.lessons.length}</b> bài</span><span><b>${sd}/${C.stages.length}</b> giai đoạn</span></div><div class="cls-fin-act"><button type="button" class="cls-nav" data-c-review="1">Xem lại bài học</button><button type="button" class="cls-nav" data-c-list="1">Quay lại danh sách giai đoạn</button><button type="button" class="cls-nav" data-c-topics="1">Chuyên đề: họ chữ thanh phù</button></div></div>`}
-function render(){EL.innerHTML=viewHTML();if(!document.getElementById('hzcur-style')){const s=document.createElement('style');s.id='hzcur-style';s.textContent=CSS;document.head.appendChild(s)}
+function render(){EL.innerHTML=viewHTML();if(!document.getElementById('hzlib-style')){const s=document.createElement('style');s.id='hzlib-style';s.textContent=LIBCSS;document.head.appendChild(s)}if(V.view==='home')libLoad();if(!document.getElementById('hzcur-style')){const s=document.createElement('style');s.id='hzcur-style';s.textContent=CSS;document.head.appendChild(s)}
   if(V.view==='topics'){const M=V.topic==='onomatopoeia'?window.HZ_ONOMATOPOEIA_UI:V.topic==='synonyms'?window.HZ_SYNONYMS_UI:V.topic==='idioms'?window.HZ_IDIOMS_UI:V.topic==='words'?window.HZ_WORDS_UI:V.topic==='poly'?window.HZ_POLY_UI:V.topic==='conf'?window.HZ_CONF_UI:V.topic==='sem'?window.HZ_SEMFAM:window.HZ_FAM;if(M)M.mount(document.getElementById('hzfam-root'))}}
 function openProfile(c){if(typeof window.openHz==='function')window.openHz(c,'cur')}
 function start(view,id){V.mood=null;V.view=view;V.id=id;V.ans={};V.items=view==='test'?buildTest(id):buildQuiz(C.lessons.find(l=>l.id===id));render();window.scrollTo(0,0)}
+function onInput(e){const t=e.target;if(t&&t.id==='lib-q'){V.q=t.value;const a=EL.querySelector('#lib-topics');if(a)a.innerHTML=libTopics()}}
 function onClick(e){const t=e.target;let b;
+  if((b=t.closest('[data-c-hsk]'))){V.hsk=b.dataset.cHsk;libRefresh();return}
+  if((b=t.closest('[data-c-detail]'))){const c=C.stages.find(x=>!stageAllDone(x.n));if(c&&c.n!==V.stage){V.stage=c.n;V.hideDone=true;render()}const d=EL.querySelector('#lib-detail');if(d)d.scrollIntoView({behavior:'smooth',block:'start'});return}
   if((b=t.closest('[data-c-home]'))){V.view='home';V.id=null;V.items=[];V.ans={};render();return}
   if((b=t.closest('[data-c-topics]'))){const lj=window.hzLoadJs,tp=b.dataset.cTopics==='onomatopoeia'?'onomatopoeia':b.dataset.cTopics==='synonyms'?'synonyms':b.dataset.cTopics==='idioms'?'idioms':b.dataset.cTopics==='words'?'words':b.dataset.cTopics==='poly'?'poly':b.dataset.cTopics==='conf'?'conf':b.dataset.cTopics==='sem'?'sem':'phon';if(typeof lj!=='function')return;const fl=tp==='onomatopoeia'?['hz-onomatopoeia.js','hz-cur-onomatopoeia.js']:tp==='synonyms'?['hz-synonyms.js','hz-cur-synonyms.js']:tp==='idioms'?['hz-idioms.js','hz-cur-idioms.js']:tp==='words'?['hz-words.js','hz-cur-words.js']:tp==='poly'?['hz-poly.js','hz-cur-poly.js']:tp==='conf'?['hz-confuse.js','hz-cur-confuse.js']:tp==='sem'?['hz-semantic.js','hz-cur-semfam.js']:['hz-phonetic.js','hz-cur-family.js'];Promise.all(fl.map(f=>lj('chuyen-de/'+f,1))).then(()=>{const M=tp==='onomatopoeia'?window.HZ_ONOMATOPOEIA_UI:tp==='synonyms'?window.HZ_SYNONYMS_UI:tp==='idioms'?window.HZ_IDIOMS_UI:tp==='words'?window.HZ_WORDS_UI:tp==='poly'?window.HZ_POLY_UI:tp==='conf'?window.HZ_CONF_UI:tp==='sem'?window.HZ_SEMFAM:window.HZ_FAM,D=tp==='onomatopoeia'?window.HZ_ONOMATOPOEIA:tp==='synonyms'?window.HZ_SYNONYMS:tp==='idioms'?window.HZ_IDIOMS:tp==='words'?window.HZ_WORDS:tp==='poly'?window.HZ_POLY:tp==='conf'?window.HZ_CONF:tp==='sem'?window.HZ_SEMF:window.HZ_PHON;if(!(M&&D)){if(typeof window.toast==='function')window.toast('Chưa tải được chuyên đề.');return}M.reset();V.view='topics';V.topic=tp;V.id=null;V.items=[];V.ans={};render();window.scrollTo(0,0)});return}
   if((b=t.closest('[data-c-stage]'))){V.view='home';V.id=null;V.items=[];V.ans={};V.hideDone=true;V.stage=+b.dataset.cStage;render();return}
@@ -498,7 +603,7 @@ function onClick(e){const t=e.target;let b;
 }
 window.HZ_CUR_OPEN=function(){
   EL=document.getElementById('curbody');if(!EL)return;load();
-  const go=()=>{loadData();EL.onclick=onClick;V={view:'home',id:null,items:[],ans:{},stage:(V&&V.stage)||1,hideDone:false,mood:moodNow()};render()};
+  const go=()=>{loadData();EL.onclick=onClick;EL.oninput=onInput;V={view:'home',id:null,items:[],ans:{},stage:(V&&V.stage)||1,hideDone:false,mood:moodNow(),q:'',hsk:'all'};render()};
   const hl=()=>(typeof window.hzLoadJs==='function'?window.hzLoadJs('hz-liushu.js',1):Promise.resolve());
   EL.innerHTML='<div class="hzcur cls"><p class="fine">Đang tải dữ liệu chữ…</p></div>';
   if(typeof window.loadHz==='function')window.loadHz(()=>{hl().then(go)});else hl().then(go)};
