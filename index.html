@@ -2950,6 +2950,61 @@ main>section,body.wide main>section{max-width:none!important}
 #vocab #vadd .awf input:disabled{background:var(--tile);border:1.5px dashed var(--line)}
 #vocab #vadd .awf input:focus,#vocab #vadd .awf textarea:focus,#vocab #vadd .awf select:focus,#vocab #vadd .dstr input:focus,#vocab #vadd #awin:focus{background:var(--card);border-color:var(--accent)}
 #vocab #vadd .awf input::placeholder,#vocab #vadd .awf textarea::placeholder,#vocab #vadd .dstr input::placeholder{color:var(--mute);opacity:.75}
+/* Chi tiết từ vựng kiểu từ điển (dùng chung mọi từ): Chữ Hán → Từ loại → Nghĩa → Ví dụ; Lượng từ riêng */
+#vocab .dv{color:var(--k-ink)}
+#vocab .dvh{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;padding-bottom:14px;border-bottom:2px dashed var(--k-line)}
+#vocab .dvh1{display:flex;align-items:center;gap:20px;flex-wrap:wrap;min-width:0}
+#vocab .dvz{font-size:4rem;line-height:1.05;font-weight:600}
+#vocab .dvp{font-size:1.3rem;font-weight:700;color:var(--k-purd);display:flex;align-items:center;gap:8px}
+#vocab .dvtags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+#vocab .dvact{display:flex;gap:8px;flex-wrap:wrap}
+#vocab .dvnote{margin-top:10px}
+#vocab .dvg{margin-top:14px;border:2px solid var(--k-line);border-radius:18px;background:var(--k-cream);overflow:hidden}
+#vocab .dvg>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:11px 16px;background:var(--k-lav);font-weight:700}
+#vocab .dvg>summary::-webkit-details-marker{display:none}
+#vocab .dvg>summary::before{content:'';width:8px;height:8px;border-right:2.5px solid var(--k-purd);border-bottom:2.5px solid var(--k-purd);transform:rotate(-45deg);transition:transform .15s;flex:none}
+#vocab .dvg[open]>summary::before{transform:rotate(45deg)}
+#vocab .dvgt{font-size:1.1rem;color:var(--k-ink)}
+#vocab .dvgz{color:var(--k-purd);font-weight:600}
+#vocab .dvgc{margin-left:auto;background:var(--k-paper);border:1.5px solid var(--k-line);border-radius:99px;padding:1px 10px;font-size:.82rem;font-weight:600;color:var(--k-purd)}
+#vocab .dvgn{font-size:.82rem;font-weight:500;opacity:.75}
+#vocab .dvgb{padding:12px 16px 14px}
+#vocab .dvsl2{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+#vocab .dvs{display:flex;gap:12px;align-items:flex-start}
+#vocab .dvn{flex:none;width:28px;height:28px;border-radius:50%;background:var(--k-purd);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;margin-top:2px}
+#vocab .dvsb{min-width:0;flex:1}
+#vocab .dvvi{font-size:1.15rem;font-weight:700;line-height:1.35}
+#vocab .dvsl{margin-top:5px;font-size:.95rem;line-height:1.5}
+#vocab .dvk{color:var(--k-purd);font-weight:600;font-size:.85rem}
+#vocab .dvxs{margin-top:8px;display:grid;gap:8px}
+#vocab .dvx{background:var(--k-mint);border-left:4px solid var(--k-pur);border-radius:12px;padding:8px 12px}
+#vocab .dvx-zh{font-size:1.1rem}
+#vocab .dvx-py{color:var(--k-purd);font-size:.9rem;margin-top:2px}
+#vocab .dvx-vi{margin-top:2px;font-size:.95rem}
+#vocab .dvcl{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+#vocab .dvcr{font-size:1.1rem}#vocab .dvcz{font-size:1.5rem;color:var(--k-ink)}#vocab .dvcp{color:var(--k-purd)}#vocab .dvcv{font-size:1rem}
+#vocab .dvu{margin:0 0 12px}
+#vocab .dvchips{display:inline-flex;flex-wrap:wrap;gap:6px;margin-left:6px}
+#vocab .dvchips span{background:var(--k-lav);border-radius:99px;padding:2px 10px;font-size:.92rem}
+#vocab .dvtp{margin-top:12px}
+#vocab .dvsrc{margin-top:14px;font-size:.88rem;color:var(--k-ink);opacity:.85}
+#vocab .dvsrc>summary{cursor:pointer;font-weight:600;color:var(--k-purd)}
+#vocab .dvsrc ul{margin:6px 0 0;padding-left:18px}
+@media(max-width:600px){#vocab .dvz{font-size:3rem}#vocab .dvh1{gap:12px}#vocab .dvgb{padding:10px 12px 12px}#vocab .dvact{width:100%}}
+/* Lượng từ: ô chọn + khung câu kết hợp */
+#vocab .dvcts{display:flex;gap:10px;flex-wrap:wrap}
+#vocab .dvct{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:92px;padding:10px 14px;border:2px solid var(--k-line);border-radius:16px;background:var(--k-lav);color:var(--k-ink);cursor:pointer;font:inherit;text-align:left;box-shadow:0 3px 0 var(--k-line)}
+#vocab .dvct:hover{border-color:var(--k-pur)}
+#vocab .dvct.on{background:var(--k-paper);border-color:var(--k-purd);box-shadow:0 3px 0 var(--k-purd)}
+#vocab .dvct-p{font-size:.85rem;color:var(--k-purd)}
+#vocab .dvct-z{font-size:1.9rem;line-height:1.1;font-weight:600}
+#vocab .dvct-v{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+#vocab .dvph{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;padding:12px 16px;border-radius:16px;background:var(--k-mint)}
+#vocab .dvph-main{flex:1;min-width:150px}
+#vocab .dvph-zh{font-size:1.6rem;line-height:1.2}
+#vocab .dvhl{color:var(--seal)}
+#vocab .dvph-py{color:var(--k-purd);font-size:.95rem;margin-top:2px}
+#vocab .dvph-pat{font-size:.85rem;opacity:.7}
 /* Luyện nói: Kawaii Panda Speaking Classroom */
 #speak{--sL:#B9A4E8;--sLs:#F0EAFB;--sM:#D9F0E5;--sP:#F8DFE8;--sY:#FFF0CC;--sW:#fff;--sT:#403B50;--sMu:#6f6a85;--sLn:#e3daf5;--sAc:#7356e8;color:var(--sT)}
 :root[data-theme=dark] #speak{--sL:#8b78c9;--sLs:#2a2750;--sM:#1f3a37;--sP:#432f45;--sY:#3f3826;--sW:#1c1e3a;--sT:#e8e8f6;--sMu:#a6a8c8;--sLn:#3a3766;--sAc:#ad9bff}
@@ -5397,21 +5452,6 @@ function vExtraHTML(h){const D=(window.HSK_D||{})[h];if(!D||!D[2])return '';
  let o='';
  if(cl.length)o+=`<div class="vdr"><span class="k">Lượng từ</span><span class="dchips">${cl.map(c=>`<span class="zh">${esc(c)}</span>`).join('')}${tierTag('Nguồn mở')}</span></div>`;
  return o}
-function vExtraFill(h,tried){if(!window.HSK_D||!window.CAU_POS_UD){if(!tried)loadDetail(()=>{if(VS.sel===h)vExtraFill(h,true)});if(!window.HSK_D)return}
- if(VS.sel!==h)return;
- const pv=$('#vpos');if(pv){const t=posTags(h);pv.innerHTML=t||'<span class="c">Chưa xác định (chưa có nguồn từ loại rõ giấy phép)</span>'}
- const el=$('#vextra');if(el)el.innerHTML=vExtraHTML(h)}
-function vDetail(h){if(CW.words[h]||(CW.ov&&CW.ov[h])||(!hskRow(h)&&!vIndex().some(z=>z.h===h))){$('#vdet').innerHTML=cDetailHTML(h);vExtraFill(h);return}const x=vIndex().find(z=>z.h===h)||(()=>{const w=S.words.find(z=>z.h===h);return w?{h:w.h,p:w.p,lv:'',m:w.m}:null})();if(!x){$('#vdet').innerHTML='';return}
-  const w=S.words.find(z=>z.h===h),ex=((window.HSK_EX||{})[h]||[]).slice(0,3),D=(window.HSK_D||{})[h];
-  const pt=posTags(h);const pos=pt?pt:((window.HSK_D&&window.CAU_POS_UD)?'<span class="c">Chưa xác định (chưa có nguồn từ loại rõ giấy phép)</span>':'<span class="c" id="vposl">Đang tải…</span>');
-  let o=`<div class="vdh"><div><div class="vdz zh">${esc(x.h)}</div><div class="vdp">${esc(x.p)} ${x.p?tierTag(x.lv?'Danh sách HSK 3.0 (hsk-tutor.com)':'Sổ từ'):''} <button class="ic" data-s="${esc(x.h)}" aria-label="Nghe ${esc(x.h)}" title="Nghe">🔊</button></div></div><div class="vdtags">${x.lv?'<span class="st st-lv">HSK '+LVN(x.lv)+'</span>':'<span class="st">Từ tự thêm</span>'}${w?nbStatus(w):''}</div></div>`;
-  o+=`<div class="vdr"><span class="k">Nghĩa</span><span>${esc(x.m||'Chưa có dữ liệu')}${x.m?tierTag(x.lv?'Kho nội bộ, chưa rõ nguồn':'Sổ từ'):''}</span></div>`;
-  o+=`<div class="vdr"><span class="k">Từ loại</span><span><span id="vpos">${pos}</span>${pt?tierTag('Nguồn từ loại: UD Chinese-GSDSimp (CC BY-SA 4.0)'):''}</span></div>`;
-  o+=`<div id="vextra"></div>`;
-  o+=`<div class="vdr col"><span class="k">Ví dụ${ex.length?' '+tierTag('Kho nội bộ, chưa rõ nguồn'):''}</span>${ex.length?ex.map(e=>`<div class="vex"><div class="zh">${esc(e[0])} <button class="ic sm" data-s="${esc(e[0])}" aria-label="Nghe câu ví dụ" title="Nghe">🔊</button></div><div class="p">${esc(e[1])}</div><div>${esc(e[2])}</div></div>`).join(''):'<span class="c">Chưa có dữ liệu.</span>'}</div>`;
-  o+=`<div class="bar">${w?'<span class="st st-known" style="padding:8px 12px">✓ Đã có trong Sổ từ</span>':(x.lv?`<button class="btn" data-addv="${esc(x.h)}">+ Thêm vào Sổ từ</button>`:'')}<button class="btn ghost" data-o="${esc(x.h)}">Xem đầy đủ (cách viết, chiết tự)</button></div>`;
-  $('#vdet').innerHTML=o;
-  vExtraFill(h)}
 $('#vflt').onclick=e=>{const b=e.target.closest('[data-vf]');if(!b)return;VS.f=b.dataset.vf;VS.sel=null;$('#vflt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));vrefresh()};
 let vqT;$('#vq').oninput=()=>{clearTimeout(vqT);vqT=setTimeout(()=>{VS.sel=null;vrefresh()},120)};
 /* Lịch sử tra từ: lưu localStorage 'hanziai.lookup.v1' = {v:1,l:[{h,t}]}, tối đa 30 từ, từ mới nhất đứng đầu */
@@ -6133,24 +6173,83 @@ function userTouched(h){return !!((CW.ov&&CW.ov[h]&&Object.keys(CW.ov[h]).length
 const UTAG='<span class="tier t-int">Người dùng nhập/thay đổi</span>';
 function ovRows(h){const ov=(CW.ov||{})[h]||{};const ks=Object.keys(ov).filter(k=>OV_LBL[k]&&String(ov[k]).trim());
  return ks.length?`<div class="vdr col ovr"><span class="k">Người dùng nhập/thay đổi</span>${ks.map(k=>`<div class="ovi"><span>${OV_LBL[k]}: ${esc(ov[k])}</span><button class="btn ghost sm" type="button" data-rfld="${k}" data-rh="${esc(h)}">Khôi phục dữ liệu gốc</button></div>`).join('')}</div>`:''}
-function cDetailHTML(h){const c=curInfo(h),w=S.words.find(z=>z.h===h),src=k=>tierTag(c.src[k]||'?');
- let o=`<div class="vdh"><div><div class="vdz zh">${esc(h)}</div><div class="vdp">${c.p?esc(c.p)+' '+tierTag(c.src.p||'?'):'<span class="c">Chưa có pinyin</span>'} <button class="ic" data-s="${esc(h)}" aria-label="Nghe ${esc(h)}" title="Nghe">🔊</button></div>${c.dict&&c.dict.trad?`<div class="c" style="text-align:left">Phồn thể: <span class="zh">${esc(c.dict.trad)}</span></div>`:''}</div><div class="vdtags"><span class="st ${c.kind==='hsk'?'st-lv':''}">${esc(c.hsk)}</span>${c.dict&&c.dict.hsk20?`<span class="st">HSK 2.0: ${esc(c.dict.hsk20)}</span>`:''}${c.kind==='own'?'<span class="st st-new">Từ tự thêm</span>':''}${w?nbStatus(w):''}</div></div>`;
- if(c.ps&&c.ps.length>1)o+=`<div class="vdr"><span class="k">Cách đọc</span><span>${c.ps.map(esc).join(' · ')}</span></div>`;
- o+=`<div class="vdr"><span class="k">Hán Việt</span><span>${c.han_viet?esc(c.han_viet)+src('han_viet')+(c.hv_status==='unv'?' <span class="c">(chữ đa âm, chưa chọn âm)</span>':''):'<span class="c">Chưa có dữ liệu</span>'}</span></div><div id="vextra"></div>`;
- let lg='';lg+=`<div class="vdr"><span class="k">Nghĩa</span><span>${esc(c.vi||'Chưa có dữ liệu')}${c.vi?src('vi'):''}</span></div><div class="vdr"><span class="k">Từ loại</span><span>${esc(c.pos||'Chưa có dữ liệu')}${c.pos?src('pos'):''}</span></div>`;
- const sens=c.sen||[];if(sens.length){lg+=`<div class="vdr col"><span class="k">Nghĩa khác (${sens.length})${src('sen')}</span>${sens.map(x=>`<div class="vex">${x.vi?`<div><b>${esc(x.vi)}</b></div>`:''}${x.zh?`<div class="zh">${esc(x.zh)}</div>`:''}${x.py?`<div class="p">${esc(x.py)}</div>`:''}${x.evi?`<div>${esc(x.evi)}</div>`:''}</div>`).join('')}</div>`}
- if(c.en)lg+=`<div class="vdr"><span class="k">Nghĩa tiếng Anh</span><span class="c" style="text-align:left">${esc(c.en)}${src('en')}</span></div>`;
- lg+=`<div class="vdr col"><span class="k">Ví dụ và bản dịch${(c.ex||[]).length?src('ex'):''}</span>${(c.ex||[]).slice(0,3).map(e=>`<div class="vex"><div class="zh">${esc(e.zh)} <button class="ic sm" data-s="${esc(e.zh)}" aria-label="Nghe câu ví dụ" title="Nghe">🔊</button></div><div class="p">${esc(e.py||'')}${e.py?tierTag(c.src.expy||c.src.ex||'?'):''}</div><div>${esc(e.vi||'')}</div></div>`).join('')||'<span class="c">Chưa có dữ liệu.</span>'}</div>`;
- {const dh=dictDetailHTML(c);o+=(c.dict&&dHasSense(c.dict))?dh+`<details class="vdr col dleg"><summary class="k">Tóm tắt nhanh</summary>${lg}</details>`:lg+dh;
-  const hasS=!!(c.dict&&dHasSense(c.dict)),isN=/danh từ/i.test(c.pos||'')||!!(c.dict&&(c.dict.pos||[]).some(p=>p.t==='名词'));
-  if(!hasS)o+='<div class="vdr"><span class="k">Từ loại và nghĩa</span><span class="c" style="text-align:left">Chưa có dữ liệu chi tiết theo từng từ loại. Bấm "Sửa / bổ sung" để thêm.</span></div>';
-  if(isN&&!(c.dict&&(c.dict.cls||[]).length))o+='<div class="vdr"><span class="k">Lượng từ (量词)</span><span class="c" style="text-align:left">Chưa có dữ liệu lượng từ.</span></div>'}
- if(c.topic)o+=`<div class="vdr"><span class="k">Chủ đề</span><span>${esc(c.topic)}${src('topic')}</span></div>`;
- /* mọi ghi chú mặc định đóng: có thể do AI soạn (kể cả ghi chú kho chủ đề và ghi chú lưu từ trước), không phải kiến thức từ điển */
- if(c.note)o+=`<details class="vdr col"><summary class="k">Ghi chú${src('note')} <span class="c">(có thể do AI soạn, có thể có sai sót)</span></summary><span>${esc(c.note)}</span></details>`;
+/* ===== Chi tiết từ vựng kiểu từ điển: Chữ Hán → Từ loại → Nghĩa → Ví dụ; Lượng từ riêng =====
+   Một bộ hiển thị dùng chung cho mọi từ (HSK, tự thêm, kho chủ đề, Sổ từ).
+   Dữ liệu có cấu trúc (c.dict: pos → s → ex, cls, use, syn/ant/col/rel) được hiển thị trực tiếp.
+   Từ chưa có c.dict: dựng từ các trường sẵn có, không thêm nội dung mới:
+   - từ loại lấy từ c.pos; nghĩa tiếng Việt tách theo dấu ";"; nghĩa khác (c.sen) thành nghĩa riêng kèm ví dụ của nó;
+   - ví dụ chung (c.ex) chỉ gắn vào một nghĩa khi từ chỉ có đúng một nghĩa, ngược lại để ở cuối nhóm;
+   - nếu có nhiều từ loại mà không biết nghĩa nào thuộc từ loại nào thì ghi rõ "chưa tách nghĩa theo từ loại";
+   - lượng từ lấy từ c.dict.cls và từ dữ liệu mở của hsk-detail.js (kèm pinyin/nghĩa nếu có trong kho HSK). */
+const cap1=s=>{s=String(s||'').trim();return s?s.charAt(0).toUpperCase()+s.slice(1):s};
+function dvModel(c,h){
+ const D=c.dict||{},G=[],ents=(((window.HSK_D||{})[h]||[])[2]||[]).filter(Boolean);
+ const gl=[...new Set(ents.flatMap(e=>e[2]||[]).filter(Boolean))],clH=[...new Set(ents.flatMap(e=>e[3]||[]).filter(Boolean))];
+ let derived=false;
+ if(D&&dHasSense(D)){
+  (D.pos||[]).forEach(p=>{const ss=(p.s||[]).filter(s=>dT(s.vi)||(s.ex||[]).length);if(ss.length)G.push({id:p.id,label:POSV[p.t]||'Khác',zh:p.t,s:ss})})}
+ else{
+  derived=true;
+  const pl=String(c.pos||'').split(/\s*[,;/、]\s*/).filter(Boolean),vis=String(c.vi||'').split(/\s*;\s*/).filter(Boolean),exs=(c.ex||[]).filter(e=>e&&e.zh);
+  const senses=vis.map(v=>({vi:v}));
+  (c.sen||[]).forEach(x=>{if(x&&(x.vi||x.zh))senses.push({vi:x.vi||'',ex:x.zh?[{zh:x.zh,py:x.py||'',vi:x.evi||''}]:[]})});
+  const g={label:pl.length===1?cap1(pl[0]):pl.length>1?pl.map(cap1).join(' · '):'Chưa rõ từ loại',zh:'',s:senses,exs:[],en:[],note:pl.length>1?'Chưa tách nghĩa theo từng từ loại':''};
+  if(vis.length===1&&!(c.sen||[]).length){if(exs.length)senses[0].ex=exs;if(gl.length)senses[0].en=gl.join('; ');else if(c.en)senses[0].en=c.en}
+  else{g.exs=exs;if(gl.length)g.en=gl;else if(c.en)g.en=[c.en]}
+  if(senses.length||exs.length||pl.length)G.push(g)}
+ const cls=(D.cls||[]).map(x=>Object.assign({},x));
+ clH.forEach(z=>{if(!cls.some(x=>x.zh===z)){const r=hskRow(z);cls.push({zh:z,py:r?String(r.r[1]||''):'',vi:String(HV()[z]||'').split(/\s*;\s*/)[0],open:1})}});
+ return {G,cls,derived,clOpen:clH.length>0}}
+const dvSpk=t=>`<button class="ic sm" data-s="${esc(t)}" aria-label="Nghe" title="Nghe">🔊</button>`;
+function dvEx(L,c){const out=(L||[]).filter(e=>e&&e.zh).map(e=>{
+  const auto=e.pa||(!('id' in e)&&/Tự ghép/.test((c&&c.src&&c.src.expy)||'')&&e.py);
+  return `<div class="dvx"><div class="dvx-zh zh">${esc(e.zh)} ${dvSpk(e.zh)}${e.unsure?' <span class="tier t-unk">AI chưa chắc chắn</span>':''}</div>${e.py?`<div class="dvx-py">${esc(e.py)}${auto?' <span class="tier t-unk">Pinyin tự ghép, cần kiểm tra</span>':''}</div>`:''}${e.vi?`<div class="dvx-vi">${esc(e.vi)}</div>`:''}</div>`}).join('');
+ return out?`<div class="dvxs">${out}</div>`:''}
+function dvSense(s,j,c){
+ const line=(k,v,z)=>v?`<div class="dvsl"><span class="dvk">${k}</span> <span${z?' class="zh"':''}>${esc(v)}</span></div>`:'';
+ return `<li class="dvs"><span class="dvn">${j+1}</span><div class="dvsb"><div class="dvvi">${esc(s.vi||'Chưa có nghĩa tiếng Việt')}${s.unsure?' <span class="tier t-unk">AI chưa chắc chắn</span>':''}</div>${line('Định nghĩa tiếng Trung:',s.zhdef,1)}${line('Tiếng Anh:',s.en)}${line('Giải thích:',s.expl)}${line('Sắc thái, ngữ cảnh:',s.nuance)}${line('Phân biệt:',s.diff)}${dvEx(s.ex,c)}</div></li>`}
+function dvGroup(g,c){
+ const n=g.s.length;
+ return `<details class="dvg" open><summary><span class="dvgt">${esc(g.label)}</span>${g.zh?`<span class="dvgz zh">${esc(g.zh)}</span>`:''}<span class="dvgc">${n} nghĩa</span>${g.note?`<span class="dvgn">${esc(g.note)}</span>`:''}</summary><div class="dvgb">${n?`<ol class="dvsl2">${g.s.map((s,j)=>dvSense(s,j,c)).join('')}</ol>`:''}${g.en&&g.en.length?`<div class="dvsl"><span class="dvk">Nghĩa tiếng Anh:</span> ${esc(g.en.join('; '))}</div>`:''}${g.exs&&g.exs.length?`<div class="dvsl"><span class="dvk">Ví dụ chung của từ:</span></div>${dvEx(g.exs,c)}`:''}</div></details>`}
+/* Lượng từ: các ô chọn (pinyin, chữ Hán, nghĩa ngắn); chọn ô nào thì khung bên dưới hiện câu kết hợp của lượng từ đó với từ đang tra.
+   Cụm "一 + lượng từ + từ" được ghép từ chính lượng từ và từ đang tra (pinyin tự ghép); ví dụ do người học nhập (x.ex) hiển thị kèm bên dưới. */
+const DVC={h:'',i:0};
+function dvShort(v){v=String(v||'').split(/\s*[;,(（]\s*/)[0].trim();return v.length>14?v.slice(0,13)+'…':v}
+function dvClsWrap(M,c,h,i){
+ const x=M.cls[i],phrase='一'+x.zh+h;let py='';try{/* pinyin lượng từ lấy từ chính dữ liệu của ô (nhiều cách đọc thì lấy cách đọc cuối, thường là cách đọc dùng làm lượng từ); 一 đổi thanh theo thanh của lượng từ */
+  const cp=String(x.py||'').split(/\s*\/\s*/).filter(Boolean).pop()||'',hp=autoPy(h).toLowerCase();
+  if(cp){const nt=toneN(cp.split(/\s+/)[0]);py=((nt===4||nt===5)?'yí':'yì')+' '+cp+' '+hp}else py=autoPy(phrase).toLowerCase()}catch(e){}
+ const tiles=M.cls.map((y,k)=>`<button type="button" class="dvct${k===i?' on':''}" data-dvc="${k}" aria-pressed="${k===i}"${y.vi?` title="${esc(y.vi)}"`:''}><span class="dvct-p">${esc(y.py||'')}</span><span class="dvct-z zh">${esc(y.zh)}</span><span class="dvct-v">${esc(dvShort(y.vi))}</span></button>`).join('');
+ return `<div class="dvcw" data-h="${esc(h)}"><div class="dvcts">${tiles}</div><div class="dvph"><div class="dvph-main"><div class="dvph-zh zh">一<span class="dvhl">${esc(x.zh)}</span>${esc(h)}</div>${py?`<div class="dvph-py">${esc(py)} <span class="tier t-unk">Pinyin tự ghép</span></div>`:''}</div><span class="dvph-pat">số + lượng từ + danh từ</span>${dvSpk(phrase)}</div>${x.nouns?`<div class="dvsl"><span class="dvk">Thường đi với:</span> <span class="zh">${esc(x.nouns)}</span></div>`:''}${dvEx(x.ex,c)}</div>`}
+function dvCls(M,c,isN,h){
+ if(!M.cls.length)return isN?`<details class="dvg dvc" open><summary><span class="dvgt">Lượng từ</span><span class="dvgz zh">量词</span></summary><div class="dvgb"><span class="c">Chưa có dữ liệu lượng từ.</span></div></details>`:'';
+ const i=DVC.h===h&&M.cls[DVC.i]?DVC.i:0;
+ return `<details class="dvg dvc" open><summary><span class="dvgt">Lượng từ</span><span class="dvgz zh">量词</span><span class="dvgc">${M.cls.length}</span></summary><div class="dvgb">${dvClsWrap(M,c,h,i)}${M.cls.some(x=>x.open)?'<div class="c" style="text-align:left;margin-top:6px">Lượng từ lấy từ dữ liệu mở (hsk-detail.js); pinyin và nghĩa lấy từ kho HSK khi có.</div>':''}</div></details>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-dvc]');if(!b)return;const w=b.closest('.dvcw');if(!w)return;
+ const h=w.dataset.h,c=curInfo(h),M=dvModel(c,h),i=+b.dataset.dvc;if(!M.cls[i])return;DVC.h=h;DVC.i=i;w.outerHTML=dvClsWrap(M,c,h,i)});
+const DV_SRC={p:'Pinyin',han_viet:'Hán Việt',vi:'Nghĩa tiếng Việt',pos:'Từ loại',ex:'Ví dụ',expy:'Pinyin của ví dụ',en:'Nghĩa tiếng Anh',topic:'Chủ đề',note:'Ghi chú',dict:'Chi tiết từ điển',dictAi:'Phần AI bổ sung',sen:'Nghĩa khác'};
+function cDetailHTML(h){const c=curInfo(h),w=S.words.find(z=>z.h===h),M=dvModel(c,h),D=c.dict||{};
+ const isN=/danh từ/i.test(c.pos||'')||M.G.some(g=>g.zh==='名词'||/^Danh từ/i.test(g.label));
+ const aiD=/AI/.test((c.src&&c.src.dict)||''),aiP=!!(c.src&&c.src.dictAi);
+ let o=`<div class="dv"><header class="dvh"><div class="dvh1"><div class="dvz zh">${esc(h)}</div><div class="dvhm"><div class="dvp"><span>${c.p?esc(c.p):'<span class="c">Chưa có pinyin</span>'}</span> <button class="ic" data-s="${esc(h)}" aria-label="Nghe ${esc(h)}" title="Nghe">🔊</button></div><div class="dvtags"><span class="st">Hán Việt: ${c.han_viet?esc(c.han_viet)+(c.hv_status==='unv'?' (chữ đa âm, chưa chọn âm)':''):'chưa có dữ liệu'}</span><span class="st ${c.kind==='hsk'?'st-lv':''}">${esc(c.hsk)}</span>${c.kind==='own'?'<span class="st st-new">Từ tự thêm</span>':''}${w?nbStatus(w):''}</div>${c.ps&&c.ps.length>1?`<div class="dvsl"><span class="dvk">Cách đọc:</span> ${c.ps.map(esc).join(' · ')}</div>`:''}</div></div>`;
+ o+=`<div class="dvact">${w?'<button class="btn soft" type="button" disabled title="Từ này đã có trong Sổ từ">✓ Ôn tập</button>':`<button class="btn" type="button" data-addc="${esc(h)}" title="Thêm vào Sổ từ để ôn tập">Ôn tập</button>`}<button class="btn ghost" type="button" data-editc="${esc(h)}">Tùy chỉnh</button>${c.kind==='hsk'?`<button class="btn ghost" type="button" data-o="${esc(h)}">Xem đầy đủ</button>`:''}</div></header>`;
+ if(aiD||aiP)o+=`<div class="dvnote"><span class="tier t-int">${aiD?'AI tạo, chưa xác minh':'Người dùng nhập; AI bổ sung phần trống, chưa xác minh'}</span></div>`;
+ o+=M.G.length?M.G.map(g=>dvGroup(g,c)).join(''):`<div class="dvg"><div class="dvgb"><span class="c">Chưa có dữ liệu nghĩa. Bấm "Tùy chỉnh" để thêm.</span></div></div>`;
+ o+=dvCls(M,c,isN,h);
+ const EMP='<span class="c">Chưa có dữ liệu</span>';
+ o+=`<details class="dvg" open><summary><span class="dvgt">Đồng nghĩa, trái nghĩa và từ liên quan</span></summary><div class="dvgb">${[['Đồng nghĩa (近义词)',D.syn],['Trái nghĩa (反义词)',D.ant],['Kết hợp thường gặp (搭配)',D.col],['Từ liên quan (相关词)',D.rel]].map(([lab,L])=>`<div class="dvsl"><span class="dvk">${lab}</span>${(L||[]).length?`<span class="dvchips">${L.map(x=>`<span>${esc(x)}</span>`).join('')}</span>`:' '+EMP}</div>`).join('')}</div></details>`;
+ o+=`<details class="dvg" open><summary><span class="dvgt">Cách dùng và cấu trúc ngữ pháp</span><span class="dvgz zh">用法</span>${(D.use||[]).length?`<span class="dvgc">${D.use.length}</span>`:''}</summary><div class="dvgb">${(D.use||[]).length?D.use.map(u=>`<div class="dvu">${u.k==='grammar'?'<span class="st st-lv">Cấu trúc</span> ':''}${u.title?`<b class="zh">${esc(u.title)}</b>`:''}${u.expl?`<div class="dvsl">${esc(u.expl)}</div>`:''}${dvEx(u.ex,c)}</div>`).join(''):EMP}</div></details>`;
+ const rw=(lab,v,z)=>`<div class="dvsl"><span class="dvk">${lab}</span> ${v?`<span${z?' class="zh"':''} style="white-space:pre-line">${esc(v)}</span>`:EMP}</div>`;
+ o+=`<details class="dvg" open><summary><span class="dvgt">Thông tin khác</span></summary><div class="dvgb">${rw('Chữ phồn thể:',D.trad,1)}${rw('Cấp HSK 2.0:',D.hsk20)}${rw('Chủ đề:',c.topic)}${rw('Lưu ý khẩu ngữ, văn viết, ngữ cảnh:',D.reg)}${rw('Ghi chú:',c.note)}${c.note?'<div class="c" style="text-align:left">Ghi chú có thể do AI soạn, có thể có sai sót.</div>':''}</div></details>`;
  o+=ovRows(h);
- o+=`<div class="bar">${w?'<span class="st st-known" style="padding:8px 12px">✓ Đã có trong Sổ từ</span>':`<button class="btn" data-addc="${esc(h)}">+ Thêm vào Sổ từ</button>`}<button class="btn ghost" data-editc="${esc(h)}">Sửa / bổ sung</button>${c.kind==='hsk'?`<button class="btn ghost" data-o="${esc(h)}">Xem đầy đủ</button>`:''}</div>`;
- return o}
+ const sl=Object.keys(DV_SRC).filter(k=>c.src&&c.src[k]&&c.src[k]!=='?').map(k=>`<li><b>${DV_SRC[k]}:</b> ${esc(c.src[k])}</li>`);
+ if(M.derived&&((window.HSK_D||{})[h]||[])[2])sl.push('<li><b>Nghĩa tiếng Anh và lượng từ:</b> dữ liệu mở trong hsk-detail.js (CC-CEDICT)</li>');
+ if(sl.length)o+=`<details class="dvsrc"><summary>Nguồn dữ liệu</summary><ul>${sl.join('')}</ul></details>`;
+ return o+'</div>'}
+function vExtraFill(h,tried){if(window.HSK_D&&window.CAU_POS_UD)return;if(!tried)loadDetail(()=>{if(VS.sel===h)$('#vdet').innerHTML=cDetailHTML(h)})}
+function vDetail(h){const own=CW.words[h]||(CW.ov&&CW.ov[h])||(!hskRow(h)&&!vIndex().some(z=>z.h===h));
+ if(!own&&!(vIndex().find(z=>z.h===h)||S.words.find(z=>z.h===h))){$('#vdet').innerHTML='';return}
+ $('#vdet').innerHTML=cDetailHTML(h);vExtraFill(h)}
 
 /* --- hiển thị chi tiết từ điển --- */
 function dExHTML(L){return (L||[]).map(e=>`<div class="vex"><div class="zh">${esc(e.zh)} ${e.src?`<span class="tier t-int">${esc(e.src)}</span> `:''}${e.unsure?'<span class="tier t-unk">AI chưa chắc chắn</span> ':''}<button class="ic sm" data-s="${esc(e.zh)}" aria-label="Nghe câu ví dụ" title="Nghe">🔊</button></div>${e.py?`<div class="p">${esc(e.py)}${e.pa?' <span class="tier t-unk">Tự ghép, cần kiểm tra</span>':''}</div>`:''}${e.vi?`<div>${esc(e.vi)}</div>`:''}</div>`).join('')}
