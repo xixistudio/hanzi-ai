@@ -1,0 +1,59 @@
+TRẠNG THÁI HIỆN TẠI (2026-12-12, vòng 5): NGUỒN TỪ LOẠI CỦA TÍNH NĂNG "PHÂN TÍCH CẤU TRÚC CÂU"
+Từ loại hiển thị và dùng trong phân tích chỉ đến từ HAI nguồn:
+ 1) cau/cau-pos-ud.js: nhãn mở (danh từ, danh từ riêng, động/trợ động từ, tính từ, phó từ) rút từ treebank Universal Dependencies Chinese-GSDSimp v2.17
+    https://github.com/UniversalDependencies/UD_Chinese-GSDSimp  (README ghi: giấy phép CC BY-SA 4.0; người đóng góp: Qi, Peng; Yasuoka, Koichi; chuyển đổi từ UD_Chinese-GSD;
+    văn bản gốc là Wikipedia; README cũng ghi Google cho phép bỏ điều khoản "NC" đối với phần chú thích UD). Tệp dữ liệu dẫn xuất cau-pos-ud.js cũng theo CC BY-SA 4.0 (ghi nguồn, chia sẻ tương tự).
+    Cách lấy: chỉ từ có >=2 lần xuất hiện mang nhãn mở; một nhãn được giữ khi >=2 lần và >=20% số lần mang nhãn mở của từ. Từ không đủ bằng chứng KHÔNG có mục (hiển thị "Chưa xác định").
+    Hạn chế: kho nhỏ (khoảng 123 nghìn token), thể loại Wikipedia, nhãn là UPOS gộp thô, có thể có nhãn sai trong kho; phủ khoảng 34% từ trong từ điển phân đoạn.
+ 2) cau/cau-pos-closed.js: bảng từ đóng (đại từ, số từ, lượng từ, giới từ, liên từ, phương vị từ, trợ từ, từ chỉ thời gian, một số phó từ thường gặp) do Hanzi AI tự soạn,
+    KHÔNG sao chép từ kho nào, CHƯA đối chiếu nguồn công bố; giao diện luôn đánh dấu †.
+Mọi từ ngoài hai nguồn này hiển thị "Chưa xác định". Không suy từ loại từ nghĩa tiếng Việt hay ngữ cảnh.
+
+ĐÃ NGỪNG DÙNG (không còn đọc trong tính năng này):
+ - Mã từ loại trong hsk-detail.js (window.HSK_D). Tệp ghi nguồn là "complete-hsk-vocabulary (MIT) + CC-CEDICT", nhưng README của complete-hsk-vocabulary
+   (https://github.com/drkameleon/complete-hsk-vocabulary, MIT, đọc 2026-12-12) ghi từ loại (pos) lấy từ SUBTLEX-CH và HanLP, không nói rõ nhãn nào từ nguồn nào, không nêu giấy phép của hai nguồn đó.
+   CC-CEDICT chỉ là nguồn của nghĩa, không có từ loại. SUBTLEX-CH: bài báo ghi tần suất "freely available for research purposes" (Cai & Brysbaert 2010, PLOS ONE). HanLP: mã Apache-2.0
+   nhưng README ghi mô hình theo CC BY-NC-SA 4.0 trừ khi nêu khác; giấy phép dữ liệu từ điển không xác minh được. Hanzi AI không xác minh được quyền dùng công khai nên không đưa mã từ loại đó vào phân tích.
+   Lưu ý: tệp hsk-detail.js vẫn được tải để lấy DANH SÁCH TỪ và pinyin cho 189 từ HSK 2.0 không có trong HSK 3.0 (như 北京, 没, 唱歌); nguồn pinyin của tệp này cũng không được repo trung gian nêu rõ (chưa xác minh).
+   Cập nhật vòng 7 (2026-12-12): mã từ loại trong hsk-detail.js đã được GỠ HẲN khỏi bản phát hành (trường để rỗng), tab từ vựng cũng đã chuyển sang nguồn UD + bảng † nói trên. Xem NOTICE.md ở thư mục gốc.
+ - cau-pos-extra.js (ivankra/hsk30; 728 mã từ loại + 653 từ): xem phần lịch sử bên dưới; tệp nằm ở cau/_quarantine/, không nạp.
+
+Hệ quả đo được (2026-12-12; ivankra/hsk30 đã bị xóa khỏi bản phát hành, chỉ còn trong lịch sử git): bỏ mã từ loại HSK_D làm 11/63 ví dụ bài học chỉ phân tích được một phần (các từ như 汉语, 看见, 桌子, 饭, 下雨 không có từ loại đáng tin).
+
+--- Phần dưới là ghi chép lịch sử về dữ liệu đã ngừng dùng (vòng 4) ---
+Dữ liệu từ loại bổ sung trong cau-pos-extra.js (728 từ có mã từ loại + 653 từ HSK 3.0 bổ sung vào từ điển phân đoạn, kèm pinyin và cấp độ) lấy từ https://github.com/ivankra/hsk30 (truy cập 2026-12-11/12).
+TRẠNG THÁI: CHƯA XÁC MINH. Hanzi AI không đối chiếu được từng mục với tài liệu gốc; chỉ kiểm tra hợp lý trên mẫu ngẫu nhiên 70 mục (không phải xác minh nguồn). Công cụ hiển thị các từ này với dấu * (chưa xác minh).
+Điều README của kho đó nói về nguồn gốc (diễn đạt lại, không trích nguyên văn): phần mã là MIT; dữ liệu CSV chủ yếu dẫn xuất từ hai kho khác (elkmovie và shawkynasr, đều ghi MIT); tác giả tự gọi tình trạng giấy phép của dữ liệu là "somewhat questionably" vì bản gốc là tài liệu của chính phủ CHLB Trung Hoa, và nói rằng tùy luật Trung Quốc nó có thể thuộc phạm vi công cộng.
+Hệ quả: giấy phép MIT của kho trung gian chưa chắc đã bao quát bản gốc.
+Có 876 từ HSK 3.0 không có từ loại từ bất kỳ nguồn nào ở đây; chúng được giữ là "Chưa xác định", không đoán.
+Nguyên văn tệp LICENSE của kho đó (tải ngày 2026-12-12):
+
+MIT License
+
+Copyright (c) 2023 Ivan Krasilnikov
+Copyright (c) 2021 Shawky
+Copyright (c) 2021 Pleco Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--- Chú giải riêng cho ví dụ bài học (vòng 6, 2026-12-12): cau/cau-annot.js ---
+Từ loại hiển thị trong sơ đồ chú giải bài học KHÔNG lấy từ hsk-detail.js hay nguồn đã ngừng dùng. Với 63 ví dụ (57 câu/cụm khác nhau), Hanzi AI tự gán từ loại viết tay cho từng từ theo
+chức năng trong chính ví dụ; khi dữ liệu UD (CC BY-SA 4.0) hoặc bảng đóng † cùng có nhãn thì giao diện ghi "khớp", khi khác thì ghi rõ và giải thích (danh sách CF trong tệp).
+Từ nào không có dữ liệu nguồn được ghi "tự soạn theo chức năng trong ví dụ". Dữ liệu này không được bộ phân tích tự do đọc và không mở rộng sang câu khác.

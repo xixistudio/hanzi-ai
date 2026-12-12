@@ -3925,6 +3925,9 @@ body>.topbar::after{order:5!important;min-height:170px}}
 @media(min-width:901px){body>.topbar::after{margin-top:auto!important}}
 @media(min-width:901px){body{zoom:.9}body>.topbar{height:calc((100vh - 28px)/.9)!important}}
 @media(min-width:901px){body>.topbar #theme{position:absolute!important;top:14px;right:14px;margin:0!important;width:36px;height:36px;z-index:2}body>.topbar .brand{padding-right:44px!important}}
+#trans .cau-sel{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+#trans .cau-sel button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit;font-weight:600}
+#trans .cau-sel button.on{background:var(--accent);border-color:var(--accent);color:var(--on)}
 </style>
 </head>
 <body>
@@ -4297,7 +4300,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
  <div id="lnhome">
   <div class="card lnban">
     <div class="lnov"><div class="lnring" id="lnring"><span id="lnpct">0%</span></div><div class="lncm"><span id="lnovs">đã hoàn thành</span><b id="lnovt">0/0 bài</b></div></div>
-    <div class="lnbt"><span class="lnbk">Luyện nghe · 听力</span><h2>Đài phát thanh tí hon</h2><p class="slg">Một lời vừa đến, vạn ý dần thông.</p><p class="lnnote">Giọng người thật từ nguồn có giấy phép mở</p></div>
+    <div class="lnbt"><span class="lnbk">Luyện nghe · 听力</span><h2>Đài phát thanh tí hon</h2><p class="slg">Một lời vừa đến, vạn ý dần thông.</p><p class="lnnote">Giọng người thật từ nguồn có giấy phép mở (CC BY-NC-SA 4.0 – chỉ dùng phi thương mại)</p></div>
     <span class="lnant" aria-hidden="true"></span><span class="lnsw" aria-hidden="true">)))</span>
     <img class="lnart" src="assets/listening/bear-256/bear-clap.png" alt="Gấu trúc đeo tai nghe vỗ tay" width="170" height="170">
   </div>
@@ -4352,7 +4355,12 @@ body>.topbar::after{order:5!important;min-height:170px}}
   </div>
 </section>
 <section id="trans" hidden>
+  <nav class="cau-sel" aria-label="Chọn module Luyện dịch">
+    <button type="button" data-m="lt" class="on" aria-selected="true">Luyện dịch theo chủ đề</button>
+    <button type="button" data-m="cau" aria-selected="false">Phân tích cấu trúc câu</button>
+  </nav>
   <div id="trbody"><div class="card"><p class="c">Đang tải bài tập…</p></div></div>
+  <div id="cauhost" hidden></div>
 </section>
 
 
@@ -4368,6 +4376,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
  <div id="spkview" hidden></div>
 </section>
 </main>
+<p class="fine" id="licfoot" style="text-align:center;margin:18px 12px 24px">Nguồn dữ liệu, giấy phép và ghi công: <a href="NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a> · Dữ liệu CC-CEDICT, UD Chinese-GSDSimp, FLORES-200: CC BY-SA 4.0 · Luyện nghe (EverFlow): CC BY-NC-SA 4.0, chỉ phi thương mại.</p>
 </div>
 </div>
 <div id="modal" class="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-label="Chi tiết từ"><div class="bar" style="margin:0 0 6px;justify-content:flex-end"><button class="btn ghost" id="mclose">Đóng</button></div><div id="mbody"></div></div></div>
@@ -4947,7 +4956,7 @@ function lnPractice(root0,x,opt){opt=opt||{};const root=document.createElement('
  const st=D0||{v:3,diff,i:0,sv:WL.map(({wl})=>wl.map(()=>'')),vals:WL.map(()=>''),oks:WL.map(()=>false),hu:WL.map(({wl})=>wl.map(()=>({m:0,r:[]}))),give:WL.map(({wl})=>wl.map(()=>0)),errW:WL.map(({wl})=>wl.map(()=>0)),rp:WL.map(()=>0),pu:WL.map(()=>null),errs:0,sec:0};
  let cur=Math.min(st.i||0,N-1),done=false,started=st.sec>0,lastBad=0;const lastSlot={};
  const segNeed=L.segs.map((s,k)=>L.need.filter(i=>L.segOf[i]===k));
- const srcNote=x.src==='everflow'?`Audio & văn bản: <a href="${esc(x.ref)}" target="_blank" rel="noopener">EverFlow Mandarin 开源中文</a> (CU Boulder), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Phát trực tiếp từ trang gốc.`:x.src==='youtube'?`Video: <a href="https://www.youtube.com/watch?v=${esc(x.yt)}" target="_blank" rel="noopener">${esc(x.chan||'YouTube')}</a> – phát qua trình phát nhúng của YouTube. Đáp án lấy từ phụ đề của video${x.trad?', đã chuyển sang chữ giản thể':''}.`:'';
+ const srcNote=x.src==='everflow'?`Audio & văn bản: <a href="${esc(x.ref)}" target="_blank" rel="noopener">EverFlow Mandarin 开源中文</a> (CU Boulder; tác giả Runqing Qi, Yingjie Li, Yu Zhang), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> – <b>chỉ dùng phi thương mại</b>. Một số bài chọn lọc và biên tập từ Du Chinese, That’s Mandarin, GoEast Mandarin (chỉ phần chữ Hán, cùng giấy phép). Pinyin, bản dịch Việt và từ vựng do Hanzi AI bổ sung (phái sinh, cùng giấy phép). Audio phát trực tiếp từ trang gốc.`:x.src==='youtube'?`Video: <a href="https://www.youtube.com/watch?v=${esc(x.yt)}" target="_blank" rel="noopener">${esc(x.chan||'YouTube')}</a> – phát qua trình phát nhúng của YouTube. Đáp án lấy từ phụ đề của video${x.trad?', đã chuyển sang chữ giản thể':''}.`:'';
  const RATES=[0.5,0.75,1,1.25,1.5],rl=r=>(r===1?'1.0':String(r))+'x';
  const PLAYI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>',PAUSEI='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.6" fill="currentColor"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.6" fill="currentColor"/></svg>';
  const wseed=lnHash(x.id);
@@ -5266,7 +5275,36 @@ function dnext(){dictTab()}
 document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.t!=='dict'){if(LNP)LNP.stop();if(LNV.sp)LNV.sp.stop()}}));
 
 /* Data */
-$('#exp').onclick=()=>{const b=new Blob([JSON.stringify(Object.assign({},S,{custom:cwLoad()}),null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='hanzi-ai-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href)};
+$('#exp').onclick=()=>{const b=new Blob([JSON.stringify(Object.assign({},S,{custom:cwLoad()},backupTransCau()),null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='hanzi-ai-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href)};
+/* Sao lưu Luyện dịch (hanziai.translation.v1) và Phân tích câu (hanziai.cau.*): chỉ đọc, không đổi khóa. */
+function backupTransCau(){const o={};
+  try{const r=JSON.parse(localStorage.getItem('hanziai.translation.v1')||'null');if(r&&r.v===1)o.trans=r}catch(e){}
+  const c={};
+  try{const p=JSON.parse(localStorage.getItem('hanziai.cau.progress.v1')||'null');if(p&&p.v===1)c.progress=p}catch(e){}
+  try{const h=JSON.parse(localStorage.getItem('hanziai.cau.history.v1')||'null');if(h&&h.v===1)c.history=h}catch(e){}
+  if(Object.keys(c).length)o.cau=c;
+  return o}
+/* Nhập Luyện dịch và Phân tích câu: chỉ bổ sung, không ghi đè dữ liệu đã có trên máy. File cũ không có các mục này thì không đổi gì. */
+function mergeTransCau(d){let n=0;
+  if(d.trans&&d.trans.v===1&&d.trans.answers&&typeof d.trans.answers==='object'&&!Array.isArray(d.trans.answers)){
+    let cur=null;try{cur=JSON.parse(localStorage.getItem('hanziai.translation.v1')||'null')}catch(e){}
+    if(!cur||cur.v!==1){try{localStorage.setItem('hanziai.translation.v1',JSON.stringify(d.trans));n++}catch(e){}}
+    else{cur.answers=cur.answers&&typeof cur.answers==='object'?cur.answers:{};
+      for(const k in d.trans.answers){if(cur.answers[k]===undefined){cur.answers[k]=d.trans.answers[k];n++}}
+      if(d.trans.self&&typeof d.trans.self==='object'&&!Array.isArray(d.trans.self)){cur.self=cur.self&&typeof cur.self==='object'?cur.self:{};for(const k in d.trans.self){if(cur.self[k]===undefined){cur.self[k]=d.trans.self[k];n++}}}
+      try{localStorage.setItem('hanziai.translation.v1',JSON.stringify(cur))}catch(e){}}
+  }
+  if(d.cau&&typeof d.cau==='object'){
+    if(d.cau.progress&&d.cau.progress.v===1){try{if(!localStorage.getItem('hanziai.cau.progress.v1')){localStorage.setItem('hanziai.cau.progress.v1',JSON.stringify(d.cau.progress));n++}}catch(e){}}
+    if(d.cau.history&&d.cau.history.v===1&&Array.isArray(d.cau.history.items)){
+      let cur=[];try{const h=JSON.parse(localStorage.getItem('hanziai.cau.history.v1')||'null');if(h&&Array.isArray(h.items))cur=h.items}catch(e){}
+      const seen=new Set(),all=[];
+      for(const it of [...cur,...d.cau.history.items]){if(it&&typeof it.s==='string'&&!seen.has(it.s)){seen.add(it.s);all.push(it)}}
+      all.sort((x,y)=>(y.t||0)-(x.t||0));
+      try{localStorage.setItem('hanziai.cau.history.v1',JSON.stringify({v:1,items:all.slice(0,20)}))}catch(e){}
+    }
+  }
+  return n}
 /* Gộp tiến độ từ file sao lưu (S.g, S.rstat). Chỉ bổ sung, không ghi đè giá trị đã có trên máy; bỏ qua trường sai kiểu. */
 function mergeBackupProgress(d){
   let ng=0,nr=0;const isNum=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0;
@@ -5298,8 +5336,9 @@ $('#imp').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileRe
   r.onload=()=>{try{const d=JSON.parse(r.result);if(!Array.isArray(d.words))throw 0;let n=0;
     d.words.forEach(w=>{if(w&&w.h&&w.m&&!S.words.some(x=>x.h===w.h)){S.words.push({id:uid(),h:String(w.h),p:String(w.p||''),m:String(w.m),l:String(w.l||''),box:+w.box||0,due:+w.due||today(),...(w.lapse?{lapse:+w.lapse}:{}),...(w.rv?{rv:1}:{})});n++}});
     let nc=0;if(d.custom&&d.custom.words&&typeof d.custom.words==='object'){CW=cwLoad();for(const k in d.custom.words){const c=d.custom.words[k];if(c&&c.h===k&&!CW.words[k]){CW.words[k]=c;nc++}}cwSave()}
-    const nov=mergeOv(d);const pg=mergeBackupProgress(d);
-    save();vlist();toast('Đã nhập '+n+' từ mới'+(nc?' và '+nc+' từ tự thêm':'')+(pg.ng||pg.nr?'; bổ sung '+pg.ng+' mục ngữ pháp và cập nhật thống kê ôn tập':'')+(nov?'; nhập '+nov+' chỉnh sửa cá nhân':'')+'.')}catch(x){toast('File không hợp lệ.')}e.target.value=''};r.readAsText(f)};
+    const nov=mergeOv(d);const pg=mergeBackupProgress(d);const tc=mergeTransCau(d);
+    if(tc&&window.trResync)window.trResync();
+    save();vlist();toast('Đã nhập '+n+' từ mới'+(nc?' và '+nc+' từ tự thêm':'')+(pg.ng||pg.nr?'; bổ sung '+pg.ng+' mục ngữ pháp và cập nhật thống kê ôn tập':'')+(nov?'; nhập '+nov+' chỉnh sửa cá nhân':'')+(tc?'; nhập '+tc+' mục Luyện dịch/Phân tích câu (đã áp dụng ngay vào Luyện dịch)':'')+'.')}catch(x){toast('File không hợp lệ.')}e.target.value=''};r.readAsText(f)};
 $('#wipe').onclick=()=>{if(confirm('Xóa toàn bộ từ vựng? Hãy xuất file sao lưu trước nếu cần.')){S.words=[];save();vlist()}};
 
 /* Kho HSK + Tra cứu (dữ liệu: window.HSK, HSK_VI, HSK_EX; từ loại từ hsk-detail.js khi cần) */
@@ -5339,14 +5378,14 @@ function vrefresh(){const q=$('#vq').value;if(!q.trim()&&VS.f!=='own'){$('#vres'
 function wordLevel(h){const L=window.HSK||{};for(const lv of LVS)if((L[lv]||[]).some(r=>r[0]===h))return lv;return ''}
 function vDetail(h){if(CW.words[h]||(CW.ov&&CW.ov[h])||(!hskRow(h)&&!vIndex().some(z=>z.h===h))){$('#vdet').innerHTML=cDetailHTML(h);return}const x=vIndex().find(z=>z.h===h)||(()=>{const w=S.words.find(z=>z.h===h);return w?{h:w.h,p:w.p,lv:'',m:w.m}:null})();if(!x){$('#vdet').innerHTML='';return}
   const w=S.words.find(z=>z.h===h),ex=((window.HSK_EX||{})[h]||[]).slice(0,3),D=(window.HSK_D||{})[h];
-  const pos=D&&D[0]&&D[0].length?D[0].map(p=>`<span class="tag">${esc(POS[p]||p)}</span>`).join(' '):(window.HSK_D?'<span class="c">Chưa có dữ liệu</span>':'<span class="c" id="vposl">Đang tải…</span>');
+  const pt=posTags(h);const pos=pt?pt:((window.HSK_D&&window.CAU_POS_UD)?'<span class="c">Chưa xác định (chưa có nguồn từ loại rõ giấy phép)</span>':'<span class="c" id="vposl">Đang tải…</span>');
   let o=`<div class="vdh"><div><div class="vdz zh">${esc(x.h)}</div><div class="vdp">${esc(x.p)} ${x.p?tierTag(x.lv?'Danh sách HSK 3.0 (hsk-tutor.com)':'Sổ từ'):''} <button class="ic" data-s="${esc(x.h)}" aria-label="Nghe ${esc(x.h)}" title="Nghe">🔊</button></div></div><div class="vdtags">${x.lv?'<span class="st st-lv">HSK '+LVN(x.lv)+'</span>':'<span class="st">Từ tự thêm</span>'}${w?nbStatus(w):''}</div></div>`;
   o+=`<div class="vdr"><span class="k">Nghĩa</span><span>${esc(x.m||'Chưa có dữ liệu')}${x.m?tierTag(x.lv?'Kho nội bộ, chưa rõ nguồn':'Sổ từ'):''}</span></div>`;
-  o+=`<div class="vdr"><span class="k">Từ loại</span><span><span id="vpos">${pos}</span>${D&&D[0]&&D[0].length?tierTag('Nguồn: complete-hsk-vocabulary (MIT), CC-CEDICT'):''}</span></div>`;
+  o+=`<div class="vdr"><span class="k">Từ loại</span><span><span id="vpos">${pos}</span>${pt?tierTag('Nguồn từ loại: UD Chinese-GSDSimp (CC BY-SA 4.0)'):''}</span></div>`;
   o+=`<div class="vdr col"><span class="k">Ví dụ${ex.length?' '+tierTag('Kho nội bộ, chưa rõ nguồn'):''}</span>${ex.length?ex.map(e=>`<div class="vex"><div class="zh">${esc(e[0])} <button class="ic sm" data-s="${esc(e[0])}" aria-label="Nghe câu ví dụ" title="Nghe">🔊</button></div><div class="p">${esc(e[1])}</div><div>${esc(e[2])}</div></div>`).join(''):'<span class="c">Chưa có dữ liệu.</span>'}</div>`;
   o+=`<div class="bar">${w?'<span class="st st-known" style="padding:8px 12px">✓ Đã có trong Sổ từ</span>':(x.lv?`<button class="btn" data-addv="${esc(x.h)}">+ Thêm vào Sổ từ</button>`:'')}<button class="btn ghost" data-o="${esc(x.h)}">Xem đầy đủ (cách viết, chiết tự)</button></div>`;
   $('#vdet').innerHTML=o;
-  if(!window.HSK_D)loadDetail(()=>{if(VS.sel===h&&$('#vpos')){const D2=(window.HSK_D||{})[h];$('#vpos').innerHTML=D2&&D2[0]&&D2[0].length?D2[0].map(p=>`<span class="tag">${esc(POS[p]||p)}</span>`).join(' '):'<span class="c">Chưa có dữ liệu</span>'}})}
+  if(!window.HSK_D||!window.CAU_POS_UD)loadDetail(()=>{if(VS.sel===h&&$('#vpos')){const t2=posTags(h);$('#vpos').innerHTML=t2||'<span class="c">Chưa xác định (chưa có nguồn từ loại rõ giấy phép)</span>'}})}
 $('#vflt').onclick=e=>{const b=e.target.closest('[data-vf]');if(!b)return;VS.f=b.dataset.vf;VS.sel=null;$('#vflt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));vrefresh()};
 let vqT;$('#vq').oninput=()=>{clearTimeout(vqT);vqT=setTimeout(()=>{VS.sel=null;vrefresh()},120)};
 /* Lịch sử tra từ: lưu localStorage 'hanziai.lookup.v1' = {v:1,l:[{h,t}]}, tối đa 30 từ, từ mới nhất đứng đầu */
@@ -5521,7 +5560,7 @@ function curInfo(h,noOv){/* gộp: HSK + Sổ từ + phần đã tự thêm/bổ
  const o={h,src:{}},hr=hskRow(h),c=CW.words[h],w=S.words.find(x=>x.h===h);
  if(hr){o.hsk='HSK '+LVN(hr.lv);o.p=String(hr.r[1]);o.src.p='Danh sách HSK 3.0 (hsk-tutor.com)';const vi=(window.HSK_VI||{})[h];if(vi){o.vi=vi;o.src.vi='Kho nội bộ, chưa rõ nguồn'}
   const ex=((window.HSK_EX||{})[h]||[]).map(e=>({zh:e[0],py:e[1],vi:e[2]}));if(ex.length){o.ex=ex;o.src.ex='Kho nội bộ, chưa rõ nguồn'}
-  const D=(window.HSK_D||{})[h];if(D&&D[0]&&D[0].length){o.pos=D[0].map(p=>POS[p]||p).join(', ');o.src.pos='Nguồn: complete-hsk-vocabulary (MIT), CC-CEDICT'}}
+  const pt=posText(h);if(pt){o.pos=pt;o.src.pos='Nguồn từ loại: UD Chinese-GSDSimp (CC BY-SA 4.0)'}}
  else o.hsk='Ngoài danh sách HSK';
  const te=tpEntry(h);if(te){const e=te.e,tn='Kho chủ đề '+(te.p.tag||te.p.name_vi);if(!o.p&&e.pinyin){o.p=e.pinyin;o.src.p=tn}if(!o.pos&&e.pos){o.pos=e.pos;o.src.pos=tn}if(!o.vi&&e.meaning_vi){o.vi=e.meaning_vi;o.src.vi=tn}
   if(!o.ex&&e.example_zh){o.ex=[{zh:e.example_zh,py:autoPy(e.example_zh),vi:e.example_vi||''}];o.src.ex=tn;o.src.expy='Tự ghép từ danh sách HSK, CC-CEDICT và bảng âm cố định, cần kiểm tra'}if(!o.topic){o.topic=te.p.name_vi;o.src.topic=tn}if(!o.note&&e.note){o.note=e.note;o.src.note=tn}if(!o.en&&e.english){o.en=e.english;o.src.en=tn}}
@@ -5689,7 +5728,7 @@ async function awCheck(edit){const my=AW.run=(AW.run||0)+1;const raw=$('#awin').
  const uniq=[...new Set(raw)].slice(0,30);AW.busy=true;$('#awgo').disabled=true;$('#awst').textContent='Đang tải từ điển CC-CEDICT…';
  const ok=await new Promise(r=>cedLoad(r));
  if(!ok){AW.busy=false;$('#awgo').disabled=false;$('#awst').textContent='Không tải được file cedict-zh.js. Hãy tải file này lên cùng chỗ với index.html.';return}
- await new Promise(r=>window.HSK_D?r():loadDetail(r));
+ await new Promise(r=>window.HSK_D&&window.CAU_POS_UD?r():loadDetail(r));
  for(const tp of (window.TOPIC_PACKS||[]))await new Promise(r=>tpLoad(tp.id,()=>r()));
  AW.items=uniq.map(h=>{const it={h,sel:false,edit:!!edit};
   if(![...h].every(isHan)){it.state='bad';it.msg='Chỉ nhập chữ Hán (không kèm chữ cái, số hoặc ký hiệu).';return it}
@@ -5720,6 +5759,7 @@ function tierOf(s){if(!s)return null;
  if(/Kho chủ đề/.test(s))return{k:'ai',t:'AI tạo, chưa xác minh (kho chủ đề)'};
  if(/Kho nội bộ|Sổ từ|Từ tự thêm/.test(s))return{k:'int',t:'Kho nội bộ, chưa rõ nguồn'};
  /* phân biệt: nguồn từ điển (CC-CEDICT) | nguồn dữ liệu từ vựng (complete-hsk-vocabulary) | danh sách HSK (không mặc định là từ điển) */
+ if(/UD Chinese-GSDSimp/.test(s))return{k:'data',t:'Từ loại: UD Chinese-GSDSimp (CC BY-SA 4.0); dấu † = bảng Hanzi AI tự soạn, chưa đối chiếu nguồn'};
  if(/complete-hsk-vocabulary/.test(s))return{k:'data',t:'Dữ liệu từ vựng: complete-hsk-vocabulary (MIT), CC-CEDICT'};
  if(/Danh sách HSK/.test(s))return{k:'list',t:'Danh sách HSK 3.0 (hsk-tutor.com); nguồn riêng của pinyin chưa xác định'};
  if(/CC-CEDICT/.test(s))return{k:'dict',t:'Nguồn từ điển: CC-CEDICT'};
@@ -6078,7 +6118,15 @@ function stRender(){const w=S.words.find(x=>x.id===ST.q[ST.i]);const n=ST.q.leng
 const POS={n:'danh từ',v:'động từ',a:'tính từ',d:'phó từ',m:'số từ',q:'lượng từ',r:'đại từ',p:'giới từ',c:'liên từ',u:'trợ từ',y:'trợ từ ngữ khí',e:'thán từ',o:'từ tượng thanh',t:'từ chỉ thời gian',f:'từ phương vị',s:'từ chỉ nơi chốn',l:'cụm từ cố định',nr:'tên người',ns:'địa danh',nt:'tên tổ chức',nz:'danh từ riêng',vn:'động từ (làm danh từ)',ad:'tính từ (làm phó từ)',an:'tính từ (làm danh từ)',b:'từ phân biệt',g:'hình vị',z:'từ trạng thái',cc:'liên từ đẳng lập',mq:'số lượng từ',qv:'lượng từ (động)',qt:'lượng từ (thời gian)'};
 let WR=[];
 function loadGloss(cb){if(window.HSK_GL)return cb();const g=document.createElement('script');g.src='hsk-gloss-vi.js';g.onload=cb;g.onerror=()=>cb();document.head.appendChild(g)}
-function loadDetail(cb){if(window.HSK_D)return loadGloss(cb);const s=document.createElement('script');s.src='hsk-detail.js';s.onload=()=>loadGloss(cb);s.onerror=()=>{toast('Chưa tải được hsk-detail.js. Hãy tải file này lên cùng chỗ với index.html.');cb()};document.head.appendChild(s)}
+/* Từ loại có giấy phép rõ: cau/cau-pos-ud.js (UD Chinese-GSDSimp, CC BY-SA 4.0) + cau/cau-pos-closed.js (bảng Hanzi AI tự soạn, đánh dấu †).
+   hsk-detail.js KHÔNG còn mã từ loại (xem NOTICE.md). Logic gộp giống cau/cau-module.js (posSrc); kiểm thử đối chiếu hai bản. */
+function posLic(h){const C=window.CAU_POS_CLOSED,U=window.CAU_POS_UD;if(!C||!U)return null;
+ const tbl=Object.prototype.hasOwnProperty.call(C,h)?C[h].slice():[];let ud=Object.prototype.hasOwnProperty.call(U,h)?String(U[h]).split(' ').filter(Boolean):[];
+ ud=ud.filter(x=>tbl.indexOf(x)<0);if(tbl.some(c=>'pcuyrm'.indexOf(c)>=0))ud=ud.filter(x=>'vad'.indexOf(x)>=0);return {tbl:tbl,ud:ud}}
+function posTags(h){const r=posLic(h);if(!r)return '';const t=r.tbl.map(p=>`<span class="tag" title="Bảng Hanzi AI tự soạn, chưa đối chiếu nguồn">${esc(POS[p]||p)}†</span>`).concat(r.ud.map(p=>`<span class="tag" title="UD Chinese-GSDSimp, CC BY-SA 4.0">${esc(POS[p]||p)}</span>`));return t.join(' ')}
+function posText(h){const r=posLic(h);if(!r)return '';return r.tbl.concat(r.ud).map(p=>POS[p]||p).join(', ')}
+function loadPosLic(cb){const need=[['cau/cau-pos-ud.js',!!window.CAU_POS_UD],['cau/cau-pos-closed.js',!!window.CAU_POS_CLOSED]].filter(x=>!x[1]);if(!need.length)return cb();let n=need.length;const done=()=>{if(--n===0)cb()};need.forEach(x=>{const s=document.createElement('script');s.src=x[0];s.onload=done;s.onerror=done;document.head.appendChild(s)})}
+function loadDetail(cb){const go=()=>loadPosLic(cb);if(window.HSK_D)return loadGloss(go);const s=document.createElement('script');s.src='hsk-detail.js';s.onload=()=>loadGloss(go);s.onerror=()=>{toast('Chưa tải được hsk-detail.js. Hãy tải file này lên cùng chỗ với index.html.');go()};document.head.appendChild(s)}
 function findRow(h){for(const lv in (window.HSK||{})){const r=window.HSK[lv].find(x=>x[0]===h);if(r)return{r,lv}}return null}
 function glossLi(m){const v=window.HSK_GL&&window.HSK_GL[m];return v&&v!==m?esc(v)+' <span class="c">'+(/^\([^()]*\)$/.test(m)?esc(m):'('+esc(m)+')')+'</span>':esc(m)}
 /* Giao diện chi tiết từ (chỉ khi mở từ tab Từ vựng): điều hướng từ trước/sau theo danh sách đang xem */
@@ -6095,7 +6143,7 @@ function showDetail(h){
   const f=findRow(h),w=S.words.find(x=>x.h===h),D=(window.HSK_D||{})[h],vi=HV()[h]||(w&&w.m)||'',pin=f?f.r[1]:(w?w.p:'');
   const vg=!$('#vocab').hidden;
   let x=`<div class="big zh" style="margin:0">${esc(h)}</div><p class="c" style="margin:0"><b>${esc(pin)}</b>${f?' · HSK '+LVN(f.lv):''}</p>`;
-  if(D)x+='<div class="bar" style="justify-content:center">'+D[0].map(p=>`<span class="tag">${esc(POS[p]||p)}</span>`).join('')+'</div>';
+  {const pt=posTags(h);x+='<div class="bar" style="justify-content:center">'+(pt||'<span class="c">Từ loại: chưa xác định</span>')+'</div>'}
   if(vi)x+=`<h2 style="margin-top:14px">Nghĩa tiếng Việt</h2><p style="margin:0">${esc(vi)}</p>`;
   if(vg)x=`<div class="vgh"><img class="vgpd" src="assets/review/pandas/panda-reading-hd.webp" alt="" width="112" height="140"><div class="vgz zh">${esc(h)}</div><div class="vgp">${esc(pin)}</div><div class="vgt">${f?'<span class="st st-lv">HSK '+LVN(f.lv)+'</span>':'<span class="st">Từ tự thêm</span>'}${D?D[0].map(p=>`<span class="tag">${esc(POS[p]||p)}</span>`).join(''):''}${w?nbStatus(w):''}</div>${vi?'<div class="vgm">'+esc(vi)+'</div>':''}<div class="vga"><button class="btn" id="msp">🔊 Nghe phát âm</button>${f&&!w?'<button class="btn ghost" id="madd">＋ Thêm vào Sổ từ</button>':(w?'<span class="vgsaved">✓ Đã có trong Sổ từ</span>':'')}</div></div><div class="vgb">`+'';
   if(D){x+='<h2 style="margin-top:14px">Tất cả các nghĩa</h2>';
@@ -6119,7 +6167,7 @@ function showDetail(h){
 }
 /* Chiết tự (汉字拆解): dữ liệu hz-data.js nạp khi bấm vào một chữ; thiếu dữ liệu thì chỉ hiện "chưa có" */
 function hzLoadJs(src,opt){return new Promise(ok=>{const s=document.createElement('script');s.src=src;s.onload=()=>ok(true);s.onerror=()=>{if(opt)(window.HZ_MISSING=window.HZ_MISSING||[]).push(src);else toast('Chưa tải được '+src+'. Hãy tải file này lên cùng chỗ với index.html.');ok(false)};document.head.appendChild(s)})}
-function loadHz(cb){if(window.HZ)return cb();hzLoadJs('hz-data.js').then(()=>hzLoadJs('hz-mmah.js',1)).then(()=>hzLoadJs('hz-unihan.js',1)).then(()=>hzLoadJs('hz-ids.js',1)).then(()=>hzLoadJs('hz-hv.js',1)).then(()=>hzLoadJs('hz-vi.js',1)).then(()=>hzLoadJs('hz-extra.js',1)).then(()=>hzLoadJs('hz-vocab-index.js',1)).then(()=>{window.HZ_READY=1}).then(cb)}
+function loadHz(cb){if(window.HZ)return cb();hzLoadJs('hz-data.js').then(()=>hzLoadJs('hz-mmah.js',1)).then(()=>hzLoadJs('hz-unihan.js',1)).then(()=>hzLoadJs('hz-hv.js',1)).then(()=>hzLoadJs('hz-vi.js',1)).then(()=>hzLoadJs('hz-extra.js',1)).then(()=>hzLoadJs('hz-vocab-index.js',1)).then(()=>{window.HZ_READY=1}).then(cb)}
 const HZH=ch=>/[㐀-䶿一-鿿]/.test(ch);
 function hzSection(h){const u=[...new Set([...h].filter(HZH))].slice(0,8);if(!u.length)return '';
   return '<h2 style="margin-top:14px">Chiết tự</h2><p class="c" style="text-align:left;margin:0 0 4px">Bấm vào một chữ để xem cấu tạo, nguồn gốc và mẹo ghi nhớ.</p><div class="bar" style="justify-content:center">'+u.map(c=>`<button class="btn ghost zh" data-hz="${esc(c)}" data-from="${esc(h)}" aria-label="Xem chiết tự chữ ${esc(c)}" style="font-size:1.4rem">${esc(c)}</button>`).join('')+'</div>'}
@@ -6158,7 +6206,7 @@ function hzLevelHTML(ch,f){const L=[['Đã nhận diện trong từ vựng',f.vo
   return `<div class="hzlvl" aria-label="Mức dữ liệu của chữ">${chips}</div>${note}`}
 function hzRow(k,v,t){return `<p style="margin:6px 0"><b>${esc(k)}:</b> ${v} ${t||''}</p>`}
 $('#mbody').addEventListener('click',e=>{const b=e.target.closest('[data-hz]');if(b){openHz(b.dataset.hz,b.dataset.from||'');return}const w=e.target.closest('[data-hzw]');if(w)openDetail(w.dataset.hzw)});
-/* Chiết tự – tab riêng. Dữ liệu và nhãn xác minh giữ nguyên như bản cũ (hz-data.js, hz-mmah.js, hz-unihan.js, hz-ids.js, hz-hv.js) */
+/* Chiết tự – tab riêng. Dữ liệu và nhãn xác minh giữ nguyên như bản cũ (hz-data.js, hz-mmah.js, hz-unihan.js, hz-hv.js; hz-ids.js đã gỡ 2026-12-12 vì dữ liệu GPL v2) */
 let HZCUR=null,HZMORE=12,HZQ=null;
 const IC={
  say:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
@@ -6792,6 +6840,9 @@ const MODES=[{k:'sentence',n:'Dịch câu',d:'20 câu đơn, từ dễ đến kh
 let T={v:1,answers:{},self:{},pos:{sentence:0,para:0,dlg:0},mode:null,top:null,cur:null,txpy:0};
 try{const r=JSON.parse(localStorage.getItem(TK)||'null');if(r&&r.v===1&&r.answers&&typeof r.answers==='object'){T.answers=r.answers;T.self=r.self||{};T.pos=Object.assign(T.pos,r.pos||{});T.mode=MODES.some(m=>m.k===r.mode)?r.mode:null;if(r.top&&typeof r.top==='object')T.top=r.top;if(typeof r.cur==='string')T.cur=r.cur;T.txpy=r.txpy?1:0}}catch(e){}
 function persist(){try{localStorage.setItem(TK,JSON.stringify(T))}catch(e){toast('Không lưu được tiến độ luyện dịch.')}}
+/* Đọc lại tiến độ từ bộ nhớ sau khi nhập sao lưu, để trạng thái trong bộ nhớ không ghi đè dữ liệu vừa nhập. */
+window.trResync=function(){try{const r=JSON.parse(localStorage.getItem(TK)||'null');if(!(r&&r.v===1&&r.answers&&typeof r.answers==='object'))return false;
+T.answers=r.answers;T.self=r.self||{};T.pos=Object.assign({sentence:0,para:0,dlg:0},r.pos||{});T.mode=MODES.some(m=>m.k===r.mode)?r.mode:null;if(r.top&&typeof r.top==='object')T.top=r.top;if(typeof r.cur==='string')T.cur=r.cur;T.txpy=r.txpy?1:0;return true}catch(e){return false}};
 const root=$('#trbody');let loaded=false,loading=false;
 const hn=s=>(String(s).match(/\p{Script=Han}/gu)||[]).join('');
 function units(mode){const B=window.HSK_T;
@@ -7161,7 +7212,7 @@ function txAlt(s,zh2vi){const a=zh2vi?(s.alt_vi||[]):(s.alt_zh||[]),av=zh2vi?[]:
 function show(){if(!loaded){load(show);return}if(T.mode&&MODES.some(m=>m.k===T.mode)){view();return}
  if(window.TR_INDEX&&window.TR_TOPICS){const t=txF().t;if(t&&txAll().some(e=>e.t===t&&txPass(e,txF()))){topicStart(t);return}thome();return}
  home()}
-document.querySelectorAll('#tabs button').forEach(b=>{if(b.dataset.t==='trans')b.addEventListener('click',show)});
+document.querySelectorAll('#tabs button').forEach(b=>{if(b.dataset.t==='trans'){window.trShow=show;b.addEventListener('click',()=>{if(!(window.cauActive&&window.cauActive()))show()})}});
 })();
 </script>
 <script>
@@ -7549,6 +7600,31 @@ window.cmpTab=setTab;
 </script>
 <script>/* Dời điểm danh / tiến độ / sao lưu vào sidebar chính (các id và mã cũ giữ nguyên) */
 (function(){var s=document.querySelector('.app .sb .sbx'),b=document.querySelector('.topbar');if(s&&b){var th=document.getElementById('theme');b.insertBefore(s,th&&th.parentNode===b?th:null)}})();
+</script>
+<script>
+/* Chọn module trong tab Luyện dịch. Mặc định: Luyện dịch theo chủ đề. Module Phân tích cấu trúc câu chỉ tải khi được mở. */
+(function(){
+let M='lt',loading=null;
+const sel=()=>document.querySelectorAll('#trans .cau-sel button');
+const body=()=>document.getElementById('trbody'), host=()=>document.getElementById('cauhost');
+function paintSel(){sel().forEach(b=>{const on=b.dataset.m===M;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on))})}
+function loadCau(cb){
+  if(window.CAU&&window.CAU.mount)return cb();
+  if(loading){loading.push(cb);return}
+  loading=[cb];
+  const css=document.createElement('link');css.rel='stylesheet';css.href='cau/cau.css';document.head.appendChild(css);
+  const fail=()=>{host().innerHTML='<div class="card"><p class="no">Không tải được module Phân tích cấu trúc câu. Hãy tải lại trang.</p></div>';loading=null};
+  const files=['cau/cau-lessons.js','cau/cau-content.js','cau/cau-annot.js','cau/cau-pos-ud.js','cau/cau-pos-closed.js','cau/cau-parser.js','cau/cau-module.js'];
+  const next=i=>{if(i>=files.length){const q=loading;loading=null;q.forEach(f=>f());return}
+    const s=document.createElement('script');s.src=files[i];s.onerror=fail;s.onload=()=>next(i+1);document.head.appendChild(s)};
+  next(0);
+}
+function showCau(){body().hidden=true;host().hidden=false;loadCau(()=>window.CAU.mount(host()))}
+function showLT(){host().hidden=true;body().hidden=false;if(window.trShow)window.trShow()}
+window.cauActive=()=>M==='cau';
+sel().forEach(b=>b.addEventListener('click',()=>{M=b.dataset.m;paintSel();M==='cau'?showCau():showLT()}));
+document.querySelectorAll('#tabs button').forEach(b=>{if(b.dataset.t==='trans')b.addEventListener('click',()=>{if(M==='cau')showCau()})});
+})();
 </script>
 </body>
 </html>
