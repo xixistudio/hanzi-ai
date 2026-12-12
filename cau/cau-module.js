@@ -125,7 +125,10 @@ function fixSeg(segs){
     // Và chỉ giữ 的话 (giả thiết) khi sau nó là dấu câu, hết câu, đại từ hoặc 就/那: 他说的话没有错 = 他说的 + 话 (không phải điều kiện)
     if(t.type==='w'&&t.w==='的话'&&out.length){const pc=posCodes(out[out.length-1].w);
       const nxt=a&&a.type==='w'?a.w:null,condNext=!a||a.type==='p'||(nxt&&(posCodes(nxt).indexOf('r')>=0||'就那则'.indexOf(nxt)>=0&&nxt.length===1));
-      if((pc.indexOf('v')<0&&pc.indexOf('a')<0)||!condNext){out.push(mk('的'),mk('话'));continue}}
+      if((pc.indexOf('v')<0&&pc.indexOf('a')<0)||!condNext){
+        // 的话 + 题 (有意思的话题): tách 的 + 话题 khi 话 + chữ kế tiếp là một từ trong từ điển, không để lại 话 + 题 rời
+        if(a&&a.type==='w'&&a.w.length===1&&L.has('话'+a.w)){out.push(mk('的'),mk('话'+a.w));i++;continue}
+        out.push(mk('的'),mk('话'));continue}}
     // AABB (高高兴兴, 干干净净): X X Y Y mà XY là tính từ/động từ trong từ điển → một từ lặp
     if(t.type==='w'&&t.w.length===1&&a&&a.type==='w'&&a.w.length===2&&a.w[0]===t.w&&b&&b.w===a.w[1]&&(posCodes(a.w).indexOf('a')>=0||posCodes(a.w).indexOf('v')>=0)){
       out.push({w:t.w+a.w+b.w,type:'w',p:(t.p||'')+' '+(a.p||'')+' '+(b.p||''),e:a.e||'',redup:true,base:a.w});i+=2;continue}
@@ -490,19 +493,35 @@ function renderAna(){
   }
   return h;
 }
+/* Từ loại hiển thị bằng tên tiếng Việt. Ý nghĩa mã lấy từ chính tiêu đề cau-pos-closed.js / cau-pos-ud.js (UD: NOUN, PROPN, VERB+AUX, ADJ, ADV). */
+const POS_VI={n:'Danh từ',nz:'Danh từ riêng',v:'Động từ',a:'Tính từ',d:'Phó từ',r:'Đại từ',m:'Số từ',q:'Lượng từ',p:'Giới từ',c:'Liên từ',f:'Phương vị từ',t:'Từ chỉ thời gian',u:'Trợ từ',y:'Trợ từ ngữ khí'};
+const POS_CLS={n:'n',nz:'n',v:'v',a:'a',d:'d',r:'r',m:'m',q:'m',p:'p',c:'p',f:'t',t:'t',u:'u',y:'u'};
+function posChip(c,ref){
+  const nm=POS_VI[c];if(!nm)return '';   // mã lạ: không hiển thị, không đoán
+  const tt=ref?'Tham khảo – chưa đối chiếu: bảng từ đóng do Hanzi AI tự soạn':'Nguồn: UD Chinese-GSDSimp (CC BY-SA 4.0), nhãn gộp thô';
+  return `<span class="cau-pc cau-pc-${POS_CLS[c]}${ref?' cau-pc-ref':''}" title="${tt}">${nm}${ref?'<sup aria-hidden="true">†</sup><span class="cau-sr"> (tham khảo, chưa đối chiếu)</span>':''}</span>`;
+}
+function posChips(ud,tbl){return '<span class="cau-pcs">'+ud.map(c=>posChip(c,false)).join('')+tbl.map(c=>posChip(c,true)).join('')+'</span>'}
 function segTable(a){
   if(!a.toks.length)return '<p class="cau-mute">Không có chữ Hán.</p>';
-  const body=a.toks.map(t=>{
-    if(t.unknown)return `<tr class="cau-unk"><td class="zh">${esc(t.w)}</td><td colspan="4" class="cau-mute">Chưa có trong từ điển. Chưa xác định.</td></tr>`;
-    const ps=posSrc(t.w),inTbl=ps.tbl.length>0,inUd=ps.ud.length>0;
+  const body=a.toks.map((t,i)=>{
+    if(t.unknown)return `<tr class="cau-unk"><td class="zh">${esc(t.w)}</td><td colspan="4" class="cau-mute">Chưa có trong từ điển. Chưa xác định từ loại.</td></tr>`;
+    const ps=posSrc(t.w);let tbl=ps.tbl,ud=ps.ud;
+    // Lượng từ đứng ngay sau số từ/đại từ chỉ định (一个, 这本): chỉ là lượng từ trong câu này, bỏ nhãn danh từ của kho UD
+    const pv=i>0?a.toks[i-1]:null;
+    if(tbl.indexOf('q')>=0&&pv&&!pv.unknown&&(pv.num||posSrc(pv.w).tbl.some(c=>c==='m')||'这那哪每几'.indexOf(pv.w)>=0&&pv.w.length===1))ud=ud.filter(c=>c!=='n'&&c!=='nz');
     let posCell;
-    if(t.derived)posCell=t.codes&&t.codes.length?`<span title="Từ ghép/biến thể: lấy mã của từ gốc">${esc(t.codes.join(' / '))}</span>`:'<span class="cau-mute">Chưa xác định</span>';
-    else if(inTbl||inUd)posCell=(inUd?`<span title="Nhãn lấy từ UD Chinese-GSDSimp (CC BY-SA 4.0), UPOS gộp thô; chưa đối chiếu thêm">${esc(ps.ud.join(' / '))}</span>`:'')+(inTbl&&inUd?' ':'')+(inTbl?`<span title="Bảng từ đóng do Hanzi AI tự soạn, chưa đối chiếu nguồn">${esc(ps.tbl.join(' / '))} †</span>`:'');
-    else if(t.cats&&t.cats.length)posCell=`<span title="Bảng nội bộ do Hanzi AI soạn (đại từ chỉ định, trợ từ 着, tên thành phố lớn), chưa đối chiếu nguồn">${esc(catLabel(t.cats[0].c))} †</span>`;
-    else posCell='<span class="cau-mute">Chưa xác định</span>';
+    if(t.derived){const cs=(t.codes||[]).filter(c=>POS_VI[c]);posCell=cs.length?`<span class="cau-pcs" title="Từ ghép/biến thể: lấy từ loại của từ gốc">${cs.map(c=>posChip(c,false)).join('')}</span>`:'<span class="cau-mute">Chưa xác định từ loại</span>'}
+    else if(tbl.length||ud.length)posCell=posChips(ud,tbl);
+    else if(t.cats&&t.cats.length)posCell=`<span class="cau-pcs"><span class="cau-pc cau-pc-ref cau-pc-x" title="Tham khảo – chưa đối chiếu: bảng nội bộ do Hanzi AI soạn">${esc(catLabel(t.cats[0].c))}<sup aria-hidden="true">†</sup><span class="cau-sr"> (tham khảo, chưa đối chiếu)</span></span></span>`;
+    else posCell='<span class="cau-mute">Chưa xác định từ loại</span>';
     return `<tr><td class="zh">${esc(t.w)}</td><td>${esc(t.py)}</td><td>${posCell}</td><td>${t.vi?esc(t.vi):'<span class="cau-mute">—</span>'}</td><td>${esc(t.e||'')}</td></tr>`;
   }).join('');
-  return `<div class="cau-tw"><table class="cau-tbl"><thead><tr><th>Từ</th><th>Pinyin</th><th>Từ loại</th><th>Nghĩa tiếng Việt</th><th>Nghĩa tiếng Anh (từ điển)</th></tr></thead><tbody>${body}</tbody></table></div>${'<p class="cau-mute">Từ loại: nhãn không có dấu † lấy từ treebank UD Chinese-GSDSimp (CC BY-SA 4.0), chỉ khi có đủ bằng chứng trong kho; † = bảng từ đóng do Hanzi AI tự soạn, chưa đối chiếu nguồn. Từ không có trong hai nguồn hiển thị "Chưa xác định".</p>'}`;
+  return `<div class="cau-tw"><table class="cau-tbl"><thead><tr><th>Từ</th><th>Pinyin</th><th>Từ loại</th><th>Nghĩa tiếng Việt</th><th>Nghĩa tiếng Anh (từ điển)</th></tr></thead><tbody>${body}</tbody></table></div>
+<div class="cau-pnote"><b>Chú giải</b><ul>
+<li><b>Từ loại</b> là phân loại của bản thân từ (danh từ, động từ, tính từ…). <b>Chức năng ngữ pháp</b> (chủ ngữ, vị ngữ, tân ngữ…) là vai trò của từ trong câu, nằm ở sơ đồ phía trên. Hai khái niệm này khác nhau.</li>
+<li>Một từ có thể mang nhiều từ loại; nhãn thay đổi theo cách dùng và ngữ cảnh.</li>
+<li><b>Nguồn:</b> nhãn viền liền lấy từ treebank UD Chinese-GSDSimp (CC BY-SA 4.0), chỉ khi có đủ bằng chứng trong kho. Nhãn viền nét đứt có dấu † là <b>tham khảo – chưa đối chiếu</b>: bảng từ đóng do Hanzi AI tự soạn. Từ không có trong hai nguồn hiển thị “Chưa xác định từ loại”, app không đoán.</li></ul></div>`;
 }
 
 /* ---------- điều khiển ---------- */
@@ -565,5 +584,122 @@ function mount(host){
   if(st.lessonId&&!window.HSK_D)loadPOS().then(()=>paint());
 }
 
-window.CAU=Object.assign(window.CAU||{},{_posSrc:posSrc,mount, _seg:seg, _analyze:analyze, _lex:lex, _lessons:allLessons, _drawTree:drawTree, _displayRoot:displayRoot, _posOf:posOf});
+/* ---------- phân tích cấu trúc câu nhúng trong từng câu của Luyện dịch ---------- */
+/* Định nghĩa phổ thông của từng thành phần (kiến thức ngữ pháp cơ bản, không phải kết luận về câu cụ thể). */
+const SX_DEF={k1:'Chủ ngữ là người hoặc vật mà câu nói tới, thường đứng đầu câu, trước vị ngữ.',k2:'Vị ngữ nói về chủ ngữ: hành động, trạng thái hay tính chất. Động từ trung tâm là động từ chính của vị ngữ.',k3:'Tân ngữ thường đứng sau động từ, là đối tượng mà hành động hướng tới.',k4:'Trạng ngữ đứng trước động từ hoặc tính từ, cho biết thời gian, nơi chốn, cách thức, mức độ…',k5:'Định ngữ đứng trước danh từ để bổ nghĩa cho nó; thường nối với trung tâm ngữ bằng 的.',k6:'Bổ ngữ đứng sau động từ hoặc tính từ, bổ sung kết quả, mức độ, xu hướng hay số lượng; hay dẫn bằng 得.',k0:''};
+function sxRole(n){
+  const f=String(n.fn||'').toLowerCase();
+  if(n.unparsed||n.c==='X')return {k:'k0',t:'Chưa phân tích'};
+  const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+  const lab=cap(String(n.fn||'').replace(/\s*\(.*$/,'').trim());
+  if(/giới từ/.test(f))return {k:'k0',t:lab};
+  if(/chủ ngữ/.test(f))return {k:'k1',t:lab};
+  if(/tân ngữ/.test(f))return {k:'k3',t:lab};
+  if(/trạng ngữ/.test(f))return {k:'k4',t:lab};
+  if(/định ngữ/.test(f))return {k:'k5',t:lab};
+  if(/bổ ngữ/.test(f))return {k:'k6',t:lab};
+  if(/vị ngữ|trung tâm/.test(f))return {k:'k2',t:lab};
+  return {k:'k0',t:lab||catLabel(n.c||'X')};
+}
+function sxLeaves(root){const out=[];(function go(n,anc){if(isLeaf(n)){out.push({n,anc});return}n.kids.forEach(k=>go(k,anc.concat([n])))})(root,[]);return out}
+function sxHead(lf,role){
+  if(role.k!=='k4'&&role.k!=='k5'&&role.k!=='k6')return '';
+  let ch=lf.n;
+  for(let i=lf.anc.length-1;i>=0;i--){const A=lf.anc[i];const sib=A.kids.find(k=>k!==ch&&/trung tâm|vị ngữ/i.test(k.fn||''));if(sib)return zhOf(sib);ch=A}
+  return '';
+}
+function sxWhy(lf,role){
+  let h='';
+  if(SX_DEF[role.k])h+=esc(SX_DEF[role.k]);
+  const A=lf.anc.slice().reverse().find(a=>a.rel);
+  if(A)h+=(h?' ':'')+'Công cụ xếp từ này vào vị trí đó theo quy tắc “'+esc(shortRel(A.rel))+'” (quy tắc do Hanzi AI soạn, chưa có người bản ngữ duyệt).';
+  const z=lf.n.zh||'';
+  if(/[的地得]$/.test(z)&&z.length>1)h+=' Chữ '+esc(z.slice(-1))+' đóng vai '+({'的':'dấu hiệu định ngữ','地':'dấu hiệu trạng ngữ','得':'chữ dẫn bổ ngữ'})[z.slice(-1)]+'.';
+  return h;
+}
+function sxInfo(lf,role){
+  const w=lf.n.zh,L=lex().get(w),ps=posSrc(w);
+  const vi=viOf(w),en=(L&&L.e)||lf.n.e||'';
+  const head=sxHead(lf,role);
+  let pos='';
+  if(ps.tbl.length||ps.ud.length)pos=posChips(ps.ud,ps.tbl);else pos='<span class="cau-mute">Chưa xác định từ loại</span>';
+  return `<div class="sx-info" role="status"><div class="hd"><span class="z zh">${esc(w)}</span><span class="p">${esc(pyShow(lf.n))}</span><span class="lg ${role.k}">${esc(role.t||'Thành phần')}</span></div>
+<dl><dt>Nghĩa</dt><dd>${vi?esc(vi):(en?esc(en)+' <span class="cau-mute">(EN)</span>':'<span class="cau-mute">Chưa có nghĩa trong từ điển</span>')}</dd>
+<dt>Từ loại</dt><dd>${pos}</dd>
+<dt>Chức năng</dt><dd>${esc(role.t||'Chưa xác định')}</dd>${head?`<dt>Bổ nghĩa cho</dt><dd><span class="zh">${esc(head)}</span></dd>`:''}</dl>
+${sxWhy(lf,role)?`<div class="why"><b>Vì sao?</b> ${sxWhy(lf,role)}</div>`:''}</div>`;
+}
+function sxTree(root,leaves){
+  let i=0;
+  const go=n=>{
+    if(isLeaf(n)){const idx=i++,r=sxRole(n);return `<button type="button" class="tn lf ${r.k}" data-i="${idx}"><b class="zh">${esc(n.zh)}</b><span>${esc(r.t||'')}</span></button>`}
+    const lab=nodeLabel(n);
+    return `<div class="tg"><div class="tn nd">${esc(lab)}${n.fn?` <span class="cau-mute">· ${esc(shortFn(n.fn))}</span>`:''}</div><div class="tb">${n.kids.map(go).join('')}</div></div>`;
+  };
+  return `<div class="sx-tree">${go(root)}</div>`;
+}
+function sxSections(a,root){
+  const res=a.parse,leaves=sxLeaves(root),roles=leaves.map(l=>sxRole(l.n));
+  const present=['k1','k2','k3','k4','k5','k6'].filter(k=>roles.some(r=>r.k===k));
+  const LEG={k1:'主语 Chủ ngữ',k2:'谓语 Vị ngữ',k3:'宾语 Tân ngữ',k4:'状语 Trạng ngữ',k5:'定语 Định ngữ',k6:'补语 Bổ ngữ'};
+  const conf=res.confidence||'';
+  let h=`<div class="sec"><h4>B · Thành phần câu</h4>`;
+  if(present.length)h+=`<div class="leg">${present.map(k=>`<span class="lg ${k}">${LEG[k]}</span>`).join('')}</div>`;
+  h+=`<div class="words">${leaves.map((l,i)=>{const r=roles[i],un=r.t==='Chưa phân tích';return `<button type="button" class="w ${r.k}${un?' un':''}" data-i="${i}"><span class="z zh">${esc(l.n.zh)}</span><span class="p">${esc(pyShow(l.n))}</span><span class="r">${esc(r.t)}</span></button>`}).join('')}</div>
+<div class="sx-hint cau-mute">Nhấn vào một từ để xem giải thích.</div><div class="sx-slot"></div></div>`;
+  h+=`<div class="sec"><h4>C · Sơ đồ cấu trúc</h4>${sxTree(root,leaves)}`;
+  const seq=roles.filter(r=>r.k!=='k0').map(r=>r);const fm=[];roles.forEach(r=>{if(r.k!=='k0'&&(!fm.length||fm[fm.length-1].t!==r.t))fm.push(r)});
+  if(fm.length>=2)h+=`<div class="fm">${fm.map(r=>`<span class="${r.k}">${esc(r.t)}</span>`).join('<i>+</i>')}</div>`;
+  h+=`</div><div class="sec"><h4>D · Giải thích ngữ pháp</h4>`;
+  const z=a.text;
+  if(fm.length>=2)h+=`<details open><summary>🧭 Trật tự từ</summary><div class="dbody"><p>Thứ tự các thành phần công cụ đọc được trong câu này: <b>${fm.map(r=>esc(r.t)).join(' + ')}</b>. Trong tiếng Trung, trật tự từ quyết định vai trò của từ: trạng ngữ đứng trước động từ, tân ngữ và bổ ngữ đứng sau.</p></div></details>`;
+  const parts=[['的','định ngữ','giữa định ngữ và danh từ trung tâm','漂亮的花'],['地','trạng ngữ','sau trạng ngữ, trước động từ hoặc tính từ','认真地学习'],['得','bổ ngữ','sau động từ hoặc tính từ, dẫn bổ ngữ','学得很好']].filter(x=>z.indexOf(x[0])>=0);
+  if(parts.length)h+=`<details><summary>🔗 Trợ từ ${parts.map(x=>x[0]).join(' · ')}</summary><div class="dbody"><table><tr><th>Từ</th><th>Dấu hiệu của</th><th>Đứng ở</th><th>Ví dụ</th></tr>${parts.map(x=>`<tr><td><b>${x[0]}</b></td><td>${x[1]}</td><td>${x[2]}</td><td class="zh">${x[3]}</td></tr>`).join('')}</table><p class="cau-mute">Bảng giải thích chung về chức năng của từng chữ; không khẳng định công cụ đã nhận đúng chữ đó trong câu này.</p></div></details>`;
+  const notes=ruleNotes(root);
+  if(notes.length)h+=`<details><summary>🧩 Quy tắc đặc biệt được dùng (${notes.length})</summary><div class="dbody"><ul class="cau-warnlist">${notes.map(n=>`<li>${esc(n[0])}</li>`).join('')}</ul></div></details>`;
+  h+=`<details><summary>📖 Phân đoạn từ và từ loại</summary><div class="dbody">${segTable(a)}</div></details>`;
+  const lim=[];if(res.status==='partial')lim.push('Công cụ chỉ phân tích được một phần câu; phần còn lại hiện là “chưa phân tích”.');
+  (res.checks||[]).forEach(c=>lim.push(c.text));
+  if(a.unknown.length)lim.push(a.unknown.length+' chữ/chuỗi chưa có trong từ điển: '+a.unknown.join(', ')+'.');
+  h+=`<details><summary>⚠️ Lưu ý để tránh nhầm</summary><div class="dbody"><ul class="cau-warnlist">${lim.map(t=>`<li>${esc(t)}</li>`).join('')}<li>Phân đoạn theo từ điển nên có thể sai ở chỗ nhập nhằng. Công cụ chỉ cho biết cách nó đọc cấu trúc câu, không phán đoán câu đúng hay sai.</li></ul></div></details></div>`;
+  return {html:h,leaves,roles,conf};
+}
+function sxPanel(a){
+  const root=displayRoot(a.parse);
+  if(!root)return `<div class="sec"><p class="cau-mute">Công cụ chưa phân tích được cấu trúc câu này, nên không vẽ sơ đồ. Bạn vẫn xem được phân đoạn từ và từ loại bên dưới.</p></div><div class="sec"><div class="dbody">${segTable(a)}</div></div>`;
+  return sxSections(a,root);
+}
+function mountSentence(host,o){
+  if(!host||host.__sx)return;host.__sx=1;
+  const zh=String(o.zh||'').trim();if(!zh||!HAN.test(zh))return;
+  host.classList.add('cau-scope');
+  host.innerHTML=`<div class="px"><button class="bar" type="button" aria-expanded="false"><img src="assets/grammar/pandas-256/panda-thinking.png" alt="" width="40" height="40"><span><b>🔎 Phân tích cấu trúc câu</b><small>Xem từng thành phần làm nhiệm vụ gì</small></span><span class="chev" aria-hidden="true">▾</span></button><div class="panel" hidden></div></div>`;
+  const bar=host.querySelector('.bar'),panel=host.querySelector('.panel');let built=false,data=null;
+  const build=()=>{
+    panel.innerHTML='<p class="cau-mute">Đang phân tích…</p>';
+    const ready=window.HSK_D?Promise.resolve(true):loadPOS();
+    ready.then(()=>{
+      const a=analyze(zh),r=sxPanel(a);
+      const root=displayRoot(a.parse);
+      const head=`<div class="sec"><h4>A · Câu cần phân tích</h4><p class="zh sx-zh">${esc(zh)}</p>${o.py?`<p class="py">${esc(o.py)}</p>`:''}${o.vi?`<p class="vi">${esc(o.vi)}</p>`:''}<span class="tag">Phân tích tự động theo quy tắc</span>${root&&a.parse.confidence?`<span class="tag">Độ tin cậy: ${esc(a.parse.confidence)}</span>`:''}<span class="tag">Tham khảo – chưa duyệt</span></div>`;
+      panel.innerHTML=head+(r.html||r)+`<div class="draft">Phân tích do công cụ của Hanzi AI tạo theo quy tắc, chưa có giáo viên hoặc người bản ngữ duyệt. Dùng để tham khảo, không phải đáp án chuẩn.</div>`;
+      if(r.leaves){
+        const slot=panel.querySelector('.sx-slot');
+        const pick=i=>{
+          panel.querySelectorAll('.w,.tn.lf').forEach(e=>e.classList.toggle('sel',+e.dataset.i===i));
+          slot.innerHTML=sxInfo(r.leaves[i],r.roles[i]);
+          const h=panel.querySelector('.sx-hint');if(h)h.hidden=true;
+        };
+        panel.querySelectorAll('.w,.tn.lf').forEach(e=>e.addEventListener('click',()=>pick(+e.dataset.i)));
+      }
+    });
+  };
+  bar.addEventListener('click',()=>{
+    const open=panel.hidden;panel.hidden=!open;bar.setAttribute('aria-expanded',String(open));
+    bar.querySelector('.chev').textContent=open?'▴':'▾';
+    if(open&&!built){built=true;build()}
+  });
+}
+
+window.CAU=Object.assign(window.CAU||{},{mountSentence,_posSrc:posSrc,mount, _seg:seg, _analyze:analyze, _lex:lex, _lessons:allLessons, _drawTree:drawTree, _displayRoot:displayRoot, _posOf:posOf});
 })();

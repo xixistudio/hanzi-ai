@@ -2,6 +2,7 @@
    Gồm các lớp từ có số lượng hữu hạn mà ngữ pháp tiếng Trung phổ thông phân loại ổn định: đại từ, số từ, lượng từ,
    giới từ, liên từ, phương vị từ, trợ từ, một số phó từ rất thường gặp, từ chỉ thời gian.
    TRẠNG THÁI: tự soạn, CHƯA đối chiếu với nguồn công bố nào; giao diện luôn đánh dấu †.
+   Mục bổ sung 2026-12-12 theo yêu cầu của chủ dự án: v = 聊 (động từ, nghĩa "trò chuyện"); chủ dự án tự xác nhận, CHƯA đối chiếu nguồn công bố, vẫn đánh dấu † / "Tham khảo – chưa đối chiếu".
    Không gán từ loại cho từ ngoài bảng này bằng suy đoán. Từ có nhiều từ loại ghi nhiều mã (cách nhau dấu cách). */
 window.CAU_POS_CLOSED=(function(){
   const T={
@@ -14,6 +15,7 @@ window.CAU_POS_CLOSED=(function(){
     t:'今天 明天 昨天 前天 后天 现在 以前 以后 早上 上午 中午 下午 晚上 今年 明年 去年 每天 最近 平时 周末 刚才',
     u:'的 得 地 着 过 了',
     y:'吗 吧 呢 啊 呀 啦 嘛 哦',
+    v:'聊',
     d:'不 没 别 很 太 也 都 就 才 还 又 再 最 更 非常 特别 比较 已经 正在 刚 常常 经常 一直 一起 没有 马上 总是 几乎 只 一定 大概 终于 先 突然 当然 其实 十分 真 挺 一共 曾经 将'
   };
   const out={};
