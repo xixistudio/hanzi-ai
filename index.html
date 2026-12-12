@@ -5705,7 +5705,7 @@ function aiVals(o,ced,h){o=o||{};const clean=s=>String(s||'').replace(/\s+/g,' '
   const py=pyNumToMark(clean(o.expy));if(py&&py.length<=200&&!CJK.test(py)&&/[a-zA-ZüÜāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(py))out.ex0py=py;
   const evi=clean(o.exvi);if(evi&&evi.length<=240&&!CJK.test(evi)&&!/[A-Za-z]{4,}\s+[A-Za-z]{4,}/.test(evi))out.ex0vi=evi}
  const tp=clean(o.topic);if(TOPIC_AI.includes(tp))out.topic=tp;
- const hv=clean(o.han_viet);if(hv&&hv.length<=40&&!CJK.test(hv)&&/^[\p{L} ]+$/u.test(hv))out.han_viet=hv;
+ const hv=clean(o.han_viet||(o.dict&&o.dict.han_viet));if(hv&&hv.length<=40&&!CJK.test(hv)&&/^[\p{L} ]+$/u.test(hv))out.han_viet=hv;
  const dk=dictFromAI(o.dict,h);if(dk)out.dict=dk;const nt=clean(o.dict&&o.dict.note);if(nt&&nt.length<=300&&!/[A-Za-z]{4,}\s+[A-Za-z]{4,}/.test(nt))out.note=nt;
  return out}
 function senHTML(it){const L=it.d.sen||[];
