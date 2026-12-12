@@ -6312,16 +6312,16 @@ function kkAggHTML(h){const r=kkEntries(h).main;let rows='';
    Dữ liệu nguồn gốc (hsk-vi.js, cow-dict.js, kaikki-dict.js, CW.words, CW.ov) không bị sửa hay xóa: đây chỉ là lớp chọn khi hiển thị.
    Lưu ý nguồn: "COW" ở đây là Chinese Open Wordnet 1.1 (Wang & Bond), không phải nguồn nào khác; Kaikki chỉ là bản trích xuất của zh.wiktionary
    nên Kaikki và Wiktionary là MỘT nguồn, không được coi là hai nguồn xác minh độc lập. */
-const SRC_NAME={user:'Người dùng bổ sung',ai:'AI, chưa xác minh',kho:'Kho nội bộ',hsk:'HSK 3.0',topic:'Kho chủ đề',note:'Sổ từ',ud:'UD',ced:'CC-CEDICT',kk:'Wiktionary',cow:'COW',auto:'Tự ghép',hv:'Thiều Chửu'};
-const SRC_TIP={user:'Do bạn nhập hoặc chỉnh sửa; lưu riêng, không ghi đè dữ liệu gốc',ai:'AI tạo, chưa xác minh',kho:'Kho nội bộ của app (hsk-vi.js), chưa rõ nguồn gốc',hsk:'Danh sách HSK 3.0 (hsk-tutor.com)',topic:'Kho từ vựng theo chủ đề của app',note:'Sổ từ của bạn',ud:'Treebank UD Chinese-GSDSimp (CC BY-SA 4.0), nhãn gộp thô',ced:'CC-CEDICT (nguồn mở)',kk:'Wiktionary tiếng Trung qua Kaikki: nguồn mở, chưa xác minh',cow:'Chinese Open Wordnet 1.1: nguồn mở, chưa xác minh; ví dụ gắn với cả nhóm nghĩa (synset)',auto:'Ghép tự động từ danh sách HSK, CC-CEDICT và bảng âm cố định, cần kiểm tra',hv:'Thiều Chửu (CC0), ghép theo từng chữ'};
+const SRC_NAME={user:'Người dùng bổ sung',ai:'AI, chưa xác minh',kho:'Dữ liệu app (chưa rõ nguồn)',hsk:'HSK 3.0',topic:'Kho chủ đề',note:'Sổ từ',ud:'UD',ced:'CC-CEDICT',kk:'Wiktionary',cow:'COW',auto:'Tự ghép',hv:'Thiều Chửu'};
+const SRC_TIP={user:'Do bạn nhập hoặc chỉnh sửa; lưu riêng, không ghi đè dữ liệu gốc',ai:'AI tạo, chưa xác minh',kho:'Dữ liệu có sẵn trong app (hsk-vi.js), chưa xác định được nguồn gốc, chưa được xác minh. Chỉ dùng để bổ sung khi các nguồn có xuất xứ rõ ràng không có dữ liệu',hsk:'Danh sách HSK 3.0 (hsk-tutor.com)',topic:'Kho từ vựng theo chủ đề của app',note:'Sổ từ của bạn',ud:'Treebank UD Chinese-GSDSimp (CC BY-SA 4.0), nhãn gộp thô',ced:'CC-CEDICT (nguồn mở)',kk:'Wiktionary tiếng Trung qua Kaikki: nguồn mở, chưa xác minh',cow:'Chinese Open Wordnet 1.1: nguồn mở, chưa xác minh; ví dụ gắn với cả nhóm nghĩa (synset)',auto:'Ghép tự động từ danh sách HSK, CC-CEDICT và bảng âm cố định, cần kiểm tra',hv:'Thiều Chửu (CC0), ghép theo từng chữ'};
 /* Bảng ưu tiên (cao → thấp) và lý do; hiển thị trong mục "Nguồn dữ liệu" của từng từ. */
 const SRC_PRI=[
  ['Pinyin của từ','Người dùng › HSK 3.0 › Wiktionary','Pinyin người dùng sửa luôn được tôn trọng; danh sách HSK 3.0 là pinyin chuẩn của từ HSK; Wiktionary chỉ dùng khi hai nguồn trên thiếu.'],
  ['Từ loại','Người dùng › Wiktionary › UD','Wiktionary ghi từ loại theo từng mục từ; UD là nhãn gộp thô rút từ treebank nên đứng sau.'],
- ['Nghĩa tiếng Việt','Người dùng › Kho nội bộ › Kho chủ đề › Sổ từ','Chỉ các nguồn này có tiếng Việt. Wiktionary và COW không có nghĩa tiếng Việt và không được tự dịch.'],
+ ['Nghĩa tiếng Việt','Người dùng › Dữ liệu app (chưa rõ nguồn) › Kho chủ đề › Sổ từ','Nguồn có xuất xứ rõ ràng (Wiktionary, COW) không có tiếng Việt và không được tự dịch, nên đành dùng dữ liệu app và luôn gắn nhãn chưa rõ nguồn.'],
  ['Định nghĩa tiếng Trung','Người dùng/AI nhập › Wiktionary','Định nghĩa kiểu từ điển của Wiktionary rõ và đủ nghĩa; định nghĩa của COW là bản dịch chú giải WordNet, ngắn và có chỗ lệch nên không dùng thay định nghĩa từ điển.'],
  ['Nghĩa tiếng Anh','Người dùng/AI nhập › CC-CEDICT › Wiktionary','CC-CEDICT phủ gần như mọi từ HSK; Wiktionary chỉ có tiếng Anh ở một số ít nghĩa.'],
- ['Ví dụ (kèm pinyin và bản dịch)','Người dùng › Kho nội bộ › Wiktionary › COW','Kho nội bộ có đủ câu, pinyin và bản dịch tiếng Việt; Wiktionary chủ yếu trích văn cổ; ví dụ COW gắn với cả nhóm nghĩa. Pinyin tự ghép luôn ghi rõ.'],
+ ['Ví dụ (kèm pinyin và bản dịch)','Người dùng › Wiktionary › COW › Dữ liệu app (chưa rõ nguồn)','Nguồn có xuất xứ rõ ràng đứng trước; dữ liệu app chưa rõ nguồn chỉ bổ sung khi Wiktionary và COW không có ví dụ. Ví dụ COW gắn với cả nhóm nghĩa, pinyin tự ghép luôn ghi rõ.'],
  ['Đồng nghĩa, trái nghĩa, liên quan','Người dùng/AI nhập › Wiktionary › COW','Quan hệ theo từng mục từ của Wiktionary sát cách dùng hơn; COW dùng khi Wiktionary thiếu (nhóm nghĩa WordNet không đồng nghĩa hoàn toàn).'],
  ['Khái quát/cụ thể hơn, bộ phận, toàn thể','COW › Wiktionary','Quan hệ phân cấp là thế mạnh của WordNet; Wiktionary có rất ít.'],
  ['Cách dùng, cấu trúc ngữ pháp, kết hợp thường gặp','Người dùng/AI nhập','Không nguồn mở nào trong app có trường này.']];
@@ -6365,19 +6365,22 @@ function dvUnify(h,c,M){
  /* Không có nghĩa/ví dụ nào ở nguồn trên: dùng nghĩa của Wiktionary (định nghĩa tiếng Trung), gộp theo từ loại */
  if(!G.length&&kk.length){
   const by=new Map(),multi=new Set(kk.map(e=>e.py.join('/'))).size>1;
-  kk.forEach(e=>{const k=norm(e.pv);if(!by.has(k))by.set(k,{label:e.pv,zh:e.pt||'',key:k,lsrc:'kk',lref:{id:e.id,url:e.url},note:'',s:[],exs:[],en:[]});e.s.forEach(s=>by.get(k).s.push(kkSenseU(s,e,multi)))});
+  kk.forEach(e=>{const k=norm(e.pv);if(!by.has(k))by.set(k,{fromKk:1,label:e.pv,zh:e.pt||'',key:k,lsrc:'kk',lref:{id:e.id,url:e.url},note:'',s:[],exs:[],en:[]});e.s.forEach(s=>by.get(k).s.push(kkSenseU(s,e,multi)))});
   by.forEach(g=>G.push(g))}
  /* Bổ sung theo trường, từng nhóm từ loại */
  G.forEach(g=>{
   const match=e=>g.key===null||norm(e.pv)===g.key;
-  if(!g.s.some(s=>s.zhdef)&&g.lsrc!=='kk'){
-   const it=[];kk.filter(match).forEach(e=>e.s.forEach(s=>it.push({pv:g.key===null&&kk.length>1?e.pv:'',text:s.g.join(' › '),tags:[...(s.tg||[]),...(s.rt||[]),...(s.tp||[])],ref:{id:s.id,url:e.url}})));
+  if(!g.s.some(s=>s.zhdef)&&!g.fromKk){
+   const it=[];kk.filter(match).forEach(e=>e.s.forEach(s=>it.push({pv:g.key===null&&kk.length>1?e.pv:'',text:s.g.join(' › '),tags:[...(s.tg||[]),...(s.rt||[]),...(s.tp||[])],ref:{id:s.id,url:e.url},ex:(s.ex||[]).map(x=>({zh:x.zh,py:x.py||'',trn:x.tr||'',refTxt:x.ref||'',src:'kk',ref:{id:s.id,url:e.url}}))})));
    if(it.length)g.zh2=it}
-  if(!g.s.some(s=>(s.ex||[]).length)&&!g.exs.length){
-   const ek=[];kk.filter(match).forEach(e=>e.s.forEach(s=>(s.ex||[]).forEach(x=>{if(!ek.some(y=>y.zh===x.zh))ek.push({zh:x.zh,py:x.py||'',trn:x.tr||'',refTxt:x.ref||'',src:'kk',ref:{id:s.id,url:e.url}})})));
-   if(ek.length)g.exs=ek;
-   else{const ce=[];cw.filter(x=>g.key===null||x.pos===g.zh||norm(POSV[x.pos])===g.key).forEach(x=>(x.ex||[]).forEach(z=>{if(!ce.some(y=>y.zh===z)){let py='';try{py=autoPy(z)}catch(e){}ce.push({zh:z,py,pa:1,src:'cow',ref:{id:x.id}})}}));
-    if(ce.length)g.exs=ce.map(x=>x)}}
+  /* Ví dụ: nguồn có xuất xứ rõ ràng (Wiktionary, COW) trước; dữ liệu app chưa rõ nguồn chỉ giữ khi hai nguồn đó không có ví dụ */
+  if(!g.fromKk){
+   const all=[...g.s.flatMap(s=>s.ex||[]),...(g.exs||[])],onlyApp=all.every(x=>x.src==='kho'||!x.src);
+   if(onlyApp){
+    const kkHas=g.zh2&&g.zh2.some(i=>i.ex.length);
+    if(kkHas){g.s.forEach(s=>{s.ex=[]});g.exs=[]}
+    else{const ce=[];cw.filter(x=>g.key===null||x.pos===g.zh||norm(POSV[x.pos])===g.key).forEach(x=>(x.ex||[]).forEach(z=>{if(!ce.some(y=>y.zh===z)){let py='';try{py=autoPy(z)}catch(e){}ce.push({zh:z,py,pa:1,src:'cow',ref:{id:x.id}})}}));
+     if(ce.length){g.s.forEach(s=>{s.ex=[]});g.exs=ce}}}}
  });
  /* Nghĩa tiếng Anh: một lần cho cả từ (CC-CEDICT không có từ loại) */
  if(G.length&&!G.some(g=>g.s.some(s=>s.en)||(g.en&&g.en.length))){
@@ -6411,9 +6414,9 @@ function dvSense2(s,j,c){
 const dvMore=(L,n,fn,lab)=>L.length>n?L.slice(0,n).map(fn).join('')+`<details class="dvsrc"><summary>Xem thêm ${L.length-n} ${lab}</summary>${L.slice(n).map(fn).join('')}</details>`:L.map(fn).join('');
 function dvGroups2(U,c){
  return U.G.map(g=>{
-  const n=g.s.length,lim=g.lsrc==='kk'&&n>6?6:n;
+  const n=g.s.length,lim=g.fromKk&&n>6?6:n;
   const list=n?`<ol class="dvsl2">${g.s.slice(0,lim).map((s,j)=>dvSense2(s,j,c)).join('')}</ol>${n>lim?`<details class="dvsrc"><summary>Xem thêm ${n-lim} nghĩa</summary><ol class="dvsl2" start="${lim+1}">${g.s.slice(lim).map((s,j)=>dvSense2(s,j+lim,c)).join('')}</ol></details>`:''}`:'';
-  const z2=g.zh2&&g.zh2.length?`<div class="dvsl"><span class="dvk">Định nghĩa tiếng Trung:</span> ${dvChip('kk',g.zh2[0].ref)}</div>`+`<ol class="dvsl2">${g.zh2.slice(0,6).map((x,j)=>`<li class="dvs"><span class="dvn">${j+1}</span><div class="dvsb"><div class="dvsl zh">${x.pv?`<span class="st">${esc(x.pv)}</span> `:''}${esc(x.text)}</div>${x.tags.length?`<div class="dvsl">${x.tags.map(t=>`<span class="st">${esc(t)}</span>`).join(' ')}</div>`:''}</div></li>`).join('')}</ol>${g.zh2.length>6?`<details class="dvsrc"><summary>Xem thêm ${g.zh2.length-6} nghĩa</summary><ol class="dvsl2" start="7">${g.zh2.slice(6).map((x,j)=>`<li class="dvs"><span class="dvn">${j+7}</span><div class="dvsb"><div class="dvsl zh">${x.pv?`<span class="st">${esc(x.pv)}</span> `:''}${esc(x.text)}</div></div></li>`).join('')}</ol></details>`:''}`:'';
+  const z2=g.zh2&&g.zh2.length?`<div class="dvsl"><span class="dvk">Định nghĩa tiếng Trung:</span> ${dvChip('kk',g.zh2[0].ref)}</div>`+`<ol class="dvsl2">${g.zh2.slice(0,6).map((x,j)=>`<li class="dvs"><span class="dvn">${j+1}</span><div class="dvsb"><div class="dvsl zh">${x.pv?`<span class="st">${esc(x.pv)}</span> `:''}${esc(x.text)}</div>${x.tags.length?`<div class="dvsl">${x.tags.map(t=>`<span class="st">${esc(t)}</span>`).join(' ')}</div>`:''}${dvEx(x.ex,c)}</div></li>`).join('')}</ol>${g.zh2.length>6?`<details class="dvsrc"><summary>Xem thêm ${g.zh2.length-6} nghĩa</summary><ol class="dvsl2" start="7">${g.zh2.slice(6).map((x,j)=>`<li class="dvs"><span class="dvn">${j+7}</span><div class="dvsb"><div class="dvsl zh">${x.pv?`<span class="st">${esc(x.pv)}</span> `:''}${esc(x.text)}</div>${dvEx(x.ex,c)}</div></li>`).join('')}</ol></details>`:''}`:'';
   const en=g.en&&g.en.length?`<div class="dvsl"><span class="dvk">Nghĩa tiếng Anh:</span> ${esc(g.en.join('; '))} ${dvChip(g.enSrc)}</div>`:'';
   const ex=g.exs&&g.exs.length?`<div class="dvsl"><span class="dvk">${n>1&&g.lsrc!=='kk'?'Ví dụ chung của từ:':'Ví dụ:'}</span></div>${dvMore(g.exs,4,e=>dvEx([e],c),'ví dụ')}`:'';
   return `<details class="dvg" open><summary><span class="dvgt">${esc(g.label)}</span>${g.zh?`<span class="dvgz zh">${esc(g.zh)}</span>`:''}${dvChip(g.lsrc,g.lref)}<span class="dvgc">${n} nghĩa</span>${g.note?`<span class="dvgn">${esc(g.note)}</span>`:''}</summary><div class="dvgb">${list}${z2}${en}${ex}</div></details>`}).join('')}
