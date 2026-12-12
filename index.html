@@ -5390,8 +5390,7 @@ function vExtraHTML(h){const D=(window.HSK_D||{})[h];if(!D||!D[2])return '';
  const ents=D[2].filter(e=>e&&e[0]===h);
  const gl=[...new Set(ents.flatMap(e=>e[2]||[]).filter(Boolean))],cl=[...new Set(ents.flatMap(e=>e[3]||[]).filter(Boolean))];
  let o='';
- if(gl.length)o+=`<div class="vdr"><span class="k">Tiếng Anh</span><span>${gl.map(esc).join('; ')}${tierTag('Nguồn: complete-hsk-vocabulary (MIT), CC-CEDICT · chưa dịch sang tiếng Việt')}</span></div>`;
- if(cl.length)o+=`<div class="vdr"><span class="k">Lượng từ</span><span class="dchips">${cl.map(c=>`<span class="zh">${esc(c)}</span>`).join('')}${tierTag('Nguồn: complete-hsk-vocabulary (MIT)')}</span></div>`;
+ if(cl.length)o+=`<div class="vdr"><span class="k">Lượng từ</span><span class="dchips">${cl.map(c=>`<span class="zh">${esc(c)}</span>`).join('')}${tierTag('Nguồn mở')}</span></div>`;
  return o}
 function vExtraFill(h,tried){if(!window.HSK_D||!window.CAU_POS_UD){if(!tried)loadDetail(()=>{if(VS.sel===h)vExtraFill(h,true)});if(!window.HSK_D)return}
  if(VS.sel!==h)return;
@@ -5541,21 +5540,45 @@ const cwNew=()=>Object.values(CW.words).filter(w=>w.kind==='new');
    - còn lại (cùng thời điểm nhưng khác nhau): xung đột, giữ bản trên máy. */
 const CW_META=new Set(['id','added','updated','edited','src','auto','kind']);
 function cwFilled(r){return new Set(Object.keys(r||{}).filter(k=>!CW_META.has(k)&&dHas(r[k])))}
+const DM_META=new Set(['id','src','pa','added','updated','edited','kind','auto']);
+const dmE=x=>x==null||x===''||(Array.isArray(x)&&!x.length)||(typeof x==='object'&&!Array.isArray(x)&&!Object.keys(x).length);
+const dmSame=(l,b)=>{if(l&&b&&typeof l==='object'&&typeof b==='object'){if(l.id&&b.id&&l.id===b.id)return true;if(l.t&&b.t&&!l.vi&&!b.vi)return l.t===b.t;const k=o=>String(o.zh||o.title||o.vi||'');return k(l)!==''&&k(l)===k(b)}return l===b};
+/* Gộp một giá trị: pref = 'B' (bản sao lưu mới hơn: thay giá trị khác), 'L' (bản trên máy mới hơn: giữ), 'C' (không rõ: báo xung đột). Trường trống được điền; không bao giờ xóa dữ liệu của máy. */
+function dmMerge(L,B,pref){
+ if(dmE(B))return {v:L,conf:false,chg:false};
+ if(dmE(L))return {v:B,conf:false,chg:true};
+ if(Array.isArray(L)&&Array.isArray(B)){
+  const out=L.slice();let conf=false,chg=false;
+  for(const b of B){const i=out.findIndex(l=>dmSame(l,b));
+   if(i<0){out.push(b);chg=true}
+   else{const m=dmMerge(out[i],b,pref);out[i]=m.v;conf=conf||m.conf;chg=chg||m.chg}}
+  return {v:out,conf,chg}}
+ if(L&&B&&typeof L==='object'&&typeof B==='object'&&!Array.isArray(L)&&!Array.isArray(B)){
+  const out=Object.assign({},L);let conf=false,chg=false;
+  for(const k of Object.keys(B)){if(DM_META.has(k))continue;const m=dmMerge(L[k],B[k],pref);out[k]=m.v;conf=conf||m.conf;chg=chg||m.chg}
+  return {v:out,conf,chg}}
+ if(JSON.stringify(L)===JSON.stringify(B))return {v:L,conf:false,chg:false};
+ if(pref==='B')return {v:B,conf:false,chg:true};
+ if(pref==='L')return {v:L,conf:false,chg:false};
+ return {v:L,conf:true,chg:false};
+}
 function cwMerge(loc,bak){
  if(!loc)return {act:'add',rec:bak};
- const lf=cwFilled(loc),bf=cwFilled(bak);
- const noId=v=>Array.isArray(v)?v.map(noId):(v&&typeof v==='object'?Object.fromEntries(Object.entries(v).filter(([k])=>k!=='id').map(([k,x])=>[k,noId(x)])):v);
- if(lf.size===bf.size&&[...lf].every(k=>bf.has(k)&&JSON.stringify(noId(loc[k]))===JSON.stringify(noId(bak[k]))))return {act:'same'};
- if(![...lf].every(k=>bf.has(k)))return {act:'conflict'};
  const la=+loc.added||0,ba=+bak.added||0,added=la&&ba?Math.min(la,ba):(la||ba);
  const lu=+loc.updated||0,bu=+bak.updated||0;
- if(!lu||!bu)return {act:'conflict'};
- if(bu>lu)return {act:'take',rec:Object.assign({},bak,{id:loc.id||bak.id,added,kind:loc.kind||bak.kind})};
- if(bu===lu)return {act:'conflict'};
- const extra=[...bf].filter(k=>!lf.has(k));
- if(!extra.length)return {act:'keep'};
+ const pref=!lu||!bu||bu===lu?'C':bu>lu?'B':'L';
  const rec=Object.assign({},loc);rec.src=Object.assign({},loc.src||{});
- extra.forEach(k=>{rec[k]=bak[k];if(bak.src&&bak.src[k])rec.src[k]=bak.src[k]});
+ let conf=false,chg=false;
+ for(const k of Object.keys(bak)){
+  if(CW_META.has(k))continue;
+  const m=dmMerge(loc[k],bak[k],pref);
+  conf=conf||m.conf;chg=chg||m.chg;
+  if(m.chg){rec[k]=m.v;if(bak.src&&bak.src[k]&&(dmE(loc[k])||pref==='B'))rec.src[k]=bak.src[k]}
+ }
+ if(conf)return {act:'conflict'};
+ if(!chg)return {act:'same'};
+ rec.added=added||rec.added;
+ rec.updated=Math.max(lu,bu)||rec.updated;
  return {act:'fill',rec};
 }
 /* --- CC-CEDICT --- */
@@ -5848,13 +5871,13 @@ function tierOf(s){if(!s)return null;
  if(/Ghép|Tự ghép/.test(s))return{k:'unk',t:'Tự ghép, cần kiểm tra'};
  if(/AI/.test(s))return{k:'ai',t:'AI tạo, chưa xác minh'};
  if(/Kho chủ đề/.test(s))return{k:'ai',t:'AI tạo, chưa xác minh (kho chủ đề)'};
- if(/Kho nội bộ|Sổ từ|Từ tự thêm/.test(s))return{k:'int',t:'Kho nội bộ, chưa rõ nguồn'};
+ if(/Kho nội bộ|Sổ từ|Từ tự thêm/.test(s))return{k:'int',t:'Chưa xác minh'};
  /* phân biệt: nguồn từ điển (CC-CEDICT) | nguồn dữ liệu từ vựng (complete-hsk-vocabulary) | danh sách HSK (không mặc định là từ điển) */
- if(/UD Chinese-GSDSimp/.test(s))return{k:'data',t:'Từ loại: UD Chinese-GSDSimp (CC BY-SA 4.0); dấu † = bảng Hanzi AI tự soạn, chưa đối chiếu nguồn'};
- if(/complete-hsk-vocabulary/.test(s))return{k:'data',t:'Dữ liệu từ vựng: complete-hsk-vocabulary (MIT), CC-CEDICT'};
- if(/Danh sách HSK/.test(s))return{k:'list',t:'Danh sách HSK 3.0 (hsk-tutor.com); nguồn riêng của pinyin chưa xác định'};
+ if(/UD Chinese-GSDSimp/.test(s))return{k:'data',t:'Từ loại: nguồn mở'};
+ if(/complete-hsk-vocabulary/.test(s))return{k:'data',t:'Nguồn mở'};
+ if(/Danh sách HSK/.test(s))return{k:'list',t:'HSK 3.0'};
  if(/CC-CEDICT/.test(s))return{k:'dict',t:'Nguồn từ điển: CC-CEDICT'};
- return{k:'unk',t:'Chưa xác định nguồn'}}
+ return{k:'unk',t:'Chưa xác minh'}}
 function tierTag(s){const r=tierOf(s);return r?`<span class="tier t-${r.k}" title="${esc(s)}">${esc(r.t)}</span>`:''}
 const srcTag=s=>tierTag(s);
 function awField(it,k,label,big){const d=it.d,v=k==='ex0zh'?(d.ex[0]||{}).zh:k==='ex0py'?(d.ex[0]||{}).py:k==='ex0vi'?(d.ex[0]||{}).vi:d[k];const sk=k.startsWith('ex0')?(k==='ex0py'?'expy':'ex'):k;
@@ -6113,7 +6136,7 @@ function cDetailHTML(h){const c=curInfo(h),w=S.words.find(z=>z.h===h),src=k=>tie
  const sens=c.sen||[];if(sens.length){lg+=`<div class="vdr col"><span class="k">Nghĩa khác (${sens.length})${src('sen')}</span>${sens.map(x=>`<div class="vex">${x.vi?`<div><b>${esc(x.vi)}</b></div>`:''}${x.zh?`<div class="zh">${esc(x.zh)}</div>`:''}${x.py?`<div class="p">${esc(x.py)}</div>`:''}${x.evi?`<div>${esc(x.evi)}</div>`:''}</div>`).join('')}</div>`}
  if(c.en)lg+=`<div class="vdr"><span class="k">Nghĩa tiếng Anh</span><span class="c" style="text-align:left">${esc(c.en)}${src('en')}</span></div>`;
  lg+=`<div class="vdr col"><span class="k">Ví dụ và bản dịch${(c.ex||[]).length?src('ex'):''}</span>${(c.ex||[]).slice(0,3).map(e=>`<div class="vex"><div class="zh">${esc(e.zh)} <button class="ic sm" data-s="${esc(e.zh)}" aria-label="Nghe câu ví dụ" title="Nghe">🔊</button></div><div class="p">${esc(e.py||'')}${e.py?tierTag(c.src.expy||c.src.ex||'?'):''}</div><div>${esc(e.vi||'')}</div></div>`).join('')||'<span class="c">Chưa có dữ liệu.</span>'}</div>`;
- {const dh=dictDetailHTML(c);o+=(c.dict&&dHasSense(c.dict))?dh+`<details class="vdr col dleg"><summary class="k">Nghĩa, từ loại, ví dụ tóm tắt (dữ liệu từ kho hoặc nhập nhanh)</summary>${lg}</details>`:lg+dh}
+ {const dh=dictDetailHTML(c);o+=(c.dict&&dHasSense(c.dict))?dh+`<details class="vdr col dleg"><summary class="k">Tóm tắt nhanh</summary>${lg}</details>`:lg+dh}
  if(c.topic)o+=`<div class="vdr"><span class="k">Chủ đề</span><span>${esc(c.topic)}${src('topic')}</span></div>`;
  /* mọi ghi chú mặc định đóng: có thể do AI soạn (kể cả ghi chú kho chủ đề và ghi chú lưu từ trước), không phải kiến thức từ điển */
  if(c.note)o+=`<details class="vdr col"><summary class="k">Ghi chú${src('note')} <span class="c">(có thể do AI soạn, có thể có sai sót)</span></summary><span>${esc(c.note)}</span></details>`;
