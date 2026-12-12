@@ -6419,7 +6419,15 @@ function dvGroups2(U,c){
   const z2=g.zh2&&g.zh2.length?`<div class="dvsl"><span class="dvk">Định nghĩa tiếng Trung:</span> ${dvChip('kk',g.zh2[0].ref)}</div>`+`<ol class="dvsl2">${g.zh2.slice(0,6).map((x,j)=>`<li class="dvs"><span class="dvn">${j+1}</span><div class="dvsb"><div class="dvsl zh">${x.pv?`<span class="st">${esc(x.pv)}</span> `:''}${esc(x.text)}</div>${x.tags.length?`<div class="dvsl">${x.tags.map(t=>`<span class="st">${esc(t)}</span>`).join(' ')}</div>`:''}${dvEx(x.ex,c)}</div></li>`).join('')}</ol>${g.zh2.length>6?`<details class="dvsrc"><summary>Xem thêm ${g.zh2.length-6} nghĩa</summary><ol class="dvsl2" start="7">${g.zh2.slice(6).map((x,j)=>`<li class="dvs"><span class="dvn">${j+7}</span><div class="dvsb"><div class="dvsl zh">${x.pv?`<span class="st">${esc(x.pv)}</span> `:''}${esc(x.text)}</div>${dvEx(x.ex,c)}</div></li>`).join('')}</ol></details>`:''}`:'';
   const en=g.en&&g.en.length?`<div class="dvsl"><span class="dvk">Nghĩa tiếng Anh:</span> ${esc(g.en.join('; '))} ${dvChip(g.enSrc)}</div>`:'';
   const ex=g.exs&&g.exs.length?`<div class="dvsl"><span class="dvk">${n>1&&g.lsrc!=='kk'?'Ví dụ chung của từ:':'Ví dụ:'}</span></div>${dvMore(g.exs,4,e=>dvEx([e],c),'ví dụ')}`:'';
-  return `<details class="dvg" open><summary><span class="dvgt">${esc(g.label)}</span>${g.zh?`<span class="dvgz zh">${esc(g.zh)}</span>`:''}${dvChip(g.lsrc,g.lref)}<span class="dvgc">${n} nghĩa</span>${g.note?`<span class="dvgn">${esc(g.note)}</span>`:''}</summary><div class="dvgb">${list}${z2}${en}${ex}</div></details>`}).join('')}
+  /* Phương án A: có định nghĩa Wiktionary thì đó là khung nghĩa chính (kèm ví dụ đúng nghĩa); nghĩa Việt của dữ liệu app là một dòng riêng, không ghép từng nghĩa */
+  let viLine='',cnt=n+' nghĩa',body=list+z2+en+ex;
+  if(g.zh2&&g.zh2.length&&n){
+   const by=new Map();g.s.forEach(x=>{if(!x.vi)return;const k=x.src||'';if(!by.has(k))by.set(k,[]);by.get(k).push(x.vi)});
+   viLine=[...by].map(([k,L])=>`<div class="dvsl"><span class="dvk">Nghĩa tiếng Việt:</span> <span class="dvvi2">${esc(L.join('; '))}</span> ${dvChip(k)}</div>`).join('');
+   const lo=g.s.flatMap(x=>x.ex||[]);
+   cnt=g.zh2.length+' nghĩa';
+   body=viLine+(lo.length?`<div class="dvsl"><span class="dvk">Ví dụ:</span></div>${dvEx(lo,c)}`:'')+z2+en+ex}
+  return `<details class="dvg" open><summary><span class="dvgt">${esc(g.label)}</span>${g.zh?`<span class="dvgz zh">${esc(g.zh)}</span>`:''}${dvChip(g.lsrc,g.lref)}<span class="dvgc">${cnt}</span>${g.note?`<span class="dvgn">${esc(g.note)}</span>`:''}</summary><div class="dvgb">${body}</div></details>`}).join('')}
 function dvRels2(U,c){
  const rows=U.rows.map(r=>`<div class="dvsl"><span class="dvk">${r.lab}</span> <span class="dvchips zh">${r.items.slice(0,12).map(x=>`<span${x.tip?` title="${esc(x.tip)}"`:''}>${esc(x.w)}${x.py?` <small class="c">${esc(x.py)}</small>`:''}</span>`).join('')}</span>${r.items.length>12?` <span class="c">+${r.items.length-12}</span>`:''} ${dvChip(r.src,r.ref)}</div>`).join('');
  return rows?`<details class="dvg" open><summary><span class="dvgt">Đồng nghĩa, trái nghĩa và từ liên quan</span></summary><div class="dvgb">${rows}</div></details>`:''}
