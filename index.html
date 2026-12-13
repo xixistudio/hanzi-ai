@@ -8148,9 +8148,9 @@ function loadCau(cb){
   if(window.CAU&&window.CAU.mount)return cb();
   if(loading){loading.push(cb);return}
   loading=[cb];
-  const css=document.createElement('link');css.rel='stylesheet';css.href='cau/cau.css';document.head.appendChild(css);
+  const css=document.createElement('link');css.rel='stylesheet';css.href='cau/cau.css?v=20261213';document.head.appendChild(css);
   const fail=()=>{host().innerHTML='<div class="card"><p class="no">Không tải được module Phân tích cấu trúc câu. Hãy tải lại trang.</p></div>';loading=null};
-  const files=['cau/cau-lessons.js','cau/cau-content.js','cau/cau-annot.js','cau/cau-pos-ud.js','cau/cau-pos-closed.js','cau/cau-parser.js','cau/cau-module.js'];
+  const files=['cau/cau-lessons.js?v=20261213','cau/cau-content.js?v=20261213','cau/cau-annot.js?v=20261213','cau/cau-pos-ud.js?v=20261213','cau/cau-pos-closed.js?v=20261213','cau/cau-parser.js?v=20261213','cau/cau-module.js?v=20261213'];
   const next=i=>{if(i>=files.length){const q=loading;loading=null;q.forEach(f=>f());return}
     const s=document.createElement('script');s.src=files[i];s.onerror=fail;s.onload=()=>next(i+1);document.head.appendChild(s)};
   next(0);
