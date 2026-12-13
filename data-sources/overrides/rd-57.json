@@ -1,9 +1,6 @@
 {
  "_note": "Hiệu chỉnh cách đọc cho 57 từ đa âm chỉ khác thanh nhẹ/biến điệu (đợt 13/12/2026). Chỉ đổi S.rd của nghĩa đã có, không xoá nghĩa/ví dụ/pinyin; cách đọc cũ lưu ở rdKk (rv:'rr') hoặc rdCow (rv:'fix'). build-syn.js đọc file này ở bước H.",
  "merge": {
-  "起来": {
-   "qi lai": "qǐ lai"
-  },
   "出来": {
    "chu lai": "chū lái"
   },
@@ -15,19 +12,35 @@
   },
   "跟前": {
    "gēn qian": "gēn qián"
+  },
+  "好处": {
+   "hǎo chǔ": "hǎochǔ",
+   "hǎo chu": "hǎochu"
+  },
+  "地方": {
+   "dì fāng": "dìfāng",
+   "dì fang": "dìfang"
+  },
+  "言语": {
+   "yán yǔ": "yányǔ",
+   "yán yu": "yányu"
+  },
+  "得罪": {
+   "dé zuì": "dézuì",
+   "dé zui": "dézuì"
   }
  },
  "merge_why": "Biến thể đọc nhẹ/khác vùng của cùng một từ (bổ ngữ xu hướng đọc nhẹ; jǐliáng/jǐliang và gēnqián/gēnqian cùng nghĩa, CC-CEDICT ghi Đài Loan đọc khác). Gộp về cách đọc đầu tiên của từ.",
  "sense": {
   "kaikki-zh:好處:noun:1#s0": {
    "from": "hǎochù",
-   "to": "hǎo chu",
+   "to": "hǎochu",
    "rv": "rr",
    "ev": "CC-CEDICT: hǎo chu 'benefit' ghi 'also pr. [hǎo chù]' → hǎochù là biến thể cùng nghĩa 'lợi ích'"
   },
   "kaikki-zh:好處:noun:1#s1": {
    "from": "hǎochù",
-   "to": "hǎo chu",
+   "to": "hǎochu",
    "rv": "rr",
    "ev": "như trên (益處；恩惠 = lợi ích)"
   },
@@ -60,6 +73,114 @@
    "to": "dǎ",
    "rv": "fix",
    "ev": "nghĩa 'cú đánh bóng'; dá chỉ là 'tá (12)'"
+  },
+  "起来@ced:qǐ lai:1:#1": {
+   "from": "qǐ lai",
+   "to": "qǐlái",
+   "rv": "rr",
+   "ev": "nhóm nghĩa động từ của mục CC-CEDICT có ghi 'also pr. [qǐ lái]'"
+  },
+  "起来@ced:qǐ lai:1:#2": {
+   "from": "qǐ lai",
+   "to": "qǐlái",
+   "rv": "rr",
+   "ev": "nhóm nghĩa động từ của mục CC-CEDICT có ghi 'also pr. [qǐ lái]'"
+  },
+  "起来@ced:qǐ lai:1:#3": {
+   "from": "qǐ lai",
+   "to": "qǐlái",
+   "rv": "rr",
+   "ev": "nhóm nghĩa động từ của mục CC-CEDICT có ghi 'also pr. [qǐ lái]'"
+  },
+  "起来@ced:qi lai:2:#1": {
+   "from": "qi lai",
+   "to": "qǐlai",
+   "rv": "rr",
+   "ev": "nhóm bổ ngữ; CC-CEDICT ghi 'also pr. [qǐ lai]'; qi5 là dạng mất thanh 3 của âm tiết đầu"
+  },
+  "起来@ced:qi lai:2:#2": {
+   "from": "qi lai",
+   "to": "qǐlai",
+   "rv": "rr",
+   "ev": "nhóm bổ ngữ; CC-CEDICT ghi 'also pr. [qǐ lai]'; qi5 là dạng mất thanh 3 của âm tiết đầu"
+  },
+  "起来@ced:qi lai:2:#3": {
+   "from": "qi lai",
+   "to": "qǐlai",
+   "rv": "rr",
+   "ev": "nhóm bổ ngữ; CC-CEDICT ghi 'also pr. [qǐ lai]'; qi5 là dạng mất thanh 3 của âm tiết đầu"
+  },
+  "起来@ced:qi lai:2:#4": {
+   "from": "qi lai",
+   "to": "qǐlai",
+   "rv": "rr",
+   "ev": "nhóm bổ ngữ; CC-CEDICT ghi 'also pr. [qǐ lai]'; qi5 là dạng mất thanh 3 của âm tiết đầu"
+  },
+  "起来@ced:qi lai:2:#5": {
+   "from": "qi lai",
+   "to": "qǐlai",
+   "rv": "rr",
+   "ev": "nhóm bổ ngữ; CC-CEDICT ghi 'also pr. [qǐ lai]'; qi5 là dạng mất thanh 3 của âm tiết đầu"
+  },
+  "cow-01983264-v-w28559": {
+   "from": "qǐ lai",
+   "to": "qǐlái",
+   "rv": "fix",
+   "ev": "COW 'đứng dậy bằng chân' = nhóm nghĩa động từ"
+  },
+  "kaikki-zh:起來:verb:1#s0": {
+   "from": "qǐlai",
+   "to": "qǐlái",
+   "rv": "rr",
+   "ev": "Wiktionary: 站立/起床/起义 = nhóm nghĩa động từ"
+  },
+  "kaikki-zh:起來:verb:1#s1": {
+   "from": "qǐlai",
+   "to": "qǐlái",
+   "rv": "rr",
+   "ev": "Wiktionary: 站立/起床/起义 = nhóm nghĩa động từ"
+  },
+  "kaikki-zh:起來:verb:1#s2": {
+   "from": "qǐlai",
+   "to": "qǐlái",
+   "rv": "rr",
+   "ev": "Wiktionary: 站立/起床/起义 = nhóm nghĩa động từ"
+  },
+  "kaikki-zh:言語:verb:1#s1": {
+   "from": "yányu / yányǔ / yuányi / niányu",
+   "to": "yányu",
+   "rv": "rr",
+   "ev": "汉典 (国语辞典): 禀告 và 发言 đọc yán yu; Wiktionary tiếng Anh: yányu là động từ khẩu ngữ 'nói'"
+  },
+  "kaikki-zh:地方:noun:1#s4": {
+   "from": "dìfang / dìfāng / dìfangr",
+   "to": "dìfāng",
+   "rv": "ex",
+   "ev": "zh.wiktionary: 舊時的里甲長、地保 nằm dưới cách đọc dìfāng"
   }
- }
+ },
+ "readings": {
+  "起来": {
+   "qǐ lai": "qǐlái",
+   "qi lai": "qǐlai"
+  },
+  "好处": {
+   "hǎo chǔ": "hǎochǔ",
+   "hǎo chu": "hǎochu"
+  },
+  "地方": {
+   "dì fāng": "dìfāng",
+   "dì fang": "dìfang"
+  },
+  "言语": {
+   "yán yǔ": "yányǔ",
+   "yán yu": "yányu"
+  },
+  "得罪": {
+   "dé zuì": "dézuì",
+   "dé zui": "dézuì"
+  }
+ },
+ "readings_why": "起来: CC-CEDICT/hsk-data ghi 'qǐ lai' và 'qi lai' (qi5) có khoảng trắng; viết liền các âm tiết và giữ HAI cách đọc: qǐlái (động từ: đứng dậy/thức dậy/nổi dậy; CC-CEDICT ghi 'also pr. [qǐ lái]') và qǐlai (bổ ngữ sau động từ; CC-CEDICT ghi 'also pr. [qǐ lai]', Wiktionary 'qǐlai'). 'qi lai' (mất thanh 3 của qǐ) bị bỏ. Chỉ áp dụng cho 起来; động từ ly hợp không bị đụng tới.",
+ "readings_why4": "Đợt 4 từ (好处/地方/言语/得罪): viết liền âm tiết. 得罪: 'dé zui' chỉ là dạng đọc nhẹ của dézuì (汉典 chỉ ghi dé zuì) → một cách đọc dézuì. 好处: hǎochu (chính) + hǎochǔ (CC-CEDICT và Wiktionary đều ghi 'dễ chung sống'); hǎochù là biến thể của hǎochu. 地方 và 言语 giữ hai cách đọc."
 }
