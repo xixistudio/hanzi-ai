@@ -617,7 +617,7 @@ function bind(){
 function mount(host){
   st.host=host;
   if(!host.querySelector('#cauArea')){
-    host.innerHTML=`<div class="cau-wrap"><div class="cau-area-tabs" role="tablist"><button role="tab" data-a="lesson">Bài học</button><button role="tab" data-a="ana">Phân tích câu</button></div><div id="cauArea"></div></div>`;
+    host.innerHTML=`<div class="cau-wrap"><div class="cau-area-tabs" role="tablist"><button role="tab" data-a="lesson">Lý thuyết</button><button role="tab" data-a="ana">Phân tích</button></div><div id="cauArea"></div></div>`;
   }
   host.hidden=false;
   paint();
