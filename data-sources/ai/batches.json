@@ -1,0 +1,34 @@
+{
+ "20261213024205-rd": {
+  "kind": "rd",
+  "model": "Claude Sonnet 5.5 (Anthropic)",
+  "at": "2026-12-13T02:42:05.848Z",
+  "file": "rd_b1_imp.tsv",
+  "inputHash": "1sfefp2",
+  "ok": 304,
+  "rejected": {
+   "không-thuộc-cách-đọc-Wiktionary": 1
+  },
+  "toneWarn": 0
+ },
+ "20261213053735-pos": {
+  "kind": "pos",
+  "model": "Claude Sonnet 5.5 (Anthropic)",
+  "at": "2026-12-13T05:37:35.582Z",
+  "file": "imp.tsv",
+  "inputHash": "eevl6g",
+  "ok": 1926,
+  "rejected": {},
+  "toneWarn": 0
+ },
+ "20261213131738-pos": {
+  "kind": "pos",
+  "model": "Claude Sonnet 5.5 (Anthropic) · phiên làm việc 2026-12-13",
+  "at": "2026-12-13T13:17:38.620Z",
+  "file": "pos_hsk13.tsv",
+  "inputHash": "vy2lxc",
+  "ok": 281,
+  "rejected": {},
+  "toneWarn": 0
+ }
+}

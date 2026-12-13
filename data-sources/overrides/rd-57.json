@@ -1,0 +1,65 @@
+{
+ "_note": "Hiệu chỉnh cách đọc cho 57 từ đa âm chỉ khác thanh nhẹ/biến điệu (đợt 13/12/2026). Chỉ đổi S.rd của nghĩa đã có, không xoá nghĩa/ví dụ/pinyin; cách đọc cũ lưu ở rdKk (rv:'rr') hoặc rdCow (rv:'fix'). build-syn.js đọc file này ở bước H.",
+ "merge": {
+  "起来": {
+   "qi lai": "qǐ lai"
+  },
+  "出来": {
+   "chu lai": "chū lái"
+  },
+  "过来": {
+   "guò lai": "guò lái"
+  },
+  "脊梁": {
+   "jǐ liang": "jǐ liáng"
+  },
+  "跟前": {
+   "gēn qian": "gēn qián"
+  }
+ },
+ "merge_why": "Biến thể đọc nhẹ/khác vùng của cùng một từ (bổ ngữ xu hướng đọc nhẹ; jǐliáng/jǐliang và gēnqián/gēnqian cùng nghĩa, CC-CEDICT ghi Đài Loan đọc khác). Gộp về cách đọc đầu tiên của từ.",
+ "sense": {
+  "kaikki-zh:好處:noun:1#s0": {
+   "from": "hǎochù",
+   "to": "hǎo chu",
+   "rv": "rr",
+   "ev": "CC-CEDICT: hǎo chu 'benefit' ghi 'also pr. [hǎo chù]' → hǎochù là biến thể cùng nghĩa 'lợi ích'"
+  },
+  "kaikki-zh:好處:noun:1#s1": {
+   "from": "hǎochù",
+   "to": "hǎo chu",
+   "rv": "rr",
+   "ev": "như trên (益處；恩惠 = lợi ích)"
+  },
+  "cow-02129165-n-w21774": {
+   "from": "shī zǐ",
+   "to": "shī zi",
+   "rv": "fix",
+   "ev": "COW 'sư tử' (con vật) bị gắn cách đọc tên riêng Shī zǐ (Leo/Shizi); CC-CEDICT 'lion' = shī zi; Wiktionary 獅子 = shīzi"
+  },
+  "cow-10780632-n-w57480": {
+   "from": "qī zǐ",
+   "to": "qī zi",
+   "rv": "fix",
+   "ev": "COW 'vợ' (người phụ nữ đã kết hôn); CC-CEDICT: qī zi = wife, qī zǐ = vợ con"
+  },
+  "cow-00134780-n-w38069": {
+   "from": "dá",
+   "to": "dǎ",
+   "rv": "fix",
+   "ev": "nghĩa 'đấm/đánh mạnh'; dá chỉ là 'tá (12)' theo CC-CEDICT"
+  },
+  "cow-01173038-n-w38069": {
+   "from": "dá",
+   "to": "dǎ",
+   "rv": "fix",
+   "ev": "nghĩa 'đánh bằng nắm đấm/vũ khí'; dá chỉ là 'tá (12)'"
+  },
+  "cow-00565302-n-w38069": {
+   "from": "dá",
+   "to": "dǎ",
+   "rv": "fix",
+   "ev": "nghĩa 'cú đánh bóng'; dá chỉ là 'tá (12)'"
+  }
+ }
+}
