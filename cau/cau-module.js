@@ -458,39 +458,69 @@ function renderAna(){
   if(a&&!st.pending){
     const res=a.parse;
     const [cl,cn]=res.status==='fragment'?['trung bình (cho cụm này)','Đây là '+res.fragment+', không có vị ngữ, nên công cụ không coi là câu hoàn chỉnh. Mức tin cậy chỉ nói về cấu trúc của cụm.']:res.status==='partial'?['thấp','Chỉ phân tích được một phần câu. Các đoạn còn lại để chưa phân tích, không đoán.']:(CONF_TEXT[res.confidence]||CONF_TEXT['không phân tích được']);
-    h+=`<div class="cau-note"><b>Mức tin cậy: ${esc(cl)}.</b> ${esc(cn)}${res.reason&&res.status!=='fragment'?' '+esc(res.reason):''}</div>`;
-    h+=judgeBox(res);
-    const root=displayRoot(res);
-    h+=`<h4>Sơ đồ phân tích</h4>`;
-    if(root){
-      h+=drawTree(root,'Sơ đồ phân tích cấu trúc câu');
-      h+='<p class="cau-mute cau-hint">Sơ đồ có thể rộng hơn màn hình: kéo hoặc vuốt ngang trong khung để xem hết.</p>';
-      h+=`<div class="cau-legend"><span><i class="lg lg-nt"></i>Cụm (nhãn: loại cụm · quan hệ)</span><span><i class="lg lg-nd"></i>Từ có từ loại</span><span><i class="lg lg-un"></i>Chưa phân tích được</span></div>`;
-    }else{
-      h+=`<div class="cau-note cau-warn">Không vẽ được cây cho câu này. Chỉ hiển thị phân đoạn từ bên dưới.</div>`;
-    }
-    if(res.alternatives&&res.alternatives.length){
-      h+=`<h4>Phương án thay thế (${res.alternatives.length})</h4><ul class="cau-warnlist">${res.alternatives.map((x,i)=>`<li><code>${esc(x)}</code><br><span class="cau-mute">${esc(diffText(res.best,(res.alternativeNodes||[])[i]))}</span></li>`).join('')}</ul>`;
-    }
-    if(res.unparsed&&res.unparsed.length){
-      h+=`<h4>Phần chưa phân tích được</h4><ul class="cau-warnlist">${res.unparsed.map(u=>`<li class="zh">${esc(u.zh)}</li>`).join('')}</ul>`;
-    }
-    if(root&&(res.status==='full'||res.status==='fragment')){
-      const rn=ruleNotes(res.best);
-      if(rn.length)h+=`<h4>Quy tắc đặc biệt đã dùng</h4><ul class="cau-warnlist">${rn.map(([t,id])=>`<li>${esc(t)}${srcHtml(id)}</li>`).join('')}</ul>`;
-      const notes=branchNotes(res.best);
-      if(notes.length){
-        h+=`<h4>Giải thích từng nhánh</h4><ul class="cau-warnlist">${notes.map(n=>`<li><span class="zh">${esc(n.zh)}</span> — ${esc(n.rel)}: ${n.kids.map(k=>`<span class="zh">${esc(k.zh)}</span>${k.fn?' ('+esc(k.fn)+')':''}`).join(' + ')}</li>`).join('')}</ul>`;
-      }
-    }
-    h+=`<h4>Phân đoạn từ</h4>${segTable(a)}`;
-    h+=`<h4>Bản dịch toàn câu</h4><p class="cau-mute">Chưa có bản dịch toàn câu đã kiểm chứng. Nghĩa từng từ không được ghép thành bản dịch câu.</p>`;
-    h+=`<h4>Lưu ý</h4><ul class="cau-warnlist"><li>Phân đoạn theo từ điển, có thể sai ở chỗ nhập nhằng.</li><li>Bộ quy tắc còn giới hạn. Phần không có quy tắc phù hợp được hiển thị là "chưa phân tích được", không đoán cấu trúc. Công cụ <b>phân tích cấu trúc, không phán đoán câu đúng hay sai</b>: một câu sai vẫn có thể được vẽ cây nếu khớp quy tắc, và một câu đúng vẫn có thể không có cây. Chỉ khi có quy tắc cụ thể bị vi phạm mới có cảnh báo riêng, kèm căn cứ.</li>${a.unknown.length?`<li>${a.unknown.length} chữ/chuỗi chữ chưa có trong từ điển: ${esc([...new Set(a.unknown)].join(' '))}</li>`:''}</ul>`;
+    h+=`<div class="cr-two"><div class="cau-note"><b>Mức tin cậy: ${esc(cl)}.</b> ${esc(cn)}${res.reason&&res.status!=='fragment'?' '+esc(res.reason):''}</div>${judgeBox(res)}</div>`;
+    h+=crResult(a);
   }
   const hist=getHist();
   if(hist.length){
     h+=`<h4>Lịch sử gần đây</h4><div class="cau-hist">${hist.map(x=>`<button class="cau-chip zh" data-hist="${esc(x.s)}">${esc(x.s.length>24?x.s.slice(0,23)+'…':x.s)}</button>`).join('')}</div>`;
   }
+  return h;
+}
+/* ---------- kết quả phân tích: câu tô màu + sơ đồ cây dọc + giải thích (dựng từ chính cây của bộ phân tích) ---------- */
+const CR_LEG={k1:'主语 Chủ ngữ',k2:'谓语 Vị ngữ',k3:'宾语 Tân ngữ',k4:'状语 Trạng ngữ',k5:'定语 Định ngữ',k6:'补语 Bổ ngữ'};
+function crTree(root,counter){
+  const go=n=>{
+    if(isLeaf(n)){const i=counter.i++,r=sxRole(n),un=r.t==='Chưa phân tích';
+      return `<li><button type="button" class="crl ${r.k}${un?' un':''}" data-i="${i}"><b class="zh">${esc(n.zh)}</b><span class="p">${esc(pyShow(n))}</span><span class="r">${esc(r.t)}</span></button></li>`}
+    return `<li><div class="crg"><b>${esc(nodeLabel(n))}</b>${n.fn?`<span>${esc(shortFn(n.fn))}</span>`:''}</div><ul>${n.kids.map(go).join('')}</ul></li>`;
+  };
+  return `<ul class="crt">${go(root)}</ul>`;
+}
+function crResult(a){
+  const res=a.parse,root=displayRoot(res);
+  const detail=(title,body,open)=>`<details${open?' open':''}><summary>${title}</summary><div class="dbody">${body}</div></details>`;
+  let h='';
+  if(!root){
+    h+=`<div class="cau-note cau-warn">Không vẽ được cây cho câu này, nên chưa tô màu và không có sơ đồ. Bạn vẫn xem được phân đoạn từ và từ loại bên dưới.</div>`;
+    h+=`<section class="cr-card"><h4>Phân đoạn từ và từ loại</h4>${segTable(a)}</section>`;
+    return h;
+  }
+  const leaves=sxLeaves(root),roles=leaves.map(l=>sxRole(l.n));
+  const present=['k1','k2','k3','k4','k5','k6'].filter(k=>roles.some(r=>r.k===k));
+  /* nhóm theo các nhánh cấp 1 của cây (nhãn lấy từ chính cây, không tự đặt) */
+  let groups;
+  if(!isLeaf(root)&&root.kids.length>1&&root.kids.some(k=>!isLeaf(k))){groups=[];let at=0;root.kids.forEach(k=>{const c=sxLeaves(k).length;groups.push({lab:isLeaf(k)?'':nodeLabel(k),from:at,to:at+c});at+=c})}
+  else groups=[{lab:'',from:0,to:leaves.length}];
+  const word=i=>{const l=leaves[i],r=roles[i],un=r.t==='Chưa phân tích';return `<button type="button" class="crw ${r.k}${un?' un':''}" data-i="${i}"><b class="zh">${esc(l.n.zh)}</b><span class="p">${esc(pyShow(l.n))}</span><span class="r">${esc(r.t)}</span></button>`};
+  h+=`<section class="cr-card"><h4>Câu đã tô màu <small>bấm một từ để xem ở cả câu và sơ đồ</small></h4>`;
+  if(present.length)h+=`<div class="cr-leg">${present.map(k=>`<span class="cr-lg ${k}">${CR_LEG[k]}</span>`).join('')}</div>`;
+  h+=`<div class="crw-rows">${groups.map(g=>`<div class="crw-g">${g.lab?`<div class="crw-lab">${esc(g.lab)}</div>`:''}<div class="crw-w">${leaves.slice(g.from,g.to).map((_,j)=>word(g.from+j)).join('')}</div></div>`).join('')}</div>`;
+  h+=`<p class="cau-mute cr-hint">Màu thể hiện chức năng trong câu mà công cụ đọc được; từ không có chức năng rõ hoặc chưa phân tích để màu xám.</p></section>`;
+  const fm=[];roles.forEach(r=>{if(r.k!=='k0'&&(!fm.length||fm[fm.length-1].t!==r.t))fm.push(r)});
+  h+=`<section class="cr-card"><h4>Sơ đồ cây <small>từ cả câu xuống từng cụm nhỏ</small></h4><div class="crt-scroll">${crTree(root,{i:0})}</div>`;
+  if(fm.length>=2)h+=`<div class="cr-fm">${fm.map(r=>`<span class="cr-lg ${r.k}">${esc(r.t)}</span>`).join('<i>+</i>')}</div>`;
+  h+=`<p class="cau-mute cr-hint">Sơ đồ có thể rộng hơn màn hình: kéo hoặc vuốt ngang trong khung. Nút nét đứt là cụm; hộp có chữ Hán là từ.</p></section>`;
+  /* giải thích */
+  const acc=[];
+  const z=a.text;
+  if(fm.length>=2)acc.push(detail('🧭 Trật tự từ',`<p>Thứ tự các thành phần công cụ đọc được trong câu này: <b>${fm.map(r=>esc(r.t)).join(' + ')}</b>. Trong tiếng Trung, trật tự từ quyết định vai trò của từ: trạng ngữ đứng trước động từ, tân ngữ và bổ ngữ đứng sau.</p>`,true));
+  const parts=[['的','định ngữ','giữa định ngữ và danh từ trung tâm','漂亮的花'],['地','trạng ngữ','sau trạng ngữ, trước động từ hoặc tính từ','认真地学习'],['得','bổ ngữ','sau động từ hoặc tính từ, dẫn bổ ngữ','学得很好']].filter(x=>z.indexOf(x[0])>=0);
+  if(parts.length)acc.push(detail(`🔗 Trợ từ ${parts.map(x=>x[0]).join(' · ')}`,`<table><tr><th>Từ</th><th>Dấu hiệu của</th><th>Đứng ở</th><th>Ví dụ</th></tr>${parts.map(x=>`<tr><td><b>${x[0]}</b></td><td>${x[1]}</td><td>${x[2]}</td><td class="zh">${x[3]}</td></tr>`).join('')}</table><p class="cau-mute">Bảng giải thích chung về chức năng của từng chữ; không khẳng định công cụ đã nhận đúng chữ đó trong câu này.</p>`));
+  if(res.status==='full'||res.status==='fragment'){
+    const rn=ruleNotes(res.best);
+    if(rn.length)acc.push(detail(`🧩 Quy tắc đặc biệt đã dùng (${rn.length})`,`<ul class="cau-warnlist">${rn.map(([t,id])=>`<li>${esc(t)}${srcHtml(id)}</li>`).join('')}</ul>`));
+    const notes=branchNotes(res.best);
+    if(notes.length)acc.push(detail(`🌿 Giải thích từng nhánh (${notes.length})`,`<ul class="cau-warnlist">${notes.map(n=>`<li><span class="zh">${esc(n.zh)}</span> — ${esc(n.rel)}: ${n.kids.map(k=>`<span class="zh">${esc(k.zh)}</span>${k.fn?' ('+esc(k.fn)+')':''}`).join(' + ')}</li>`).join('')}</ul>`));
+  }
+  if(res.alternatives&&res.alternatives.length)acc.push(detail(`🔀 Phương án thay thế (${res.alternatives.length})`,`<ul class="cau-warnlist">${res.alternatives.map((x,i)=>`<li><code>${esc(x)}</code><br><span class="cau-mute">${esc(diffText(res.best,(res.alternativeNodes||[])[i]))}</span></li>`).join('')}</ul>`));
+  if(res.unparsed&&res.unparsed.length)acc.push(detail('❔ Phần chưa phân tích được',`<ul class="cau-warnlist">${res.unparsed.map(u=>`<li class="zh">${esc(u.zh)}</li>`).join('')}</ul>`));
+  acc.push(detail('📝 Bản dịch toàn câu','<p class="cau-mute">Chưa có bản dịch toàn câu đã kiểm chứng. Nghĩa từng từ không được ghép thành bản dịch câu.</p>'));
+  acc.push(detail('⚠️ Lưu ý để tránh nhầm',`<ul class="cau-warnlist"><li>Phân đoạn theo từ điển, có thể sai ở chỗ nhập nhằng.</li><li>Bộ quy tắc còn giới hạn. Phần không có quy tắc phù hợp được hiển thị là "chưa phân tích được", không đoán cấu trúc. Công cụ <b>phân tích cấu trúc, không phán đoán câu đúng hay sai</b>: một câu sai vẫn có thể được vẽ cây nếu khớp quy tắc, và một câu đúng vẫn có thể không có cây. Chỉ khi có quy tắc cụ thể bị vi phạm mới có cảnh báo riêng, kèm căn cứ.</li>${a.unknown.length?`<li>${a.unknown.length} chữ/chuỗi chữ chưa có trong từ điển: ${esc([...new Set(a.unknown)].join(' '))}</li>`:''}</ul>`));
+  h+=`<section class="cr-card"><h4>Giải thích <small>chạm một từ để mở thẻ</small></h4><div class="cr-ex"><div class="cr-slot"><div class="cr-empty"><img src="assets/grammar/pandas-256/panda-reading.png" alt="" width="88" height="88"><p>Bấm vào một từ trong câu hoặc trong sơ đồ để xem nghĩa, từ loại và vai trò của từ đó.</p></div></div><div class="cr-acc">${acc.join('')}</div></div>`;
+  h+=`<details class="cr-seg"><summary>📖 Phân đoạn từ và từ loại</summary><div class="dbody">${segTable(a)}</div></details>`;
+  h+=`<p class="cr-draft">Phân tích do công cụ của Hanzi AI tạo theo quy tắc, chưa có giáo viên hoặc người bản ngữ duyệt. Dùng để tham khảo, không phải đáp án chuẩn.</p></section>`;
+  st.crCtx={leaves,roles};
   return h;
 }
 /* Từ loại hiển thị bằng tên tiếng Việt. Ý nghĩa mã lấy từ chính tiêu đề cau-pos-closed.js / cau-pos-ud.js (UD: NOUN, PROPN, VERB+AUX, ADJ, ADV). */
@@ -534,6 +564,8 @@ function paint(){
   const area=st.host.querySelector('#cauArea');
   st.host.querySelectorAll('.cau-area-tabs button').forEach(b=>{const on=b.dataset.a===st.area;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on))});
   area.innerHTML=st.area==='lesson'?renderLessons():renderAna();
+  const det=area.querySelector('.cau-det');   /* trang bài: mỗi mục h4 thành một mảnh có nhãn dán (chỉ đổi cách hiển thị) */
+  if(det){let cur=null;[...det.children].forEach(k=>{if(k.tagName==='H4'){cur=document.createElement('section');cur.className='fx-sec';k.before(cur);cur.append(k)}else if(cur)cur.append(k)})}
   bind();
 }
 /* Mở bài; nếu từ điển từ loại chưa nạp thì nạp rồi vẽ lại sơ đồ ví dụ. */
@@ -571,13 +603,21 @@ function bind(){
       const r=g.querySelector('rect');if(r)r.classList.add('cau-sel');info.innerHTML=annInfo(n)};
     box.querySelectorAll('g[data-nid]').forEach(g=>{g.onclick=()=>pick(g);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(g)}}});
   });
+  const ctx=st.crCtx,slot=root.querySelector('.cr-slot');
+  if(ctx&&slot&&st.result){
+    const els=root.querySelectorAll('.crw,.crl');
+    const pick=i=>{els.forEach(e=>e.classList.toggle('sel',+e.dataset.i===i));
+      slot.innerHTML=sxInfo(ctx.leaves[i],ctx.roles[i]).replace(/class="lg /g,'class="cr-lg ').replace('class="sx-info"','class="cr-info"');
+      const sel=root.querySelector('.crl.sel');if(sel&&sel.scrollIntoView)sel.scrollIntoView({block:'nearest',inline:'center'})};
+    els.forEach(e=>e.addEventListener('click',()=>pick(+e.dataset.i)));
+  }
   root.querySelectorAll('[data-hist]').forEach(b=>b.onclick=()=>{st.input=b.dataset.hist;st.result=null;st.error='';runAnalyze()});
 }
 
 function mount(host){
   st.host=host;
   if(!host.querySelector('#cauArea')){
-    host.innerHTML=`<div class="cau-wrap"><div class="cau-area-tabs" role="tablist"><button role="tab" data-a="lesson">Bài học</button><button role="tab" data-a="ana">Phân tích câu</button></div><div id="cauArea"></div></div>`;
+    host.innerHTML=`<div class="cau-wrap"><div class="cau-area-tabs" role="tablist"><button role="tab" data-a="lesson">Lý thuyết</button><button role="tab" data-a="ana">Phân tích</button></div><div id="cauArea"></div></div>`;
   }
   host.hidden=false;
   paint();
