@@ -236,7 +236,7 @@ for(const h of H){
  if(rec.t.length)ST.field.trad++;if(rds.length)ST.field.py++;if(rec.pos.length)ST.field.pos++;if(rec.pos.some(p=>p.vf))ST.field.posX++;if(rec.cl)ST.field.cl++;
  /* H. Hiệu chỉnh cách đọc 57 từ đa âm (data-sources/overrides/rd-57.json): chỉ đổi S.rd của nghĩa có sẵn, giữ cách đọc cũ ở rdKk/rdCow; chạy SAU các bước suy từ loại */
  {const rk=x=>String(x||'').toLowerCase().replace(/[\s'·-]/g,'');const mg=(OVR.merge||{})[h];
-  {const rm=(OVR.readings||{})[h];if(rm&&rec.r.some(x=>rm[x]))rec.r=rec.r.map(x=>rm[x]||x)}/* đổi tên cách đọc cấp từ (viết liền âm tiết) trước khi gán lại nghĩa */
+  {const rm=(OVR.readings||{})[h];if(rm&&rec.r.some(x=>rm[x]))rec.r=[...new Set(rec.r.map(x=>rm[x]||x))]}/* đổi tên cách đọc cấp từ (viết liền âm tiết) trước khi gán lại nghĩa */
   for(const S of senses){let to=null,rv='rr';const o=(OVR.sense||{})[S.id];
    if(o&&rk(S.rd)===rk(o.from)){to=o.to;rv=o.rv||'rr'}
    else if(mg){for(const k in mg)if(rk(S.rd)===rk(k)){to=mg[k];break}}
