@@ -28,6 +28,61 @@
   "得罪": {
    "dé zuì": "dézuì",
    "dé zui": "dézuì"
+  },
+  "侵略": {
+   "qīn lu:è": "qīn lüè"
+  },
+  "区": {
+   "Oū": "Ōu"
+  },
+  "忽略": {
+   "hū lu:è": "hū lüè"
+  },
+  "战略": {
+   "zhàn lu:è": "zhàn lüè"
+  },
+  "掠夺": {
+   "lu:è duó": "lüè duó"
+  },
+  "欧洲": {
+   "ōu zhōu": "Ōu zhōu",
+   "Oū zhōu": "Ōu zhōu"
+  },
+  "略": {
+   "lu:è": "lüè"
+  },
+  "略微": {
+   "lu:è wēi": "lüè wēi"
+  },
+  "省略": {
+   "shěng lu:è": "shěng lüè"
+  },
+  "策略": {
+   "cè lu:è": "cè lüè"
+  },
+  "粗略": {
+   "cū lu:è": "cū lüè"
+  },
+  "虐待": {
+   "nu:è dài": "nüè dài"
+  },
+  "闺女": {
+   "guī ˙nu:": "guī nü"
+  },
+  "领略": {
+   "lǐng lu:è": "lǐng lüè"
+  },
+  "延误": {
+   "yán wu": "yán wù"
+  },
+  "懒得": {
+   "lǎn dé": "lǎn de"
+  },
+  "温差": {
+   "wēnchà": "wēnchā"
+  },
+  "脚踏实地": {
+   "jiǎotāshídì": "jiǎotàshídì"
   }
  },
  "merge_why": "Biến thể đọc nhẹ/khác vùng của cùng một từ (bổ ngữ xu hướng đọc nhẹ; jǐliáng/jǐliang và gēnqián/gēnqian cùng nghĩa, CC-CEDICT ghi Đài Loan đọc khác). Gộp về cách đọc đầu tiên của từ.",
@@ -157,6 +212,12 @@
    "to": "dìfāng",
    "rv": "ex",
    "ev": "zh.wiktionary: 舊時的里甲長、地保 nằm dưới cách đọc dìfāng"
+  },
+  "混@ced:hún:1:#3": {
+   "from": "hún",
+   "to": "hùn",
+   "rv": "rr",
+   "ev": "Đợt 1: nghĩa trộn/pha lẫn thuộc hùn (CC-CEDICT, MOE); giữ ID nghĩa"
   }
  },
  "readings": {
@@ -179,8 +240,69 @@
   "得罪": {
    "dé zuì": "dézuì",
    "dé zui": "dézuì"
+  },
+  "侵略": {
+   "qīn lu:è": "qīn lüè"
+  },
+  "区": {
+   "Oū": "Ōu"
+  },
+  "忽略": {
+   "hū lu:è": "hū lüè"
+  },
+  "战略": {
+   "zhàn lu:è": "zhàn lüè"
+  },
+  "掠夺": {
+   "lu:è duó": "lüè duó"
+  },
+  "欧洲": {
+   "Oū zhōu": "Ōu zhōu"
+  },
+  "略": {
+   "lu:è": "lüè"
+  },
+  "略微": {
+   "lu:è wēi": "lüè wēi"
+  },
+  "省略": {
+   "shěng lu:è": "shěng lüè"
+  },
+  "策略": {
+   "cè lu:è": "cè lüè"
+  },
+  "粗略": {
+   "cū lu:è": "cū lüè"
+  },
+  "虐待": {
+   "nu:è dài": "nüè dài"
+  },
+  "闺女": {
+   "guī ˙nu:": "guī nü"
+  },
+  "领略": {
+   "lǐng lu:è": "lǐng lüè"
+  },
+  "延误": {
+   "yán wu": "yán wù"
+  },
+  "懒得": {
+   "lǎn dé": "lǎn de"
+  },
+  "温差": {
+   "wēnchà": "wēnchā"
+  },
+  "脚踏实地": {
+   "jiǎotāshídì": "jiǎotàshídì"
+  },
+  "出来": {
+   "chu lai": "chū lái"
+  },
+  "脊梁": {
+   "jǐ liang": "jǐ liáng"
   }
  },
  "readings_why": "起来: CC-CEDICT/hsk-data ghi 'qǐ lai' và 'qi lai' (qi5) có khoảng trắng; viết liền các âm tiết và giữ HAI cách đọc: qǐlái (động từ: đứng dậy/thức dậy/nổi dậy; CC-CEDICT ghi 'also pr. [qǐ lái]') và qǐlai (bổ ngữ sau động từ; CC-CEDICT ghi 'also pr. [qǐ lai]', Wiktionary 'qǐlai'). 'qi lai' (mất thanh 3 của qǐ) bị bỏ. Chỉ áp dụng cho 起来; động từ ly hợp không bị đụng tới.",
- "readings_why4": "Đợt 4 từ (好处/地方/言语/得罪): viết liền âm tiết. 得罪: 'dé zui' chỉ là dạng đọc nhẹ của dézuì (汉典 chỉ ghi dé zuì) → một cách đọc dézuì. 好处: hǎochu (chính) + hǎochǔ (CC-CEDICT và Wiktionary đều ghi 'dễ chung sống'); hǎochù là biến thể của hǎochu. 地方 và 言语 giữ hai cách đọc."
+ "readings_why4": "Đợt 4 từ (好处/地方/言语/得罪): viết liền âm tiết. 得罪: 'dé zui' chỉ là dạng đọc nhẹ của dézuì (汉典 chỉ ghi dé zuì) → một cách đọc dézuì. 好处: hǎochu (chính) + hǎochǔ (CC-CEDICT và Wiktionary đều ghi 'dễ chung sống'); hǎochù là biến thể của hǎochu. 地方 và 言语 giữ hai cách đọc.",
+ "dot1_note": "Đợt 1 (14/12/2026): sửa ký hiệu u:/Oū, cách đọc 延误/懒得/温差/脚踏实地/欧洲/略微; 出来 và 脊梁 chỉ giữ cách đọc chính; 混 nghĩa trộn → hùn. 钉钉 không thuộc SYN, để ngoài phạm vi."
 }
