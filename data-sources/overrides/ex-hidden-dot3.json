@@ -1,20 +1,7 @@
 {
- "_note": "Đợt 3 (14/12/2026): 29 ví dụ chưa phù hợp kho Phổ thông. Không xóa dữ liệu nguồn; build bỏ các ví dụ này khỏi SYN (bước J). Không đổi chữ Hán; không tạo pinyin AI thành dữ liệu đã xác minh.",
- "count": 29,
+ "_note": "Đợt 3 (14/12/2026): 29 ví dụ chưa phù hợp kho Phổ thông. Không xóa dữ liệu nguồn; build bỏ các ví dụ này khỏi SYN (bước J). Không đổi chữ Hán; không tạo pinyin AI thành dữ liệu đã xác minh. Đợt 4: đã khôi phục 8 mục, xem ex-restore-dot3.json.",
+ "count": 21,
  "senses": {
-  "kaikki-zh:坐:unknown:1#s0": [
-   {
-    "stt": "23",
-    "h": "坐",
-    "j": 1,
-    "zh": "请坐！",
-    "py_cu": "Chhiáⁿ chē!",
-    "class": "A1",
-    "trang_thai": "Tạm ẩn – chờ chuẩn hóa",
-    "ly_do": "Câu tiếng Phổ thông; pinyin hiện là Pe̍h-ōe-jī. Đề xuất AI (chưa xác minh): Qǐng zuò!",
-    "nguon": "kk"
-   }
-  ],
   "kaikki-zh:張:unknown:1#s8": [
    {
     "stt": "58",
@@ -80,19 +67,6 @@
     "nguon": "kk"
    }
   ],
-  "kaikki-zh:孩子:noun:1#s0": [
-   {
-    "stt": "1443",
-    "h": "孩子",
-    "j": 2,
-    "zh": "孩子{zi们在海滩边用沙子堆砌城堡。",
-    "py_cu": "Háizǐ{zimen zài hǎitān biān yòng shāzi duīqì chéngbǎo.",
-    "class": "B",
-    "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
-    "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
-    "nguon": "kk"
-   }
-  ],
   "kaikki-zh:講:unknown:1#s0": [
    {
     "stt": "1479",
@@ -103,43 +77,6 @@
     "class": "A2",
     "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
     "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
-    "nguon": "kk"
-   }
-  ],
-  "kaikki-zh:家伙:noun:1#s0": [
-   {
-    "stt": "1752",
-    "h": "家伙",
-    "j": 0,
-    "zh": "这是我吃饭的家伙，我可宝贝{bei着呢。",
-    "py_cu": "Zhè shì wǒ chīfàn de jiāhuo, wǒ kě bǎobèizhebei{ ne.",
-    "class": "B",
-    "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
-    "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
-    "nguon": "kk"
-   },
-   {
-    "stt": "1753",
-    "h": "家伙",
-    "j": 1,
-    "zh": "兄弟{di们，抄家伙，咱教训教训这个人！",
-    "py_cu": "Xiōngdì{dimen, chāo jiāhuo, zán jiàoxun jiàoxun zhèi ge rén!",
-    "class": "B",
-    "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
-    "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
-    "nguon": "kk"
-   }
-  ],
-  "kaikki-zh:地方:adj:1#s0": [
-   {
-    "stt": "2151",
-    "h": "地方",
-    "j": 1,
-    "zh": "布袋戏是一种地方戏剧。",
-    "py_cu": "Pò͘-tē-hì sī chi̍t chióng tē-hng hì-kio̍k.",
-    "class": "A1",
-    "trang_thai": "Tạm ẩn – chờ chuẩn hóa",
-    "ly_do": "Câu tiếng Phổ thông; pinyin hiện là Pe̍h-ōe-jī. Đề xuất AI (chưa xác minh): Bùdàixì shì yì zhǒng dìfāng xìjù.",
     "nguon": "kk"
    }
   ],
@@ -221,19 +158,6 @@
     "nguon": "kk"
    }
   ],
-  "kaikki-zh:切:unknown:1#s3": [
-   {
-    "stt": "4817",
-    "h": "切",
-    "j": 0,
-    "zh": "输入法切{qiē来切{qiē去很麻烦。",
-    "py_cu": "Shūrùfǎ qiè{qiē-lái qiè{qiē-qù hěn máfán.",
-    "class": "B",
-    "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
-    "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
-    "nguon": "kk"
-   }
-  ],
   "kaikki-zh:監獄:noun:1#s0": [
    {
     "stt": "5506",
@@ -312,19 +236,6 @@
     "nguon": "kk"
    }
   ],
-  "kaikki-zh:母語:noun:1#s0": [
-   {
-    "stt": "7513",
-    "h": "母语",
-    "j": 3,
-    "zh": "这个学生的母语是台语。",
-    "py_cu": "Chit ê ha̍k-seng ê bú-gú sī Tâi-gú.",
-    "class": "A1",
-    "trang_thai": "Tạm ẩn – chờ chuẩn hóa",
-    "ly_do": "Câu tiếng Phổ thông; pinyin hiện là Pe̍h-ōe-jī. Đề xuất AI (chưa xác minh): Zhège xuésheng de mǔyǔ shì Táiyǔ.",
-    "nguon": "kk"
-   }
-  ],
   "kaikki-zh:們:unknown:1#s0": [
    {
     "stt": "8138",
@@ -335,19 +246,6 @@
     "class": "B",
     "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
     "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
-    "nguon": "kk"
-   }
-  ],
-  "kaikki-zh:晚會:noun:1#s0": [
-   {
-    "stt": "9923",
-    "h": "晚会",
-    "j": 3,
-    "zh": "2018年中国中央电视台春节联欢晚会",
-    "py_cu": "2018 nî Tiong-kok Tiong-iong Tiān-sī-tâi Chhun-cheh Liân-hoan Boán-hōe",
-    "class": "A1",
-    "trang_thai": "Tạm ẩn – chờ chuẩn hóa",
-    "ly_do": "Câu tiếng Phổ thông (tên chương trình); pinyin hiện là phiên âm Mân Nam; cần chuẩn hóa toàn câu.",
     "nguon": "kk"
    }
   ],

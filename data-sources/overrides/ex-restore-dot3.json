@@ -1,0 +1,102 @@
+{
+ "_note": "Đợt 4 (14/12/2026): khôi phục 8 ví dụ (4 nhóm A1, 4 nhóm B đã làm sạch). Pinyin là đề xuất AI, chưa xác minh, không ghi đè pinyin gốc (lưu ở py_cu). Bản gốc nằm trong ex-hidden-dot3.json đã lưu trước đó.",
+ "count": 8,
+ "items": [
+  {
+   "stt": "23",
+   "sense_id": "kaikki-zh:坐:unknown:1#s0",
+   "j": 1,
+   "zh_cu": "请坐！",
+   "zh_moi": "请坐！",
+   "py_cu": "Chhiáⁿ chē!",
+   "py_moi": "Qǐng zuò!",
+   "ai": "AI tạo · Chưa xác minh",
+   "nguon": "kk",
+   "ly_do": "Câu tiếng Phổ thông; pinyin hiện là Pe̍h-ōe-jī. Đề xuất AI (chưa xác minh): Qǐng zuò!"
+  },
+  {
+   "stt": "1443",
+   "sense_id": "kaikki-zh:孩子:noun:1#s0",
+   "j": 2,
+   "zh_cu": "孩子{zi们在海滩边用沙子堆砌城堡。",
+   "zh_moi": "孩子们在海滩边用沙子堆砌城堡。",
+   "py_cu": "Háizǐ{zimen zài hǎitān biān yòng shāzi duīqì chéngbǎo.",
+   "py_moi": "Háizimen zài hǎitān biān yòng shāzi duīqì chéngbǎo.",
+   "ai": "AI tạo · Chưa xác minh",
+   "nguon": "kk",
+   "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm."
+  },
+  {
+   "stt": "1752",
+   "sense_id": "kaikki-zh:家伙:noun:1#s0",
+   "j": 0,
+   "zh_cu": "这是我吃饭的家伙，我可宝贝{bei着呢。",
+   "zh_moi": "这是我吃饭的家伙，我可宝贝着呢。",
+   "py_cu": "Zhè shì wǒ chīfàn de jiāhuo, wǒ kě bǎobèizhebei{ ne.",
+   "py_moi": "Zhè shì wǒ chīfàn de jiāhuo, wǒ kě bǎobèi zhe ne.",
+   "ai": "AI tạo · Chưa xác minh",
+   "nguon": "kk",
+   "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm."
+  },
+  {
+   "stt": "1753",
+   "sense_id": "kaikki-zh:家伙:noun:1#s0",
+   "j": 1,
+   "zh_cu": "兄弟{di们，抄家伙，咱教训教训这个人！",
+   "zh_moi": "兄弟们，抄家伙，咱教训教训这个人！",
+   "py_cu": "Xiōngdì{dimen, chāo jiāhuo, zán jiàoxun jiàoxun zhèi ge rén!",
+   "py_moi": "Xiōngdìmen, chāo jiāhuo, zán jiàoxun jiàoxun zhège rén!",
+   "ai": "AI tạo · Chưa xác minh",
+   "nguon": "kk",
+   "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm."
+  },
+  {
+   "stt": "2151",
+   "sense_id": "kaikki-zh:地方:adj:1#s0",
+   "j": 1,
+   "zh_cu": "布袋戏是一种地方戏剧。",
+   "zh_moi": "布袋戏是一种地方戏剧。",
+   "py_cu": "Pò͘-tē-hì sī chi̍t chióng tē-hng hì-kio̍k.",
+   "py_moi": "Bùdàixì shì yì zhǒng dìfāng xìjù.",
+   "ai": "AI tạo · Chưa xác minh",
+   "nguon": "kk",
+   "ly_do": "Câu tiếng Phổ thông; pinyin hiện là Pe̍h-ōe-jī. Đề xuất AI (chưa xác minh): Bùdàixì shì yì zhǒng dìfāng xìjù."
+  },
+  {
+   "stt": "4817",
+   "sense_id": "kaikki-zh:切:unknown:1#s3",
+   "j": 0,
+   "zh_cu": "输入法切{qiē来切{qiē去很麻烦。",
+   "zh_moi": "输入法切来切去很麻烦。",
+   "py_cu": "Shūrùfǎ qiè{qiē-lái qiè{qiē-qù hěn máfán.",
+   "py_moi": "Shūrùfǎ qiē lái qiē qù hěn máfan.",
+   "ai": "AI tạo · Chưa xác minh",
+   "nguon": "kk",
+   "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm."
+  },
+  {
+   "stt": "7513",
+   "sense_id": "kaikki-zh:母語:noun:1#s0",
+   "j": 3,
+   "zh_cu": "这个学生的母语是台语。",
+   "zh_moi": "这个学生的母语是台语。",
+   "py_cu": "Chit ê ha̍k-seng ê bú-gú sī Tâi-gú.",
+   "py_moi": "Zhège xuésheng de mǔyǔ shì Táiyǔ.",
+   "ai": "AI tạo · Chưa xác minh",
+   "nguon": "kk",
+   "ly_do": "Câu tiếng Phổ thông; pinyin hiện là Pe̍h-ōe-jī. Đề xuất AI (chưa xác minh): Zhège xuésheng de mǔyǔ shì Táiyǔ."
+  },
+  {
+   "stt": "9923",
+   "sense_id": "kaikki-zh:晚會:noun:1#s0",
+   "j": 3,
+   "zh_cu": "2018年中国中央电视台春节联欢晚会",
+   "zh_moi": "2018年中国中央电视台春节联欢晚会",
+   "py_cu": "2018 nî Tiong-kok Tiong-iong Tiān-sī-tâi Chhun-cheh Liân-hoan Boán-hōe",
+   "py_moi": "2018 nián Zhōngguó Zhōngyāng Diànshìtái Chūnjié Liánhuān Wǎnhuì.",
+   "ai": "AI tạo · Chưa xác minh",
+   "nguon": "kk",
+   "ly_do": "Câu tiếng Phổ thông (tên chương trình); pinyin hiện là phiên âm Mân Nam; cần chuẩn hóa toàn câu."
+  }
+ ]
+}
