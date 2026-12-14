@@ -32,6 +32,8 @@ const OVR4=(()=>{const f=R+'data-sources/overrides/ex-restore-dot3.json';return 
 const OVR5=(()=>{const f=R+'data-sources/overrides/ex-py-963.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR6=(()=>{const f=R+'data-sources/overrides/ex-py-giao-claude.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR7=(()=>{const f=R+'data-sources/overrides/ex-link-3.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
+const OVR8=(()=>{const f=R+'data-sources/overrides/ex-py-242.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
+const OVR9=(()=>{const f=R+'data-sources/overrides/ex-py-69.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR2=(()=>{const f=R+'data-sources/overrides/ex-py-dot2.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR=(()=>{const f=R+'data-sources/overrides/rd-57.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const AID=R+'data-sources/ai/';const AIJ=f=>fs.existsSync(AID+f)?JSON.parse(fs.readFileSync(AID+f,'utf8')):{};
@@ -259,6 +261,10 @@ for(const h of H){
  {const O6=(OVR6.senses)||{};for(const S of senses){const m=O6[S.id];if(!m||!S.ex)continue;for(const j in m){const e=S.ex[+j],it=m[j];if(!e||e.zh!==it.zh)continue;const cur=e.py;const empty=cur==null||cur==='';if(it.act==='Sửa py'){if(cur!==it.from||it.to===cur)continue;e.py_cu=cur}else{if(!empty||it.to===cur)continue}e.py=it.to;e.py_src=it.py_src;e.py_status=it.py_status;ST.exGiao=(ST.exGiao||0)+1}}}
 /* I5. Duyệt 3 liên kết nghĩa (194, 195, 296): chuyển ví dụ từ sense nguồn sang sense đích theo data-sources/overrides/ex-link-3.json; chỉ khi chữ Hán khớp; giữ pinyin/bản dịch/nguồn */
  {const LK=(OVR7.moves)||[];for(const m of LK){const from=senses.find(x=>x.id===m.from_sid),to=senses.find(x=>x.id===m.to_sid);if(!from||!to||!from.ex)continue;const e=from.ex[m.from_j];if(!e||e.zh!==m.zh)continue;from.ex.splice(m.from_j,1);(to.ex=to.ex||[]).push(Object.assign({},e,{link_from:m.from_sid,link_status:m.py_status,link_stt:m.stt}));ST.exLinked=(ST.exLinked||0)+1}}
+/* I6. Hậu kiểm 242 pinyin AI: điền pinyin còn trống cho ví dụ theo data-sources/overrides/ex-py-242.json; chỉ khi chữ Hán khớp và py còn trống; lưu nguồn và trạng thái */
+ {const O8=(OVR8.senses)||{};for(const S of senses){const m=O8[S.id];if(!m||!S.ex)continue;for(const j in m){const e=S.ex[+j],it=m[j];if(!e||e.zh!==it.zh)continue;const cur=e.py;if(!(cur==null||cur===''))continue;e.py=it.to;e.py_src=it.py_src;e.py_status=it.py_status;ST.ex242=(ST.ex242||0)+1}}}
+/* I7. Triển khai 69 Pinyin theo quyết định duyệt (data-sources/overrides/ex-py-69.json): sửa chữ Hán đã duyệt (zh_cu→zh) và điền py còn trống; chỉ khi zh khớp; lưu nguồn và trạng thái */
+ {const O9=(OVR9.senses)||{};for(const S of senses){const m=O9[S.id];if(!m||!S.ex)continue;for(const j in m){const e=S.ex[+j],it=m[j];if(!e)continue;if(it.zh_cu&&e.zh===it.zh_cu){e.zh_cu=it.zh_cu;e.zh=it.zh;ST.exHan69=(ST.exHan69||0)+1}if(it.py==null||e.zh!==it.zh)continue;if(!(e.py==null||e.py===''))continue;e.py=it.py;e.py_src=it.py_src;e.py_status=it.py_status;ST.ex69py=(ST.ex69py||0)+1}}}
 /* J. Đợt 3: bỏ khỏi SYN các ví dụ ngoài kho Phổ thông (data-sources/overrides/ex-hidden-dot3.json); bản gốc vẫn ở nguồn raw */
  {const HX=OVR3.senses||{};for(const S of senses){const L=HX[S.id];if(!L||!S.ex)continue;const bad=new Set(L.filter(x=>S.ex[x.j]&&S.ex[x.j].zh===x.zh).map(x=>x.j));if(bad.size){S.ex=S.ex.filter((e,j)=>!bad.has(j));ST.exHidden=(ST.exHidden||0)+bad.size}}}
  ST.field.sense+=senses.length;let hv=0,hz=0,hx=0,ps=false;
