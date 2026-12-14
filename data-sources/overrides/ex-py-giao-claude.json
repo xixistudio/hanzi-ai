@@ -1,0 +1,968 @@
+{
+ "_note": "Triển khai quyết định cuối (874729df, sheet Giao Claude): 68 sửa Pinyin + 10 bổ sung Pinyin trống. Chỉ ghi khi chữ Hán khớp và pinyin đang là giá trị cũ (hoặc trống với bổ sung). Giữ pinyin cũ ở py_cu. Không nâng trạng thái lên Đã xác minh. Bổ sung: 10 dòng Chờ duyệt đã được duyệt riêng và áp dụng qua cùng cơ chế I4.",
+ "count": 88,
+ "senses": {
+  "kaikki-zh:送:unknown:1#s0": {
+   "0": {
+    "stt": 78,
+    "act": "Sửa py",
+    "zh": "送儿子上学",
+    "from": "sòng érzǐ shàngxué",
+    "to": "sòng érzi shàngxué",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:滿:unknown:1#s5": {
+   "1": {
+    "stt": 83,
+    "act": "Sửa py",
+    "zh": "他儿子一满18岁，他就送他参军了。",
+    "from": "Tā érzǐ yī mǎn 18 suì, tā jiù sòng tā cānjūn le.",
+    "to": "Tā érzi yī mǎn 18 suì, tā jiù sòng tā cānjūn le.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:照片:noun:1#s0": {
+   "1": {
+    "stt": 222,
+    "act": "Sửa py",
+    "zh": "他拍的照片全部都是太曝光的。",
+    "from": "Tā pāi de zhàopiàn quánbù dōu shì tài pùguāng de.",
+    "to": "Tā pāi de zhàopiàn quánbù dōu shì tài bàoguāng de.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:曝光:verb:1#s0": {
+   "0": {
+    "stt": 458,
+    "act": "Sửa py",
+    "zh": "他拍的照片全部都是太曝光的。",
+    "from": "Tā pāi de zhàopiàn quánbù dōu shì tài pùguāng de.",
+    "to": "Tā pāi de zhàopiàn quánbù dōu shì tài bàoguāng de.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:戶:unknown:1#s1": {
+   "2": {
+    "stt": 469,
+    "act": "Sửa py",
+    "zh": "钉子户",
+    "from": "dìngzǐhù",
+    "to": "dīngzihù",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:全部:noun:1#s0": {
+   "1": {
+    "stt": 619,
+    "act": "Sửa py",
+    "zh": "他拍的照片全部都是太曝光的。",
+    "from": "Tā pāi de zhàopiàn quánbù dōu shì tài pùguāng de.",
+    "to": "Tā pāi de zhàopiàn quánbù dōu shì tài bàoguāng de.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "削@ced:xuē:2:#1": {
+   "0": {
+    "stt": 665,
+    "act": "Sửa py",
+    "zh": "他在削苹果。",
+    "from": "Tā zài xuē píngguǒ.",
+    "to": "Tā zài xiāo píngguǒ.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:素質:noun:1#s2": {
+   "0": {
+    "stt": 768,
+    "act": "Sửa py",
+    "zh": "素质差！",
+    "from": "Sùzhì chā!",
+    "to": "Sùzhì chà!",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:膳食:noun:1#s0": {
+   "0": {
+    "stt": 793,
+    "act": "Sửa py",
+    "zh": "今天学校供应的膳食很差，大家都没有胃口。",
+    "from": "Jīntiān xuéxiào gōngyìng de shànshí hěn chā, dàjiā dōu méiyǒu wèikǒu.",
+    "to": "Jīntiān xuéxiào gōngyìng de shànshí hěn chà, dàjiā dōu méiyǒu wèikǒu.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:小:unknown:1#s5": {
+   "0": {
+    "stt": 911,
+    "act": "Sửa py",
+    "zh": "小儿子",
+    "from": "xiǎo'érzǐ",
+    "to": "xiǎo'érzi",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:扎實:adj:1#s1": {
+   "0": {
+    "stt": 938,
+    "act": "Sửa py",
+    "zh": "他的数学基础很扎实。",
+    "from": "Tā de shùxué jīchǔ hěn zhāshí.",
+    "to": "Tā de shùxué jīchǔ hěn zhāshi.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:來自:verb:1#s0": {
+   "2": {
+    "stt": 17,
+    "act": "Sửa py",
+    "zh": "知识不一定完全来自于学校的教育，社会也是个大学嘛。",
+    "from": "Zhīshí bù yīdìng wánquán láizì yú xuéxiào de jiàoyù, shèhuì yě shì ge dàxué ma.",
+    "to": "Zhīshi bù yīdìng wánquán láizì yú xuéxiào de jiàoyù, shèhuì yě shì ge dàxué ma.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:我:unknown:1#s0": {
+   "0": {
+    "stt": 71,
+    "act": "Sửa py",
+    "zh": "认识你我真高兴。",
+    "from": "Rènshí nǐ wǒ zhēn gāoxìng.",
+    "to": "Rènshi nǐ wǒ zhēn gāoxìng.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:就:unknown:1#s11": {
+   "0": {
+    "stt": 75,
+    "act": "Sửa py",
+    "zh": "我就认识一个中国人。",
+    "from": "Wǒ jiù rènshí yī ge zhōngguó rén.",
+    "to": "Wǒ jiù rènshi yī ge zhōngguó rén.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   },
+   "2": {
+    "stt": 77,
+    "act": "Sửa py",
+    "zh": "我工资就五千块，他买件衣服就一万块。人和人的差距真是太大了。",
+    "from": "Wǒ gōngzī jiù wǔ qiān kuài, tā mǎi jiàn yīfú jiù yī wàn kuài. Rén hé rén de chājù zhēn shì tài dà le.",
+    "to": "Wǒ gōngzī jiù wǔ qiān kuài, tā mǎi jiàn yīfu jiù yī wàn kuài. Rén hé rén de chājù zhēn shì tài dà le.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:笑:unknown:1#s4": {
+   "0": {
+    "stt": 79,
+    "act": "Sửa py",
+    "zh": "还望先生笑纳",
+    "from": "hái wàng xiānshēng xiàonà",
+    "to": "hái wàng xiānsheng xiàonà",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:結構:noun:1#s0": {
+   "2": {
+    "stt": 94,
+    "act": "Sửa py",
+    "zh": "知识结构",
+    "from": "zhīshí jiégòu",
+    "to": "zhīshi jiégòu",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:工夫:noun:1#s0": {
+   "0": {
+    "stt": 97,
+    "act": "Sửa py",
+    "zh": "他花了很大的工夫才把电脑学好。",
+    "from": "Tā huā le hěn dà de gōngfū cái bǎ diànnǎo xué hǎo.",
+    "to": "Tā huā le hěn dà de gōngfu cái bǎ diànnǎo xué hǎo.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:睡:unknown:1#s0": {
+   "0": {
+    "stt": 107,
+    "act": "Sửa py",
+    "zh": "睡会儿",
+    "from": "shuì huǐr",
+    "to": "shuì huìr",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:好心:noun:1#s0": {
+   "0": {
+    "stt": 124,
+    "act": "Sửa py",
+    "zh": "谢谢你的一片好心",
+    "from": "xièxiè nǐ de yī piàn hǎoxīn",
+    "to": "xièxie nǐ de yī piàn hǎoxīn",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:功夫:noun:1#s4": {
+   "0": {
+    "stt": 167,
+    "act": "Sửa py",
+    "zh": "耍功夫",
+    "from": "shuǎ gōngfū",
+    "to": "shuǎ gōngfu",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:完全:adv:1#s0": {
+   "4": {
+    "stt": 226,
+    "act": "Sửa py",
+    "zh": "知识不一定完全来自于学校的教育，社会也是个大学嘛。",
+    "from": "Zhīshí bù yīdìng wánquán láizì yú xuéxiào de jiàoyù, shèhuì yě shì ge dàxué ma.",
+    "to": "Zhīshi bù yīdìng wánquán láizì yú xuéxiào de jiàoyù, shèhuì yě shì ge dàxué ma.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:人類:noun:1#s0": {
+   "4": {
+    "stt": 234,
+    "act": "Sửa py",
+    "zh": "图书馆是人类知识的海洋。",
+    "from": "Túshūguǎn shì rénlèi zhīshí de hǎiyáng.",
+    "to": "Túshūguǎn shì rénlèi zhīshi de hǎiyáng.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:人事:noun:1#s4": {
+   "1": {
+    "stt": 235,
+    "act": "Sửa py",
+    "zh": "尽量处理好人事关系。",
+    "from": "Jìnliàng chǔlǐ hǎo rénshì guānxì.",
+    "to": "Jǐnliàng chǔlǐ hǎo rénshì guānxì.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:有點兒:adv:1#s0": {
+   "2": {
+    "stt": 243,
+    "act": "Sửa py",
+    "zh": "这个药的作用很强，让我有点儿不舒服。",
+    "from": "Zhège yào de zuòyòng hěn qiáng, ràng wǒ yǒudiǎnr bùshūfú.",
+    "to": "Zhège yào de zuòyòng hěn qiáng, ràng wǒ yǒudiǎnr bùshūfu.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:頭髮:noun:1#s0": {
+   "3": {
+    "stt": 267,
+    "act": "Sửa py",
+    "zh": "我把头发染成了粉的。",
+    "from": "Wǒ bǎ tóufà rǎn chéng le fěn de.",
+    "to": "Wǒ bǎ tóufa rǎn chéng le fěn de.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:問候:verb:1#s0": {
+   "0": {
+    "stt": 279,
+    "act": "Sửa py",
+    "zh": "谢谢你的问候啊。",
+    "from": "Xièxiè nǐ de wènhòu a.",
+    "to": "Xièxie nǐ de wènhòu a.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:房子:noun:1#s0": {
+   "1": {
+    "stt": 294,
+    "act": "Sửa py",
+    "zh": "房子前面是禾场。",
+    "from": "Fángzi qiánmiàn shì héchǎng.",
+    "to": "Fángzi qiánmiàn shì hécháng.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "锄@ced:chú:1:#1": {
+   "0": {
+    "stt": 300,
+    "act": "Sửa py",
+    "zh": "农民用锄头锄地。",
+    "from": "Nóngmín yòng chú tóu chú dì.",
+    "to": "Nóngmín yòng chútou chú dì.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:預備:verb:1#s0": {
+   "1": {
+    "stt": 314,
+    "act": "Sửa py",
+    "zh": "明天野餐要用的东西，妈妈今晚就已经预备好了。",
+    "from": "Míngtiān yěcān yào yòng de dōngxī, māmā jīnwǎn jiù yǐjīng yùbèi hǎole.",
+    "to": "Míngtiān yěcān yào yòng de dōngxi, māma jīnwǎn jiù yǐjīng yùbèi hǎole.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:以:unknown:1#s1": {
+   "2": {
+    "stt": 319,
+    "act": "Sửa py",
+    "zh": "以卖衣服为生",
+    "from": "yǐ mài yīfú wéi shēng",
+    "to": "yǐ mài yīfu wéi shēng",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:同志:noun:1#s3": {
+   "0": {
+    "stt": 343,
+    "act": "Sửa py",
+    "zh": "同志，上火车站往哪儿走？",
+    "from": "Tóngzhì, shàng huǒchēzhàn wǎng nǎ'ér zǒu?",
+    "to": "Tóngzhì, shàng huǒchēzhàn wǎng nǎr zǒu?",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:一下:adv:1#s1": {
+   "1": {
+    "stt": 349,
+    "act": "Sửa py",
+    "zh": "休息一下",
+    "from": "xiūxī yīxià",
+    "to": "xiūxi yīxià",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:美德:noun:1#s0": {
+   "0": {
+    "stt": 365,
+    "act": "Sửa py",
+    "zh": "尊老爱幼是中华民族的美德，请您为有需要的乘客让座，谢谢！",
+    "from": "Zūnlǎo àiyòu shì Zhōnghuá mínzú de měidé, qǐng nín wèi yǒu xūyào de chéngkè ràngzuò, xièxiè!",
+    "to": "Zūnlǎo àiyòu shì Zhōnghuá mínzú de měidé, qǐng nín wèi yǒu xūyào de chéngkè ràngzuò, xièxie!",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:圖書館:noun:1#s0": {
+   "1": {
+    "stt": 379,
+    "act": "Sửa py",
+    "zh": "图书馆是人类知识的海洋。",
+    "from": "Túshūguǎn shì rénlèi zhīshí de hǎiyáng.",
+    "to": "Túshūguǎn shì rénlèi zhīshi de hǎiyáng.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:吧:unknown:1#s5": {
+   "0": {
+    "stt": 427,
+    "act": "Sửa py",
+    "zh": "他这人吧，脾气不太好。",
+    "from": "Tā zhè rén ba, píqì bù tài hǎo.",
+    "to": "Tā zhè rén ba, píqi bù tài hǎo.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:海洋:noun:1#s0": {
+   "3": {
+    "stt": 440,
+    "act": "Sửa py",
+    "zh": "图书馆是人类知识的海洋。",
+    "from": "Túshūguǎn shì rénlèi zhīshí de hǎiyáng.",
+    "to": "Túshūguǎn shì rénlèi zhīshi de hǎiyáng.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:門:unknown:1#s10": {
+   "0": {
+    "stt": 486,
+    "act": "Sửa py",
+    "zh": "你这一门心思，谁猜得到？",
+    "from": "Nǐ zhè yī mén xīnsī, shéi cāidé dào?",
+    "to": "Nǐ zhè yī mén xīnsī, shéi cāi de dào?",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:喚醒:verb:1#s0": {
+   "0": {
+    "stt": 535,
+    "act": "Sửa py",
+    "zh": "每天一早，妈妈便会一一唤醒熟睡的弟妹们起床上学。",
+    "from": "Měitiān yīzǎo, māmā biàn huì yīyī huànxǐng shúshuì de dìmèimen qǐchuáng shàngxué.",
+    "to": "Měitiān yīzǎo, māma biàn huì yīyī huànxǐng shúshuì de dìmèimen qǐchuáng shàngxué.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:學習:verb:1#s0": {
+   "1": {
+    "stt": 544,
+    "act": "Sửa py",
+    "zh": "学习知识",
+    "from": "xuéxí zhīshí",
+    "to": "xuéxí zhīshi",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:知識:noun:1#s0": {
+   "0": {
+    "stt": 559,
+    "act": "Sửa py",
+    "zh": "学习知识",
+    "from": "xuéxí zhīshí",
+    "to": "xuéxí zhīshi",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   },
+   "1": {
+    "stt": 560,
+    "act": "Sửa py",
+    "zh": "更新知识",
+    "from": "gēngxīn zhīshí",
+    "to": "gēngxīn zhīshi",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   },
+   "4": {
+    "stt": 563,
+    "act": "Sửa py",
+    "zh": "知识结构",
+    "from": "zhīshí jiégòu",
+    "to": "zhīshi jiégòu",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:錯位:verb:1#s0": {
+   "0": {
+    "stt": 592,
+    "act": "Sửa py",
+    "zh": "骨头错位",
+    "from": "gǔtóu cuòwèi",
+    "to": "gǔtou cuòwèi",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:架子:noun:1#s2": {
+   "0": {
+    "stt": 594,
+    "act": "Sửa py",
+    "zh": "她的架子小，撑不起宽大的衣服。",
+    "from": "Tā de jiàzi xiǎo, chēng bù qǐ kuāndà de yīfú.",
+    "to": "Tā de jiàzi xiǎo, chēng bù qǐ kuāndà de yīfu.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:人:unknown:1#s2": {
+   "1": {
+    "stt": 601,
+    "act": "Sửa py",
+    "zh": "这两天人不大舒服。",
+    "from": "Zhè liǎng tiān rén bùdà shūfú.",
+    "to": "Zhè liǎng tiān rén bùdà shūfu.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:太:unknown:1#s1": {
+   "0": {
+    "stt": 602,
+    "act": "Sửa py",
+    "zh": "他不太舒服。",
+    "from": "Tā bù tài shūfú.",
+    "to": "Tā bù tài shūfu.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:啊:unknown:5#s1": {
+   "1": {
+    "stt": 609,
+    "act": "Sửa py",
+    "zh": "谢谢啊",
+    "from": "xièxiè a",
+    "to": "xièxie a",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:保留:verb:1#s0": {
+   "2": {
+    "stt": 622,
+    "act": "Sửa py",
+    "zh": "老师毫无保留的将知识传授给学生。",
+    "from": "Lǎoshī háowú bǎoliú de jiāng zhīshí chuánshòu gěi xuéshēng.",
+    "to": "Lǎoshī háowú bǎoliú de jiāng zhīshi chuánshòu gěi xuéshēng.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:力量:noun:1#s4": {
+   "0": {
+    "stt": 635,
+    "act": "Sửa py",
+    "zh": "知识就是力量",
+    "from": "zhīshí jiùshì lìliàng",
+    "to": "zhīshi jiùshì lìliàng",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:揪:unknown:1#s0": {
+   "0": {
+    "stt": 658,
+    "act": "Sửa py",
+    "zh": "揪耳朵",
+    "from": "jiū ěrduǒ",
+    "to": "jiū ěrduo",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:蘋果:noun:1#s0": {
+   "1": {
+    "stt": 675,
+    "act": "Sửa py",
+    "zh": "苹果核儿",
+    "from": "píngguǒ hér",
+    "to": "píngguǒ húr",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:完成:verb:1#s0": {
+   "1": {
+    "stt": 683,
+    "act": "Sửa py",
+    "zh": "要是你没有能力，纵然你再有势力，名气再大，也完成不了这个任务。",
+    "from": "Yàoshì nǐ méiyǒu nénglì, zòngrán nǐ zài yǒu shìlì, míngqì zài dà, yě wánchéng bùliǎo zhège rènwù.",
+    "to": "Yàoshi nǐ méiyǒu nénglì, zòngrán nǐ zài yǒu shìlì, míngqì zài dà, yě wánchéng bùliǎo zhège rènwù.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:死:unknown:1#s6": {
+   "0": {
+    "stt": 687,
+    "act": "Sửa py",
+    "zh": "死对头",
+    "from": "sǐduìtóu",
+    "to": "sǐduìtou",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:搭配:verb:1#s2": {
+   "0": {
+    "stt": 698,
+    "act": "Sửa py",
+    "zh": "模特儿身上穿着一袭金色的洋装搭配上一串鲜红的珊瑚项链，非常亮丽抢眼。",
+    "from": "Mótè'ér shēnshàng chuān zhe yīxí jīnsè de yángzhuāng dāpèi shàng yīchuàn xiānhóng de shānhú xiàngliàn, fēicháng liànglì qiǎngyǎn.",
+    "to": "Mótèr shēnshàng chuān zhe yīxí jīnsè de yángzhuāng dāpèi shàng yīchuàn xiānhóng de shānhú xiàngliàn, fēicháng liànglì qiǎngyǎn.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:搭配:verb:1#s3": {
+   "0": {
+    "stt": 699,
+    "act": "Sửa py",
+    "zh": "配给十斤白米，搭配两斤杂粮。",
+    "from": "Pèigěi shí jīn báimǐ, dāpèi liǎng jīn záliáng.",
+    "to": "Pèijǐ shí jīn báimǐ, dāpèi liǎng jīn záliáng.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:麻:unknown:1#s16": {
+   "1": {
+    "stt": 725,
+    "act": "Sửa py",
+    "zh": "舌头发麻",
+    "from": "shétóu fāmá",
+    "to": "shétou fāmá",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:謝謝:verb:1#s0": {
+   "2": {
+    "stt": 736,
+    "act": "Sửa py",
+    "zh": "谢谢你的祝福！",
+    "from": "Xièxiè nǐ de zhùfú!",
+    "to": "Xièxie nǐ de zhùfú!",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:一點兒:adj:1#s0": {
+   "1": {
+    "stt": 772,
+    "act": "Sửa py",
+    "zh": "这人真霸道，一点儿道理也不讲。",
+    "from": "Zhè rén zhēn bàdao, yīdiǎnr dàolǐ yě bù jiǎng.",
+    "to": "Zhè rén zhēn bàdào, yīdiǎnr dàolǐ yě bù jiǎng.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "幸免@ced:xìng miǎn:1:#1": {
+   "0": {
+    "stt": 797,
+    "act": "Sửa py",
+    "zh": "他在事故中幸免于难。",
+    "from": "Tā zài shìgù zhōng xìngmiǎn yú nán.",
+    "to": "Tā zài shìgù zhōng xìngmiǎn yú nàn.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:不:unknown:1#s3": {
+   "0": {
+    "stt": 801,
+    "act": "Sửa py",
+    "zh": "他每天不是上班，就是去做义工，一点儿休息的时间都没有。",
+    "from": "Tā měitiān búshì shàngbān, jiùshì qù zuò yìgōng, yīdiǎnr xiūxī de shíjiān dōu méiyǒu.",
+    "to": "Tā měitiān búshì shàngbān, jiùshì qù zuò yìgōng, yīdiǎnr xiūxi de shíjiān dōu méiyǒu.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:骨頭:noun:1#s0": {
+   "0": {
+    "stt": 817,
+    "act": "Sửa py",
+    "zh": "骨头错位",
+    "from": "gǔtóu cuòwèi",
+    "to": "gǔtou cuòwèi",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:肝:unknown:1#s0": {
+   "1": {
+    "stt": 834,
+    "act": "Sửa py",
+    "zh": "身体的大部分胆固醇是在肝和肠内由消化的食物制成的。",
+    "from": "Shēntǐ de dàbùfēn dǎngùchún shì zài gān hé cháng nèi yóu xiāohuà de shíwù zhì chéng de.",
+    "to": "Shēntǐ de dàbùfen dǎngùchún shì zài gān hé cháng nèi yóu xiāohuà de shíwù zhì chéng de.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:攬:unknown:1#s2": {
+   "1": {
+    "stt": 843,
+    "act": "Sửa py",
+    "zh": "招揽生意",
+    "from": "zhāolǎn shēngyì",
+    "to": "zhāolǎn shēngyi",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:靦腆:adj:1#s0": {
+   "0": {
+    "stt": 903,
+    "act": "Sửa py",
+    "zh": "小孩儿见了生人有点䩄腆。",
+    "from": "Xiǎohái'ér jiàn le shēngrén yǒudiǎn miǎntiǎn.",
+    "to": "Xiǎoháir jiàn le shēngrén yǒudiǎn miǎntiǎn.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:讚不絕口:phrase:1#s0": {
+   "0": {
+    "stt": 908,
+    "act": "Sửa py",
+    "zh": "客人对妈妈的烹饪技术赞不绝口。",
+    "from": "Kèrén duì māmā de pēngrèn jìshù zànbùjuékǒu.",
+    "to": "Kèrén duì māma de pēngrèn jìshù zànbùjuékǒu.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:太太:noun:1#s0": {
+   "0": {
+    "stt": 921,
+    "act": "Sửa py",
+    "zh": "这位是陈太太。",
+    "from": "Zhèwèi shì chén tàitài.",
+    "to": "Zhèwèi shì Chén tàitai.",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:太太:noun:1#s1": {
+   "0": {
+    "stt": 922,
+    "act": "Sửa py",
+    "zh": "太太我喜欢你呀！",
+    "from": "Tàitài wǒ xǐhuān nǐ ya!",
+    "to": "Tàitai wǒ xǐhuān nǐ ya!",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · đề xuất từ kiểm toán Excel 963 · Mức chắc chắn: Cao cho đoạn sửa",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "cow-80001874-v-w84351": {
+   "0": {
+    "stt": 2035,
+    "act": "Bổ sung py trống",
+    "zh": "受害者",
+    "from": null,
+    "to": "Shòuhàizhě",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "cow-01644847-a-w38137": {
+   "1": {
+    "stt": 3091,
+    "act": "Bổ sung py trống",
+    "zh": "古城",
+    "from": null,
+    "to": "Gǔchéng",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "cow-80000592-n-w81670": {
+   "0": {
+    "stt": 3642,
+    "act": "Bổ sung py trống",
+    "zh": "读者",
+    "from": null,
+    "to": "Dúzhě",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:糖:unknown:1#s0": {
+   "2": {
+    "stt": 4016,
+    "act": "Bổ sung py trống",
+    "zh": "糖水",
+    "from": null,
+    "to": "Tángshuǐ",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:嗎:unknown:1#s0": {
+   "1": {
+    "stt": 4627,
+    "act": "Bổ sung py trống",
+    "zh": "你好吗？",
+    "from": null,
+    "to": "Nǐ hǎo ma？",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:毛:unknown:1#s0": {
+   "0": {
+    "stt": 7390,
+    "act": "Bổ sung py trống",
+    "zh": "鸡毛",
+    "from": null,
+    "to": "Jīmáo",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:毛:unknown:1#s3": {
+   "0": {
+    "stt": 7391,
+    "act": "Bổ sung py trống",
+    "zh": "发毛",
+    "from": null,
+    "to": "Fāmáo",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "cow-80001938-a-w84485": {
+   "0": {
+    "stt": 7721,
+    "act": "Bổ sung py trống",
+    "zh": "惊心动魄",
+    "from": null,
+    "to": "Jīngxīndòngpò",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "cow-80001290-r-w83469": {
+   "0": {
+    "stt": 8133,
+    "act": "Bổ sung py trống",
+    "zh": "第一",
+    "from": null,
+    "to": "Dìyī",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "cow-02269286-a-w83449": {
+   "0": {
+    "stt": 8792,
+    "act": "Bổ sung py trống",
+    "zh": "应有尽有",
+    "from": null,
+    "to": "Yīngyǒujìnyǒu",
+    "py_src": "Quyết định triển khai cuối (874729df, sheet Giao Claude) · bổ sung Pinyin trống từ nguồn bao phủ đầy đủ · Mức chắc chắn: Có nguồn bao phủ toàn bộ",
+    "py_status": "Bổ sung từ nguồn · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:內部:adj:1#s0": {
+   "0": {
+    "stt": 114,
+    "act": "Sửa py",
+    "zh": "内部消息",
+    "from": "nèibù xiāoxī",
+    "to": "nèibù xiāoxi",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 114) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "审@ced:shěn:1:#4": {
+   "0": {
+    "stt": 128,
+    "act": "Sửa py",
+    "zh": "法官正在审这个案子。",
+    "from": "Fǎguān zhèngzài shěn zhè gèàn zi.",
+    "to": "Fǎguān zhèngzài shěn zhège ànzi.",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 128) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "侦查@ced:zhēnchá:1:#1": {
+   "0": {
+    "stt": 132,
+    "act": "Sửa py",
+    "zh": "警察正在侦查这个案子。",
+    "from": "Jǐngchá zhèngzài zhēnchá zhè gèàn zi.",
+    "to": "Jǐngchá zhèngzài zhēnchá zhège ànzi.",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 132) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:詐騙:verb:1#s0": {
+   "1": {
+    "stt": 241,
+    "act": "Sửa py",
+    "zh": "报上不时可见金光党诈骗他人财物的消息。",
+    "from": "Bàoshàng bùshí kějiàn jīnguāngdǎng zhàpiàn tārén cáiwù de xiāoxī.",
+    "to": "Bàoshàng bùshí kějiàn jīnguāngdǎng zhàpiàn tārén cáiwù de xiāoxi.",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 241) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "受理@ced:shòu lǐ:1:#1": {
+   "0": {
+    "stt": 367,
+    "act": "Sửa py",
+    "zh": "法院受理了这个案子。",
+    "from": "Fǎyuàn shòulǐ le zhè gèàn zi.",
+    "to": "Fǎyuàn shòulǐ le zhège ànzi.",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 367) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:一如既往:phrase:1#s0": {
+   "0": {
+    "stt": 403,
+    "act": "Sửa py",
+    "zh": "我们将一如既往，本著热诚继续为大家服务。",
+    "from": "Wǒmen jiāng yīrújìwǎng, běnzhù rèchéng jìxù wèi dàjiā fúwù.",
+    "to": "Wǒmen jiāng yīrújìwǎng, běnzhe rèchéng jìxù wèi dàjiā fúwù.",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 403) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "夜班@ced:yè bān:1:#1": {
+   "0": {
+    "stt": 541,
+    "act": "Sửa py",
+    "zh": "他今晚上夜班。",
+    "from": "Tā jīn wǎnshang yèbān.",
+    "to": "Tā jīnwǎn shàng yèbān.",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 541) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:舌頭:noun:1#s0": {
+   "0": {
+    "stt": 754,
+    "act": "Sửa py",
+    "zh": "小狗热到不停吐著舌头。",
+    "from": "Xiǎogǒu rè dào bùtíng tù zhù shétóu.",
+    "to": "Xiǎogǒu rè dào bùtíng tǔ zhe shétou.",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 754) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "kaikki-zh:喇叭:noun:1#s4": {
+   "0": {
+    "stt": 766,
+    "act": "Sửa py",
+    "zh": "他真是个大喇叭，无论听到什么消息，立刻到处广播。",
+    "from": "Tā zhēn shì ge dà lǎbā, wúlùn tīngdào shénme xiāoxī, lìkè dàochù guǎngbō.",
+    "to": "Tā zhēn shì ge dà lǎbā, wúlùn tīngdào shénme xiāoxi, lìkè dàochù guǎngbō.",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 766) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  },
+  "口香糖@ced:kǒu xiāng táng:1:#1": {
+   "0": {
+    "stt": 841,
+    "act": "Sửa py",
+    "zh": "他嚼着口香糖。",
+    "from": "Tā jué zhe kǒuxiāngtáng.",
+    "to": "Tā jiáo zhe kǒuxiāngtáng.",
+    "py_src": "Quyết định duyệt riêng 10 dòng Chờ duyệt (sheet 78 đề xuất sửa, STT Excel 841) · Mức chắc chắn: Cần duyệt",
+    "py_status": "Đề xuất sửa có căn cứ · Chưa xác minh"
+   }
+  }
+ }
+}
