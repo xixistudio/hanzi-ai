@@ -1,0 +1,289 @@
+{
+ "_note": "Triển khai 69 dòng Pinyin theo quyết định duyệt (4e02cd1c). Chỉ ghi các mục có quyết định; chữ Hán sửa có zh_cu lưu bản cũ. Không ghi Đã xác minh.",
+ "count_py": 25,
+ "count_zh": 7,
+ "senses": {
+  "kaikki-zh:急功近利:unknown:1#s0": {
+   "0": {
+    "stt": "1037",
+    "zh": "在“唯GDP论英雄”的考核指挥棒引导下，有些官员急功近利，抱着侥幸心理，想方设法钻统计制度的空子，削尖了脑袋在数据统计中注水造假。",
+    "py": "Zài“wéi GDP lùn yīngxióng”de kǎohé zhǐhuībàng yǐndǎo xià，yǒuxiē guānyuán jígōng-jìnlì，bào zhe jiǎoxìng xīnlǐ，xiǎngfāng-shèfǎ zuān tǒngjì zhìdù de kòngzi，xiāojiān le nǎodai zài shùjù tǒngjì zhōng zhùshuǐ zàojiǎ。",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "急功近利",
+    "row": 4
+   }
+  },
+  "cow-00014742-v-w77595": {
+   "0": {
+    "stt": "1140",
+    "zh": "她睡了九个小时",
+    "py": "Tā shuìle jiǔ ge xiǎoshí",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "睡",
+    "row": 5
+   }
+  },
+  "cow-80001285-r-w81216": {
+   "1": {
+    "stt": "1712",
+    "zh": "她开心得不禁鼓起掌来",
+    "zh_cu": "她开心的不禁鼓起掌来",
+    "py": "Tā kāixīn de bùjīn gǔqǐ zhǎng lái",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "不禁",
+    "row": 11
+   }
+  },
+  "cow-80002131-a-w75694": {
+   "0": {
+    "stt": "3272",
+    "zh": "他很自以为是，很多人都看他不顺眼",
+    "py": "Tā hěn zìyǐwéishì，hěnduō rén dōu kàn tā bù shùnyǎn",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "自以为是",
+    "row": 18
+   }
+  },
+  "cow-80001899-a-w84401": {
+   "0": {
+    "stt": "3518",
+    "zh": "家喻户晓的演员",
+    "py": "Jiāyù-hùxiǎo de yǎnyuán",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "家喻户晓",
+    "row": 20
+   }
+  },
+  "cow-80001087-v-w82868": {
+   "0": {
+    "stt": "4117",
+    "zh": "我受不了他的唠叨了",
+    "py": "Wǒ shòu bu liǎo tā de láodao le",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "受不了",
+    "row": 24
+   }
+  },
+  "cow-80001842-a-w84288": {
+   "0": {
+    "stt": "4257",
+    "zh": "省小钱有时候得不偿失",
+    "py": "Shěng xiǎoqián yǒu shíhou débù-chángshī",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "得不偿失",
+    "row": 26
+   }
+  },
+  "cow-80001470-a-w83635": {
+   "0": {
+    "stt": "4287",
+    "zh": "这家餐馆看上去生意非常不错，直到打烊的最后几分钟顾客仍然络绎不绝地进出",
+    "py": "Zhè jiā cānguǎn kàn shàngqu shēngyi fēicháng bùcuò，zhídào dǎyàng de zuìhòu jǐfēnzhōng gùkè réngrán luòyì-bùjué de jìnchū",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "络绎不绝",
+    "row": 27
+   }
+  },
+  "cow-07309599-n-w58524": {
+   "0": {
+    "stt": "4390",
+    "zh": "一年一度的电子产品展览会",
+    "py": "Yīnián-yīdù de diànzǐ chǎnpǐn zhǎnlǎnhuì",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "度",
+    "row": 28
+   }
+  },
+  "cow-80001992-v-w65123": {
+   "0": {
+    "stt": "4429",
+    "zh": "别跟他来往，他的名声不好",
+    "py": "Bié gēn tā láiwǎng，tā de míngshēng bù hǎo",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "来往",
+    "row": 30
+   }
+  },
+  "cow-80001862-v-w84337": {
+   "0": {
+    "stt": "4455",
+    "zh": "名贵的手表不翼而飞",
+    "py": "Míngguì de shǒubiǎo bùyì-érfēi",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "不翼而飞",
+    "row": 31
+   }
+  },
+  "cow-80002224-n-w85040": {
+   "1": {
+    "stt": "4571",
+    "zh": "她是我国篮球队的主力",
+    "zh_cu": "她是我国篮球对的主力",
+    "py": "Tā shì wǒguó lánqiú duì de zhǔlì",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "主力",
+    "row": 34
+   }
+  },
+  "kaikki-zh:得:unknown:1#s7": {
+   "1": {
+    "stt": "4647",
+    "zh": "二五得一十",
+    "py": "Èr wǔ dé yī shí",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "得",
+    "row": 37
+   }
+  },
+  "cow-80002232-r-w75829": {
+   "0": {
+    "stt": "5629",
+    "zh": "我总不能白白拿你的钱吧",
+    "zh_cu": "我总不能白白那你的钱吧",
+    "py": "Wǒ zǒng bùnéng báibái ná nǐ de qián ba",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "白白",
+    "row": 41
+   }
+  },
+  "kaikki-zh:隨機:verb:1#s2": {
+   "1": {
+    "stt": "5769",
+    "zh": "随机附送洗衣液",
+    "py": "Suíjī fùsòng xǐyī yè",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "随机",
+    "row": 43
+   }
+  },
+  "cow-80001292-v-w83475": {
+   "0": {
+    "stt": "5802",
+    "zh": "每逢年尾这条街道都会张灯结彩，佳节气氛非常浓",
+    "py": "Měiféng nián wěi zhè tiáo jiēdào dōu huì zhāngdēng-jiécǎi，jiājié qìfēn fēicháng nóng",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "张灯结彩",
+    "row": 45
+   }
+  },
+  "cow-80002022-n-w84651": {
+   "0": {
+    "stt": "6376",
+    "zh": "生日当天我送了你一个礼物",
+    "py": "Shēngrì dàngtiān wǒ sòngle nǐ yīge lǐwù",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "当天",
+    "row": 46
+   }
+  },
+  "cow-80001551-v-w83743": {
+   "1": {
+    "stt": "6438",
+    "zh": "在她的领导下，这传统武术不断地发扬光大",
+    "zh_cu": "在她的领导下，这传统武术不断的发扬光大",
+    "py": "Zài tā de lǐngdǎo xià，zhè chuántǒng wǔshù bùduàn de fāyángguāngdà",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "发扬光大",
+    "row": 48
+   }
+  },
+  "cow-80002221-a-w85035": {
+   "0": {
+    "stt": "8288",
+    "zh": "焕然一新的建筑物",
+    "py": "Huànrán-yīxīn de jiànzhùwù",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "焕然一新",
+    "row": 56
+   }
+  },
+  "cow-80002232-r-w85073": {
+   "0": {
+    "stt": "8423",
+    "zh": "我总不能白白拿你的钱吧",
+    "zh_cu": "我总不能白白那你的钱吧",
+    "py": "Wǒ zǒng bùnéng báibái ná nǐ de qián ba",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "白",
+    "row": 57
+   }
+  },
+  "cow-80001835-r-w84270": {
+   "0": {
+    "stt": "8649",
+    "zh": "只听一面之词， 以致作出了错误判断",
+    "py": "Zhǐ tīng yīmiàn-zhīcí， yǐzhì zuòchūle cuòwùpànduàn",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "以致",
+    "row": 59
+   }
+  },
+  "cow-80001827-v-w84254": {
+   "0": {
+    "stt": "9497",
+    "zh": "只有争分夺秒才能把所有受困的人救出来",
+    "zh_cu": "只有争分夺秒才能把所有受困的人就出来",
+    "py": "Zhǐyǒu zhēngfēnduómiǎo cáinéng bǎ suǒyǒu shòukùn de rén jiù chūlái",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "争分夺秒",
+    "row": 64
+   }
+  },
+  "cow-80000764-r-w60207": {
+   "0": {
+    "stt": "9561",
+    "zh": "本产品不只多用途，也不会造成环境污染",
+    "zh_cu": "本产品不只多用途，也不会照成环境污染",
+    "py": "Běn chǎnpǐn bù zhǐ duōyòngtú，yě bùhuì zàochéng huánjìngwūrǎn",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "也",
+    "row": 67
+   }
+  },
+  "kaikki-zh:從事:unknown:1#s7": {
+   "0": {
+    "stt": "9672",
+    "zh": "胡三省注：“赤眉諸帥最尊者號三老，次從事。”",
+    "py": "Hú Sān Xǐng zhù：“chìméi zhū shuài zuì zūnzhě hào sānlǎo，cì cóngshì。”",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "从事",
+    "row": 69
+   }
+  },
+  "kaikki-zh:小看:unknown:1#s0": {
+   "0": {
+    "stt": "10112",
+    "zh": "不要小看胡蜂，牠們可是能把人螫死的。",
+    "py": "Bùyào xiǎokàn húfēng，tāmen kěshì néng bǎ rén shì sǐ de。",
+    "py_src": "Quyết định duyệt Pinyin 69 câu (4e02cd1c) · AI đề xuất đã được người dùng và ChatGPT duyệt",
+    "py_status": "AI tạo · Chưa xác minh · Đã duyệt theo quyết định",
+    "word": "小看",
+    "row": 70
+   }
+  }
+ }
+}
