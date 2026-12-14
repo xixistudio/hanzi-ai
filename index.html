@@ -4497,6 +4497,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
 
 <script src="hsk-data.js"></script>
 <script src="syn/syn-extra.js?v=20261213"></script>
+<script src="syn/syn-py-display.js?v=20261214"></script>
 <script src="topics-index.js?v=20261129o"></script>
 <script src="hsk-vi.js"></script>
 <script src="hsk-grammar.js"></script>
@@ -7006,6 +7007,9 @@ function vgMark(on){const sh=$('#modal .sheet');sh.classList.toggle('vg',!!on);i
  const go=d=>{if(!VNAV)return;const i=VNAV.ids.indexOf(VNAV.cur)+d;if(i<0||i>=VNAV.ids.length)return;const id=VNAV.ids[i];VNAV.cur=id;VNAV.k==='h'?openDetail(id):showTopicWord(id)};
  const pv=$('#vgprev'),nx=$('#vgnext');if(pv)pv.onclick=()=>go(-1);if(nx)nx.onclick=()=>go(1)}
 function openDetail(h){if(VNAV)VNAV.cur=h;loadDetail(()=>showDetail(h))}
+/* Gộp các nhóm cùng pinyin hiển thị thành một tiêu đề: giữ toàn bộ nghĩa, ví dụ lượng từ; không gộp khác pinyin */
+const pyGroups=(h,L)=>{const M=new Map();for(const g of L){const k=pyDisp(h,g[1]);if(!M.has(k))M.set(k,{t:[],p:k,m:[],c:[]});const G=M.get(k);if(!G.t.includes(g[0]))G.t.push(g[0]);G.m.push(...g[2]);for(const c of g[3])if(!G.c.includes(c))G.c.push(c)}return [...M.values()].map(G=>[G.t.join(' / '),G.p,G.m,G.c])};
+const pyDisp=(h,p)=>((window.PY_DISP||{})[h]||{})[p]||p;/* Đợt 1: tiêu đề cách đọc lấy bảng đã duyệt (rd-57 → syn/syn-py-display.js), raw hsk-detail.js giữ nguyên */
 function showDetail(h){
   const f=findRow(h),w=S.words.find(x=>x.h===h),D=(window.HSK_D||{})[h],vi=HV()[h]||(w&&w.m)||'',pin=f?f.r[1]:(w?w.p:'');
   const vg=!$('#vocab').hidden;
@@ -7014,7 +7018,7 @@ function showDetail(h){
   if(vi)x+=`<h2 style="margin-top:14px">Nghĩa tiếng Việt</h2><p style="margin:0">${esc(vi)}</p>`;
   if(vg)x=`<div class="vgh"><img class="vgpd" src="assets/review/pandas/panda-reading-hd.webp" alt="" width="112" height="140"><div class="vgz zh">${esc(h)}</div><div class="vgp">${esc(pin)}</div><div class="vgt">${f?'<span class="st st-lv">HSK '+LVN(f.lv)+'</span>':'<span class="st">Từ tự thêm</span>'}${D?D[0].map(p=>`<span class="tag">${esc(POS[p]||p)}</span>`).join(''):''}${w?nbStatus(w):''}</div>${vi?'<div class="vgm">'+esc(vi)+'</div>':''}<div class="vga"><button class="btn" id="msp">🔊 Nghe phát âm</button>${f&&!w?'<button class="btn ghost" id="madd">＋ Thêm vào Sổ từ</button>':(w?'<span class="vgsaved">✓ Đã có trong Sổ từ</span>':'')}</div></div><div class="vgb">`+'';
   if(D){x+='<h2 style="margin-top:14px">Tất cả các nghĩa</h2>';
-    D[2].forEach(g=>{x+=`<p style="margin:8px 0 2px"><b>${esc(g[1])}</b>${g[0]!==h?' · phồn thể <span class="zh">'+esc(g[0])+'</span>':''}</p><ol class="def">${g[2].map(m=>`<li>${glossLi(m)}</li>`).join('')}</ol>`+(g[3].length?`<p class="c" style="text-align:left;margin:0">Lượng từ: <span class="zh">${g[3].map(esc).join(', ')}</span></p>`:'')});
+    pyGroups(h,D[2]).forEach(g=>{x+=`<p style="margin:8px 0 2px"><b>${esc(g[1])}</b>${g[0]!==h?' · phồn thể <span class="zh">'+esc(g[0])+'</span>':''}</p><ol class="def">${g[2].map(m=>`<li>${glossLi(m)}</li>`).join('')}</ol>`+(g[3].length?`<p class="c" style="text-align:left;margin:0">Lượng từ: <span class="zh">${g[3].map(esc).join(', ')}</span></p>`:'')});
     if(D[1])x+=`<p class="c" style="text-align:left">Bộ thủ: <span class="zh">${esc(D[1])}</span></p>`}
   x+='<h2 style="margin-top:14px">Cách viết</h2><div id="wr" class="bar"></div><div class="bar"><button class="btn ghost" id="wanim">Xem lại nét</button><button class="btn ghost" id="wquiz">Tập viết</button></div>';
   x+=hzSection(h);
