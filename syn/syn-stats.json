@@ -128,7 +128,7 @@
   "exSkipped": 1,
   "rd": 304
  },
- "exGiao": 78,
+ "exGiao": 88,
  "exPy963": 70,
  "posHs2": 528,
  "exPyOvr": 180,
@@ -147,7 +147,7 @@
  "extraWithLevel": 0,
  "lexPairs": 57867,
  "bytes": {
-  "L2": 9893713,
+  "L2": 9895901,
   "cand": 5319389
  }
 }
