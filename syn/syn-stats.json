@@ -61,7 +61,7 @@
   "senseEn": 31215,
   "senseVi": 2395,
   "senseEx": 7035,
-  "senseExPy": 9768,
+  "senseExPy": 9966,
   "senseExTrn": 376
  },
  "wd": {
@@ -129,11 +129,14 @@
   "rd": 304
  },
  "exGiao": 88,
+ "ex242": 173,
  "exPy963": 70,
  "posHs2": 528,
  "exPyOvr": 180,
  "exHidden": 21,
  "exRestored": 8,
+ "exHan69": 7,
+ "ex69py": 25,
  "rdOvr": 103,
  "exLinked": 3,
  "acct": {
@@ -148,7 +151,7 @@
  "extraWithLevel": 0,
  "lexPairs": 57867,
  "bytes": {
-  "L2": 9896297,
+  "L2": 9933762,
   "cand": 5319389
  }
 }
