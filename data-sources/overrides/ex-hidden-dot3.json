@@ -1,0 +1,381 @@
+{
+ "_note": "Đợt 3 (14/12/2026): 29 ví dụ chưa phù hợp kho Phổ thông. Không xóa dữ liệu nguồn; build bỏ các ví dụ này khỏi SYN (bước J). Không đổi chữ Hán; không tạo pinyin AI thành dữ liệu đã xác minh.",
+ "count": 29,
+ "senses": {
+  "kaikki-zh:坐:unknown:1#s0": [
+   {
+    "stt": "23",
+    "h": "坐",
+    "j": 1,
+    "zh": "请坐！",
+    "py_cu": "Chhiáⁿ chē!",
+    "class": "A1",
+    "trang_thai": "Tạm ẩn – chờ chuẩn hóa",
+    "ly_do": "Câu tiếng Phổ thông; pinyin hiện là Pe̍h-ōe-jī. Đề xuất AI (chưa xác minh): Qǐng zuò!",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:張:unknown:1#s8": [
+   {
+    "stt": "58",
+    "h": "张",
+    "j": 4,
+    "zh": "高雄一张",
+    "py_cu": "Ko-hiông chi̍t tiuⁿ",
+    "class": "A3",
+    "trang_thai": "Tạm ẩn – chờ xác minh",
+    "ly_do": "Chưa xác định là Phổ thông hay phương ngữ; không tự đoán.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:趣味:noun:1#s0": [
+   {
+    "stt": "363",
+    "h": "趣味",
+    "j": 0,
+    "zh": "啉酒我无趣味。",
+    "py_cu": "Lim-chiú góa bô chhù-bī.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:錢:unknown:1#s2": [
+   {
+    "stt": "701",
+    "h": "钱",
+    "j": 1,
+    "zh": "偌济钱？",
+    "py_cu": "Gōa chē chîⁿ?",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:遲到:verb:1#s0": [
+   {
+    "stt": "806",
+    "h": "迟到",
+    "j": 0,
+    "zh": "第二工我迟到3～4分钟。",
+    "py_cu": "Tē-jī kang góa tî-tò 3 ~ 4 hun-cheng.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:一無所知:phrase:1#s0": [
+   {
+    "stt": "1381",
+    "h": "一无所知",
+    "j": 2,
+    "zh": "伊对这项代志一无所知。",
+    "py_cu": "I tùi chit hāng tāi-chì it-bû-só͘-ti.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:孩子:noun:1#s0": [
+   {
+    "stt": "1443",
+    "h": "孩子",
+    "j": 2,
+    "zh": "孩子{zi们在海滩边用沙子堆砌城堡。",
+    "py_cu": "Háizǐ{zimen zài hǎitān biān yòng shāzi duīqì chéngbǎo.",
+    "class": "B",
+    "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
+    "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:講:unknown:1#s0": [
+   {
+    "stt": "1479",
+    "h": "讲",
+    "j": 4,
+    "zh": "我无共伊讲。",
+    "py_cu": "Góa bô kā i kóng.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:家伙:noun:1#s0": [
+   {
+    "stt": "1752",
+    "h": "家伙",
+    "j": 0,
+    "zh": "这是我吃饭的家伙，我可宝贝{bei着呢。",
+    "py_cu": "Zhè shì wǒ chīfàn de jiāhuo, wǒ kě bǎobèizhebei{ ne.",
+    "class": "B",
+    "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
+    "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
+    "nguon": "kk"
+   },
+   {
+    "stt": "1753",
+    "h": "家伙",
+    "j": 1,
+    "zh": "兄弟{di们，抄家伙，咱教训教训这个人！",
+    "py_cu": "Xiōngdì{dimen, chāo jiāhuo, zán jiàoxun jiàoxun zhèi ge rén!",
+    "class": "B",
+    "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
+    "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:地方:adj:1#s0": [
+   {
+    "stt": "2151",
+    "h": "地方",
+    "j": 1,
+    "zh": "布袋戏是一种地方戏剧。",
+    "py_cu": "Pò͘-tē-hì sī chi̍t chióng tē-hng hì-kio̍k.",
+    "class": "A1",
+    "trang_thai": "Tạm ẩn – chờ chuẩn hóa",
+    "ly_do": "Câu tiếng Phổ thông; pinyin hiện là Pe̍h-ōe-jī. Đề xuất AI (chưa xác minh): Bùdàixì shì yì zhǒng dìfāng xìjù.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:用途:noun:1#s0": [
+   {
+    "stt": "2327",
+    "h": "用途",
+    "j": 1,
+    "zh": "有人知影这项物件的用途无？",
+    "py_cu": "Iú lâng chai-iáⁿ che hāng mi̍h-kiāⁿ ê iōng-tô͘ bô?",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:女朋友:noun:1#s0": [
+   {
+    "stt": "2491",
+    "h": "女朋友",
+    "j": 1,
+    "zh": "做我的女朋友啦乎！",
+    "py_cu": "Chò góa ê lú-pêng-iú--lah--ho͘hⁿ!",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:黃:unknown:1#s12": [
+   {
+    "stt": "2760",
+    "h": "黄",
+    "j": 1,
+    "zh": "黄蕙兰",
+    "py_cu": "Ûiⁿ Hūi-lân",
+    "class": "A3",
+    "trang_thai": "Tạm ẩn – chờ xác minh",
+    "ly_do": "Tên riêng; cách đọc Đài Loan; chưa có căn cứ Hanyu.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:兄弟:noun:2#s1": [
+   {
+    "stt": "3473",
+    "h": "兄弟",
+    "j": 1,
+    "zh": "兄弟，我今仔日请人。",
+    "py_cu": "Hiaⁿ-tī, góa kin-á-ji̍t chhiáⁿ-lâng.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:一下:adv:1#s1": [
+   {
+    "stt": "3596",
+    "h": "一下",
+    "j": 3,
+    "zh": "小等一下",
+    "py_cu": "sió-tán--chi̍t-ē",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:貴姓:noun:1#s0": [
+   {
+    "stt": "4394",
+    "h": "贵姓",
+    "j": 1,
+    "zh": "恁贵姓？",
+    "py_cu": "Lín kùi-sèⁿ?",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:切:unknown:1#s3": [
+   {
+    "stt": "4817",
+    "h": "切",
+    "j": 0,
+    "zh": "输入法切{qiē来切{qiē去很麻烦。",
+    "py_cu": "Shūrùfǎ qiè{qiē-lái qiè{qiē-qù hěn máfán.",
+    "class": "B",
+    "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
+    "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:監獄:noun:1#s0": [
+   {
+    "stt": "5506",
+    "h": "监狱",
+    "j": 0,
+    "zh": "伊去台北监狱探望𪜶老爸。",
+    "py_cu": "I khì Tâi-pak kaⁿ-ga̍k thàm-bōng in lāu-pē.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:光:unknown:1#s2": [
+   {
+    "stt": "5938",
+    "h": "光",
+    "j": 2,
+    "zh": "褪光光",
+    "py_cu": "thǹg-kng-kng",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:光:unknown:1#s4": [
+   {
+    "stt": "5942",
+    "h": "光",
+    "j": 2,
+    "zh": "你毋通将钱用甲光光。",
+    "py_cu": "Lí m̄-thang chiong chîⁿ ēng kah kng kng.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:光:unknown:1#s8": [
+   {
+    "stt": "5950",
+    "h": "光",
+    "j": 2,
+    "zh": "这间房间真光。",
+    "py_cu": "Chit keng pâng-keng chin kng.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:光:unknown:1#s10": [
+   {
+    "stt": "5953",
+    "h": "光",
+    "j": 1,
+    "zh": "石头磨甲真光。",
+    "py_cu": "Chio̍h-thâu bôa kah chin kng.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:拉:unknown:1#s8": [
+   {
+    "stt": "6007",
+    "h": "拉",
+    "j": 3,
+    "zh": "拉生理",
+    "py_cu": "la seng-lí",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:母語:noun:1#s0": [
+   {
+    "stt": "7513",
+    "h": "母语",
+    "j": 3,
+    "zh": "这个学生的母语是台语。",
+    "py_cu": "Chit ê ha̍k-seng ê bú-gú sī Tâi-gú.",
+    "class": "A1",
+    "trang_thai": "Tạm ẩn – chờ chuẩn hóa",
+    "ly_do": "Câu tiếng Phổ thông; pinyin hiện là Pe̍h-ōe-jī. Đề xuất AI (chưa xác minh): Zhège xuésheng de mǔyǔ shì Táiyǔ.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:們:unknown:1#s0": [
+   {
+    "stt": "8138",
+    "h": "们",
+    "j": 1,
+    "zh": "孩子{zi们",
+    "py_cu": "háizǐ{zimen",
+    "class": "B",
+    "trang_thai": "Tạm ẩn – tách ký hiệu chưa xác định",
+    "ly_do": "Ký hiệu chú âm lẫn vào câu chữ Hán; không đổi chữ Hán khi chưa làm rõ bản gốc; không đề xuất phiên âm.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:晚會:noun:1#s0": [
+   {
+    "stt": "9923",
+    "h": "晚会",
+    "j": 3,
+    "zh": "2018年中国中央电视台春节联欢晚会",
+    "py_cu": "2018 nî Tiong-kok Tiong-iong Tiān-sī-tâi Chhun-cheh Liân-hoan Boán-hōe",
+    "class": "A1",
+    "trang_thai": "Tạm ẩn – chờ chuẩn hóa",
+    "ly_do": "Câu tiếng Phổ thông (tên chương trình); pinyin hiện là phiên âm Mân Nam; cần chuẩn hóa toàn câu.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:以外:postp:1#s0": [
+   {
+    "stt": "9926",
+    "h": "以外",
+    "j": 0,
+    "zh": "这摆去旅行，除忒佢以外其他人全部爱参加。",
+    "py_cu": "Liá-pái hi lî-hàng, chhù-thet kì yî-ngoi khì-thâ ngìn chhiòn-phu oi chhâm-kâ.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ],
+  "kaikki-zh:烏雲:noun:1#s0": [
+   {
+    "stt": "10106",
+    "h": "乌云",
+    "j": 0,
+    "zh": "乌云飞上山，棕蓑提来幔；乌云飞落海，棕蓑崁狗屎。",
+    "py_cu": "O͘-hûn poe chiūⁿ soaⁿ, chang-sui thê lâi moa; o͘-hûn poe lo̍h hái, chang-sui khàm káu-sái.",
+    "class": "A2",
+    "trang_thai": "Loại khỏi kho học Phổ thông – phương ngữ Mân Nam/Khách",
+    "ly_do": "Câu chứa cách dùng/từ đặc trưng phương ngữ; bản gốc giữ trong dữ liệu nguồn.",
+    "nguon": "kk"
+   }
+  ]
+ }
+}
