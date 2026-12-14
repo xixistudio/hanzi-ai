@@ -31,6 +31,7 @@ const OVR3=(()=>{const f=R+'data-sources/overrides/ex-hidden-dot3.json';return f
 const OVR4=(()=>{const f=R+'data-sources/overrides/ex-restore-dot3.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR5=(()=>{const f=R+'data-sources/overrides/ex-py-963.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR6=(()=>{const f=R+'data-sources/overrides/ex-py-giao-claude.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
+const OVR7=(()=>{const f=R+'data-sources/overrides/ex-link-3.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR2=(()=>{const f=R+'data-sources/overrides/ex-py-dot2.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR=(()=>{const f=R+'data-sources/overrides/rd-57.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const AID=R+'data-sources/ai/';const AIJ=f=>fs.existsSync(AID+f)?JSON.parse(fs.readFileSync(AID+f,'utf8')):{};
@@ -256,6 +257,8 @@ for(const h of H){
  {const O5=(OVR5.senses)||{};for(const S of senses){const m=O5[S.id];if(!m||!S.ex)continue;for(const j in m){const e=S.ex[+j],it=m[j];if(e&&e.zh===it.zh&&e.py===it.from&&it.to!==e.py){e.py_cu=e.py;e.py=it.to;e.py_src=it.py_src;e.py_status=it.py_status;ST.exPy963=(ST.exPy963||0)+1}}}}
 /* I4. Triển khai quyết định cuối (sheet Giao Claude): sửa hoặc bổ sung ex[j].py theo data-sources/overrides/ex-py-giao-claude.json; chỉ áp khi chữ Hán khớp và py đang là giá trị cũ (hoặc trống với bổ sung) */
  {const O6=(OVR6.senses)||{};for(const S of senses){const m=O6[S.id];if(!m||!S.ex)continue;for(const j in m){const e=S.ex[+j],it=m[j];if(!e||e.zh!==it.zh)continue;const cur=e.py;const empty=cur==null||cur==='';if(it.act==='Sửa py'){if(cur!==it.from||it.to===cur)continue;e.py_cu=cur}else{if(!empty||it.to===cur)continue}e.py=it.to;e.py_src=it.py_src;e.py_status=it.py_status;ST.exGiao=(ST.exGiao||0)+1}}}
+/* I5. Duyệt 3 liên kết nghĩa (194, 195, 296): chuyển ví dụ từ sense nguồn sang sense đích theo data-sources/overrides/ex-link-3.json; chỉ khi chữ Hán khớp; giữ pinyin/bản dịch/nguồn */
+ {const LK=(OVR7.moves)||[];for(const m of LK){const from=senses.find(x=>x.id===m.from_sid),to=senses.find(x=>x.id===m.to_sid);if(!from||!to||!from.ex)continue;const e=from.ex[m.from_j];if(!e||e.zh!==m.zh)continue;from.ex.splice(m.from_j,1);(to.ex=to.ex||[]).push(Object.assign({},e,{link_from:m.from_sid,link_status:m.py_status,link_stt:m.stt}));ST.exLinked=(ST.exLinked||0)+1}}
 /* J. Đợt 3: bỏ khỏi SYN các ví dụ ngoài kho Phổ thông (data-sources/overrides/ex-hidden-dot3.json); bản gốc vẫn ở nguồn raw */
  {const HX=OVR3.senses||{};for(const S of senses){const L=HX[S.id];if(!L||!S.ex)continue;const bad=new Set(L.filter(x=>S.ex[x.j]&&S.ex[x.j].zh===x.zh).map(x=>x.j));if(bad.size){S.ex=S.ex.filter((e,j)=>!bad.has(j));ST.exHidden=(ST.exHidden||0)+bad.size}}}
  ST.field.sense+=senses.length;let hv=0,hz=0,hx=0,ps=false;
