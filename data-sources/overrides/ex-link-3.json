@@ -1,0 +1,39 @@
+{
+ "_note": "Chuyển 3 ví dụ sang sense đích đã duyệt (194, 195, 296). Build gỡ ví dụ khỏi sense nguồn khi chữ Hán khớp và gắn vào sense đích; giữ nguyên pinyin, bản dịch, nguồn. Không đổi ID sense.",
+ "count": 3,
+ "moves": [
+  {
+   "stt": 194,
+   "word": "看好",
+   "from_sid": "看好@ced:kān hǎo:1:#1",
+   "from_j": 0,
+   "to_sid": "看好@ced:kàn hǎo:2:#1",
+   "zh": "大家都看好这个公司。",
+   "nghia_dich": "Đánh giá có triển vọng tốt.",
+   "ly_do": "Nghĩa đích khớp cả hai cách hiểu; theo quyết định chuyển liên kết.",
+   "py_status": "Liên kết nghĩa đã duyệt · Pinyin không đổi · Chưa xác minh"
+  },
+  {
+   "stt": 195,
+   "word": "空地",
+   "from_sid": "空地@ced:kōng dì:1:#1",
+   "from_j": 0,
+   "to_sid": "空地@ced:kòng dì:2:#2",
+   "zh": "房子前面有一块空地。",
+   "nghia_dich": "Khoảng đất trống (open space).",
+   "ly_do": "Theo quyết định duyệt: chọn 2:#2 thay cho 2:#1 vì sát câu hơn.",
+   "py_status": "Liên kết nghĩa đã duyệt · Pinyin không đổi · Chưa xác minh"
+  },
+  {
+   "stt": 296,
+   "word": "好学",
+   "from_sid": "好学@ced:hǎo xué:1:#1",
+   "from_j": 0,
+   "to_sid": "好学@ced:hào xué:2:#1",
+   "zh": "这个孩子很好学。",
+   "nghia_dich": "Ham học, thích học.",
+   "ly_do": "Bản dịch ghi rõ \"rất ham học\"; nghĩa đích diễn đạt đúng đặc điểm.",
+   "py_status": "Liên kết nghĩa đã duyệt · Pinyin không đổi · Chưa xác minh"
+  }
+ ]
+}
