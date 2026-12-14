@@ -23,7 +23,9 @@ const GL=load('hsk-gloss-vi.js').HSK_GL||{};                      /* kho nội b
 const HX=load('hsk-vi.js').HSK_EX||{};                           /* kho nội bộ chưa rõ nguồn: ví dụ cấp từ [zh, pinyin, tiếng Việt] */
 const STOPVI=new Set('và của là có một những các này đó khi để cho với trong không được rất cũng đã sẽ đang như từ ra vào lên xuống ở tại bị theo về hay hoặc nhưng nếu thì mà nên còn đều chỉ mới lại ai gì nào sao đây kia thế vậy ta tôi bạn anh chị em ông bà họ nó chúng mình'.split(' '));
 const toks=t=>String(t||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').split(' ').filter(x=>x.length>=2&&!STOPVI.has(x));
-const SSET=JSON.parse(fs.readFileSync(R+'data-sources/wordnet/cow-synsets.json','utf8'));
+const SSET_F=R+'data-sources/wordnet/cow-synsets.json';
+if(!fs.existsSync(SSET_F)){console.error('THIẾU '+SSET_F+'\n  File này do tools/audit-cow-readings.js sinh từ WordNet 3.0 (lần đầu: WN_DIR=/đường/dẫn/wordnet-3.0 node tools/audit-cow-readings.js).\n  Nếu đã có bản sao, chép vào đúng đường dẫn trên. Không tạo dữ liệu giả để bỏ qua bước này.');process.exit(2)}
+const SSET=JSON.parse(fs.readFileSync(SSET_F,'utf8'));
 const wbm=(a,b)=>new RegExp('(^| )'+b.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'( |$)').test(a);
 const OVR3=(()=>{const f=R+'data-sources/overrides/ex-hidden-dot3.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR4=(()=>{const f=R+'data-sources/overrides/ex-restore-dot3.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
@@ -285,6 +287,8 @@ for(let k=0;k<16;k++){const a='/* L2 bản ghi từ, chunk '+k+' — sinh bởi 
  const b='/* Kho ứng viên chunk '+k+' — giao diện chính KHÔNG đọc */\nObject.assign(window.SYN_C||(window.SYN_C={}),'+JSON.stringify(C[k]||{})+');\n';fs.writeFileSync(R+'syn/syn-c'+k+'.js',b);szC+=b.length}
 /* Từ có trong HSK_D nhưng không có trong danh sách hsk-data.js: cho phép tìm và tra */
 const X={};for(const h of H){if(INL.has(h))continue;const rec=W[synChunk(h)][h];const lv=(HDm[h]||[]).map(e=>e.level).find(Boolean)||'';X[h]=[rec.r[0]||'',lv?String(lv):''];}
+const PYD_DISP={};for(const w in (OVR.readings||{}))PYD_DISP[w]={...OVR.readings[w]};for(const w in (OVR.merge||{}))PYD_DISP[w]={...(PYD_DISP[w]||{}),...OVR.merge[w]};
+fs.writeFileSync(R+'syn/syn-py-display.js','/* Bảng cách đọc đã duyệt cho tiêu đề "Tất cả các nghĩa": từ data-sources/overrides/rd-57.json (readings) — sinh bởi tools/build-syn.js */\nwindow.PY_DISP='+JSON.stringify(PYD_DISP)+';\n');
 ST.extra=Object.keys(X).length;ST.extraWithLevel=Object.values(X).filter(x=>x[1]).length;
 fs.writeFileSync(R+'syn/syn-extra.js','/* Từ trong HSK_D chưa có trong danh sách hsk-data.js: [pinyin CC-CEDICT, cấp (trống: không có nguồn cấp)] */\nwindow.SYN_X='+JSON.stringify(X)+';\n');
 ST.lexPairs=lexPairs;ST.bytes={L2:szW,cand:szC};
