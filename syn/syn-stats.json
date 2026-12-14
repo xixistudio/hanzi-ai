@@ -1,0 +1,152 @@
+{
+ "words": 11085,
+ "withRec": 11085,
+ "ced": {
+  "senses": 30778,
+  "entries": 12095
+ },
+ "cv": {
+  "lines": 32922,
+  "linked": 2395,
+  "conflict": 2,
+  "cand": 30527,
+  "rdMissing": 187,
+  "byLk": {
+   "a": 718,
+   "b": 1672,
+   "ab": 5
+  }
+ },
+ "kk": {
+  "rawSenses": 13841,
+  "main": 13537,
+  "cand": 304,
+  "m0in": 71,
+  "m2in": 91
+ },
+ "cow": {
+  "rawSenses": 21191,
+  "m1": 8650,
+  "restored": {
+   "A1": 281,
+   "A2": 39,
+   "SANDHI": 7
+  },
+  "cand": 12214,
+  "candByG": {
+   "B-reading-only": 55,
+   "B-suspicious": 33,
+   "X-neutral": 5,
+   "X-tone-diff": 3
+  },
+  "noContent": 1442,
+  "rdAud": {
+   "reading-only": 82,
+   "corroborated": 145,
+   "contradicted-1": 18,
+   "ambiguous": 7,
+   "no-wn": 18
+  },
+  "noDef": 10676
+ },
+ "field": {
+  "trad": 11085,
+  "py": 11085,
+  "pos": 10960,
+  "posX": 3359,
+  "hv": 0,
+  "cl": 1166,
+  "sense": 53292,
+  "senseZh": 22514,
+  "senseEn": 31215,
+  "senseVi": 2395,
+  "senseEx": 7032,
+  "senseExPy": 9758,
+  "senseExTrn": 376
+ },
+ "wd": {
+  "withSense": 11085,
+  "withVi": 2039,
+  "withZh": 7990,
+  "withEx": 5072,
+  "withPOSGroup": 11029,
+  "onlyUnk": 56
+ },
+ "viol": [],
+ "gl": {
+  "cand": 0,
+  "ok": 28566,
+  "ckYes": 24998,
+  "ckNo": 3568,
+  "rej": {
+   "giống-nguyên-văn": 20,
+   "không-có-khóa": 231,
+   "mất-neo": 3
+  },
+  "dup": 1621
+ },
+ "kkRd": {
+  "multi": 2931,
+  "fixed": 115,
+  "varRes": 2465
+ },
+ "pos": {
+  "g": 11172,
+  "w": 16259,
+  "n": 2154,
+  "left": 4733,
+  "leftMulti": 3634,
+  "leftNone": 1099
+ },
+ "wn": {
+  "try": 8977,
+  "ok": 3808,
+  "noSyn": 499,
+  "none": 3006,
+  "multi": 1091,
+  "posConflict": 570,
+  "noVi": 3
+ },
+ "hx": {
+  "ex": 11158,
+  "single": 1026,
+  "rd": 13,
+  "vi": 1829,
+  "cand": 8280,
+  "noHead": 10,
+  "rejWeak": 1252,
+  "vi_r": 1708,
+  "vi_c": 121,
+  "rejRd": 10
+ },
+ "ai": {
+  "vi": 970,
+  "viStale": 0,
+  "viSkipped": 0,
+  "pos": 2372,
+  "ex": 112,
+  "exSkipped": 1,
+  "rd": 304
+ },
+ "exPy963": 70,
+ "posHs2": 528,
+ "exPyOvr": 180,
+ "exHidden": 21,
+ "exRestored": 8,
+ "rdOvr": 103,
+ "acct": {
+  "kkRaw": 13841,
+  "kkAccounted": 13841,
+  "cowRaw": 21191,
+  "cowAccounted": 21191,
+  "cvRaw": 32922,
+  "cvAccounted": 32923
+ },
+ "extra": 189,
+ "extraWithLevel": 0,
+ "lexPairs": 57867,
+ "bytes": {
+  "L2": 9875554,
+  "cand": 5319389
+ }
+}
