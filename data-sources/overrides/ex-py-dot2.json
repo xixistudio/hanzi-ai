@@ -1,0 +1,1454 @@
+{
+ "_note": "Đợt 2 (14/12/2026): sửa ex[j].py theo sheet 'Lỗi xác nhận' của Hanzi-AI-dot-2-pinyin-cau-vi-du.xlsx. Chỉ các bản ghi có 'Pinyin đề xuất'; khóa là ID nghĩa; from phải khớp để áp dụng.",
+ "count": 183,
+ "senses": {
+  "kaikki-zh:新:unknown:1#s7": {
+   "0": {
+    "from": "àoxīnyínxíng",
+    "to": "àoxīnyínháng",
+    "stt": "42",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:本來:adv:1#s1": {
+   "0": {
+    "from": "Zuòshì běnlái jiù yìnggāi xiǎoxīnjǐnshèn, bìmiǎn jiéwàishēngzhī.",
+    "to": "Zuòshì běnlái jiù yīnggāi xiǎoxīnjǐnshèn, bìmiǎn jiéwàishēngzhī.",
+    "stt": "121",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:家具:noun:1#s0": {
+   "0": {
+    "from": "Nà jiā diàn yǒu hěn duō jiājù kě gōng tiǎoxuǎn.",
+    "to": "Nà jiā diàn yǒu hěn duō jiājù kě gōng tiāoxuǎn.",
+    "stt": "139",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:不夠:adv:1#s0": {
+   "1": {
+    "from": "Wǒ bù zàntóng zhè wèi tóngxué de guāndiǎn, zhìshào tā de guāndiǎn bùgòu quánmiàn.",
+    "to": "Wǒ bù zàntóng zhè wèi tóngxué de guāndiǎn, zhìshǎo tā de guāndiǎn bùgòu quánmiàn.",
+    "stt": "461",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "高大@ced:gāo dà:1:#1": {
+   "0": {
+    "from": "Tā cháng de yòu gāodà yòu jiēshí.",
+    "to": "Tā zhǎng de yòu gāodà yòu jiēshí.",
+    "stt": "480",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:挨家挨戶:phrase:1#s0": {
+   "0": {
+    "from": "Jǐngfāng áijiā'áihù de tànfǎng, zhōngyú dǎtīng dào qiāojiā shàonián de xiàluò.",
+    "to": "Jǐngfāng āijiā'āihù de tànfǎng, zhōngyú dǎtīng dào qiāojiā shàonián de xiàluò.",
+    "stt": "541",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   },
+   "1": {
+    "from": "Wèishēng dānwèi pài rén, áijiā'áihù de jìnxíng xiāodú gōngzuò, xīwàng néng dùjué bìngméiwén de zīshēng.",
+    "to": "Wèishēng dānwèi pài rén, āijiā'āihù de jìnxíng xiāodú gōngzuò, xīwàng néng dùjué bìngméiwén de zīshēng.",
+    "stt": "542",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:極度:adv:1#s0": {
+   "0": {
+    "from": "Tāmen mùqián chùyú jídù wēixiǎn de zhuàngtài.",
+    "to": "Tāmen mùqián chǔyú jídù wēixiǎn de zhuàngtài.",
+    "stt": "585",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "拼接@ced:pīnjiē:1:#1": {
+   "0": {
+    "from": "Zhè zhāng tú shì yóu jī kuài pīnjiē ér chéng de.",
+    "to": "Zhè zhāng tú shì yóu jǐ kuài pīnjiē ér chéng de.",
+    "stt": "622",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:縮影:noun:1#s0": {
+   "0": {
+    "from": "Túshūguǎn yùnyòng suōyǐng de jìshù, bǎ pángdà de cángshū zuò chéng wēijuǎn, kěyǐ jiǎnshào chǔcún kōngjiān.",
+    "to": "Túshūguǎn yùnyòng suōyǐng de jìshù, bǎ pángdà de cángshū zuò chéng wēijuǎn, kěyǐ jiǎnshǎo chǔcún kōngjiān.",
+    "stt": "647",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "温差@ced:wēnchà:1:#1": {
+   "0": {
+    "from": "Zhèlǐ de zhòuyè wēnchà hěn dà.",
+    "to": "Zhèlǐ de zhòuyè wēnchā hěn dà.",
+    "stt": "660",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:意思:noun:1#s1": {
+   "1": {
+    "from": "Tōngguò yǔ tā xiàngchù zhè duàn shíjiān de gǎnshòu, wǒ juéde tā duì wǒ yǒu yìsi le.",
+    "to": "Tōngguò yǔ tā xiāngchǔ zhè duàn shíjiān de gǎnshòu, wǒ juéde tā duì wǒ yǒu yìsi le.",
+    "stt": "797",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:意思:noun:1#s2": {
+   "0": {
+    "from": "gǎnjiào yǒudiǎn yào xiàyǔ de yìsi",
+    "to": "gǎnjué yǒudiǎn yào xiàyǔ de yìsi",
+    "stt": "798",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:發:verb:1#s0": {
+   "1": {
+    "from": "bǎifābǎizhōng",
+    "to": "bǎifābǎizhòng",
+    "stt": "843",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:模樣:adv:1#s0": {
+   "0": {
+    "from": "Yīge yī suì móyàng de háizi xiàng wǒmen pánshān de zǒulái.",
+    "to": "Yīge yī suì múyàng de háizi xiàng wǒmen pánshān de zǒulái.",
+    "stt": "1053",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:忠誠:adj:1#s0": {
+   "0": {
+    "from": "Tā wèirén zhōngchéng, shì zhídé shēnjiāo de péngyǒu.",
+    "to": "Tā wéirén zhōngchéng, shì zhídé shēnjiāo de péngyǒu.",
+    "stt": "1116",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "长足@ced:cháng zú:1:#1": {
+   "0": {
+    "from": "Zhè jī nián kējì yǒu le chángzú de jìnbù.",
+    "to": "Zhè jǐ nián kējì yǒu le chángzú de jìnbù.",
+    "stt": "1261",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "掉队@ced:diào duì:1:#1": {
+   "0": {
+    "from": "Tā pǎo lěi le, diàoduì le.",
+    "to": "Tā pǎo lèi le, diàoduì le.",
+    "stt": "1279",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "克隆@ced:kè lóng:1:#1": {
+   "0": {
+    "from": "Kēxuéjiā kèlóng le yī zhǐ yáng.",
+    "to": "Kēxuéjiā kèlóng le yī zhī yáng.",
+    "stt": "1317",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:克制:noun:1#s0": {
+   "0": {
+    "from": "Shèxiàngjī pāixià de zhège huàmiàn tóng xīfāng mǒuxiē guójiā de xuānchuán qiàqiàxiàngfǎn, zhènghǎo shuōmíng le wǒmende jūnduì bǎochí le zuìdà xiàndù de kèzhì.",
+    "to": "Shèxiàngjī pāixià de zhège huàmiàn tóng xīfāng mǒuxiē guójiā de xuānchuán qiàqiàxiāngfǎn, zhènghǎo shuōmíng le wǒmende jūnduì bǎochí le zuìdà xiàndù de kèzhì.",
+    "stt": "1318",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:大家:noun:1#s0": {
+   "1": {
+    "from": "Wǒmen dàjiā bùyào zìgùzì, yào hùxiàng bāngzhù.",
+    "to": "Wǒmen dàjiā bùyào zìgùzì, yào hùxiāng bāngzhù.",
+    "stt": "1431",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:敢:unknown:1#s1": {
+   "2": {
+    "from": "Zài nà ge fēngyǔ jiāojiā de yèwǎn, hěn shào yǒurén gǎn chūqù.",
+    "to": "Zài nà ge fēngyǔ jiāojiā de yèwǎn, hěn shǎo yǒurén gǎn chūqù.",
+    "stt": "1470",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:干:unknown:1#s9": {
+   "0": {
+    "from": "Gānyuè yíhé zhī zǐ, shēng ér tóng shēng, cháng ér yì sú, jiào shǐ zhī rán yě.",
+    "to": "Gānyuè yíhé zhī zǐ, shēng ér tóng shēng, zhǎng ér yì sú, jiào shǐ zhī rán yě.",
+    "stt": "1540",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:青:unknown:1#s12": {
+   "0": {
+    "from": "Qīng Cáng tiělù",
+    "to": "Qīng Zàng tiělù",
+    "stt": "1658",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:原始:adj:1#s3": {
+   "0": {
+    "from": "yuánshǐ hàncángyǔ",
+    "to": "yuánshǐ hànzàngyǔ",
+    "stt": "1815",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:不要:verb:1#s0": {
+   "1": {
+    "from": "Wǒmen dàjiā bùyào zìgùzì, yào hùxiàng bāngzhù.",
+    "to": "Wǒmen dàjiā bùyào zìgùzì, yào hùxiāng bāngzhù.",
+    "stt": "1825",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "中暑@ced:zhòngshǔ:1:#1": {
+   "0": {
+    "from": "Xiàtiān zài wàimiàn gōngzuò róngyì zhōng shǔ.",
+    "to": "Xiàtiān zài wàimiàn gōngzuò róngyì zhòng shǔ.",
+    "stt": "1937",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "闺女@ced:guī ˙nu::1:#2": {
+   "0": {
+    "from": "Tā yǒu yī ge shí suì de guī˙nu:.",
+    "to": "Tā yǒu yī ge shí suì de guīnü.",
+    "stt": "1977",
+    "kind": "Ký âm / vị trí dấu"
+   }
+  },
+  "夯实@ced:hāngshí:1:#1": {
+   "0": {
+    "from": "Gōngrén bǎ de jī hāngshí le.",
+    "to": "Gōngrén bǎ dì jī hāngshí le.",
+    "stt": "1980",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "奖项@ced:jiǎng xiàng:1:#1": {
+   "0": {
+    "from": "Zhè bù diànyǐng huòdé le jī ge jiǎngxiàng.",
+    "to": "Zhè bù diànyǐng huòdé le jǐ ge jiǎngxiàng.",
+    "stt": "1993",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:新手:noun:1#s0": {
+   "1": {
+    "from": "Jiù yīge xīnshǒu láishuō, yìlì xiàngdāng zhòngyào.",
+    "to": "Jiù yīge xīnshǒu láishuō, yìlì xiāngdāng zhòngyào.",
+    "stt": "2059",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:努力:noun:1#s0": {
+   "1": {
+    "from": "Zīzhì yúbèn de rén yìng jiābèi nǔlì, fāng kě huòzhì chénggōng.",
+    "to": "Zīzhì yúbèn de rén yīng jiābèi nǔlì, fāng kě huòzhì chénggōng.",
+    "stt": "2182",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:自己:pron:1#s0": {
+   "4": {
+    "from": "Yīge yúmèi de rén zǒng yǐwèi zìjǐ shì duì de.",
+    "to": "Yīge yúmèi de rén zǒng yǐwéi zìjǐ shì duì de.",
+    "stt": "2199",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:觀點:noun:1#s0": {
+   "4": {
+    "from": "Wǒ bù zàntóng zhè wèi tóngxué de guāndiǎn, zhìshào tā de guāndiǎn bùgòu quánmiàn.",
+    "to": "Wǒ bù zàntóng zhè wèi tóngxué de guāndiǎn, zhìshǎo tā de guāndiǎn bùgòu quánmiàn.",
+    "stt": "2270",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:自由:adj:1#s0": {
+   "0": {
+    "from": "Wǒ xiànzài gǎnjiào hěn zìyóu.",
+    "to": "Wǒ xiànzài gǎnjué hěn zìyóu.",
+    "stt": "2334",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:高尚:adj:1#s1": {
+   "0": {
+    "from": "Tāde tántù gāoshàng dàfāng.",
+    "to": "Tāde tántǔ gāoshàng dàfāng.",
+    "stt": "2377",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:觀光:verb:1#s0": {
+   "2": {
+    "from": "Měinián dōu yǒu bùshào yóukè lái Guìlín guānguāng.",
+    "to": "Měinián dōu yǒu bùshǎo yóukè lái Guìlín guānguāng.",
+    "stt": "2387",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:埋怨:verb:1#s0": {
+   "0": {
+    "from": "Mányuàn duìyú wǒmen háowú yìchù, mányuàn yuè duō yuè tòngkǔ, mányuàn yuè shǎo yuè kuàiyuè.",
+    "to": "Mányuàn duìyú wǒmen háowú yìchù, mányuàn yuè duō yuè tòngkǔ, mányuàn yuè shǎo yuè kuàilè.",
+    "stt": "2404",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "咳@ced:ké:2:#1": {
+   "0": {
+    "from": "Tā ké le jī shēng.",
+    "to": "Tā ké le jǐ shēng.",
+    "stt": "2523",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "各行各业@ced:gèháng-gèyè:1:#1": {
+   "0": {
+    "from": "Gè xíng gè yè de rén dōu lái cānjiā le.",
+    "to": "Gè háng gè yè de rén dōu lái cānjiā le.",
+    "stt": "2534",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "斑点@ced:bān diǎn:1:#3": {
+   "0": {
+    "from": "Zhè zhǐ māo shēnshang yǒu hēisè de bāndiǎn.",
+    "to": "Zhè zhī māo shēnshang yǒu hēisè de bāndiǎn.",
+    "stt": "2599",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "翻来覆去@ced:fān lái fù qù:1:#1": {
+   "0": {
+    "from": "Tā fānláifùqù shuì bù zhe.",
+    "to": "Tā fānláifùqù shuì bù zháo.",
+    "stt": "2616",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "疑点@ced:yí diǎn:1:#1": {
+   "0": {
+    "from": "Zhè gèàn zi yǒu jī ge yídiǎn.",
+    "to": "Zhè gèàn zi yǒu jǐ ge yídiǎn.",
+    "stt": "2690",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:同時:conj:1#s0": {
+   "0": {
+    "from": "Tā bùjǐn shì wǒmen de bāncháng, tóngshí yěshì xuéxiào shètuán de fùzérén.",
+    "to": "Tā bùjǐn shì wǒmen de bānzhǎng, tóngshí yěshì xuéxiào shètuán de fùzérén.",
+    "stt": "2899",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:系統:noun:1#s0": {
+   "1": {
+    "from": "xìtǒng diàoshì",
+    "to": "xìtǒng tiáoshì",
+    "stt": "2911",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:不相上下:phrase:1#s0": {
+   "0": {
+    "from": "Tāmen liǎng rén de xuéyè chéngjì bùxiàngshàngxià, dōushì yònggōng de xuéshēng.",
+    "to": "Tāmen liǎng rén de xuéyè chéngjì bùxiāngshàngxià, dōushì yònggōng de xuéshēng.",
+    "stt": "2926",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:抵達:verb:1#s0": {
+   "1": {
+    "from": "Zuò le sān, sìge xiǎoshí de chē zhōngyú dǐdá le mùdedì.",
+    "to": "Zuò le sān, sìge xiǎoshí de chē zhōngyú dǐdá le mùdìdì.",
+    "stt": "2934",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:烤:unknown:1#s1": {
+   "0": {
+    "from": "Yīfú bèi yǔ lìnshī le, gǎnkuài náqù kǎoqián.",
+    "to": "Yīfú bèi yǔ lìnshī le, gǎnkuài náqù kǎogān.",
+    "stt": "3058",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "劳动力@ced:láo dòng lì:1:#1": {
+   "0": {
+    "from": "Zhè ge dìfāng láodònglì hěn biànyí.",
+    "to": "Zhè ge dìfāng láodònglì hěn piányí.",
+    "stt": "3110",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "随处可见@ced:suí chù kě jiàn:1:#1": {
+   "0": {
+    "from": "Zhè zhǒng huā suíchùkějiàn.",
+    "to": "Zhè zhòng huā suíchùkějiàn.",
+    "stt": "3226",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "雄性@ced:xióngxìng:1:#1": {
+   "0": {
+    "from": "Xióngxìng dòngwù tōngcháng gēng dà.",
+    "to": "Xióngxìng dòngwù tōngcháng gèng dà.",
+    "stt": "3244",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:要好:adj:1#s0": {
+   "1": {
+    "from": "Zhuāng Āshèng yǔ Měiyáo shì yī duì gǎnqíng fēicháng yàohǎo de fūqī. Jiéhūn liǎng nián duō lái, liǎng rén xiāngxiàng yīwēi de shēnyǐng jīhū xíngyǐngbùlí.",
+    "to": "Zhuāng Āshèng yǔ Měiyáo shì yī duì gǎnqíng fēicháng yàohǎo de fūqī. Jiéhūn liǎng nián duō lái, liǎng rén hùxiāng yīwēi de shēnyǐng jīhū xíngyǐngbùlí.",
+    "stt": "3250",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:以:unknown:1#s3": {
+   "2": {
+    "from": "Shìmín duì èliè tiānqì yào zuòchū shìdāng de yùfáng cuòshī, yǐ jiǎndī kěnéng yǐnzhì de rénmìng shāngwáng jí cáiwù sǔnshī.",
+    "to": "Shìmín duì èliè tiānqì yào zuòchū shìdàng de yùfáng cuòshī, yǐ jiǎndī kěnéng yǐnzhì de rénmìng shāngwáng jí cáiwù sǔnshī.",
+    "stt": "3368",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:反應:noun:1#s0": {
+   "3": {
+    "from": "Zài shūxuè guòchéng zhōng yīng mìqiè zhùyì shūxuè de bùliáng fǎnyìng fāshēng bìng yīnggāi jíshí hélǐ de chǔlǐ.",
+    "to": "Zài shūxuè guòchéng zhōng yīng mìqiè zhùyì shūxuè de bùliáng fǎnyìng fāshēng bìng yīng jíshí hélǐ de chǔlǐ.",
+    "stt": "3416",
+    "kind": "Thừa một âm tiết"
+   }
+  },
+  "kaikki-zh:風土人情:phrase:1#s0": {
+   "0": {
+    "from": "Ōuměi de fēngtǔrénqíng hé wǒguó yǒu hěnduō dìfāng dàbùxiàngtóng.",
+    "to": "Ōuměi de fēngtǔrénqíng hé wǒguó yǒu hěnduō dìfāng dàbùxiāngtóng.",
+    "stt": "3511",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:偏差:noun:1#s1": {
+   "0": {
+    "from": "Qīngshàonián shíqī zuì róngyì fāshēng xíngwéi piānchā, fùmǔ jí shīcháng yào liúxīn fǔdǎo.",
+    "to": "Qīngshàonián shíqī zuì róngyì fāshēng xíngwéi piānchā, fùmǔ jí shīzhǎng yào liúxīn fǔdǎo.",
+    "stt": "3533",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:一舉兩得:phrase:1#s0": {
+   "0": {
+    "from": "Zhǒnghuā jì kě měihuà huánjìng, yòu kě yíqíngyǎngxìng, zhēnshì yījǔliǎngdé.",
+    "to": "Zhònghuā jì kě měihuà huánjìng, yòu kě yíqíngyǎngxìng, zhēnshì yījǔliǎngdé.",
+    "stt": "3570",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:書寫:adj:1#s0": {
+   "0": {
+    "from": "shūxiě zǎitǐ",
+    "to": "shūxiě zàitǐ",
+    "stt": "3712",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "干戈@ced:gān gē:1:#1": {
+   "0": {
+    "from": "Liǎng guó zhījiān zhōngyú huà gāngē wèi yù bó.",
+    "to": "Liǎng guó zhījiān zhōngyú huà gāngē wéi yù bó.",
+    "stt": "3750",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "耕@ced:gēng:1:#1": {
+   "0": {
+    "from": "Nóngmín zài de lǐ gēng tián.",
+    "to": "Nóngmín zài dì lǐ gēng tián.",
+    "stt": "3752",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "禾苗@ced:hé miáo:1:#1": {
+   "0": {
+    "from": "Tián lǐ de hémiáo cháng de hěn hǎo.",
+    "to": "Tián lǐ de hémiáo zhǎng de hěn hǎo.",
+    "stt": "3755",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:豁達:adj:1#s0": {
+   "1": {
+    "from": "Tā shēngxìng huòdá, zhè diǎn xiǎo cuòzhé duì tā éryán gēnběn suànbùle shénme.",
+    "to": "Tā shēngxìng huòdá, zhè diǎn xiǎo cuòzhé duì tā éryán gēnběn suànbùliǎo shénme.",
+    "stt": "3761",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "脚踏实地@ced:jiǎotāshídì:1:#1": {
+   "0": {
+    "from": "Zuò shì yào jiǎotāshídì.",
+    "to": "Zuò shì yào jiǎotàshídì.",
+    "stt": "3768",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:水漲船高:phrase:1#s0": {
+   "0": {
+    "from": "Suízhe xīnshìzhèn de kāifā, fùjìn de tǔdì jiàgé yě dōu shuǐzhàngchuángāo le.",
+    "to": "Suízhe xīnshìzhèn de kāifā, fùjìn de tǔdì jiàgé yě dōu shuǐzhǎngchuángāo le.",
+    "stt": "3809",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "贪吃@ced:tānchī:1:#1": {
+   "0": {
+    "from": "Zhè zhǐ māo hěn tānchī.",
+    "to": "Zhè zhī māo hěn tānchī.",
+    "stt": "3813",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "辗转@ced:zhǎnzhuǎn:1:#1": {
+   "0": {
+    "from": "Tā zhǎnzhuǎn fǎn cè shuì bù zhe.",
+    "to": "Tā zhǎnzhuǎn fǎn cè shuì bù zháo.",
+    "stt": "3851",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "枕@ced:zhěn:1:#1": {
+   "0": {
+    "from": "Tā zhěn zhuóshǒu shuìjiào.",
+    "to": "Tā zhěn zhe shǒu shuìjiào.",
+    "stt": "3853",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:總額:noun:1#s0": {
+   "2": {
+    "from": "Tā xǐngchījiǎnyòng, yínháng cúnkuǎn zǒng'é zhōngyú gòu mǎi yī dòng fángzǐ le!",
+    "to": "Tā shěngchījiǎnyòng, yínháng cúnkuǎn zǒng'é zhōngyú gòu mǎi yī dòng fángzǐ le!",
+    "stt": "3868",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:糖:unknown:1#s0": {
+   "3": {
+    "from": "wútáng bóhétáng",
+    "to": "wútáng bòhétáng",
+    "stt": "4017",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "错别字@ced:cuò bié zì:1:#1": {
+   "0": {
+    "from": "Wénzhāng lǐ yǒu jī ge cuòbiézì.",
+    "to": "Wénzhāng lǐ yǒu jǐ ge cuòbiézì.",
+    "stt": "4464",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:竭力:verb:1#s0": {
+   "1": {
+    "from": "Péngyǒu yǒu kùnnán, tā yīdìng jiélì xiàngzhù.",
+    "to": "Péngyǒu yǒu kùnnán, tā yīdìng jiélì xiāngzhù.",
+    "stt": "4505",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "历届@ced:lì jiè:1:#1": {
+   "0": {
+    "from": "Lìjiè aòyùnhuì dōu hěn jīngcǎi.",
+    "to": "Lìjiè àoyùnhuì dōu hěn jīngcǎi.",
+    "stt": "4514",
+    "kind": "Ký âm / vị trí dấu"
+   }
+  },
+  "kaikki-zh:新生:noun:1#s0": {
+   "0": {
+    "from": "Yuǎnlí zhè kuài shāngxīndì, zhòngxīn kāishǐ, huòxǔ néng huòdé xīnshēng ba!",
+    "to": "Yuǎnlí zhè kuài shāngxīndì, chóngxīn kāishǐ, huòxǔ néng huòdé xīnshēng ba!",
+    "stt": "4547",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "重任@ced:zhòng rèn:1:#1": {
+   "0": {
+    "from": "Tā jiānfù zhuózhòng rèn.",
+    "to": "Tā jiānfù zhe zhòng rèn.",
+    "stt": "4569",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:大:unknown:1#s3": {
+   "2": {
+    "from": "dà bù xiàngtóng",
+    "to": "dà bù xiāngtóng",
+    "stt": "4589",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:得:unknown:3#s0": {
+   "0": {
+    "from": "Zhè fèn biǎogé děi duōshào shíjiān cái néng tián wán?",
+    "to": "Zhè fèn biǎogé děi duōshǎo shíjiān cái néng tián wán?",
+    "stt": "4654",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:小心:verb:1#s1": {
+   "0": {
+    "from": "Nǐ zìjǐ xiǎoxīn, wán dé kāixīn diǎn!",
+    "to": "Nǐ zìjǐ xiǎoxīn, wán de kāixīn diǎn!",
+    "stt": "4704",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:總是:adv:1#s0": {
+   "2": {
+    "from": "Wǒ qù tā jiā de shíhòu, xīnqíng zǒngshì xìngfèn hé dānyōu gèbàn.",
+    "to": "Wǒ qù tā jiā de shíhòu, xīnqíng zǒngshì xīngfèn hé dānyōu gèbàn.",
+    "stt": "4711",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:店:unknown:1#s2": {
+   "1": {
+    "from": "Nà jiā diàn yǒu hěn duō jiājù kě gōng tiǎoxuǎn.",
+    "to": "Nà jiā diàn yǒu hěn duō jiājù kě gōng tiāoxuǎn.",
+    "stt": "4970",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:熬夜:verb:1#s0": {
+   "0": {
+    "from": "Áoyè duì shēntǐ bùhǎo, yìnggāi jǐnliàng bìmiǎn.",
+    "to": "Áoyè duì shēntǐ bùhǎo, yīnggāi jǐnliàng bìmiǎn.",
+    "stt": "5011",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:分享:verb:1#s0": {
+   "0": {
+    "from": "Wǎnhuì zhōng lǎoshī yě fēnxiǎng zhe háizǐ men de huānyuè.",
+    "to": "Wǎnhuì zhōng lǎoshī yě fēnxiǎng zhe háizǐ men de huānlè.",
+    "stt": "5016",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "国庆@ced:Guó qìng:1:#1": {
+   "0": {
+    "from": "Guóqìngjié wǒmen fàng qī tiān jiǎ.",
+    "to": "Guóqìngjié wǒmen fàng qī tiān jià.",
+    "stt": "5019",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:樣:unknown:1#s0": {
+   "1": {
+    "from": "móyàng",
+    "to": "múyàng",
+    "stt": "5069",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "洁白@ced:jiébái:1:#1": {
+   "0": {
+    "from": "Xuě de yī piàn jiébái.",
+    "to": "Xuě dì yī piàn jiébái.",
+    "stt": "5136",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:事宜:noun:1#s0": {
+   "2": {
+    "from": "xiàngguān shìyí",
+    "to": "xiāngguān shìyí",
+    "stt": "5170",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "天鹅@ced:tiān é:1:#1": {
+   "0": {
+    "from": "Hú lǐ yǒu jī zhǐ tiāné.",
+    "to": "Hú lǐ yǒu jǐ zhī tiāné.",
+    "stt": "5178",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:詞語:noun:1#s1": {
+   "0": {
+    "from": "Wǒ shízài zhǎobùdào shìdāng de cíyǔ lái biǎodá wǒ nèixīn de gǎnjī.",
+    "to": "Wǒ shízài zhǎobùdào shìdàng de cíyǔ lái biǎodá wǒ nèixīn de gǎnjī.",
+    "stt": "5268",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:厲害:adj:1#s2": {
+   "0": {
+    "from": "Tā kàn le nà mù jīngxiǎn de jìngtóu, xīn tiào dé hěn lìhài.",
+    "to": "Tā kàn le nà mù jīngxiǎn de jìngtóu, xīn tiào de hěn lìhài.",
+    "stt": "5328",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "相册@ced:xiàngcè:1:#1": {
+   "0": {
+    "from": "Wǒ zài kàn jiālǐ de xiāng cè.",
+    "to": "Wǒ zài kàn jiālǐ de xiàng cè.",
+    "stt": "5624",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "高原@ced:gāo yuán:1:#1": {
+   "0": {
+    "from": "Xī cáng shì yī ge gāoyuán.",
+    "to": "Xī zàng shì yī ge gāoyuán.",
+    "stt": "5640",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:添加:verb:1#s0": {
+   "0": {
+    "from": "Zài yágāo zhōng tiānjiā shàoliàng de fúhuàwù, yǒuzhùyú yùfáng qǔchǐ.",
+    "to": "Zài yágāo zhōng tiānjiā shǎoliàng de fúhuàwù, yǒuzhùyú yùfáng qǔchǐ.",
+    "stt": "5658",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:惡意:noun:1#s0": {
+   "1": {
+    "from": "èyì zhōngshāng",
+    "to": "èyì zhòngshāng",
+    "stt": "5710",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "和尚@ced:hé shang:1:#1": {
+   "0": {
+    "from": "Sìmiào lǐ yǒu jī ge héshang.",
+    "to": "Sìmiào lǐ yǒu jǐ ge héshang.",
+    "stt": "5719",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "领略@ced:lǐng lu:è:1:#3": {
+   "0": {
+    "from": "Yóukè men lǐnglu:è le dāngdì de fēngguāng.",
+    "to": "Yóukè men lǐnglüè le dāngdì de fēngguāng.",
+    "stt": "5744",
+    "kind": "Ký âm / vị trí dấu"
+   }
+  },
+  "kaikki-zh:麻將:noun:1#s0": {
+   "0": {
+    "from": "dǎ májiāng",
+    "to": "dǎ májiàng",
+    "stt": "5748",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   },
+   "1": {
+    "from": "cuō májiāng",
+    "to": "cuō májiàng",
+    "stt": "5749",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:耐人尋味:phrase:1#s0": {
+   "0": {
+    "from": "Tāde sǎnwén yáncí jùnyǒng, nàirénxúnwèi.",
+    "to": "Tāde sǎnwén yáncí juànyǒng, nàirénxúnwèi.",
+    "stt": "5755",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:隨機:verb:1#s2": {
+   "0": {
+    "from": "suí jī shèbèi qūdòngchéngxù de ānzhuāng yǔ xièzǎi",
+    "to": "suí jī shèbèi qūdòngchéngxù de ānzhuāng yǔ xièzài",
+    "stt": "5768",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:資質:noun:1#s0": {
+   "0": {
+    "from": "Zīzhì yúbèn de rén yìng jiābèi nǔlì, fāng kě huòzhì chénggōng.",
+    "to": "Zīzhì yúbèn de rén yīng jiābèi nǔlì, fāng kě huòzhì chénggōng.",
+    "stt": "5807",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:草:unknown:1#s5": {
+   "0": {
+    "from": "cǎolǜ",
+    "to": "cǎoshuài",
+    "stt": "5852",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:站:unknown:2#s2": {
+   "0": {
+    "from": "zhàncháng",
+    "to": "zhànzhǎng",
+    "stt": "5904",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:光:unknown:1#s0": {
+   "2": {
+    "from": "Yī shù guāng tòuguò ménféng shè jìnlái.",
+    "to": "Yī shù guāng tòuguò ménfèng shè jìnlái.",
+    "stt": "5935",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:拉:unknown:1#s11": {
+   "1": {
+    "from": "lā xià bùshào zhàng",
+    "to": "lā xià bùshǎo zhàng",
+    "stt": "6010",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:牆:unknown:1#s0": {
+   "3": {
+    "from": "Bǎilínqiáng",
+    "to": "Bólínqiáng",
+    "stt": "6021",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:處理:verb:1#s0": {
+   "1": {
+    "from": "Zài shūxuè guòchéng zhōng yīng mìqiè zhùyì shūxuè de bùliáng fǎnyìng fāshēng bìng yīnggāi jíshí hélǐ de chǔlǐ.",
+    "to": "Zài shūxuè guòchéng zhōng yīng mìqiè zhùyì shūxuè de bùliáng fǎnyìng fāshēng bìng yīng jíshí hélǐ de chǔlǐ.",
+    "stt": "6061",
+    "kind": "Thừa một âm tiết"
+   }
+  },
+  "kaikki-zh:奴隸:noun:1#s1": {
+   "0": {
+    "from": "Wǒmen shìfǒu yǐjīng lún wèi shǒujī hé wǎnglù de núlì?",
+    "to": "Wǒmen shìfǒu yǐjīng lún wéi shǒujī hé wǎnglù de núlì?",
+    "stt": "6208",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:起源:noun:1#s0": {
+   "0": {
+    "from": "Yǔzhòu de qǐyuán, zhìjīn réngrán kùnhuò zhù kēxuéjiā men.",
+    "to": "Yǔzhòu de qǐyuán, zhìjīn réngrán kùnhuò zhe kēxuéjiā men.",
+    "stt": "6212",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:天:unknown:1#s7": {
+   "0": {
+    "from": "wǔgèngtiān",
+    "to": "wǔgēngtiān",
+    "stt": "6295",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "僧人@ced:sēng rén:1:#1": {
+   "0": {
+    "from": "Shān shàng de sìmiào lǐ zhù zhe jī wèi sēngrén.",
+    "to": "Shān shàng de sìmiào lǐ zhù zhe jǐ wèi sēngrén.",
+    "stt": "6508",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "仙鹤@ced:xiān hè:1:#1": {
+   "0": {
+    "from": "Gōngyuán lǐ yǒu yī zhǐ xiānhè.",
+    "to": "Gōngyuán lǐ yǒu yī zhī xiānhè.",
+    "stt": "6526",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:會:unknown:1#s1": {
+   "1": {
+    "from": "xǐnghuì",
+    "to": "shěnghuì",
+    "stt": "6549",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:終於:adv:1#s0": {
+   "1": {
+    "from": "zǒu le yītiān de lù, Xiǎo Liú zhōngyú lěi le",
+    "to": "zǒu le yītiān de lù, Xiǎo Liú zhōngyú lèi le",
+    "stt": "6656",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:協調:adj:1#s0": {
+   "0": {
+    "from": "Tā shǒuyǎnxiédiào bùjiā.",
+    "to": "Tā shǒuyǎnxiétiáo bùjiā.",
+    "stt": "6782",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   },
+   "1": {
+    "from": "Liǎng zhǒng yuèqì de shēngyīn xiàngdāng xiédiào.",
+    "to": "Liǎng zhǒng yuèqì de shēngyīn xiāngdāng xiétiáo.",
+    "stt": "6783",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:協調:verb:1#s0": {
+   "0": {
+    "from": "Nǐmen liǎ zìjǐ xiédiào hǎo zàilái tán.",
+    "to": "Nǐmen liǎ zìjǐ xiétiáo hǎo zàilái tán.",
+    "stt": "6784",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   },
+   "1": {
+    "from": "Tā xiédiào liǎngrén zài tóng yīge dānwèi gōngzuò.",
+    "to": "Tā xiétiáo liǎngrén zài tóng yīge dānwèi gōngzuò.",
+    "stt": "6785",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:遙控:verb:1#s1": {
+   "0": {
+    "from": "Dǒngshìcháng suī bùzài guónèi, dàn měitiān tòuguò diànhuà yáokòng gōngsī yèwù.",
+    "to": "Dǒngshìzhǎng suī bùzài guónèi, dàn měitiān tòuguò diànhuà yáokòng gōngsī yèwù.",
+    "stt": "6906",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:贊同:verb:1#s0": {
+   "1": {
+    "from": "Wǒ bù zàntóng zhè wèi tóngxué de guāndiǎn, zhìshào tā de guāndiǎn bùgòu quánmiàn.",
+    "to": "Wǒ bù zàntóng zhè wèi tóngxué de guāndiǎn, zhìshǎo tā de guāndiǎn bùgòu quánmiàn.",
+    "stt": "6920",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "生命力@ced:shēngmìnglì:1:#1": {
+   "0": {
+    "from": "Zhè zhòngzhí wù shēngmìng lì hěn qiáng.",
+    "to": "Zhè zhǒngzhí wù shēngmìng lì hěn qiáng.",
+    "stt": "7005",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:冷凍:verb:1#s1": {
+   "0": {
+    "from": "lěngdòng diàolǐ shípǐn",
+    "to": "lěngdòng tiáolǐ shípǐn",
+    "stt": "7088",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "棚@ced:péng:1:#1": {
+   "0": {
+    "from": "Nóngmín zài de lǐ dā le yī ge péng.",
+    "to": "Nóngmín zài dì lǐ dā le yī ge péng.",
+    "stt": "7103",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "萧条@ced:xiāo tiáo:1:#2": {
+   "0": {
+    "from": "Zhè jī nián jīngjì hěn xiāotiáo.",
+    "to": "Zhè jǐ nián jīngjì hěn xiāotiáo.",
+    "stt": "7132",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "战友@ced:zhàn yǒu:1:#1": {
+   "0": {
+    "from": "Tā hé zhànyǒu men zhòng féng le.",
+    "to": "Tā hé zhànyǒu men chóng féng le.",
+    "stt": "7144",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:去:unknown:1#s4": {
+   "0": {
+    "from": "xiàqù",
+    "to": "xiàlái",
+    "stt": "7177",
+    "kind": "Sai chữ–âm và ghép nghĩa"
+   }
+  },
+  "kaikki-zh:一共:adv:1#s0": {
+   "0": {
+    "from": "Lián gōng dài liào, yīgòng duōshào qián?",
+    "to": "Lián gōng dài liào, yīgòng duōshǎo qián?",
+    "stt": "7249",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:聯繫:verb:1#s0": {
+   "1": {
+    "from": "Qǐng yǐ diànhuà yǔ wǒ liánjì.",
+    "to": "Qǐng yǐ diànhuà yǔ wǒ liánxì.",
+    "stt": "7264",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:聯繫:noun:1#s0": {
+   "0": {
+    "from": "Liǎngzhě zhījiān háowú liánjì.",
+    "to": "Liǎngzhě zhījiān háowú liánxì.",
+    "stt": "7268",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:永遠:noun:1#s0": {
+   "0": {
+    "from": "xiàng'ài dào yǒngyuǎn",
+    "to": "xiāng'ài dào yǒngyuǎn",
+    "stt": "7310",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:價值:noun:1#s0": {
+   "3": {
+    "from": "wéi tóuzīzhě chuàngzào jiàzhí",
+    "to": "wèi tóuzīzhě chuàngzào jiàzhí",
+    "stt": "7373",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:還原:verb:1#s1": {
+   "0": {
+    "from": "yǎnghuà háiyuán",
+    "to": "yǎnghuà huányuán",
+    "stt": "7486",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:嘛:unknown:1#s1": {
+   "1": {
+    "from": "Shénme ma, wǒ hái yǐwèi dìzhèn le.",
+    "to": "Shénme ma, wǒ hái yǐwéi dìzhèn le.",
+    "stt": "7506",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:嘛:unknown:1#s2": {
+   "0": {
+    "from": "Bié zhāojí ma.",
+    "to": "Bié zháojí ma.",
+    "stt": "7507",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "种地@ced:zhòngdì:1:#1": {
+   "0": {
+    "from": "Tā zài nóngcūn zhǒng dì.",
+    "to": "Tā zài nóngcūn zhòng dì.",
+    "stt": "7662",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:種地:verb:1#s0": {
+   "0": {
+    "from": "Niánqīngrén wàichū dǎgōng, lǎorén liú zài jiālǐ zhǒngdì.",
+    "to": "Niánqīngrén wàichū dǎgōng, lǎorén liú zài jiālǐ zhòngdì.",
+    "stt": "7663",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "光缆@ced:guāng lǎn:1:#1": {
+   "0": {
+    "from": "Dìxià pù shè le hěn duō guānglǎn.",
+    "to": "Dìxià pū shè le hěn duō guānglǎn.",
+    "stt": "7702",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "瘫@ced:tān:1:#1": {
+   "0": {
+    "from": "Tā lěi de tān zài yǐzi shàng.",
+    "to": "Tā lèi de tān zài yǐzi shàng.",
+    "stt": "7779",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "猩猩@ced:xīng xing:1:#1": {
+   "0": {
+    "from": "Dòngwùyuán lǐ yǒu yī zhǐ xīngxing.",
+    "to": "Dòngwùyuán lǐ yǒu yī zhī xīngxing.",
+    "stt": "7796",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:裡:unknown:1#s1": {
+   "0": {
+    "from": "shǔjiǎ lǐ",
+    "to": "shǔjià lǐ",
+    "stt": "7828",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:所以:conj:1#s1": {
+   "0": {
+    "from": "Wǒ suǒyǐ yào fǎnduì zhège jìhuà, shì yīnwèi wǒ juéde qízhōng yǒu bùshào shūlòu.",
+    "to": "Wǒ suǒyǐ yào fǎnduì zhège jìhuà, shì yīnwèi wǒ juéde qízhōng yǒu bùshǎo shūlòu.",
+    "stt": "7853",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:甜:unknown:1#s2": {
+   "0": {
+    "from": "Tā shuì dé hěn tián.",
+    "to": "Tā shuì de hěn tián.",
+    "stt": "7883",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:差別:noun:1#s0": {
+   "0": {
+    "from": "Àodàlìyà de xīnshuǐ shì duōshào? — chābié hěn dà.",
+    "to": "Àodàlìyà de xīnshuǐ shì duōshǎo? — chābié hěn dà.",
+    "stt": "7954",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:凡是:adv:1#s0": {
+   "1": {
+    "from": "Fánshì tā bù rènshí de dōngxī, dōu yào wèn dé yīqīng'èrchǔ.",
+    "to": "Fánshì tā bù rènshí de dōngxī, dōu yào wèn de yīqīng'èrchǔ.",
+    "stt": "7965",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:樂觀:adj:1#s0": {
+   "0": {
+    "from": "zhège yuèguān nǚhái duì gōngmín shèhuì de wèilái bàoyǒu xīwàng",
+    "to": "zhège lèguān nǚhái duì gōngmín shèhuì de wèilái bàoyǒu xīwàng",
+    "stt": "7977",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   },
+   "1": {
+    "from": "tā yuèguān rènwéi zhèshì yīge zànshí xiànxiàng",
+    "to": "tā lèguān rènwéi zhèshì yīge zànshí xiànxiàng",
+    "stt": "7978",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   },
+   "2": {
+    "from": "yuèguān shì xīyǐn kuàiyuè de cítiě",
+    "to": "lèguān shì xīyǐn kuàilè de cítiě",
+    "stt": "7979",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:噁心:adj:1#s0": {
+   "1": {
+    "from": "Tā shòubùliǎo chuánshàng de yáohuàng bǎidòng, yīzhí gǎnjiào ěxīn xiǎng tù.",
+    "to": "Tā shòubùliǎo chuánshàng de yáohuàng bǎidòng, yīzhí gǎnjué ěxīn xiǎng tù.",
+    "stt": "8053",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:豆漿:noun:1#s0": {
+   "0": {
+    "from": "Dòujiāng shì wǒ zǎoshang xiànmò de.",
+    "to": "Dòujiāng shì wǒ zǎoshang xiànmó de.",
+    "stt": "8194",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "退还@ced:tuìhuán:1:#1": {
+   "0": {
+    "from": "Shāngdiàn tuì hái le wǒ de qián.",
+    "to": "Shāngdiàn tuì huán le wǒ de qián.",
+    "stt": "8204",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "雌性@ced:cíxìng:1:#1": {
+   "0": {
+    "from": "Zhè zhǐ niǎo shì cíxìng de.",
+    "to": "Zhè zhī niǎo shì cíxìng de.",
+    "stt": "8252",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:肥料:noun:1#s0": {
+   "0": {
+    "from": "Zāizhǒng zhíwù zuìhǎo dìngqī shīyòng féiliào.",
+    "to": "Zāizhòng zhíwù zuìhǎo dìngqī shīyòng féiliào.",
+    "stt": "8266",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:灌:unknown:1#s4": {
+   "0": {
+    "from": "zhòngguàn ruǎntǐ",
+    "to": "chóngguàn ruǎntǐ",
+    "stt": "8275",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:領事館:noun:1#s0": {
+   "0": {
+    "from": "Fǎguó zài Měiguó yǒu duōshào lǐngshìguǎn?",
+    "to": "Fǎguó zài Měiguó yǒu duōshǎo lǐngshìguǎn?",
+    "stt": "8626",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:隨意:adj:1#s1": {
+   "0": {
+    "from": "suíyì zhàngjià",
+    "to": "suíyì zhǎngjià",
+    "stt": "8641",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:折騰:verb:1#s0": {
+   "1": {
+    "from": "Tā yīnwèi yǒu xīnshì, zhēteng le dàbànyè hái shuìbùzhù jiào.",
+    "to": "Tā yīnwèi yǒu xīnshì, zhēteng le dàbànyè hái shuìbùzháo jiào.",
+    "stt": "8657",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:擔憂:verb:1#s0": {
+   "0": {
+    "from": "Wǒ qù tā jiā de shíhòu, xīnqíng zǒngshì xìngfèn hé dānyōu gèbàn.",
+    "to": "Wǒ qù tā jiā de shíhòu, xīnqíng zǒngshì xīngfèn hé dānyōu gèbàn.",
+    "stt": "8774",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "乌龟@ced:wūguī:1:#1": {
+   "0": {
+    "from": "Chízi lǐ yǒu yī zhǐ wū guī.",
+    "to": "Chízi lǐ yǒu yī zhī wū guī.",
+    "stt": "8807",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:帶頭:verb:1#s0": {
+   "1": {
+    "from": "Zhè zhìshào xūyào yǒu rén xiān chūlái dài ge tóu cái xíng a.",
+    "to": "Zhè zhìshǎo xūyào yǒu rén xiān chūlái dài ge tóu cái xíng a.",
+    "stt": "8835",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "发源@ced:fāyuán:1:#1": {
+   "0": {
+    "from": "ChángJiāng fāyuán yú qīng cáng gāoyuán.",
+    "to": "ChángJiāng fāyuán yú qīng zàng gāoyuán.",
+    "stt": "8841",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "划不来@ced:huábulái:1:#1": {
+   "0": {
+    "from": "Wèi zhè diǎn qián tài lěi, huábulái.",
+    "to": "Wèi zhè diǎn qián tài lèi, huábulái.",
+    "stt": "8864",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:輸血:verb:1#s0": {
+   "1": {
+    "from": "Zài shūxuè guòchéng zhōng yīng mìqiè zhùyì shūxuè de bùliáng fǎnyìng fāshēng bìng yīnggāi jíshí hélǐ de chǔlǐ.",
+    "to": "Zài shūxuè guòchéng zhōng yīng mìqiè zhùyì shūxuè de bùliáng fǎnyìng fāshēng bìng yīng jíshí hélǐ de chǔlǐ.",
+    "stt": "8913",
+    "kind": "Thừa một âm tiết"
+   }
+  },
+  "屹立@ced:yì lì:1:#1": {
+   "0": {
+    "from": "Gǔ tǎ yìlì le jī bǎi nián.",
+    "to": "Gǔ tǎ yìlì le jǐ bǎi nián.",
+    "stt": "8940",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:煎:verb:1#s3": {
+   "0": {
+    "from": "Běn shì tóng gēn shēng, xiàng jiān hé tài jí.",
+    "to": "Běn shì tóng gēn shēng, xiāng jiān hé tài jí.",
+    "stt": "9129",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:痛苦:adj:1#s0": {
+   "4": {
+    "from": "Mányuàn duìyú wǒmen háowú yìchù, mányuàn yuè duō yuè tòngkǔ, mányuàn yuè shǎo yuè kuàiyuè.",
+    "to": "Mányuàn duìyú wǒmen háowú yìchù, mányuàn yuè duō yuè tòngkǔ, mányuàn yuè shǎo yuè kuàilè.",
+    "stt": "9146",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:飛:unknown:1#s4": {
+   "1": {
+    "from": "fēizhàng",
+    "to": "fēizhǎng",
+    "stt": "9252",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:相互:adv:1#s0": {
+   "0": {
+    "from": "xiànghù cùjìn",
+    "to": "xiānghù cùjìn",
+    "stt": "9284",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   },
+   "1": {
+    "from": "xiànghù zuòyòng",
+    "to": "xiānghù zuòyòng",
+    "stt": "9285",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "肩负@ced:jiān fù:1:#1": {
+   "0": {
+    "from": "Tā jiānfù zhuózhòng yào de zérèn.",
+    "to": "Tā jiānfù zhe zhòng yào de zérèn.",
+    "stt": "9423",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "申办@ced:shēn bàn:1:#1": {
+   "0": {
+    "from": "Zhè ge chéngshì shēnbàn aòyùnhuì.",
+    "to": "Zhè ge chéngshì shēnbàn àoyùnhuì.",
+    "stt": "9459",
+    "kind": "Ký âm / vị trí dấu"
+   }
+  },
+  "kaikki-zh:要緊:adj:1#s0": {
+   "1": {
+    "from": "Shǒushù guò hòu, yàojǐn de shì gǎnkuài bǎ shēnzǐ diàoyǎng hǎo.",
+    "to": "Shǒushù guò hòu, yàojǐn de shì gǎnkuài bǎ shēnzǐ tiáoyǎng hǎo.",
+    "stt": "9485",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:一應俱全:phrase:1#s0": {
+   "0": {
+    "from": "Chúfáng lǐ de gèzhǒng diàowèi zuòliào, yīyìngjùquán.",
+    "to": "Chúfáng lǐ de gèzhǒng tiáowèi zuòliào, yīyīngjùquán.",
+    "stt": "9490",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:陰影:noun:1#s0": {
+   "0": {
+    "from": "yuányě bù zài shì yīwàngwújì, yǒu yīnyǐng de zǔlán, háiyǒu bōdàngqǐfú de dìxíng sònglái de cuòjiào",
+    "to": "yuányě bù zài shì yīwàngwújì, yǒu yīnyǐng de zǔlán, háiyǒu bōdàngqǐfú de dìxíng sònglái de cuòjué",
+    "stt": "9491",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:滋潤:adj:1#s1": {
+   "0": {
+    "from": "Rújīn zhǐ qí fēngdiàoyǔshùn, guótàimín'ān, dàhuǒr rìzi zīrùn.",
+    "to": "Rújīn zhǐ qí fēngtiáoyǔshùn, guótàimín'ān, dàhuǒr rìzi zīrùn.",
+    "stt": "9507",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:也:unknown:1#s3": {
+   "0": {
+    "from": "Tā lián xùshēng yě bùrú, lián zìjǐ de fùmǔ yě bù yǎnghuó.",
+    "to": "Tā lián chùshēng yě bùrú, lián zìjǐ de fùmǔ yě bù yǎnghuó.",
+    "stt": "9558",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:地步:noun:1#s0": {
+   "0": {
+    "from": "Zhè shìqíng zěnme huì gǎo dào zhè zhǒng dìbù?",
+    "to": "Zhè shìqíng zěnme huì gǎo dào zhè zhòng dìbù?",
+    "stt": "9772",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:東張西望:verb:1#s0": {
+   "1": {
+    "from": "Yóukè men dōngzhāngxīwàng, duì gǔlǎo de jiēdào chōngmǎn hǎoqí.",
+    "to": "Yóukè men dōngzhāngxīwàng, duì gǔlǎo de jiēdào chōngmǎn hàoqí.",
+    "stt": "9774",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:防守:verb:1#s1": {
+   "0": {
+    "from": "fángshǒu háijī",
+    "to": "fángshǒu huánjī",
+    "stt": "9787",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:晉升:verb:1#s0": {
+   "0": {
+    "from": "Zài Yīng Ào Niǔ tǐzhì xià, jǐn yǒu jí shàoshù rén kěyǐ jìnshēng wéi jiàoshòu.",
+    "to": "Zài Yīng Ào Niǔ tǐzhì xià, jǐn yǒu jí shǎoshù rén kěyǐ jìnshēng wéi jiàoshòu.",
+    "stt": "9831",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:蘊藏:verb:1#s0": {
+   "1": {
+    "from": "Zhè zuò shān yùncáng zhe bùshào de tiěkuàng.",
+    "to": "Zhè zuò shān yùncáng zhe bùshǎo de tiěkuàng.",
+    "stt": "9877",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:扎實:adj:1#s0": {
+   "0": {
+    "from": "Zhè dòng fángzǐ gài dé hěn zhāshí.",
+    "to": "Zhè dòng fángzǐ gài de hěn zhāshí.",
+    "stt": "9878",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   },
+   "1": {
+    "from": "dìjī dǎ dé zāshí, jiànzhùwù cái láogù ānquán",
+    "to": "dìjī dǎ de zhāshí, jiànzhùwù cái láogù ānquán",
+    "stt": "9879",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "堡垒@ced:bǎo lěi:1:#1": {
+   "0": {
+    "from": "Zhè zuò gǔlǎo de bǎolěi yǐ yǒu jī bǎi nián lìshǐ.",
+    "to": "Zhè zuò gǔlǎo de bǎolěi yǐ yǒu jǐ bǎi nián lìshǐ.",
+    "stt": "10013",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "首府@ced:shǒu fǔ:1:#1": {
+   "0": {
+    "from": "Chéng dōu shì sì chuān shěng de shǒufǔ.",
+    "to": "Chéng dū shì sì chuān shěng de shǒufǔ.",
+    "stt": "10089",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  },
+  "kaikki-zh:興奮劑:noun:1#s0": {
+   "0": {
+    "from": "Tǐyù bǐsài zhōng shǐyòng xìngfènjì shì bù zhèngdāng de.",
+    "to": "Tǐyù bǐsài zhōng shǐyòng xīngfènjì shì bù zhèngdāng de.",
+    "stt": "10115",
+    "kind": "Sai âm theo chữ/ngữ cảnh"
+   }
+  }
+ }
+}
