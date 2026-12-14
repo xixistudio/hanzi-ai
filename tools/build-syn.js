@@ -29,6 +29,7 @@ const SSET=JSON.parse(fs.readFileSync(SSET_F,'utf8'));
 const wbm=(a,b)=>new RegExp('(^| )'+b.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'( |$)').test(a);
 const OVR3=(()=>{const f=R+'data-sources/overrides/ex-hidden-dot3.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR4=(()=>{const f=R+'data-sources/overrides/ex-restore-dot3.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
+const OVR5=(()=>{const f=R+'data-sources/overrides/ex-py-963.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR2=(()=>{const f=R+'data-sources/overrides/ex-py-dot2.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR=(()=>{const f=R+'data-sources/overrides/rd-57.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const AID=R+'data-sources/ai/';const AIJ=f=>fs.existsSync(AID+f)?JSON.parse(fs.readFileSync(AID+f,'utf8')):{};
@@ -250,7 +251,9 @@ for(const h of H){
  {const EO=(OVR2.senses)||{};for(const S of senses){const m=EO[S.id];if(!m||!S.ex)continue;for(const j in m){const e=S.ex[+j];if(e&&e.py===m[j].from&&m[j].to!==e.py){e.py=m[j].to;ST.exPyOvr=(ST.exPyOvr||0)+1}}}}
  /* I2. Đợt 4: khôi phục ví dụ đã ẩn (data-sources/overrides/ex-restore-dot3.json): đổi chữ Hán đã làm sạch và pinyin AI, gắn nhãn chưa xác minh */
  {const RS=(OVR4.items)||[];for(const it of RS){const S=senses.find(x=>x.id===it.sense_id);if(!S||!S.ex)continue;const e=S.ex[it.j];if(e&&e.zh===it.zh_cu){e.zh=it.zh_moi;e.py=it.py_moi;e.ai=it.ai;e.py_cu=it.py_cu;ST.exRestored=(ST.exRestored||0)+1}}}
- /* J. Đợt 3: bỏ khỏi SYN các ví dụ ngoài kho Phổ thông (data-sources/overrides/ex-hidden-dot3.json); bản gốc vẫn ở nguồn raw */
+ /* I3. Đợt 3 (kiểm toán 963): sửa ex[j].py theo data-sources/overrides/ex-py-963.json; chỉ áp khi chữ Hán và pinyin hiện tại khớp; lưu py_cu và nhãn nguồn */
+ {const O5=(OVR5.senses)||{};for(const S of senses){const m=O5[S.id];if(!m||!S.ex)continue;for(const j in m){const e=S.ex[+j],it=m[j];if(e&&e.zh===it.zh&&e.py===it.from&&it.to!==e.py){e.py_cu=e.py;e.py=it.to;e.py_src=it.py_src;e.py_status=it.py_status;ST.exPy963=(ST.exPy963||0)+1}}}}
+/* J. Đợt 3: bỏ khỏi SYN các ví dụ ngoài kho Phổ thông (data-sources/overrides/ex-hidden-dot3.json); bản gốc vẫn ở nguồn raw */
  {const HX=OVR3.senses||{};for(const S of senses){const L=HX[S.id];if(!L||!S.ex)continue;const bad=new Set(L.filter(x=>S.ex[x.j]&&S.ex[x.j].zh===x.zh).map(x=>x.j));if(bad.size){S.ex=S.ex.filter((e,j)=>!bad.has(j));ST.exHidden=(ST.exHidden||0)+bad.size}}}
  ST.field.sense+=senses.length;let hv=0,hz=0,hx=0,ps=false;
  for(const s of senses){if(s.zh){ST.field.senseZh++;hz=1}if(s.en){ST.field.senseEn++}if(s.vi){ST.field.senseVi++;hv=1}if(s.ex){ST.field.senseEx++;hx=1;s.ex.forEach(x=>{if(x.py)ST.field.senseExPy++;if(x.trn)ST.field.senseExTrn++})}if(s.p!=='unk')ps=true}
