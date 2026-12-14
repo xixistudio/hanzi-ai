@@ -61,7 +61,7 @@
   "senseEn": 31215,
   "senseVi": 2395,
   "senseEx": 7032,
-  "senseExPy": 9758,
+  "senseExPy": 9768,
   "senseExTrn": 376
  },
  "wd": {
@@ -128,6 +128,7 @@
   "exSkipped": 1,
   "rd": 304
  },
+ "exGiao": 78,
  "exPy963": 70,
  "posHs2": 528,
  "exPyOvr": 180,
@@ -146,7 +147,7 @@
  "extraWithLevel": 0,
  "lexPairs": 57867,
  "bytes": {
-  "L2": 9875554,
+  "L2": 9893713,
   "cand": 5319389
  }
 }
