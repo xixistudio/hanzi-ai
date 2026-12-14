@@ -32,6 +32,27 @@ textarea{min-height:90px}
 .c{text-align:center;color:var(--mute)}
 .ok{color:var(--accent);font-weight:600}.no{color:var(--seal);font-weight:600}
 .stats{display:flex;gap:16px;color:var(--mute);font-size:.9rem}
+
+#l2m,#l2d{z-index:60}.l2list{margin-top:14px}.l2list[hidden]{display:none}
+.l2bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}.l2bar .c{margin-right:auto}
+.l2cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.l2c{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.l2ck{display:flex;align-items:center;padding:6px;cursor:pointer}.l2ck input{width:20px;height:20px;accent-color:var(--k-purd,#7c5cbf)}
+.l2t1{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}.l2hz{font-size:1.25rem}.l2hv{font-size:.82rem;opacity:.8}.l2t2{font-size:.9rem;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.l2rt{display:flex;flex-direction:column;gap:4px;align-items:flex-end}
+.l2st{font-size:.75rem;padding:2px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}.l2st-have{background:#eaf6ee;color:#1d6b3a;border-color:#bfe3cb}.l2st-miss{background:#fff4e0;color:#8a5a00;border-color:#f0d9a8}.l2st-new{background:#efe9fb;color:#5b3fa0;border-color:#cfc0ee}
+.modal .sheet.l2sheet{max-width:800px;max-height:calc(100vh - 32px);overflow:auto}
+.l2hd{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px}.l2hd .sp{flex:1}
+.l2steps{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}.l2steps span{font-size:.8rem;padding:3px 10px;border-radius:999px;background:#f1edf9;color:#6b5a96}.l2steps .on{background:#7c5cbf;color:#fff}.l2steps .ok{background:#e1d8f3}
+.l2ta{width:100%;box-sizing:border-box;font-size:.85rem;border:1px solid var(--line);border-radius:8px;padding:8px;resize:vertical}
+.l2err,.l2warn{text-align:left;margin:6px 0;padding-left:18px;font-size:.85rem}.l2err{color:#a02030}.l2warn{color:#8a5a00}
+.l2bad{border:1px solid #efc2c8;background:#fdf1f3;border-radius:8px;padding:8px;margin:8px 0;text-align:left}
+.l2pw{border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin:8px 0}.l2ph{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.l2cmp{overflow-x:auto;margin:6px 0}.l2cmp table{border-collapse:collapse;width:100%;font-size:.85rem}.l2cmp th,.l2cmp td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.l2k-add td:last-child{color:#1d6b3a}.l2k-chg td:last-child{color:#8a5a00}.l2k-emp td:last-child{color:#a02030}
+.l2dt summary{cursor:pointer;color:#5b3fa0;font-size:.88rem}.l2tree{text-align:left;font-size:.88rem}.l2tp{margin:6px 0;padding-left:8px;border-left:3px solid #cfc0ee}.l2ts{margin:4px 0 4px 10px}.l2te{margin:3px 0 3px 12px;padding-left:8px;border-left:2px solid #e5def5}
+.l2dbody #vdet{display:block}
+@media(max-width:640px){.l2cards{grid-template-columns:1fr}.l2sheet{padding:10px}}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:flex-start;justify-content:center;padding:16px 10px;overflow:auto;z-index:5}.modal[hidden]{display:none}.sheet{background:var(--card);border:1px solid var(--line);border-radius:12px;max-width:640px;width:100%;padding:16px}.def{margin:2px 0 6px;padding-left:22px}.ex{border-left:3px solid var(--accent);padding:4px 10px;margin:8px 0}
 .gp{border-top:1px solid var(--line);padding:10px 0}.gp:first-child{border-top:0}.gp summary{cursor:pointer;list-style-position:inside}.gp label{display:flex;gap:8px;align-items:center;margin-top:8px;color:var(--mute);font-size:.9rem}.gp input{width:auto}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw}
@@ -4077,7 +4098,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
     <div class="vcnt"><div class="vq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="vq" type="search" class="zh" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa tiếng Việt…" aria-label="Tra cứu từ vựng" autocomplete="off"></div>
     <div class="chips" id="vflt" role="tablist" aria-label="Lọc kết quả"><button data-vf="all" aria-selected="true">Tất cả từ vựng</button><button data-vf="hsk" aria-selected="false">Từ HSK</button><button data-vf="own" aria-selected="false">Từ tự thêm</button></div></div>
     <div class="vrecent" id="vrecent" hidden><div class="vrh"><b>Vừa tra</b><button class="btn ghost sm" id="vrclr" type="button">Xóa lịch sử tra</button></div><div class="chips" id="vrchips" aria-label="Các từ vừa tra"></div></div>
-    <div class="vres" id="vres" hidden><div class="vlist" id="vrl" role="listbox" aria-label="Kết quả tra cứu"></div><div class="vdet" id="vdet" aria-live="polite"></div></div>
+    <div class="vres" id="vres" hidden><div class="vlist" id="vrl" role="listbox" aria-label="Kết quả tra cứu"></div><div class="vdet" id="vdet" aria-live="polite"></div></div><div class="l2list" id="l2list" hidden></div>
   </div>
   <!-- 2. Kho HSK -->
   <div class="card vsec">
@@ -4499,6 +4520,8 @@ body>.topbar::after{order:5!important;min-height:170px}}
 </div>
 </div>
 <div id="modal" class="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-label="Chi tiết từ"><div class="bar" style="margin:0 0 6px;justify-content:flex-end"><button class="btn ghost" id="mclose">Đóng</button></div><div id="mbody"></div></div></div>
+<div id="l2d" class="modal" hidden><div class="sheet l2sheet" role="dialog" aria-modal="true" aria-label="Chi tiết từ vựng"><div class="bar l2hd"><b id="l2dt" class="zh l2hz"></b><span class="sp"></span><button class="btn sm" type="button" id="l2dai">Làm mới toàn bộ bằng ChatGPT</button><button class="btn ghost sm" type="button" id="l2dun" hidden>Khôi phục dữ liệu trước khi làm mới</button><button class="btn ghost sm" type="button" id="l2dx">Đóng</button></div><div id="l2dbody" class="l2dbody"></div></div></div>
+<div id="l2m" class="modal" hidden><div class="sheet l2sheet" role="dialog" aria-modal="true" aria-label="Làm mới dữ liệu bằng ChatGPT"><div id="l2mb"></div></div></div>
 <div id="toast" role="status"></div>
 <div id="printRoot" aria-hidden="true"></div>
 
@@ -5516,7 +5539,7 @@ function vSearch(q){const qn=NS(q.trim()),qs=qn.replace(/\s+/g,'');if(!qn)return
 const vEmpty=(m,img,sub)=>'<div class="vempty"><img src="assets/review/pandas/'+img+'" alt="" width="96" height="84"><p><b>'+m+'</b>'+(sub?'<span>'+sub+'</span>':'')+'</p></div>';
 let VS={sel:null,f:'all'};
 function ownList(){const L=cwNew().map(c=>({h:c.h,p:c.p||'',lv:'',m:c.vi||'',own:1}));S.words.forEach(w=>{if(!hskRow(w.h)&&!L.some(x=>x.h===w.h))L.push({h:w.h,p:w.p,lv:'',m:w.m,own:1})});return L}
-function vrefresh(){const q=$('#vq').value;if(!q.trim()&&VS.f!=='own'){$('#vres').hidden=true;return}
+function vrefresh(){const q=$('#vq').value;l2HideList();const mw=l2Words(q);if(mw.length){l2ShowList(mw);return}if(!q.trim()&&VS.f!=='own'){$('#vres').hidden=true;return}
   const r=q.trim()?vSearch(q):ownList(),have=haveSet();$('#vres').hidden=false;
   if(!r.length){$('#vrl').innerHTML=q.trim()?vEmpty('Không tìm thấy từ phù hợp.','panda-curious.png','Thử gõ chữ Hán, pinyin không dấu hoặc một phần nghĩa tiếng Việt.'):vEmpty('Chưa có từ tự thêm.','panda-sleeping.png','Bấm "+ Thêm từ vựng" để thêm.');$('#vdet').innerHTML=q.trim()?lkgNewHTML(q.trim()):'';return}
   if(!VS.sel||!r.some(x=>x.h===VS.sel))VS.sel=r[0].h;
@@ -6452,7 +6475,7 @@ async function lkClip(txt){let ok=false;try{await navigator.clipboard.writeText(
 /* --- thanh công cụ và các chế độ của từ đã có --- */
 function lkgHTML(h){return `<div id="gptlk" class="awai" data-h="${esc(h)}">${lkgInner(h)}</div>`}
 function lkgInner(h){const S=lkgS(h);let o='';
- o+=`<div class="bar"><button class="btn ghost sm" type="button" data-lk="mode" data-m="edit" ${S.mode==='edit'?'aria-pressed="true"':''}>Sửa thông tin</button><button class="btn sm" type="button" data-lk="mode" data-m="redo" ${S.mode==='redo'?'aria-pressed="true"':''}>Tra lại bằng ChatGPT</button>${S.mode?'<button class="btn ghost sm" type="button" data-lk="close">Đóng</button>':''}</div>`;
+ o+=`<div class="bar"><button class="btn ghost sm" type="button" data-lk="mode" data-m="edit" ${S.mode==='edit'?'aria-pressed="true"':''}>Sửa thông tin</button><button class="btn sm" type="button" data-lk="mode" data-m="redo" ${S.mode==='redo'?'aria-pressed="true"':''}>Tra lại bằng ChatGPT</button><button class="btn sm" type="button" data-lk="l2">Làm mới toàn bộ bằng ChatGPT (TSV)</button>${l2HasBk(h)?'<button class="btn ghost sm" type="button" data-lk="l2undo">Khôi phục dữ liệu trước khi làm mới</button>':''}${S.mode?'<button class="btn ghost sm" type="button" data-lk="close">Đóng</button>':''}</div>`;
  if(S.msg)o+=`<p class="c" style="text-align:left;margin:4px 0">${esc(S.msg)}</p>`;
  if(S.mode==='edit')o+=lkEditHTML(h,S);
  if(S.mode==='redo')o+=S.cmp?lkCmpHTML(h,S):lkRedoHTML(h,S);
@@ -6544,7 +6567,7 @@ function lkgNewWords(q){const ws=[...new Set(String(q||'').split(/[\s,，、;；
 function lkgNewHTML(q){const ws=lkgNewWords(q);if(!ws.length)return '';return `<div id="gptlk" class="awai" data-new="${esc(ws.join(' '))}">${lkgNewInner(ws.join(' '))}</div>`}
 function lkgNewInner(key){const S=lkgS('new:'+key),ws=key.split(' ');
  let o=`<b>${ws.map(esc).join('、')}</b> chưa có trong kho. Tra bằng ChatGPT: sao chép prompt sang ChatGPT, rồi dán JSON trả về vào ô bên dưới.`;
- o+=`<div class="bar"><button class="btn ghost sm" type="button" data-lk="ncopy">Sao chép prompt</button></div><textarea data-lkjson class="zh" rows="5" placeholder="Dán JSON từ ChatGPT vào đây" aria-label="Dán JSON từ ChatGPT">${esc(S.json)}</textarea><div class="bar"><button class="btn sm" type="button" data-lk="nanalyze">Phân tích kết quả</button></div>`;
+ o+=`<div class="bar"><button class="btn sm" type="button" data-lk="nl2">Dùng ChatGPT (TSV, dữ liệu hoàn chỉnh)</button><button class="btn ghost sm" type="button" data-lk="ncopy">Sao chép prompt (JSON cũ)</button></div><textarea data-lkjson class="zh" rows="5" placeholder="Dán JSON từ ChatGPT vào đây" aria-label="Dán JSON từ ChatGPT">${esc(S.json)}</textarea><div class="bar"><button class="btn sm" type="button" data-lk="nanalyze">Phân tích kết quả</button></div>`;
  if(S.msg)o+=`<p class="c" style="text-align:left;margin:4px 0" aria-live="polite">${esc(S.msg)}</p>`;
  if(S.items)o+=lkNewPrev(S);return o}
 function lkNewPrev(S){let o='';let n=0;
@@ -6573,9 +6596,11 @@ function lkNewConfirm(key){const S=lkgS('new:'+key);let n=0,first='';
  else{S.msg='Không thêm được từ nào. Kiểm tra các thông báo thiếu pinyin hoặc nghĩa.';lkgNewRender(key)}}
 /* --- sự kiện (một lần, ủy quyền trên #vdet) --- */
 $('#vdet').addEventListener('click',async e=>{const b=e.target.closest('[data-lk]');if(!b)return;const box=b.closest('#gptlk');if(!box)return;const a=b.dataset.lk,h=box.dataset.h,nk=box.dataset.new;
- if(nk){const S=lkgS('new:'+nk);
+ if(nk){if(a==='nl2'){l2Open(nk.split(' '));return}const S=lkgS('new:'+nk);
   if(a==='ncopy'){const ok=await lkClip(gptPrompt(nk.split(' ')));S.msg=ok?'Đã sao chép prompt. Dán vào ChatGPT, rồi dán JSON trả về vào ô bên dưới.':'Không sao chép được tự động. Hãy thử lại.';lkgNewRender(nk)}
   else if(a==='nanalyze')lkNewAnalyze(nk);else if(a==='nconfirm')lkNewConfirm(nk);return}
+ if(a==='l2'){l2Open([h]);return}
+ if(a==='l2undo'){if(confirm('Khôi phục toàn bộ dữ liệu của từ này về trước lần làm mới gần nhất?')){l2Undo(h);vDetail(h)}return}
  const S=lkgS(h);
  if(a==='mode'){S.mode=S.mode===b.dataset.m?'':b.dataset.m;S.edit='';S.cmp=null;S.msg='';lkgRender(h)}
  else if(a==='close'){S.mode='';S.edit='';S.cmp=null;S.msg='';lkgRender(h)}
@@ -6591,6 +6616,226 @@ $('#vdet').addEventListener('change',e=>{const f=e.target.closest('[data-lkf]'),
  if(box.dataset.new){if(n){const S=lkgS('new:'+box.dataset.new);S.items[+n.dataset.lki].sel=n.checked}return}
  const S=lkgS(box.dataset.h);if(f)S.sel[f.dataset.lkf]=f.checked;if(r&&S.cmp)S.cmp.rows[+r.dataset.lkr].on=r.checked});
 $('#vdet').addEventListener('input',e=>{const j=e.target.closest('[data-lkjson]'),box=e.target.closest('#gptlk');if(!j||!box)return;lkgS(box.dataset.new?'new:'+box.dataset.new:box.dataset.h).json=j.value});
+/* ===== L2: tra nhiều từ + làm mới TOÀN BỘ dữ liệu bằng ChatGPT (TSV) =====
+   Dùng lại: dictClean (kiểm tra/chuẩn hoá dict), CW.words.dict (hiển thị sẵn có), CW.ov + lkMark (nhãn nguồn từng trường),
+   cwLoad/cwSave. Dữ liệu từ điển gốc không bị sửa. Thay thế toàn bộ luôn có ảnh chụp (CW.l2bk) để khôi phục. */
+const L2_SRC='ChatGPT (TSV) · AI tạo, chưa xác minh';
+const L2_WF=[['p','Pinyin có dấu thanh của cả từ, không dùng số thanh',1],['trad','Dạng phồn thể của từ; null nếu giống giản thể'],['han_viet','Âm Hán Việt của từ; null nếu không chắc'],['topic','Đúng một chủ đề trong danh sách chủ đề hợp lệ bên dưới; null nếu không có chủ đề phù hợp'],['note','Ghi chú ngắn về cách dùng; null nếu không cần'],['syn','Từ đồng nghĩa, cách nhau "; "; null nếu không có'],['ant','Từ trái nghĩa, cách nhau "; "; null nếu không có'],['col','Cụm từ hay đi cùng, cách nhau "; "; null nếu không có'],['rel','Từ liên quan, cách nhau "; "; null nếu không có']];
+const L2_SF=[['vi','Nghĩa tiếng Việt ngắn của nghĩa này',1],['py','Pinyin/cách đọc của riêng nghĩa này (null nếu giống pinyin của cả từ)'],['zhdef','Định nghĩa tiếng Trung ngắn'],['en','Nghĩa tiếng Anh ngắn'],['expl','Giải thích tiếng Việt'],['nuance','Sắc thái, ngữ cảnh dùng'],['diff','Phân biệt với từ gần nghĩa']];
+const L2_CF=[['zh','Lượng từ (chữ Hán)',1],['py','Pinyin của lượng từ'],['vi','Nghĩa của lượng từ'],['nouns','Danh từ thường đi kèm']];
+const L2_UF=[['title','Tiêu đề cách dùng hoặc điểm ngữ pháp',1],['expl','Giải thích'],['k','usage hoặc grammar']];
+const L2_WK=L2_WF.map(x=>x[0]),L2_SK=L2_SF.map(x=>x[0]),L2_CK=L2_CF.map(x=>x[0]),L2_UK=L2_UF.map(x=>x[0]);
+function l2Version(){const s=JSON.stringify([L2_WF,L2_SF,L2_CF,L2_UF,TOPIC_AI,POS_CODES,'tsv4']);let h=5381;for(let i=0;i<s.length;i++)h=((h*33)^s.charCodeAt(i))>>>0;return 'L2'+h.toString(36)}
+function l2Prompt(words){const ver=l2Version(),T='\t';
+ const rl=(a)=>a.map(([k,g,r])=>`  - ${k}${r?' [bắt buộc]':''}: ${g}`).join('\n');
+ return `Bạn đang soạn dữ liệu từ vựng tiếng Trung HOÀN CHỈNH cho ứng dụng Hanzi AI (người học là người Việt).
+Các từ cần làm mới toàn bộ dữ liệu (${words.length} từ): ${words.join(' ')}
+Với MỖI từ ở trên, tạo lại toàn bộ bộ dữ liệu từ đầu theo một schema duy nhất, kể cả khi từ đã có dữ liệu. Không giả định dữ liệu cũ, không bỏ từ nào.
+
+ĐỊNH DẠNG TRẢ VỀ: TSV thuần trong MỘT khối code duy nhất (\`\`\`text). Không bảng Markdown, không JSON, không giải thích bên ngoài khối.
+Mỗi dòng có ĐÚNG 4 cột, ngăn cách bằng ký tự Tab thật: loại, mã, trường, giá trị.
+Giá trị không chứa Tab hay xuống dòng. Trường không có dữ liệu thì ghi null. Mỗi từ bắt đầu bằng dòng tiêu đề:
+#hanzi-ai-tsv${T}${ver}${T}<từ>
+Giữ nguyên schema_version "${ver}" ở dòng tiêu đề của mọi từ. Các từ nối tiếp nhau, mỗi từ một khối.
+
+CÁC LOẠI DÒNG (mã là định danh do bạn đặt, duy nhất trong từng từ):
+1) word${T}-${T}<trường>${T}<giá trị> — thông tin đầu từ. Trường:
+${rl(L2_WF)}
+   Danh sách chủ đề hợp lệ cho "topic" (chỉ chọn đúng nguyên văn một mục, hoặc null): ${TOPIC_AI.join(' | ')}
+2) pos${T}P1${T}t${T}<mã từ loại> — khai báo từ loại, mỗi từ loại một mã P1, P2… Mã hợp lệ: ${POS_CODES.join(' | ')}
+3) sense${T}S1${T}pos${T}P1 — khai báo một nghĩa và từ loại chứa nó. Sau đó mô tả nghĩa bằng sense${T}S1${T}<trường>${T}<giá trị>, trường:
+${rl(L2_SF)}
+4) ex${T}S1.1${T}<zh|py|vi>${T}<giá trị> — ví dụ số 1 của nghĩa S1 (mã ví dụ = mã nghĩa + dấu chấm + số thứ tự). Mỗi ví dụ BẮT BUỘC đủ ba dòng zh, py (pinyin có dấu thanh), vi (bản dịch tiếng Việt). Nên có 1–3 ví dụ cho mỗi nghĩa, câu chứa đúng từ đang tra.
+5) cls${T}C1${T}<trường>${T}<giá trị> — lượng từ (nếu có), trường: ${L2_CF.map(x=>x[0]).join(', ')} (zh bắt buộc); ví dụ lượng từ: ex${T}C1.1${T}zh|py|vi.
+6) use${T}U1${T}<trường>${T}<giá trị> — cách dùng/ngữ pháp (nếu có), trường: ${L2_UF.map(x=>x[0]).join(', ')} (title bắt buộc); ví dụ: ex${T}U1.1${T}zh|py|vi.
+
+QUY TẮC LIÊN KẾT: ví dụ chỉ thuộc nghĩa có cùng mã (S1.* thuộc S1). Quan hệ KHÔNG dựa vào thứ tự dòng; mã phải khai báo trước khi dùng. Mỗi nghĩa phải có sense…pos và sense…vi. Mọi từ phải có p, ít nhất một từ loại và một nghĩa.
+
+VÍ DỤ CẤU TRÚC (chỉ minh họa, không sao chép nội dung):
+#hanzi-ai-tsv${T}${ver}${T}好
+word${T}-${T}p${T}hǎo
+word${T}-${T}topic${T}null
+pos${T}P1${T}t${T}形容词
+sense${T}S1${T}pos${T}P1
+sense${T}S1${T}vi${T}tốt; hay
+sense${T}S1${T}zhdef${T}令人满意的
+ex${T}S1.1${T}zh${T}这个办法很好。
+ex${T}S1.1${T}py${T}Zhège bànfǎ hěn hǎo.
+ex${T}S1.1${T}vi${T}Cách này rất hay.
+`}
+/* --- parser TSV: không đoán quan hệ, không bỏ qua trường lạ, báo rõ từ/dòng/trường --- */
+function l2Parse(text,words){const res={ver:'',by:{},general:[]},gen=(line,msg)=>res.general.push({line,msg}),ver=l2Version();
+ let s=String(text||'').replace(/\r/g,'').trim().replace(/^```[a-zA-Z]*[ \t]*\n?/,'').replace(/\s*```\s*$/,'').trim();
+ if(!s){gen(0,'Chưa có nội dung để phân tích.');return res}
+ if(/^[\[{]/.test(s)){gen(1,'Đây là JSON, không phải TSV. Hãy yêu cầu ChatGPT trả về đúng định dạng TSV theo prompt.');return res}
+ let cur=null,skip=false,orphan=false;
+ s.split('\n').forEach((raw,i)=>{const ln=i+1,line=raw.replace(/\s+$/,'');if(!line.trim())return;
+  if(line.startsWith('#hanzi-ai-tsv')){const m=line.trim().split(/\s+/),v=m[1]||'',h=m[2]||'';skip=false;cur=null;
+   if(!h){gen(ln,'Dòng tiêu đề thiếu chữ Hán của từ.');skip=true;return}
+   if(!words.includes(h)){gen(ln,'Từ "'+h+'" không nằm trong danh sách đã chọn; bỏ qua khối này.');skip=true;return}
+   if(res.by[h]){gen(ln,'Từ "'+h+'" xuất hiện nhiều lần; bỏ qua khối lặp.');skip=true;return}
+   cur=res.by[h]={h,ln,errs:[],warns:[],w:{},pos:{},po:[],sen:{},so:[],cls:{},co:[],use:{},uo:[],ex:{}};
+   if(!res.ver)res.ver=v;
+   if(v!==ver)cur.errs.push({line:ln,field:'schema_version',msg:'schema_version "'+v+'" khác phiên bản hiện hành "'+ver+'". Hãy sao chép lại prompt mới nhất.'});
+   if(!line.includes('\t'))cur.warns.push({line:ln,msg:'Dòng tiêu đề dùng khoảng trắng thay vì Tab; vẫn đọc được.'});return}
+  if(line.startsWith('#'))return;
+  if(skip)return;
+  if(!cur){if(!orphan){gen(ln,'Có dòng dữ liệu trước dòng tiêu đề "#hanzi-ai-tsv".');orphan=true}return}
+  const E=(msg,field)=>cur.errs.push({line:ln,field:field||'',msg}),W=msg=>cur.warns.push({line:ln,msg});
+  if(!line.includes('\t')){E('Dòng không có ký tự Tab (có thể giao diện đã đổi Tab thành khoảng trắng khi sao chép). Hãy yêu cầu ChatGPT trả lại trong khối code.');return}
+  const c=line.split('\t');if(c.length!==4){E('Sai số cột: '+c.length+' (cần đúng 4 cột: loại, mã, trường, giá trị).');return}
+  const type=c[0].trim(),ref=c[1].trim(),f=c[2].trim(),vr=c[3].trim().replace(/\\n/g,' ').replace(/\\t/g,' '),isN=!vr||vr.toLowerCase()==='null',val=isN?null:vr;
+  if(type==='word'){if(ref!=='-')return E('Dòng word phải có mã "-".',f);if(!L2_WK.includes(f))return E('Trường từ không được hỗ trợ: '+f+'.',f);
+   if(f in cur.w)return E('Trường '+f+' bị khai báo lặp.',f);
+   if(f==='topic'&&val!==null&&!TOPIC_AI.includes(val))return E('Chủ đề "'+val+'" không có trong danh sách chủ đề hợp lệ (dùng null nếu không phù hợp).',f);
+   cur.w[f]=val;return}
+  if(type==='pos'){if(!/^P\d+$/.test(ref)||f!=='t')return E('Dòng từ loại cần dạng: pos, P<n>, t, <mã từ loại>.',f);
+   if(cur.pos[ref])return E('Mã từ loại '+ref+' khai báo lặp.',f);if(val===null||!POS_CODES.includes(val))return E('Mã từ loại "'+(val||'')+'" không có trong danh sách hợp lệ.',f);
+   cur.pos[ref]={ref,t:val,ln};cur.po.push(ref);return}
+  if(type==='sense'){if(!/^S\d+$/.test(ref))return E('Mã nghĩa không hợp lệ: '+ref+' (cần S1, S2…).',f);
+   if(f==='pos'){if(cur.sen[ref])return E('Nghĩa '+ref+' khai báo lặp.',f);if(!cur.pos[val])return E('Nghĩa '+ref+' thuộc từ loại "'+(val||'')+'" chưa được khai báo.',f);cur.sen[ref]={ref,g:val,ln,v:{}};cur.so.push(ref);return}
+   if(!cur.sen[ref])return E('Nghĩa '+ref+' chưa khai báo (cần dòng: sense, '+ref+', pos, P<n>) trước các trường của nó.',f);
+   if(!L2_SK.includes(f))return E('Trường nghĩa không được hỗ trợ: '+f+'.',f);if(f in cur.sen[ref].v)return E('Trường '+f+' của '+ref+' bị khai báo lặp.',f);
+   cur.sen[ref].v[f]=val;return}
+  if(type==='cls'){if(!/^C\d+$/.test(ref))return E('Mã lượng từ không hợp lệ: '+ref+'.',f);if(!L2_CK.includes(f))return E('Trường lượng từ không được hỗ trợ: '+f+'.',f);
+   if(!cur.cls[ref]){cur.cls[ref]={ref,ln,v:{}};cur.co.push(ref)}cur.cls[ref].v[f]=val;return}
+  if(type==='use'){if(!/^U\d+$/.test(ref))return E('Mã cách dùng không hợp lệ: '+ref+'.',f);if(!L2_UK.includes(f))return E('Trường cách dùng không được hỗ trợ: '+f+'.',f);
+   if(f==='k'&&val!==null&&!['usage','grammar'].includes(val))return E('Trường k chỉ nhận usage hoặc grammar.',f);
+   if(!cur.use[ref]){cur.use[ref]={ref,ln,v:{}};cur.uo.push(ref)}cur.use[ref].v[f]=val;return}
+  if(type==='ex'){const m=/^([SCU]\d+)\.(\d+)$/.exec(ref);if(!m)return E('Mã ví dụ không hợp lệ: '+ref+' (cần dạng S1.1).',f);if(!['zh','py','vi'].includes(f))return E('Trường ví dụ không được hỗ trợ: '+f+'.',f);
+   const e=cur.ex[ref]=cur.ex[ref]||{ref,own:m[1],n:+m[2],ln,v:{}};if(f in e.v)return E('Trường '+f+' của ví dụ '+ref+' bị khai báo lặp.',f);e.v[f]=val;return}
+  E('Loại dòng không được hỗ trợ: "'+type+'".')});
+ words.forEach(h=>{const b=res.by[h];if(!b){res.by[h]={h,ln:0,errs:[{line:0,field:'',msg:'ChatGPT không trả về dữ liệu cho từ này.'}],warns:[]};return}l2Build(b)});
+ return res}
+function l2Build(b){const h=b.h,E=(line,msg,field)=>b.errs.push({line,field:field||'',msg}),W=(line,msg)=>b.warns.push({line,msg});
+ if(!b.w.p)E(b.ln,'Thiếu pinyin (word, -, p).','p');else if(/\d/.test(b.w.p))W(b.ln,'Pinyin có chữ số; cần pinyin có dấu thanh.');
+ if(!b.po.length)E(b.ln,'Từ chưa có từ loại nào (pos).','pos');if(!b.so.length)E(b.ln,'Từ chưa có nghĩa nào (sense).','sense');
+ b.po.forEach(r=>{if(!b.so.some(s=>b.sen[s].g===r))E(b.pos[r].ln,'Từ loại '+r+' chưa có nghĩa nào.','pos')});
+ b.so.forEach(r=>{if(!b.sen[r].v.vi)E(b.sen[r].ln,'Nghĩa '+r+' thiếu nghĩa tiếng Việt (vi).','vi')});
+ b.co.forEach(r=>{if(!b.cls[r].v.zh)E(b.cls[r].ln,'Lượng từ '+r+' thiếu chữ Hán (zh).','zh')});
+ b.uo.forEach(r=>{const u=b.use[r].v;if(!u.title)E(b.use[r].ln,'Cách dùng '+r+' thiếu tiêu đề (title).','title')});
+ const owned={};Object.values(b.ex).sort((x,y)=>x.ln-y.ln).forEach(e=>{
+  const ok=e.own[0]==='S'?b.sen[e.own]:e.own[0]==='C'?b.cls[e.own]:b.use[e.own];
+  if(!ok){E(e.ln,'Ví dụ '+e.ref+' tham chiếu tới '+e.own+' không tồn tại; không tự gắn vào nghĩa khác.','ex');return}
+  ['zh','py','vi'].forEach(k=>{if(!e.v[k])E(e.ln,'Ví dụ '+e.ref+' thiếu trường '+k+'.',k)});
+  if(e.v.zh){if(!e.v.zh.includes(h))W(e.ln,'Ví dụ '+e.ref+' không chứa từ "'+h+'".');(owned[e.own]=owned[e.own]||[]);if(owned[e.own].some(x=>x.v.zh===e.v.zh))E(e.ln,'Ví dụ '+e.ref+' trùng câu với ví dụ khác của '+e.own+'.','zh');owned[e.own].push(e)}else (owned[e.own]=owned[e.own]||[]).push(e)});
+ b.so.forEach(r=>{if(!(owned[r]||[]).length)W(b.sen[r].ln,'Nghĩa '+r+' chưa có ví dụ.')});
+ if(b.errs.length)return;
+ const exs=o=>(owned[o]||[]).sort((x,y)=>x.n-y.n).map(e=>({id:did(),zh:e.v.zh,py:e.v.py,vi:e.v.vi}));
+ const ids={},D={pos:[]};
+ b.po.forEach(r=>{const p=b.pos[r];ids[r]=did();D.pos.push({id:ids[r],t:p.t,s:b.so.filter(s=>b.sen[s].g===r).map(s=>{const v=b.sen[s].v,o={id:did(),vi:v.vi};ids[s]=o.id;['py','zhdef','en','expl','nuance','diff'].forEach(k=>{if(v[k])o[k]=v[k]});o.ex=exs(s);o.ex.forEach((e,i)=>{ids[s+'.'+(i+1)]=e.id});return o})})});
+ const cls=b.co.map(r=>{const v=b.cls[r].v,o={id:did(),zh:v.zh};ids[r]=o.id;['py','vi','nouns'].forEach(k=>{if(v[k])o[k]=v[k]});o.ex=exs(r);return o});if(cls.length)D.cls=cls;
+ const use=b.uo.map(r=>{const v=b.use[r].v,o={id:did(),k:v.k==='grammar'?'grammar':'usage',title:v.title};ids[r]=o.id;if(v.expl)o.expl=v.expl;o.ex=exs(r);return o});if(use.length)D.use=use;
+ if(b.w.trad)D.trad=b.w.trad;
+ ['syn','ant','col','rel'].forEach(k=>{if(b.w[k]){const a=b.w[k].split(/\s*;\s*/).filter(Boolean);if(a.length)D[k]=a}});
+ const dc=dictClean(D);if(dc.err){E(b.ln,'Dữ liệu chi tiết không hợp lệ: '+dc.err,'dict');return}
+ const pos=[...new Set(dc.out.pos.map(p=>POSV[p.t]))].join(', '),vi=[...new Set(dc.out.pos.flatMap(p=>p.s.map(x=>x.vi)))].join('; ');
+ b.data={p:b.w.p,han_viet:b.w.han_viet||'',topic:b.w.topic||'',note:b.w.note||'',trad:b.w.trad||'',pos,vi,dict:dc.out,ids}}
+/* --- áp dụng: thay thế toàn bộ, có ảnh chụp để khôi phục --- */
+const L2_LAY=['words','ov','uv','sx','exo','gsrc','sv'];
+const l2J=x=>x===undefined?null:JSON.parse(JSON.stringify(x));
+function l2Apply(h,r){CW=cwLoad();const now=Date.now(),ver=l2Version(),c0=curInfo(h),wasKho=!!c0.inKho;
+ const snap={};L2_LAY.forEach(k=>{snap[k]=l2J((CW[k]||{})[h])});
+ CW.l2bk=CW.l2bk||{};(CW.l2bk[h]=CW.l2bk[h]||[]).push({t:now,snap,isNew:!wasKho,ver});CW.l2bk[h]=CW.l2bk[h].slice(-5);
+ ['ov','uv','sx','exo','gsrc','sv'].forEach(k=>{if(CW[k]&&CW[k][h]){delete CW[k][h];if(!Object.keys(CW[k]).length)delete CW[k]}});
+ const hr=hskRow(h),sw=S.words.find(x=>x.h===h),old=CW.words[h];
+ const rec=old?Object.assign({},old):{h,kind:(hr||sw)?'supp':'new',id:cwUid(),added:now,src:{}};rec.src=Object.assign({},rec.src||{});
+ ['p','han_viet','pos','vi','topic','note','ex','more','sen'].forEach(k=>{delete rec[k];delete rec.src[k]});
+ const d=r.data,fx=[];d.dict.pos.forEach(p=>p.s.forEach(s=>(s.ex||[]).forEach(e=>fx.push(e))));
+ const flat={p:d.p,han_viet:d.han_viet,topic:d.topic,note:d.note,pos:d.pos,vi:d.vi};
+ for(const k in flat){if(!flat[k])continue;if(rec.kind==='new'){rec[k]=flat[k];rec.src[k]=L2_SRC}else{setOv(h,k,flat[k]);lkMark(h,k,ver)}}
+ if(fx.length){const e=fx.slice(0,2).map(x=>({zh:x.zh,py:x.py||'',vi:x.vi||''}));
+  if(rec.kind==='new'){rec.ex=e;rec.src.ex=L2_SRC}else{setOv(h,'ex0zh',e[0].zh);setOv(h,'ex0py',e[0].py);setOv(h,'ex0vi',e[0].vi);lkMark(h,'ex0zh',ver)}}
+ rec.dict=d.dict;rec.src.dict=L2_SRC;rec.l2={t:now,v:ver};rec.updated=now;CW.words[h]=rec;lkMark(h,'dict',ver);
+ VIX=null;cwSave();try{histCount()}catch(e){}return true}
+function l2Undo(h){CW=cwLoad();const L=(CW.l2bk||{})[h];if(!L||!L.length)return false;const b=L.pop();
+ L2_LAY.forEach(k=>{if(b.snap[k]==null){if(CW[k]){delete CW[k][h]}}else{CW[k]=CW[k]||{};CW[k][h]=b.snap[k]}});
+ if(!L.length){delete CW.l2bk[h];if(!Object.keys(CW.l2bk).length)delete CW.l2bk}
+ VIX=null;cwSave();try{histCount()}catch(e){}return true}
+const l2HasBk=h=>!!((CW.l2bk||{})[h]||[]).length;
+/* --- trạng thái và danh sách thẻ kết quả --- */
+function l2Stat(h){const c=curInfo(h);return !c.inKho?'new':c.missing.length?'missing':'have'}
+const L2_ST={have:['Đã có trong kho','l2st-have'],missing:['Thiếu thông tin','l2st-miss'],new:['Từ mới','l2st-new']};
+let L2S={ws:[],sel:new Set(),key:''};
+function l2Words(q){const t=[...new Set(String(q||'').split(/[\s,，、;；]+/).filter(Boolean))];return t.length>=2&&t.length<=40&&t.every(w=>[...w].every(isHan))?t:[]}
+function l2ListHTML(){const ws=L2S.ws,n=L2S.sel.size;
+ let o=`<div class="l2bar"><span class="c">${ws.length} từ · đã chọn <b>${n}</b></span><button class="btn ghost sm" type="button" data-l2l="all">Chọn tất cả</button><button class="btn ghost sm" type="button" data-l2l="none">Bỏ chọn tất cả</button><button class="btn sm" type="button" data-l2l="gpt" ${n?'':'disabled'}>Dùng ChatGPT cho ${n} từ đã chọn</button></div><div class="l2cards">`;
+ ws.forEach(h=>{const c=curInfo(h),st=l2Stat(h),S_=L2_ST[st],vi=String(c.vi||'').split(/\s*;\s*/)[0],miss=st==='missing'?'Thiếu: '+c.missing.map(k=>NEEDN[k]).join(', '):'';
+  o+=`<div class="l2c"><label class="l2ck"><input type="checkbox" data-l2l="pick" data-h="${esc(h)}" ${L2S.sel.has(h)?'checked':''} aria-label="Chọn từ ${esc(h)}"></label><div class="l2tx"><div class="l2t1"><b class="zh l2hz">${esc(h)}</b><span class="p">${esc(c.p||'')}</span>${c.han_viet?`<span class="l2hv">Hán Việt: ${esc(c.han_viet)}</span>`:''}</div><div class="l2t2">${vi?esc(vi):'<i>(chưa có nghĩa)</i>'}</div></div><div class="l2rt"><span class="l2st ${S_[1]}" ${miss?`title="${esc(miss)}"`:''}>${S_[0]}</span>${st==='new'?'':`<button class="btn ghost sm" type="button" data-l2l="view" data-h="${esc(h)}">Xem chi tiết</button>`}</div></div>`});
+ return o+'</div>'}
+function l2Render(){const el=$('#l2list');if(!el||el.hidden)return;el.innerHTML=l2ListHTML()}
+function l2ShowList(ws){const key=ws.join(' ');if(L2S.key!==key){L2S={ws,sel:new Set(ws),key}}$('#vres').hidden=true;$('#l2list').hidden=false;$('#l2list').innerHTML=l2ListHTML()}
+function l2HideList(){const el=$('#l2list');if(el)el.hidden=true}
+$('#l2list').addEventListener('click',e=>{const b=e.target.closest('[data-l2l]');if(!b)return;const a=b.dataset.l2l;
+ if(a==='all'){L2S.sel=new Set(L2S.ws);l2Render()}else if(a==='none'){L2S.sel=new Set();l2Render()}
+ else if(a==='gpt'){const ws=L2S.ws.filter(h=>L2S.sel.has(h));if(ws.length)l2Open(ws)}
+ else if(a==='view')l2dOpen(b.dataset.h)});
+$('#l2list').addEventListener('change',e=>{const b=e.target.closest('[data-l2l="pick"]');if(!b)return;if(b.checked)L2S.sel.add(b.dataset.h);else L2S.sel.delete(b.dataset.h);l2Render()});
+/* --- popup xem chi tiết (dùng lại chính #vdet: sửa trực tiếp, bổ sung, tra lại) --- */
+let L2D='';
+function l2dOpen(h){L2D=h;VS.sel=h;$('#l2dt').textContent=h;$('#l2dbody').appendChild($('#vdet'));vDetail(h);$('#l2d').hidden=false;l2dBtns()}
+function l2dBtns(){$('#l2dun').hidden=!l2HasBk(L2D)}
+function l2dClose(){$('#l2d').hidden=true;$('#vres').appendChild($('#vdet'));$('#vdet').innerHTML='';L2D='';l2Render()}
+$('#l2dx').onclick=l2dClose;$('#l2dai').onclick=()=>l2Open([L2D]);
+$('#l2dun').onclick=()=>{if(!L2D||!confirm('Khôi phục toàn bộ dữ liệu của từ này về trước lần làm mới gần nhất?'))return;l2Undo(L2D);vDetail(L2D);l2dBtns();l2Render()};
+/* --- popup ChatGPT 3 bước --- */
+let L2P=null;
+function l2Open(ws){ws=[...new Set(ws.filter(Boolean))];if(!ws.length)return;L2P={ws,step:1,tsv:'',res:null,sel:new Set(),done:{},msg:'',prompt:l2Prompt(ws)};$('#l2m').hidden=false;l2Pop()}
+function l2Close(){$('#l2m').hidden=true;L2P=null;if(!$('#l2d').hidden){vDetail(L2D);l2dBtns()}else if(!$('#l2list').hidden)l2Render();else vrefresh()}
+function l2Steps(s){return '<div class="l2steps">'+['1 · Sao chép prompt','2 · Dán kết quả','3 · Xem trước và lưu'].map((t,i)=>`<span class="${i+1===s?'on':i+1<s?'ok':''}">${t}</span>`).join('')+'</div>'}
+function l2ErrList(items){return items.length?'<ul class="l2err">'+items.map(x=>`<li>${x.h?'<b class="zh">'+esc(x.h)+'</b> · ':''}${x.line?'dòng '+x.line+' · ':''}${x.field?'trường <b>'+esc(x.field)+'</b> · ':''}${esc(x.msg)}</li>`).join('')+'</ul>':''}
+function l2Pop(){const P=L2P;if(!P)return;let o=`<div class="bar l2hd"><b>Làm mới toàn bộ dữ liệu bằng ChatGPT</b><span class="sp"></span><button class="btn ghost sm" type="button" data-l2="close">Đóng</button></div>`+l2Steps(P.step)+'<div class="l2bd">';
+ if(P.step===1){o+=`<p class="c" style="text-align:left">ChatGPT sẽ tạo lại <b>toàn bộ</b> dữ liệu cho ${P.ws.length} từ: <span class="zh">${P.ws.map(esc).join('、')}</span> (kể cả từ đã có đủ dữ liệu). Sao chép prompt bên dưới, dán vào ChatGPT.</p><textarea class="l2ta zh" rows="12" readonly aria-label="Prompt">${esc(P.prompt)}</textarea><div class="bar"><button class="btn sm" type="button" data-l2="copy">Sao chép prompt</button><button class="btn ghost sm" type="button" data-l2="s2">Tiếp tục: dán kết quả</button></div>`}
+ else if(P.step===2){o+=`<p class="c" style="text-align:left">Dán toàn bộ TSV ChatGPT trả về (nên nằm trong khối code) vào ô bên dưới.</p><textarea class="l2ta zh" id="l2tsv" rows="14" placeholder="Dán TSV từ ChatGPT vào đây" aria-label="Dán TSV">${esc(P.tsv)}</textarea><div class="bar"><button class="btn ghost sm" type="button" data-l2="s1">Quay lại prompt</button><button class="btn sm" type="button" data-l2="analyze">Phân tích dữ liệu</button></div>`+(P.msg?`<p class="no" style="text-align:left;margin:6px 0">${esc(P.msg)}</p>`:'')+l2ErrList(P.errs||[])}
+ else{o+=l2PrevAll()}
+ $('#l2mb').innerHTML=o+'</div>'}
+function l2Analyze(){const P=L2P;P.tsv=$('#l2tsv')?$('#l2tsv').value:P.tsv;const r=P.res=l2Parse(P.tsv,P.ws);const errs=r.general.map(x=>({line:x.line,msg:x.msg}));
+ const okc=P.ws.filter(h=>r.by[h].data).length;P.sel=new Set(P.ws.filter(h=>r.by[h].data));
+ if(!okc){P.errs=errs.concat(P.ws.flatMap(h=>r.by[h].errs.map(e=>Object.assign({h},e))));P.msg='Không có từ nào hợp lệ để lưu. Kiểm tra các lỗi bên dưới rồi dán lại.';P.res=null;l2Pop();return}
+ P.step=3;P.msg='';P.gen=errs;l2Pop()}
+const L2_FL=[['p','Pinyin'],['trad','Phồn thể'],['han_viet','Hán Việt'],['topic','Chủ đề'],['pos','Từ loại'],['vi','Nghĩa'],['note','Ghi chú']];
+function l2Cnt(c,h){let ps=0,ss=0,ex=0;if(c.dict&&(c.dict.pos||[]).length){c.dict.pos.forEach(p=>{ps++;(p.s||[]).forEach(s=>{ss++;ex+=(s.ex||[]).length})})}
+ const L=lkSenses(h);if(L.length){ss+=L.length;ex+=L.reduce((a,s)=>a+s.nex,0)}return {ps,ss,ex}}
+function l2PrevHTML(h,r){const P=L2P,d=r.data,c=curInfo(h),st=l2Stat(h),S_=L2_ST[st],done=P.done[h];
+ let o=`<div class="l2pw"><div class="l2ph"><label class="l2ck"><input type="checkbox" data-l2w="${esc(h)}" ${P.sel.has(h)?'checked':''} ${done?'disabled':''} aria-label="Chọn lưu ${esc(h)}"></label><b class="zh l2hz">${esc(h)}</b><span class="p">${esc(d.p)}</span><span class="l2st ${S_[1]}" title="Trạng thái trước khi tra">Trước: ${S_[0]}</span><span class="tier t-int">AI tạo · Chưa xác minh</span>${done?'<span class="l2st l2st-have">Đã lưu</span><button class="btn ghost sm" type="button" data-l2="undo" data-h="'+esc(h)+'">Hoàn tác</button>':'<button class="btn ghost sm" type="button" data-l2="drop" data-h="'+esc(h)+'">Loại bỏ đề xuất</button>'}</div>`;
+ const old=l2Cnt(c,h),nw={ps:d.dict.pos.length,ss:d.dict.pos.reduce((a,p)=>a+p.s.length,0),ex:d.dict.pos.reduce((a,p)=>a+p.s.reduce((b,s)=>b+(s.ex||[]).length,0),0)};
+ o+=`<div class="l2cmp"><table><tr><th>Trường</th><th>Hiện tại</th><th>ChatGPT đề xuất</th><th></th></tr>`;
+ L2_FL.forEach(([k,lb])=>{const cur=String(k==='trad'?((c.dict&&c.dict.trad)||''):(c[k]||'')),nv=String(k==='trad'?d.trad:d[k]||'');if(!cur&&!nv)return;
+  const kd=!cur?'Thêm':!nv?'Để trống':cur===nv?'Giữ nguyên':'Thay đổi';o+=`<tr class="l2k-${kd==='Thêm'?'add':kd==='Thay đổi'?'chg':kd==='Để trống'?'emp':'same'}"><td>${lb}</td><td>${cur?esc(cur):'<i>(trống)</i>'}</td><td>${nv?esc(nv):'<i>(trống)</i>'}</td><td>${kd}</td></tr>`});
+ o+=`<tr><td>Từ loại / nghĩa / ví dụ</td><td>${old.ps} / ${old.ss} / ${old.ex}</td><td>${nw.ps} / ${nw.ss} / ${nw.ex}</td><td>${old.ss||old.ex?'Thay thế toàn bộ':'Thêm'}</td></tr></table></div>`;
+ const w=r.warnList||[];if(r.warns&&r.warns.length)o+='<ul class="l2warn">'+r.warns.map(x=>`<li>dòng ${x.line} · ${esc(x.msg)}</li>`).join('')+'</ul>';
+ o+=`<details class="l2dt"><summary>Xem toàn bộ dữ liệu mới (từ loại → nghĩa → ví dụ)</summary>${l2Tree(d)}</details></div>`;return o}
+function l2Tree(d){let o=`<div class="l2tree"><div class="c">Dữ liệu do ChatGPT tạo · <span class="tier t-int">AI tạo · Chưa xác minh</span></div>`;
+ d.dict.pos.forEach((p,i)=>{o+=`<div class="l2tp"><b>P${i+1} · ${esc(POSV[p.t]||p.t)}</b> <small>(${esc(p.t)})</small>`;
+  p.s.forEach((s,j)=>{o+=`<div class="l2ts"><b>S${j+1}</b> ${esc(s.vi)}${s.py?' · <span class="p">'+esc(s.py)+'</span>':''}${s.zhdef?'<div class="c zh">'+esc(s.zhdef)+'</div>':''}${s.en?'<div class="c">'+esc(s.en)+'</div>':''}${s.expl?'<div class="c">'+esc(s.expl)+'</div>':''}${s.nuance?'<div class="c">Sắc thái: '+esc(s.nuance)+'</div>':''}${s.diff?'<div class="c">Phân biệt: '+esc(s.diff)+'</div>':''}`;
+   (s.ex||[]).forEach((e,k)=>{o+=`<div class="l2te"><small>S${j+1}.${k+1}</small> <span class="zh">${esc(e.zh)}</span><div class="p">${esc(e.py)}</div><div>${esc(e.vi)}</div></div>`});o+='</div>'});o+='</div>'});
+ (d.dict.cls||[]).forEach((c,i)=>{o+=`<div class="l2tp"><b>C${i+1} · Lượng từ <span class="zh">${esc(c.zh)}</span></b> ${esc(c.py||'')} ${esc(c.vi||'')}${c.nouns?'<div class="c">Đi với: '+esc(c.nouns)+'</div>':''}${(c.ex||[]).map((e,k)=>`<div class="l2te"><small>C${i+1}.${k+1}</small> <span class="zh">${esc(e.zh)}</span><div class="p">${esc(e.py)}</div><div>${esc(e.vi)}</div></div>`).join('')}</div>`});
+ (d.dict.use||[]).forEach((u,i)=>{o+=`<div class="l2tp"><b>U${i+1} · ${esc(u.title)}</b>${u.expl?'<div class="c">'+esc(u.expl)+'</div>':''}${(u.ex||[]).map((e,k)=>`<div class="l2te"><small>U${i+1}.${k+1}</small> <span class="zh">${esc(e.zh)}</span><div class="p">${esc(e.py)}</div><div>${esc(e.vi)}</div></div>`).join('')}</div>`});
+ [['syn','Đồng nghĩa'],['ant','Trái nghĩa'],['col','Hay đi cùng'],['rel','Liên quan']].forEach(([k,l])=>{if((d.dict[k]||[]).length)o+=`<div class="c">${l}: <span class="zh">${d.dict[k].map(esc).join('; ')}</span></div>`});
+ return o+'</div>'}
+function l2PrevAll(){const P=L2P,r=P.res;const okH=P.ws.filter(h=>r.by[h].data),badH=P.ws.filter(h=>!r.by[h].data),pend=okH.filter(h=>!P.done[h]),n=[...P.sel].filter(h=>!P.done[h]).length;
+ let o=`<div class="l2bar"><span class="c">${okH.length} từ hợp lệ · đã chọn lưu <b>${n}</b></span><button class="btn ghost sm" type="button" data-l2="all">Chọn tất cả</button><button class="btn ghost sm" type="button" data-l2="none">Bỏ chọn tất cả</button><button class="btn sm" type="button" data-l2="save" ${n?'':'disabled'}>Lưu ${n} từ đã chọn</button></div>`;
+ if(P.msg)o+=`<p class="c" style="text-align:left;margin:4px 0">${esc(P.msg)}</p>`;
+ if(badH.length||P.gen&&P.gen.length)o+='<div class="l2bad"><b>Không đọc được, sẽ không được lưu:</b>'+l2ErrList((P.gen||[]).concat(badH.flatMap(h=>r.by[h].errs.map(e=>Object.assign({h},e)))))+'</div>';
+ okH.forEach(h=>{o+=l2PrevHTML(h,r.by[h])});
+ return o+'<div class="bar"><button class="btn ghost sm" type="button" data-l2="s2">Quay lại dán lại</button></div>'}
+$('#l2m').addEventListener('click',async e=>{const b=e.target.closest('[data-l2]');if(!b||!L2P)return;const P=L2P,a=b.dataset.l2,h=b.dataset.h;
+ if(a==='close')l2Close();
+ else if(a==='copy'){const ok=await lkClip(P.prompt);toast(ok?'Đã sao chép prompt. Dán vào ChatGPT.':'Không sao chép được tự động; hãy chọn và sao chép thủ công.')}
+ else if(a==='s1'){P.tsv=$('#l2tsv')?$('#l2tsv').value:P.tsv;P.step=1;l2Pop()}
+ else if(a==='s2'){P.tsv=$('#l2tsv')?$('#l2tsv').value:P.tsv;P.step=2;P.msg='';P.errs=[];l2Pop()}
+ else if(a==='analyze')l2Analyze();
+ else if(a==='all'){P.sel=new Set(P.ws.filter(x=>P.res.by[x].data&&!P.done[x]));l2Pop()}
+ else if(a==='none'){P.sel=new Set();l2Pop()}
+ else if(a==='drop'){delete P.res.by[h].data;P.res.by[h].errs.push({line:0,field:'',msg:'Đã loại bỏ đề xuất theo lựa chọn của bạn.'});P.sel.delete(h);l2Pop()}
+ else if(a==='undo'){if(l2Undo(h)){delete P.done[h];P.msg='Đã hoàn tác '+h+': khôi phục dữ liệu trước khi thay.';l2Pop();l2AfterSave()}}
+ else if(a==='save'){let n=0;[...P.sel].forEach(x=>{if(P.done[x]||!P.res.by[x].data)return;if(l2Apply(x,P.res.by[x])){P.done[x]=true;n++}});
+  P.sel=new Set();P.msg=n?'Đã lưu '+n+' từ. Từ không chọn không bị thay đổi. Có thể "Hoàn tác" từng từ.':'Không có từ nào được lưu.';l2Pop();l2AfterSave()}});
+$('#l2m').addEventListener('change',e=>{const c=e.target.closest('[data-l2w]');if(!c||!L2P)return;if(c.checked)L2P.sel.add(c.dataset.l2w);else L2P.sel.delete(c.dataset.l2w);l2Pop()});
+$('#l2m').addEventListener('input',e=>{if(e.target.id==='l2tsv'&&L2P)L2P.tsv=e.target.value});
+function l2AfterSave(){try{vlist()}catch(e){}if(!$('#l2d').hidden){vDetail(L2D);l2dBtns()}l2Render()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#l2m').hidden)l2Close();else if(!$('#l2d').hidden)l2dClose()}});
+
 $('#gptcp').onclick=gptCopy;$('#gptgo').onclick=()=>gptAnalyze();
 $('#awin').onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();awCheck(false)}};
 $('#awback').onclick=()=>{if(history.state&&history.state.hz==='aw')history.back();else awBack()};
