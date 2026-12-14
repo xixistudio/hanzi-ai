@@ -25,6 +25,7 @@ const STOPVI=new Set('và của là có một những các này đó khi để c
 const toks=t=>String(t||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').split(' ').filter(x=>x.length>=2&&!STOPVI.has(x));
 const SSET=JSON.parse(fs.readFileSync(R+'data-sources/wordnet/cow-synsets.json','utf8'));
 const wbm=(a,b)=>new RegExp('(^| )'+b.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'( |$)').test(a);
+const OVR2=(()=>{const f=R+'data-sources/overrides/ex-py-dot2.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const OVR=(()=>{const f=R+'data-sources/overrides/rd-57.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{}})();
 const AID=R+'data-sources/ai/';const AIJ=f=>fs.existsSync(AID+f)?JSON.parse(fs.readFileSync(AID+f,'utf8')):{};
 const AI_VI=AIJ('vi-claude.json'),AI_POS=AIJ('pos-claude.json'),AI_EX=AIJ('ex-claude.json'),AI_RD=AIJ('rd-claude.json');
@@ -241,6 +242,8 @@ for(const h of H){
    if(o&&rk(S.rd)===rk(o.from)){to=o.to;rv=o.rv||'rr'}
    else if(mg){for(const k in mg)if(rk(S.rd)===rk(k)){to=mg[k];break}}
    if(to&&to!==S.rd&&rec.r.includes(to)){const old=S.rd;if(rv==='fix'){S.rdCow=S.rdCow||old}else{S.rdKk=S.rdKk||old}S.rd=to;S.rv=rv;ST.rdOvr=(ST.rdOvr||0)+1}}}
+ /* I. Đợt 2: sửa ex[j].py theo data-sources/overrides/ex-py-dot2.json; chỉ áp khi py hiện tại khớp 'from' */
+ {const EO=(OVR2.senses)||{};for(const S of senses){const m=EO[S.id];if(!m||!S.ex)continue;for(const j in m){const e=S.ex[+j];if(e&&e.py===m[j].from&&m[j].to!==e.py){e.py=m[j].to;ST.exPyOvr=(ST.exPyOvr||0)+1}}}}
  ST.field.sense+=senses.length;let hv=0,hz=0,hx=0,ps=false;
  for(const s of senses){if(s.zh){ST.field.senseZh++;hz=1}if(s.en){ST.field.senseEn++}if(s.vi){ST.field.senseVi++;hv=1}if(s.ex){ST.field.senseEx++;hx=1;s.ex.forEach(x=>{if(x.py)ST.field.senseExPy++;if(x.trn)ST.field.senseExTrn++})}if(s.p!=='unk')ps=true}
  if(senses.length)ST.wd.withSense++;if(hv)ST.wd.withVi++;if(hz)ST.wd.withZh++;if(hx)ST.wd.withEx++;if(ps)ST.wd.withPOSGroup++;else ST.wd.onlyUnk++;
