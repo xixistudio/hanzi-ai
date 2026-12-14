@@ -1,0 +1,917 @@
+{
+ "_note": "Đợt 3 (14/12/2026): sửa ex[j].py theo kiểm toán 963 câu ví dụ (70 mục \"Sai, cần sửa\"). Chỉ áp khi py hiện tại và chữ Hán khớp. Pinyin cũ lưu ở py_cu khi build. Nhãn: đề xuất từ kiểm toán, chưa xác minh. 3 mục STT 194, 195, 296 giữ liên kết nghĩa, cần quyết định biên tập riêng.",
+ "count": 70,
+ "senses": {
+  "kaikki-zh:梳子:noun:1#s0": {
+   "0": {
+    "stt": 19,
+    "zh": "使用猪鬃制的梳子梳头，听说可以防止头发分叉。",
+    "from": "Shǐyòng zhūzōng zhì de shūzǐ shūtóu, tīngshuō kěyǐ fángzhǐ tóufà fēnchā.",
+    "to": "Shǐyòng zhūzōng zhì de shūzi shūtóu, tīngshuō kěyǐ fángzhǐ tóufa fēnchà.",
+    "word": "梳子",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "梳子: shūzǐ → shūzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ. 分叉: fēnchā → fēnchà. Tóc chẻ ngọn, động từ 分叉 đọc chà. 头发: tóufà → tóufa. Chọn cách đọc danh từ “tóc” theo CC-CEDICT khi đề xuất cả câu."
+   }
+  },
+  "kaikki-zh:數:verb:1#s2": {
+   "0": {
+    "stt": 33,
+    "zh": "数落",
+    "from": "shǔluò",
+    "to": "shǔluo",
+    "word": "数",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "数落: shǔluò → shǔluo. Nghĩa trách mắng, CC và 《重編國語辭典修訂本》 đều ghi shǔ luo."
+   }
+  },
+  "kaikki-zh:打開:verb:1#s1": {
+   "1": {
+    "stt": 43,
+    "zh": "打开簿子",
+    "from": "dǎkāi bùzǐ",
+    "to": "dǎkāi bùzi",
+    "word": "打开",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "簿子: bùzǐ → bùzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:摳:unknown:1#s1": {
+   "0": {
+    "stt": 60,
+    "zh": "不要抠鼻子！",
+    "from": "Bùyào kōu bízǐ!",
+    "to": "Bùyào kōu bízi!",
+    "word": "抠",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "鼻子: bízǐ → bízi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "龙头@ced:lóngtóu:1:#1": {
+   "0": {
+    "stt": 62,
+    "zh": "他拧开了水龙头。",
+    "from": "Tā níng kāi le shuǐlóngtóu.",
+    "to": "Tā nǐng kāi le shuǐlóngtóu.",
+    "word": "龙头",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "拧开: níng kāi → nǐng kāi. Vặn mở vòi nước; mục từ nguyên cụm đọc nǐng kāi."
+   }
+  },
+  "kaikki-zh:就:unknown:1#s11": {
+   "1": {
+    "stt": 76,
+    "zh": "房间里就一张床，一张桌子。",
+    "from": "Fángjiān lǐ jiù yī zhāng chuáng, yī zhāng zhuōzǐ.",
+    "to": "Fángjiān lǐ jiù yī zhāng chuáng, yī zhāng zhuōzi.",
+    "word": "就",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "桌子: zhuōzǐ → zhuōzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:內部:noun:1#s0": {
+   "0": {
+    "stt": 113,
+    "zh": "他一个人负责房子内部的装修工程。",
+    "from": "Tā yīgerén fùzé fángzǐ nèibù de zhuāngxiū gōngchéng.",
+    "to": "Tā yīgerén fùzé fángzi nèibù de zhuāngxiū gōngchéng.",
+    "word": "内部",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "房子: fángzǐ → fángzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:孩子:noun:1#s0": {
+   "3": {
+    "stt": 139,
+    "zh": "不要哭得像个孩子似的。",
+    "from": "Bù yào kū dé xiàng ge háizi shìde.",
+    "to": "Bù yào kū de xiàng ge háizi shìde.",
+    "word": "孩子",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "得: kū dé → kū de. Trợ từ nối 哭 với bổ ngữ so sánh."
+   }
+  },
+  "kaikki-zh:難過:adj:1#s0": {
+   "0": {
+    "stt": 146,
+    "zh": "现在这日子真是难过。",
+    "from": "Xiànzài zhè rìzǐ zhēnshì nánguò.",
+    "to": "Xiànzài zhè rìzi zhēnshì nánguò.",
+    "word": "难过",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "日子: rìzǐ → rìzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:代替:verb:1#s0": {
+   "0": {
+    "stt": 150,
+    "zh": "杯子用完了，暂时拿碗代替吧！",
+    "from": "Bēizǐ yòngwán le, zànshí ná wǎn dàitì ba!",
+    "to": "Bēizi yòngwán le, zànshí ná wǎn dàitì ba!",
+    "word": "代替",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "杯子: Bēizǐ → Bēizi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:職業:noun:1#s0": {
+   "0": {
+    "stt": 165,
+    "zh": "这四种职业很危险，胆子小的人，根本干不了。",
+    "from": "Zhè sì zhǒng zhíyè hěn wēixiǎn, dǎnzǐ xiǎo de rén, gēnběn gàn bù liǎo.",
+    "to": "Zhè sì zhǒng zhíyè hěn wēixiǎn, dǎnzi xiǎo de rén, gēnběn gàn bù liǎo.",
+    "word": "职业",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "胆子: dǎnzǐ → dǎnzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:化學:noun:1#s1": {
+   "0": {
+    "stt": 168,
+    "zh": "这把梳子是化学的。",
+    "from": "Zhè bǎ shūzǐ shì huàxué de.",
+    "to": "Zhè bǎ shūzi shì huàxué de.",
+    "word": "化学",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "梳子: shūzǐ → shūzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:沙漠:noun:1#s0": {
+   "1": {
+    "stt": 172,
+    "zh": "撒哈拉沙漠",
+    "from": "sǎhālā shāmò",
+    "to": "Sāhālā shāmò",
+    "word": "沙漠",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "撒哈拉沙漠: sǎhālā → Sāhālā. Tên riêng Sahara bắt đầu bằng Sā."
+   }
+  },
+  "kaikki-zh:串:unknown:1#s0": {
+   "0": {
+    "stt": 179,
+    "zh": "一串珠子",
+    "from": "yī chuàn zhūzǐ",
+    "to": "yī chuàn zhūzi",
+    "word": "串",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "珠子: zhūzǐ → zhūzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:引導:verb:1#s0": {
+   "1": {
+    "stt": 185,
+    "zh": "父母、师长必须以更多的爱心与耐心，引导孩子度过青春期。",
+    "from": "Fùmǔ, shīzhǎng bìxū yǐ gèngduō de àixīn yǔ nàixīn, yǐndǎo háizǐ dùguò qīngchūnqī.",
+    "to": "Fùmǔ, shīzhǎng bìxū yǐ gèngduō de àixīn yǔ nàixīn, yǐndǎo háizi dùguò qīngchūnqī.",
+    "word": "引导",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "孩子: háizǐ → háizi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "不满@ced:bù mǎn:1:#3": {
+   "0": {
+    "stt": 188,
+    "zh": "他对这个结果不满。",
+    "from": "Tā duì zhè ge jiēguǒ bùmǎn.",
+    "to": "Tā duì zhè ge jiéguǒ bùmǎn.",
+    "word": "不满",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "结果: jiēguǒ → jiéguǒ. Câu nói về kết quả của sự việc; jiēguǒ dành cho cây ra quả."
+   }
+  },
+  "kaikki-zh:藥品:noun:1#s1": {
+   "0": {
+    "stt": 192,
+    "zh": "药品称量",
+    "from": "yàopǐn chēngliàng",
+    "to": "yàopǐn chēngliáng",
+    "word": "药品",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "称量: chēngliàng → chēngliáng. Động từ cân đo thuốc."
+   }
+  },
+  "看好@ced:kān hǎo:1:#1": {
+   "0": {
+    "stt": 194,
+    "zh": "大家都看好这个公司。",
+    "from": "Dàjiā dōu kānhǎo zhè ge gōngsī.",
+    "to": "Dàjiā dōu kànhǎo zhè ge gōngsī.",
+    "word": "看好",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "看好: kānhǎo → kànhǎo. Bản dịch nói đánh giá cao triển vọng công ty. Nghĩa nguồn của ID lại là trông giữ; cần xem riêng liên kết ví dụ.",
+    "quyet_dinh": "Ví dụ gắn ID nghĩa \"看好\" chưa tương ứng (câu mang nghĩa đánh giá triển vọng). Chỉ cập nhật pinyin; giữ liên kết nghĩa. Cần quyết định biên tập riêng."
+   }
+  },
+  "空地@ced:kōng dì:1:#1": {
+   "0": {
+    "stt": 195,
+    "zh": "房子前面有一块空地。",
+    "from": "Fángzi qiánmiàn yǒu yī kuài kōngdì.",
+    "to": "Fángzi qiánmiàn yǒu yī kuài kòngdì.",
+    "word": "空地",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "空地: kōngdì → kòngdì. Một khoảng đất trống trước nhà. Nghĩa nguồn của ID là không đối đất; ví dụ đang minh họa nhánh khác.",
+    "quyet_dinh": "Ví dụ gắn ID nghĩa \"空地\" chưa tương ứng (câu mang nghĩa khoảng đất trống). Chỉ cập nhật pinyin; giữ liên kết nghĩa. Cần quyết định biên tập riêng."
+   }
+  },
+  "kaikki-zh:家教:noun:1#s2": {
+   "0": {
+    "stt": 199,
+    "zh": "为了提高孩子的成绩，花大价钱请了名家教。",
+    "from": "Wèile tígāo háizǐ de chéngjì, huā dà jiàqián qǐng le míng jiājiào.",
+    "to": "Wèile tígāo háizi de chéngjì, huā dà jiàqián qǐng le míng jiājiào.",
+    "word": "家教",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "孩子: háizǐ → háizi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:吃:unknown:2#s2": {
+   "0": {
+    "stt": 203,
+    "zh": "吃馆子",
+    "from": "chī guǎnzǐ",
+    "to": "chī guǎnzi",
+    "word": "吃",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "馆子: guǎnzǐ → guǎnzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:吃:unknown:2#s9": {
+   "0": {
+    "stt": 205,
+    "zh": "吃板子",
+    "from": "chī bǎnzǐ",
+    "to": "chī bǎnzi",
+    "word": "吃",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "板子: bǎnzǐ → bǎnzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:自己:adv:1#s0": {
+   "2": {
+    "stt": 224,
+    "zh": "瓶子自己掉了下来",
+    "from": "píngzǐ zìjǐ diào le xiàlái",
+    "to": "píngzi zìjǐ diào le xiàlái",
+    "word": "自己",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "瓶子: píngzǐ → píngzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "挣@ced:zhēng:1:#1": {
+   "0": {
+    "stt": 247,
+    "zh": "他一个月挣五千块。",
+    "from": "Tā yī ge yuè zhēng wǔ qiān kuài.",
+    "to": "Tā yī ge yuè zhèng wǔ qiān kuài.",
+    "word": "挣",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "挣: zhēng → zhèng. Động từ kiếm tiền, có bổ ngữ số tiền mỗi tháng."
+   }
+  },
+  "kaikki-zh:莫非:adv:1#s1": {
+   "0": {
+    "stt": 254,
+    "zh": "耶和华说，谁告诉你赤身露体呢？莫非你吃了我吩咐你不可吃的那树上的果子吗？",
+    "from": "Yēhéhuá shuō, shéi gàosù nǐ chìshēnlùtǐ ne? Mòfēi nǐ chī le wǒ fēnfù nǐ bùkě chī de nà shù shàng de guǒzǐ ma?",
+    "to": "Yēhéhuá shuō, shéi gàosù nǐ chìshēnlùtǐ ne? Mòfēi nǐ chī le wǒ fēnfù nǐ bùkě chī de nà shù shàng de guǒzi ma?",
+    "word": "莫非",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "果子: guǒzǐ → guǒzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:切除:verb:1#s0": {
+   "0": {
+    "stt": 255,
+    "zh": "子宫切除术",
+    "from": "zǐgōng qièchúshù",
+    "to": "zǐgōng qiēchúshù",
+    "word": "切除",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "切除: qièchú → qiēchú. Động từ cắt bỏ cơ quan trong tên thủ thuật."
+   }
+  },
+  "求同存异@ced:qiútóng-cúnyì:1:#1": {
+   "0": {
+    "stt": 256,
+    "zh": "我们要求同存异。",
+    "from": "Wǒmen yāoqiú tóng cún yì.",
+    "to": "Wǒmen yào qiú tóng cún yì.",
+    "word": "求同存异",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "要: yāoqiú → yào qiú. Phải phân đoạn 要 + 求同存异 theo nghĩa “phải tìm điểm chung”; không ghép thành động từ 要求."
+   }
+  },
+  "kaikki-zh:空閒:adj:1#s1": {
+   "0": {
+    "stt": 274,
+    "zh": "将空闲的房子租出去。",
+    "from": "Jiāng kōngxián de fángzǐ zū chūqù.",
+    "to": "Jiāng kòngxián de fángzi zū chūqù.",
+    "word": "空闲",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "房子: fángzǐ → fángzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ. 空闲: kōngxián → kòngxián. Căn nhà bỏ trống để cho thuê."
+   }
+  },
+  "kaikki-zh:模糊:adj:1#s0": {
+   "0": {
+    "stt": 275,
+    "zh": "我的电脑屏幕突然变得模糊不清。",
+    "from": "Wǒ de diànnǎo píngmù tūrán biàndé móhu bùqīng.",
+    "to": "Wǒ de diànnǎo píngmù tūrán biànde móhu bùqīng.",
+    "word": "模糊",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "变得: biàndé → biànde. 变得 nối với trạng thái màn hình trở nên mờ."
+   }
+  },
+  "kaikki-zh:將軍:name:1#s3": {
+   "0": {
+    "stt": 285,
+    "zh": "将军的恩情一辈子还不完",
+    "from": "Jiāngjūn de ēnqíng yībèizǐ huán bù wán",
+    "to": "Jiāngjūn de ēnqíng yībèizi huán bù wán",
+    "word": "将军",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "一辈子: yībèizǐ → yībèizi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:慷慨:adj:1#s0": {
+   "0": {
+    "stt": 287,
+    "zh": "自古燕赵多慷慨悲歌之士。",
+    "from": "Zìgǔ Yànzhào duō kāngkǎi bēigē zhī shì.",
+    "to": "Zìgǔ Yānzhào duō kāngkǎi bēigē zhī shì.",
+    "word": "慷慨",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "燕赵: Yànzhào → Yānzhào. Tên hai nước Yên và Triệu thời Chiến Quốc."
+   }
+  },
+  "kaikki-zh:趴:unknown:1#s1": {
+   "0": {
+    "stt": 289,
+    "zh": "趴在桌子上",
+    "from": "pā zài zhuōzǐ shàng",
+    "to": "pā zài zhuōzi shàng",
+    "word": "趴",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "桌子: zhuōzǐ → zhuōzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "好学@ced:hǎo xué:1:#1": {
+   "0": {
+    "stt": 296,
+    "zh": "这个孩子很好学。",
+    "from": "Zhè ge háizi hěn hǎoxué.",
+    "to": "Zhè ge háizi hěn hàoxué.",
+    "word": "好学",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "好学: hǎoxué → hàoxué. Bản dịch xác định đứa trẻ ham học; cần xem riêng ID hiện ghi nghĩa “easy to learn”.",
+    "quyet_dinh": "Ví dụ gắn ID nghĩa \"好学\" chưa tương ứng (câu mang nghĩa ham học). Chỉ cập nhật pinyin; giữ liên kết nghĩa. Cần quyết định biên tập riêng."
+   }
+  },
+  "懒得@ced:lǎn dé:1:#1": {
+   "0": {
+    "stt": 304,
+    "zh": "我今天懒得出门。",
+    "from": "Wǒ jīntiān lǎndé chūmén.",
+    "to": "Wǒ jīntiān lǎnde chūmén.",
+    "word": "懒得",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "懒得: lǎndé → lǎnde. Không muốn ra khỏi nhà; CC ghi lǎn de. Đợt 1 đã đối chiếu cùng cách dùng ở cấp từ."
+   }
+  },
+  "kaikki-zh:梯子:noun:1#s1": {
+   "0": {
+    "stt": 309,
+    "zh": "挂梯子",
+    "from": "guà tīzǐ",
+    "to": "guà tīzi",
+    "word": "梯子",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "梯子: tīzǐ → tīzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "泄@ced:xiè:2:#1": {
+   "0": {
+    "stt": 313,
+    "zh": "水从管子里泄出来。",
+    "from": "Shuǐ cóng Guǎnzǐ lǐ xiè chūlái.",
+    "to": "Shuǐ cóng guǎnzi lǐ xiè chūlái.",
+    "word": "泄",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "管子: Guǎnzǐ → guǎnzi. Nước rò từ đường ống; chuỗi hiện tại là cách ghi tên riêng Quản Tử."
+   }
+  },
+  "kaikki-zh:暈:unknown:3#s0": {
+   "0": {
+    "stt": 335,
+    "zh": "晕倒",
+    "from": "yùndǎo",
+    "to": "yūndǎo",
+    "word": "晕",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "晕倒: yùndǎo → yūndǎo. Ngất xỉu, không phải vầng sáng hoặc say xe."
+   },
+   "1": {
+    "stt": 336,
+    "zh": "晕厥",
+    "from": "yùnjué",
+    "to": "yūnjué",
+    "word": "晕",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "晕厥: yùnjué → yūnjué. Mất ý thức; từ điển ghi yūn jué."
+   }
+  },
+  "kaikki-zh:發動:verb:1#s1": {
+   "1": {
+    "stt": 339,
+    "zh": "这辆车子怎么没法发动？",
+    "from": "Zhè liàng chēzǐ zěnme méifǎ fādòng?",
+    "to": "Zhè liàng chēzi zěnme méifǎ fādòng?",
+    "word": "发动",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "车子: chēzǐ → chēzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:肥:unknown:1#s4": {
+   "1": {
+    "stt": 354,
+    "zh": "袖子太肥了。",
+    "from": "Xiùzǐ tài féi le.",
+    "to": "Xiùzi tài féi le.",
+    "word": "肥",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "袖子: Xiùzǐ → Xiùzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:安穩:adj:1#s0": {
+   "0": {
+    "stt": 357,
+    "zh": "安稳过日子",
+    "from": "ānwěn guòrìzǐ",
+    "to": "ānwěn guòrìzi",
+    "word": "安稳",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "日子: rìzǐ → rìzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:一乾二淨:phrase:1#s0": {
+   "0": {
+    "stt": 370,
+    "zh": "我肚子太饿，把桌上剩菜吃得一干二净。",
+    "from": "Wǒ dùzǐ tài è, bǎ zhuō shàng shèngcài chī dé yīgān'èrjìng.",
+    "to": "Wǒ dùzi tài è, bǎ zhuō shàng shèngcài chī de yīgān'èrjìng.",
+    "word": "一干二净",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "肚子: dùzǐ → dùzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ. 得: chī dé → chī de. Trợ từ nối 吃 với bổ ngữ 一干二净."
+   }
+  },
+  "kaikki-zh:危險:adj:1#s0": {
+   "2": {
+    "stt": 384,
+    "zh": "这四种职业很危险，胆子小的人，根本干不了。",
+    "from": "Zhè sì zhǒng zhíyè hěn wēixiǎn, dǎnzǐ xiǎo de rén, gēnběn gàn bùliǎo.",
+    "to": "Zhè sì zhǒng zhíyè hěn wēixiǎn, dǎnzi xiǎo de rén, gēnběn gàn bùliǎo.",
+    "word": "危险",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "胆子: dǎnzǐ → dǎnzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:悄悄:adv:1#s0": {
+   "1": {
+    "stt": 450,
+    "zh": "孩子们悄悄扔掉肉串上的洋葱。",
+    "from": "Háizǐmen qiāoqiāo rēngdiào ròuchuàn shàng de yángcōng.",
+    "to": "Háizimen qiāoqiāo rēngdiào ròuchuàn shàng de yángcōng.",
+    "word": "悄悄",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "孩子: Háizǐ → Háizi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:曝光:verb:1#s1": {
+   "0": {
+    "stt": 459,
+    "zh": "行业的真正内幕，远比目前曝光出来的要黑暗得多。",
+    "from": "Hángyè de zhēnzhèng nèimù, yuǎn bǐ mùqián pùguāng chūlái de yào hēi'àn dé duō.",
+    "to": "Hángyè de zhēnzhèng nèimù, yuǎn bǐ mùqián pùguāng chūlái de yào hēi'àn de duō.",
+    "word": "曝光",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "得: dé duō → de duō. Trợ từ sau tính từ 黑暗, trước bổ ngữ mức độ 多; giữ biến thể pùguāng."
+   }
+  },
+  "kaikki-zh:依賴:verb:1#s0": {
+   "0": {
+    "stt": 460,
+    "zh": "凡事替孩子设想得太周到，必然养成他们的依赖心理。",
+    "from": "Fánshì tì háizǐ shèxiǎng dé tài zhōudào, bìrán yǎngchéng tāmen de yīlài xīnlǐ.",
+    "to": "Fánshì tì háizi shèxiǎng de tài zhōudào, bìrán yǎngchéng tāmen de yīlài xīnlǐ.",
+    "word": "依赖",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "孩子: háizǐ → háizi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ. 得: dé tài → de tài. Trợ từ trước bổ ngữ mức độ 太周到."
+   }
+  },
+  "kaikki-zh:厲害:adj:1#s2": {
+   "1": {
+    "stt": 495,
+    "zh": "这儿一个路灯都没有，亏得我雀盲眼不算厉害，没摔着什么伍的。",
+    "from": "Zhàr yī ge lùdēng dōu méiyǒu, kuīde wǒ qiǎomangyǎn bùsuàn lìhai, méi shuāi zhe shénmewǔde.",
+    "to": "Zhèr yī ge lùdēng dōu méiyǒu, kuīde wǒ qiǎomangyǎn bùsuàn lìhai, méi shuāi zhe shénmewǔde.",
+    "word": "厉害",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "这儿: Zhàr → Zhèr. Đại từ chỉ nơi chốn “ở đây”. PSC ghi zhèr; không có căn cứ cho zhàr. Các cụm khẩu ngữ khác giữ nguyên."
+   }
+  },
+  "狡猾@ced:jiǎo huá:1:#1": {
+   "0": {
+    "stt": 503,
+    "zh": "狐狸是一种狡猾的动物。",
+    "from": "Húlì shì yì zhǒng jiǎohuá de dòngwù.",
+    "to": "Húli shì yì zhǒng jiǎohuá de dòngwù.",
+    "word": "狡猾",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "狐狸: Húlì → Húli. Động vật cáo, 狸 là âm nhẹ trong mục từ."
+   }
+  },
+  "宠爱@ced:chǒng ài:1:#1": {
+   "0": {
+    "stt": 533,
+    "zh": "奶奶最宠爱小孙子。",
+    "from": "Nǎinai zuì chǒngài xiǎo Sūnzǐ.",
+    "to": "Nǎinai zuì chǒngài xiǎo sūnzi.",
+    "word": "宠爱",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "孙子: Sūnzǐ → sūnzi. Bà yêu cháu trai. Tên riêng Tôn Tử và danh từ chỉ quan hệ thân thuộc khác cách đọc."
+   }
+  },
+  "产出@ced:chǎnchū:1:#1": {
+   "0": {
+    "stt": 589,
+    "zh": "这块地的产出很高。",
+    "from": "Zhè kuài de de chǎn chū hěn gāo.",
+    "to": "Zhè kuài dì de chǎn chū hěn gāo.",
+    "word": "产出",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "地: kuài de de → kuài dì de. 地 là đất trong 这块地; chữ 的 theo sau mới là trợ từ."
+   }
+  },
+  "钉@ced:dīng:1:#1": {
+   "0": {
+    "stt": 593,
+    "zh": "他在墙上钉了一个钉子。",
+    "from": "Tā zài qiáng shàng dīng le yī ge dīngzi.",
+    "to": "Tā zài qiáng shàng dìng le yī ge dīngzi.",
+    "word": "钉",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "钉: dīng le → dìng le. Chữ 钉 thứ nhất là động từ đóng đinh; 钉 trong 钉子 là danh từ."
+   }
+  },
+  "皆大欢喜@ced:jiēdàhuānxǐ:1:#1": {
+   "0": {
+    "stt": 595,
+    "zh": "这个结果皆大欢喜。",
+    "from": "Zhè ge jiēguǒ jiēdàhuānxǐ.",
+    "to": "Zhè ge jiéguǒ jiēdàhuānxǐ.",
+    "word": "皆大欢喜",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "结果: jiēguǒ → jiéguǒ. Câu nói về kết quả của sự việc; jiēguǒ dành cho cây ra quả."
+   }
+  },
+  "kaikki-zh:一塌糊塗:phrase:1#s0": {
+   "0": {
+    "stt": 598,
+    "zh": "屋子乱得一塌糊涂。",
+    "from": "Wūzi luàn dé yītāhútu.",
+    "to": "Wūzi luàn de yītāhútu.",
+    "word": "一塌糊涂",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "得: luàn dé → luàn de. Trợ từ nối 乱 với mức độ 一塌糊涂."
+   }
+  },
+  "kaikki-zh:近代:noun:1#s0": {
+   "0": {
+    "stt": 626,
+    "zh": "近代个人主义",
+    "from": "jìndài gerénzhǔyì",
+    "to": "jìndài gèrénzhǔyì",
+    "word": "近代",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "个人主义: gerénzhǔyì → gèrénzhǔyì. 个 trong danh từ chủ nghĩa cá nhân có thanh 4."
+   }
+  },
+  "kaikki-zh:力量:noun:1#s0": {
+   "1": {
+    "stt": 628,
+    "zh": "化悲痛为力量",
+    "from": "huà bēitòng wèi lìliang",
+    "to": "huà bēitòng wéi lìliang",
+    "word": "力量",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "为: wèi → wéi. 化 A 为 B nghĩa là biến A thành B."
+   }
+  },
+  "kaikki-zh:空隙:noun:1#s0": {
+   "0": {
+    "stt": 702,
+    "zh": "请小心月台空隙。",
+    "from": "Qǐng xiǎoxīn yuètái kōngxì.",
+    "to": "Qǐng xiǎoxīn yuètái kòngxì.",
+    "word": "空隙",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "空隙: kōngxì → kòngxì. Khe hở trên sân ga."
+   }
+  },
+  "kaikki-zh:麻:unknown:1#s11": {
+   "0": {
+    "stt": 724,
+    "zh": "麻子",
+    "from": "mázǐ",
+    "to": "mázi",
+    "word": "麻",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "麻子: mázǐ → mázi. Theo nghĩa vết rỗ trong mục này, cả hai từ điển ghi má zi."
+   }
+  },
+  "kaikki-zh:心裡:noun:1#s2": {
+   "0": {
+    "stt": 778,
+    "zh": "心里闷得发慌",
+    "from": "xīnlǐ mēn dé fāhuāng",
+    "to": "xīnlǐ mēn de fāhuāng",
+    "word": "心里",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "得: dé → de. 得 dẫn bổ ngữ 发慌. Giữ âm của 闷 để xét theo nghĩa cơ thể/ngột ngạt."
+   }
+  },
+  "kaikki-zh:出頭:verb:1#s0": {
+   "0": {
+    "stt": 788,
+    "zh": "他们有了出头的日子。",
+    "from": "Tāmen yǒu le chūtóu de rìzǐ.",
+    "to": "Tāmen yǒu le chūtóu de rìzi.",
+    "word": "出头",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "日子: rìzǐ → rìzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:證件:noun:1#s0": {
+   "0": {
+    "stt": 821,
+    "zh": "手持证件个人照",
+    "from": "shǒuchí zhèngjiàn gerénzhào",
+    "to": "shǒuchí zhèngjiàn gèrénzhào",
+    "word": "证件",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "个人: gerén → gèrén. Ảnh cá nhân, 个 thuộc từ 个人."
+   }
+  },
+  "kaikki-zh:傘:unknown:1#s1": {
+   "0": {
+    "stt": 860,
+    "zh": "菌伞",
+    "from": "jūnsǎn",
+    "to": "jùnsǎn",
+    "word": "伞",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "菌伞: jūnsǎn → jùnsǎn. Mũ nấm là mục từ 菌伞, đọc jùn sǎn trong hai từ điển."
+   }
+  },
+  "kaikki-zh:這兒:pron:1#s0": {
+   "2": {
+    "stt": 875,
+    "zh": "嘿！这地儿挺凉快的，咱就在这儿呆着吧！",
+    "from": "Hēi! Zhèi dìr tǐng liángkuai de, zán jiù zǎi zhèr dāi zhe ba!",
+    "to": "Hēi! Zhèi dìr tǐng liángkuai de, zán jiù zài zhèr dāi zhe ba!",
+    "word": "这儿",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "在: zǎi → zài. 在 chỉ nơi chốn, trước 这儿."
+   }
+  },
+  "未知数@ced:wèi zhī shù:1:#1": {
+   "0": {
+    "stt": 905,
+    "zh": "这件事的结果还是未知数。",
+    "from": "Zhè jiàn shì de jiēguǒ háishi wèizhīshù.",
+    "to": "Zhè jiàn shì de jiéguǒ háishi wèizhīshù.",
+    "word": "未知数",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "结果: jiēguǒ → jiéguǒ. Câu nói về kết quả của sự việc; jiēguǒ dành cho cây ra quả."
+   }
+  },
+  "kaikki-zh:壞:unknown:1#s3": {
+   "0": {
+    "stt": 916,
+    "zh": "镜子摔坏了",
+    "from": "jìngzǐ shuāi huài le",
+    "to": "jìngzi shuāi huài le",
+    "word": "坏",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "镜子: jìngzǐ → jìngzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:到底:adv:1#s2": {
+   "2": {
+    "stt": 918,
+    "zh": "我想看看真正的中国到底是个什么样子。",
+    "from": "Wǒ xiǎng kànkàn zhēnzhèng de Zhōngguó dàodǐ shì ge shénme yàngzǐ.",
+    "to": "Wǒ xiǎng kànkàn zhēnzhèng de Zhōngguó dàodǐ shì ge shénme yàngzi.",
+    "word": "到底",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "样子: yàngzǐ → yàngzi. Trong nghĩa đang dùng, mục từ ghi hậu tố 子 âm nhẹ."
+   }
+  },
+  "kaikki-zh:抽象:adj:1#s0": {
+   "0": {
+    "stt": 919,
+    "zh": "看问题不能从抽象的定义出发，而必须以客观事实为依据。",
+    "from": "Kàn wèntí bùnéng cóng chōuxiàng de dìngyì chūfā, ér bìxū yǐ kèguān shìshí wèi yījù.",
+    "to": "Kàn wèntí bùnéng cóng chōuxiàng de dìngyì chūfā, ér bìxū yǐ kèguān shìshí wéi yījù.",
+    "word": "抽象",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "为: wèi yījù → wéi yījù. 以 A 为依据 = lấy A làm căn cứ."
+   }
+  },
+  "kaikki-zh:端:unknown:1#s10": {
+   "0": {
+    "stt": 927,
+    "zh": "端的",
+    "from": "duānde",
+    "to": "duāndì",
+    "word": "端",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "端的: duānde → duāndì. Nghĩa được gắn là 果真. Hai từ điển của Bộ Giáo dục Đài Loan xác nhận duān dì; đối chiếu thêm mục CC."
+   }
+  },
+  "kaikki-zh:空白:noun:1#s0": {
+   "0": {
+    "stt": 933,
+    "zh": "大脑一片空白",
+    "from": "dànǎo yī piàn kōngbái",
+    "to": "dànǎo yī piàn kòngbái",
+    "word": "空白",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "空白: kōngbái → kòngbái. 一片空白: khoảng trống, đầu óc trống rỗng."
+   }
+  },
+  "kaikki-zh:層面:noun:1#s1": {
+   "0": {
+    "stt": 952,
+    "zh": "这个合作案牵涉到几个层面，必得审慎考量，不可贸然决定。",
+    "from": "Zhège hézuò'àn qiānshè dào jǐge céngmiàn, bìdé shěnshèn kǎoliàng, bùkě màorán juédìng.",
+    "to": "Zhège hézuò'àn qiānshè dào jǐge céngmiàn, bìděi shěnshèn kǎoliáng, bùkě màorán juédìng.",
+    "word": "层面",
+    "uu": "Cao",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "必得: bìdé → bìděi. Phó động từ bắt buộc, phải cân nhắc. 考量: kǎoliàng → kǎoliáng. Động từ cân nhắc, suy xét."
+   }
+  },
+  "螺丝@ced:luó sī:1:#1": {
+   "0": {
+    "stt": 957,
+    "zh": "他用螺丝刀拧螺丝。",
+    "from": "Tā yòng luósī dāo níng luósī.",
+    "to": "Tā yòng luósī dāo nǐng luósī.",
+    "word": "螺丝",
+    "uu": "Vừa",
+    "py_src": "Kiểm toán Pinyin 963 câu ví dụ (Excel 22b91b7d, kết quả: 2 · Sai, cần sửa)",
+    "py_status": "Đề xuất sửa từ kiểm toán · Chưa xác minh",
+    "ly_do": "拧: níng luósī → nǐng luósī. Vặn vít bằng tua vít. 汉典 đưa chính ví dụ 拧螺丝钉 ở nhánh nǐng."
+   }
+  }
+ }
+}
