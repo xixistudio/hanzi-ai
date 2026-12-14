@@ -60,7 +60,7 @@
   "senseZh": 22514,
   "senseEn": 31215,
   "senseVi": 2395,
-  "senseEx": 7032,
+  "senseEx": 7035,
   "senseExPy": 9768,
   "senseExTrn": 376
  },
@@ -135,6 +135,7 @@
  "exHidden": 21,
  "exRestored": 8,
  "rdOvr": 103,
+ "exLinked": 3,
  "acct": {
   "kkRaw": 13841,
   "kkAccounted": 13841,
@@ -147,7 +148,7 @@
  "extraWithLevel": 0,
  "lexPairs": 57867,
  "bytes": {
-  "L2": 9895901,
+  "L2": 9896297,
   "cand": 5319389
  }
 }
