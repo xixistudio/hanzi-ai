@@ -6663,7 +6663,7 @@ const L2_SRC='ChatGPT (TSV) · AI tạo, chưa xác minh';
 const L2_WF=[['p','Pinyin có dấu thanh của cả từ, không dùng số thanh',1],['trad','Dạng phồn thể của từ; null nếu giống giản thể'],['han_viet','Âm Hán Việt của từ, VIẾT HOA TOÀN BỘ và có đủ dấu tiếng Việt (ví dụ 智商 → TRÍ THƯƠNG, 挪 → NA, 假模假式 → GIẢ MÔ GIẢ THỨC); không viết thường, không dùng pinyin hoặc chữ Hán thay cho Hán Việt; null nếu không chắc'],['topic','Đúng một chủ đề trong danh sách chủ đề hợp lệ bên dưới; null nếu không có chủ đề phù hợp'],['note','Ghi chú ngắn về cách dùng; null nếu không cần'],['syn','Từ đồng nghĩa, cách nhau "; "; null nếu không có'],['ant','Từ trái nghĩa, cách nhau "; "; null nếu không có'],['col','Cụm từ hay đi cùng, cách nhau "; "; null nếu không có'],['rel','Từ liên quan, cách nhau "; "; null nếu không có']];
 const L2_SF=[['vi','Nghĩa tiếng Việt ngắn của nghĩa này',1],['py','Pinyin/cách đọc của riêng nghĩa này (null nếu giống pinyin của cả từ)'],['zhdef','Định nghĩa tiếng Trung ngắn'],['en','Nghĩa tiếng Anh ngắn'],['expl','Giải thích tiếng Việt'],['nuance','Sắc thái, ngữ cảnh dùng'],['diff','Phân biệt với từ gần nghĩa']];
 const L2_CF=[['zh','Lượng từ (chữ Hán)',1],['py','Pinyin của lượng từ'],['vi','Nghĩa của lượng từ'],['nouns','Danh từ thường đi kèm']];
-const L2_UF=[['title','Tiêu đề cách dùng hoặc điểm ngữ pháp',1],['expl','Giải thích'],['k','usage hoặc grammar']];
+const L2_UF=[['title','Tiêu đề cách dùng hoặc điểm ngữ pháp',1],['expl','Giải thích'],['k','CHỈ được là đúng một trong hai giá trị: usage (cấu trúc và cách dùng từ) hoặc grammar (điểm ngữ pháp). Không ghi nội dung khác vào k; nội dung cụ thể để ở title, expl']];
 const L2_WK=L2_WF.map(x=>x[0]),L2_SK=L2_SF.map(x=>x[0]),L2_CK=L2_CF.map(x=>x[0]),L2_UK=L2_UF.map(x=>x[0]);
 function l2Version(){const s=JSON.stringify([L2_WF,L2_SF,L2_CF,L2_UF,TOPIC_AI,POS_CODES,'tsv4']);let h=5381;for(let i=0;i<s.length;i++)h=((h*33)^s.charCodeAt(i))>>>0;return 'L2'+h.toString(36)}
 function l2Prompt(words){const ver=l2Version(),T='\t';
@@ -6754,7 +6754,7 @@ function l2Build(b){const h=b.h,E=(line,msg,field)=>b.errs.push({line,field:fiel
  b.po.forEach(r=>{if(!b.so.some(s=>b.sen[s].g===r))E(b.pos[r].ln,'Từ loại '+r+' chưa có nghĩa nào.','pos')});
  b.so.forEach(r=>{if(!b.sen[r].v.vi)E(b.sen[r].ln,'Nghĩa '+r+' thiếu nghĩa tiếng Việt (vi).','vi')});
  b.co.forEach(r=>{if(!b.cls[r].v.zh)E(b.cls[r].ln,'Lượng từ '+r+' thiếu chữ Hán (zh).','zh')});
- b.uo.forEach(r=>{const u=b.use[r].v;if(!u.title)E(b.use[r].ln,'Cách dùng '+r+' thiếu tiêu đề (title).','title')});
+ b.uo.forEach(r=>{const u=b.use[r].v;if(!u.title)E(b.use[r].ln,'Cách dùng '+r+' thiếu tiêu đề (title).','title');if(u.k!==undefined&&u.k!=='usage'&&u.k!=='grammar')E(b.use[r].ln,'Trường k của '+r+' là "'+u.k+'" không hợp lệ; chỉ được là usage hoặc grammar.','k')});
  const owned={};Object.values(b.ex).sort((x,y)=>x.ln-y.ln).forEach(e=>{
   const ok=e.own[0]==='S'?b.sen[e.own]:e.own[0]==='C'?b.cls[e.own]:b.use[e.own];
   if(!ok){E(e.ln,'Ví dụ '+e.ref+' tham chiếu tới '+e.own+' không tồn tại; không tự gắn vào nghĩa khác.','ex');return}
