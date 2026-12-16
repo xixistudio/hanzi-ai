@@ -7299,6 +7299,7 @@ function dvUnify(h,c,M){
  row('Từ cùng loại (coordinate)',[kkRel('coord')]);
  row('Có bộ phận',[cwRel('mero_part'),kkRel('mero')]);
  row('Là bộ phận của',[cwRel('holo_part'),kkRel('holo')]);
+ if(!M.derived&&G.some(g=>g.s.some(s=>s.src===dictId)))G=nvDedupe(G,G.flatMap(g=>g.s.filter(s=>s.src===dictId)),s=>s.src!==dictId);
  return {G,rows,use:(D.use||[]).length?D.use:[],useSrc:dictId,kk,cw,dictId,hw:h,frame:FR?(M.derived?'union':'user+union'):(M.derived?'app':'user'),frameSenses:FR?FR.frameSenses:[]}}
 function dvSense2(s,j,c){
  const line=(k,v,z)=>v?`<div class="dvsl"><span class="dvk">${k}</span> <span${z?' class="zh"':''}>${esc(v)}</span></div>`:'';
@@ -7357,6 +7358,16 @@ const synInp=s=>synHash([s.id,s.zh||'',s.en||''].join('|'));
 /* Nghĩa Việt do AI: chỉ hợp lệ khi đầu vào của nghĩa không đổi (hash); bản cũ giữ nguyên trong CW.sv, không bị ghi đè */
 function synAiPosE(h,s){const a=(CW.sv&&CW.sv[h]&&CW.sv[h][s.id])||null;if(!a||!a.pos)return null;if(a.inp&&a.inp!==synInp(s))return null;return a}
 function synAiVi(h,s){const a=(CW.sv&&CW.sv[h]&&CW.sv[h][s.id])||null;if(!a||!a.vi)return null;if(a.inp&&a.inp!==synInp(s))return null;return a}
+/* Hiển thị: nghĩa nguồn trùng nội dung với nghĩa người dùng/AI đã chấp nhận thì ẩn đi (chỉ ở phần hiển thị, không xóa dữ liệu).
+   So khớp theo lõi nghĩa: bỏ phần trong ngoặc, tách theo ; và , . Nghĩa khác nội dung vẫn giữ riêng. */
+const nvCore=t=>String(t||'').replace(/\([^)]*\)|（[^）]*）/g,'').trim().toLowerCase();
+const nvTxt=x=>typeof x==='string'?x:(x&&typeof x.v==='string'?x.v:'');
+const nvSplit=t=>String(t||'').split(/\s*[;,；，]\s*/).map(nvCore).filter(Boolean);
+function nvDedupe(G,userS,isSrc){
+ const uc=new Set((userS||[]).flatMap(s=>nvSplit(nvTxt(s.vi))));
+ if(!uc.size)return G;
+ return G.map(g=>Object.assign({},g,{s:g.s.filter(s=>{if(!isSrc(s))return true;const vals=[s.uv&&s.uv.v,s.av&&s.av.v,s.gv&&s.gv.v,s.aiVi,...(Array.isArray(s.vi)?s.vi.map(nvTxt):[nvTxt(s.vi)])];return !vals.flatMap(nvSplit).some(k=>uc.has(k))})})).filter(g=>g.s.length||!G.find(x=>x.label===g.label&&x.s.length));
+}
 function synUnion(h){const rec=synRec(h);if(!rec)return {G:[],frameSenses:[],rec:null};
  const by=new Map();
  rec.s.forEach(s=>{let k=SYN_ORD.includes(s.p)?s.p:'unk',aiP=0,uP=0;if(k==='unk'){const u0=xUv(h,s);if(u0&&u0.pos&&SYN_ORD.includes(u0.pos)&&u0.pos!=='unk'){k=u0.pos;uP=1}}let pmod='';if(k==='unk'){const a=synAiPosE(h,s);if(a&&a.pos&&((rec.pc||[]).includes(a.pos)||(rec.xb&&a.pos!=='unknown'))&&SYN_ORD.includes(a.pos)&&a.pos!=='unk'){k=a.pos;aiP=1;pmod=a.model||''}}if(!by.has(k))by.set(k,[]);
@@ -7423,7 +7434,7 @@ function synBody(U,poly,M){
   const m=new Map(),kept=[];list.filter(x=>kv(x.s)).forEach(x=>{const q=key(x.s);if(m.has(q)){const o=m.get(q);o.mg++;o.pks.add(x.pk)}else{const o=Object.assign({},x.s,{mg:1,_aiok:allow,pks:new Set([x.pk])});m.set(q,o);kept.push(o)}});
   const seen=new Set(),exs=[];list.forEach(x=>(x.s.ex||[]).forEach(e=>{if(!e||!e.zh)return;const q=e.zh+'|'+(e.py||'');if(!seen.has(q)){seen.add(q);exs.push(e)}}));
   const pk=new Set();kept.forEach(s=>s.pks.forEach(z=>z&&pk.add(z)));if(k===null)(rec.pos||[]).forEach(p=>{if(p&&SYN_ORD.includes(p.p)&&p.p!=='unk')pk.add(p.p)});
-  const pos=SYN_ORD.filter(z=>pk.has(z));
+  const pos=SYN_ORD.filter(z=>pk.has(z)||(k===null&&(U.posKeep||[]).includes(z)));
   const cls=[...new Set(list.flatMap(x=>clArr(x.s)))];
   let lab='';if(k){lab=rec.r.find(r=>synRk(r)===k)||''}
   return {k,lab,kept,exs,pos,cls,list,aiP:kept.some(s=>s.ps==='ai')}};
@@ -7457,7 +7468,8 @@ function synDetail(h,c,w,M){const rec=synRec(h);
  if(!M.derived&&M.G.length){const dictId=/\bAI\b/.test(((CW.words[h]||{}).src||{}).dict||'')?'ai':'user';
   const G=M.G.map(g=>({label:g.label,zh:g.zh,key:String(g.label||'').toLowerCase(),lsrc:dictId,note:g.note||'',s:g.s.map(s=>Object.assign({},s,{src:dictId,ex:(s.ex||[]).filter(e=>e&&e.zh).map(e=>Object.assign({},e,{src:e.src||dictId}))})),exs:[],en:[]}));
   o+=`<div class="dvnote"><span class="tier t-int">Phần bạn đã nhập (lưu riêng, không bị ghi đè)</span></div>`+dvGroups2({G},c)}
- const U=synUnion(h);
+ const U0=synUnion(h);let U=U0;
+ if(!M.derived&&M.G.length){const Ud=nvDedupe(U0.G,M.G.flatMap(g=>g.s),()=>true),hid=U0.G.filter(g=>{const k=Ud.find(x=>x.key===g.key);return !k||k.s.length<g.s.length}).map(g=>g.key);U=Object.assign({},U0,{G:Ud,posKeep:hid})}
  const nS=U.G.reduce((a,g)=>a+g.s.length,0),nV=U.G.reduce((a,g)=>a+g.s.filter(x=>(x.vi&&x.vi.length)||x.gv||x.av||x.aiVi||x.uv).length,0);
  o+=(window.SYN_SHOW_SRC&&nS&&nV<nS)?`<div class="dvnote"><span class="tier t-unk" title="Nghĩa tiếng Việt chỉ hiện khi ghép được từ nguồn có căn cứ hoặc do AI bổ sung (có nhãn riêng). Nghĩa chưa có tiếng Việt vẫn hiện nghĩa tiếng Anh hoặc định nghĩa tiếng Trung của nguồn.">Mới có nghĩa tiếng Việt cho ${nV}/${nS} nghĩa. Dữ liệu này chưa đầy đủ.</span></div>`:'';
  o+=U.G.length?(window.SYN_SHOW_SRC?synGroups(U):synBody(U,synPoly(rec),M))+dvAiBar(U):`<div class="dvg"><div class="dvgb"><span class="c">Chưa có dữ liệu nghĩa từ các nguồn đã nhập. Bấm "Tùy chỉnh" để thêm.</span></div></div>`;
