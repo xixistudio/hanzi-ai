@@ -33,7 +33,34 @@ textarea{min-height:90px}
 .ok{color:var(--accent);font-weight:600}.no{color:var(--seal);font-weight:600}
 .stats{display:flex;gap:16px;color:var(--mute);font-size:.9rem}
 
-#l2m,#l2d{z-index:60}.l2list{margin-top:14px}.l2list[hidden]{display:none}
+#l2m,#l2d{z-index:60}
+.l2wrap{display:block}.l2wrap.has-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:14px;align-items:start}
+.l2main{min-width:0}.l2bar{flex-wrap:wrap}.l2bl{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}.l2cnt{font-size:.9rem}.l2cnt span{color:#5b3fa0}
+.l2br{display:flex;flex-wrap:wrap;gap:8px}.l2link{background:none;border:0;color:#5b3fa0;font-size:.85rem;cursor:pointer;padding:4px 2px;text-decoration:underline}
+.l2c{padding:10px 12px;border-radius:14px;border-color:#e3dbf3;background:#fff;box-shadow:0 1px 2px rgba(60,40,110,.05)}.l2c.on{border-color:#7c5cbf;box-shadow:0 0 0 2px #e6dcf8 inset}
+.l2tx{min-width:0}.l2t3{font-size:.82rem;color:#6b5a96;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.l2rt{gap:6px}.l2st-new{background:#e6efff;color:#1d4fb8;border-color:#bfd2f5}.l2st-miss{background:#fff4e0;color:#8a5a00;border-color:#f0d9a8}
+.l2view{font:inherit;font-size:.8rem;padding:4px 10px;border-radius:999px;border:1px solid #9f8bd8;background:#fff;color:#5b3fa0;cursor:pointer;white-space:nowrap}
+.l2side{background:#fff;border:1px solid #e3dbf3;border-radius:14px;padding:12px;position:sticky;top:12px;max-height:calc(100vh - 40px);overflow:auto}.l2side[hidden]{display:none}
+.l2sh{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}.l2sh .sp{flex:1}
+.l2sbody #vdet{display:block}
+.l2mh{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.l2cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0}
+.l2col{border:1px solid #e3dbf3;border-radius:14px;padding:12px;background:#faf8fe;display:flex;flex-direction:column;gap:8px;min-width:0}
+.l2col.on{border-color:#7c5cbf;background:#fff;box-shadow:0 0 0 2px #efeafb inset}.l2col.ok{border-color:#cfc0ee}
+.l2coh b{font-size:.92rem}.l2coh small{display:block;color:#6b5a96;font-size:.8rem;margin-top:2px}
+.l2col .l2ta{flex:1}.l2cb{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.l2note{font-size:.88rem;line-height:1.4}
+.l2steps{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 8px}
+.l2sp{display:flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:#f1edf9;color:#6b5a96;font-size:.82rem}
+.l2sp b{font-weight:600}.l2sp.on{background:#7c5cbf;color:#fff}.l2sp.ok{background:#e1d8f3;color:#4b3a7c}
+.l2num{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.85);color:#5b3fa0;font-size:.75rem;font-weight:700}
+.l2sp.on .l2num{background:#fff;color:#7c5cbf}.l2arr{color:#b8a8dc;font-size:.9rem}
+.l2msg{font-size:.88rem;color:#5b3fa0;margin:6px 0}
+.l2foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding:8px 12px;border-radius:10px;background:#f4f0fb;font-size:.84rem;color:#5b3fa0}
+@media(max-width:899px){.l2wrap.has-side{display:block}}
+@media(max-width:760px){.l2cols{grid-template-columns:1fr}.l2steps{display:none}}
+.l2list{margin-top:14px}.l2list[hidden]{display:none}
 .l2bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}.l2bar .c{margin-right:auto}
 .l2cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
 .l2c{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
@@ -41,7 +68,7 @@ textarea{min-height:90px}
 .l2t1{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}.l2hz{font-size:1.25rem}.l2hv{font-size:.82rem;opacity:.8}.l2t2{font-size:.9rem;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .l2rt{display:flex;flex-direction:column;gap:4px;align-items:flex-end}
 .l2st{font-size:.75rem;padding:2px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}.l2st-have{background:#eaf6ee;color:#1d6b3a;border-color:#bfe3cb}.l2st-miss{background:#fff4e0;color:#8a5a00;border-color:#f0d9a8}.l2st-new{background:#efe9fb;color:#5b3fa0;border-color:#cfc0ee}
-.modal .sheet.l2sheet{max-width:800px;max-height:calc(100vh - 32px);overflow:auto}
+.modal .sheet.l2sheet{max-width:960px;max-height:calc(100vh - 32px);overflow:auto}
 .l2hd{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px}.l2hd .sp{flex:1}
 .l2steps{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}.l2steps span{font-size:.8rem;padding:3px 10px;border-radius:999px;background:#f1edf9;color:#6b5a96}.l2steps .on{background:#7c5cbf;color:#fff}.l2steps .ok{background:#e1d8f3}
 .l2ta{width:100%;box-sizing:border-box;font-size:.85rem;border:1px solid var(--line);border-radius:8px;padding:8px;resize:vertical}
@@ -4098,7 +4125,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
     <div class="vcnt"><div class="vq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="vq" type="search" class="zh" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa tiếng Việt…" aria-label="Tra cứu từ vựng" autocomplete="off"></div>
     <div class="chips" id="vflt" role="tablist" aria-label="Lọc kết quả"><button data-vf="all" aria-selected="true">Tất cả từ vựng</button><button data-vf="hsk" aria-selected="false">Từ HSK</button><button data-vf="own" aria-selected="false">Từ tự thêm</button></div></div>
     <div class="vrecent" id="vrecent" hidden><div class="vrh"><b>Vừa tra</b><button class="btn ghost sm" id="vrclr" type="button">Xóa lịch sử tra</button></div><div class="chips" id="vrchips" aria-label="Các từ vừa tra"></div></div>
-    <div class="vres" id="vres" hidden><div class="vlist" id="vrl" role="listbox" aria-label="Kết quả tra cứu"></div><div class="vdet" id="vdet" aria-live="polite"></div></div><div class="l2list" id="l2list" hidden></div>
+    <div class="vres" id="vres" hidden><div class="vlist" id="vrl" role="listbox" aria-label="Kết quả tra cứu"></div><div class="vdet" id="vdet" aria-live="polite"></div></div><div class="l2list" id="l2list" hidden><div class="l2wrap"><div id="l2main" class="l2main"></div><aside class="l2side" id="l2side" hidden aria-label="Chi tiết từ"><div class="l2sh"><b id="l2st" class="zh l2hz"></b><span class="sp"></span><button class="btn sm" type="button" id="l2sai">Nhờ ChatGPT cập nhật</button><button class="btn ghost sm" type="button" id="l2sun" hidden>Khôi phục</button><button class="btn ghost sm" type="button" id="l2sx" aria-label="Đóng panel">✕</button></div><div id="l2sbody" class="l2sbody"></div></aside></div></div>
   </div>
   <!-- 2. Kho HSK -->
   <div class="card vsec">
@@ -6759,36 +6786,45 @@ const L2_ST={have:['Đã có trong kho','l2st-have'],missing:['Thiếu thông ti
 let L2S={ws:[],sel:new Set(),key:''};
 function l2Words(q){const t=[...new Set(String(q||'').split(/[\s,，、;；]+/).filter(Boolean))];return t.length>=2&&t.length<=40&&t.every(w=>[...w].every(isHan))?t:[]}
 function l2ListHTML(){const ws=L2S.ws,n=L2S.sel.size;
- let o=`<div class="l2bar"><span class="c">${ws.length} từ · đã chọn <b>${n}</b></span><button class="btn ghost sm" type="button" data-l2l="all">Chọn tất cả</button><button class="btn ghost sm" type="button" data-l2l="none">Bỏ chọn tất cả</button><button class="btn sm" type="button" data-l2l="gpt" ${n?'':'disabled'}>Dùng ChatGPT cho ${n} từ đã chọn</button></div><div class="l2cards">`;
- ws.forEach(h=>{const c=curInfo(h),st=l2Stat(h),S_=L2_ST[st],vi=String(c.vi||'').split(/\s*;\s*/)[0],miss=st==='missing'?'Thiếu: '+c.missing.map(k=>NEEDN[k]).join(', '):'';
-  o+=`<div class="l2c"><label class="l2ck"><input type="checkbox" data-l2l="pick" data-h="${esc(h)}" ${L2S.sel.has(h)?'checked':''} aria-label="Chọn từ ${esc(h)}"></label><div class="l2tx"><div class="l2t1"><b class="zh l2hz">${esc(h)}</b><span class="p">${esc(c.p||'')}</span>${c.han_viet?`<span class="l2hv">Hán Việt: ${esc(c.han_viet)}</span>`:''}</div><div class="l2t2">${vi?esc(vi):'<i>(chưa có nghĩa)</i>'}</div></div><div class="l2rt"><span class="l2st ${S_[1]}" ${miss?`title="${esc(miss)}"`:''}>${S_[0]}</span>${st==='new'?'':`<button class="btn ghost sm" type="button" data-l2l="view" data-h="${esc(h)}">Xem chi tiết</button>`}</div></div>`});
+ let o=`<div class="l2bar"><div class="l2bl"><b class="l2cnt">Đã chọn <span>${n}</span> / ${ws.length} từ</b><button class="l2link" type="button" data-l2l="all">Chọn tất cả</button><button class="l2link" type="button" data-l2l="none">Bỏ chọn tất cả</button></div><div class="l2br"><button class="btn ghost sm" type="button" data-l2l="gpt-all">Làm mới toàn bộ bằng ChatGPT (TSV)</button><button class="btn sm" type="button" data-l2l="gpt" ${n?'':'disabled'}>Nhờ ChatGPT cập nhật ${n} từ</button></div></div><div class="l2cards">`;
+ ws.forEach(h=>{const c=curInfo(h),st=l2Stat(h),S_=L2_ST[st],vi=String(c.vi||'').split(/\s*;\s*/).slice(0,2).join('; '),ex=(c.ex&&c.ex[0])||null;
+  o+=`<div class="l2c${L2D===h?' on':''}"><label class="l2ck"><input type="checkbox" data-l2l="pick" data-h="${esc(h)}" ${L2S.sel.has(h)?'checked':''} aria-label="Chọn từ ${esc(h)}"></label><div class="l2tx"><div class="l2t1"><b class="zh l2hz">${esc(h)}</b><span class="p">${esc(c.p||'')}</span>${c.han_viet?`<span class="l2hv">${esc(c.han_viet)}</span>`:''}</div><div class="l2t2">${vi?'Nghĩa: '+esc(vi):'<i>(chưa có nghĩa)</i>'}</div>${ex?`<div class="l2t3">Ví dụ: <span class="zh">${esc(ex.zh)}</span>${ex.vi?' ('+esc(ex.vi)+')':''}</div>`:''}</div><div class="l2rt"><span class="l2st ${S_[1]}">${S_[0]}</span>${st==='new'?'':`<button class="l2view" type="button" data-l2l="view" data-h="${esc(h)}">Xem chi tiết</button>`}</div></div>`});
  return o+'</div>'}
-function l2Render(){const el=$('#l2list');if(!el||el.hidden)return;el.innerHTML=l2ListHTML()}
-function l2ShowList(ws){const key=ws.join(' ');if(L2S.key!==key){L2S={ws,sel:new Set(ws),key}}$('#vres').hidden=true;$('#l2list').hidden=false;$('#l2list').innerHTML=l2ListHTML()}
-function l2HideList(){const el=$('#l2list');if(el)el.hidden=true}
+function l2Render(){const el=$('#l2main');if(!el||$('#l2list').hidden)return;el.innerHTML=l2ListHTML()}
+function l2ShowList(ws){const key=ws.join(' ');if(L2S.key!==key){L2S={ws,sel:new Set(ws),key}}$('#vres').hidden=true;$('#l2list').hidden=false;l2Render()}
+function l2HideList(){const el=$('#l2list');if(!el||el.hidden)return;el.hidden=true;$('#l2side').hidden=true;$('.l2wrap').classList.remove('has-side');l2Home();L2D=''}
+function l2Home(){const v=$('#vdet'),r=$('#vres');if(v&&r&&v.parentNode!==r)r.appendChild(v)}
+const l2Wide=()=>window.matchMedia('(min-width:900px)').matches;
 $('#l2list').addEventListener('click',e=>{const b=e.target.closest('[data-l2l]');if(!b)return;const a=b.dataset.l2l;
  if(a==='all'){L2S.sel=new Set(L2S.ws);l2Render()}else if(a==='none'){L2S.sel=new Set();l2Render()}
  else if(a==='gpt'){const ws=L2S.ws.filter(h=>L2S.sel.has(h));if(ws.length)l2Open(ws)}
+ else if(a==='gpt-all'){if(L2S.ws.length)l2Open(L2S.ws)}
  else if(a==='view')l2dOpen(b.dataset.h)});
 $('#l2list').addEventListener('change',e=>{const b=e.target.closest('[data-l2l="pick"]');if(!b)return;if(b.checked)L2S.sel.add(b.dataset.h);else L2S.sel.delete(b.dataset.h);l2Render()});
 /* --- popup xem chi tiết (dùng lại chính #vdet: sửa trực tiếp, bổ sung, tra lại) --- */
 let L2D='';
-function l2dOpen(h){L2D=h;VS.sel=h;$('#l2dt').textContent=h;$('#l2dbody').appendChild($('#vdet'));vDetail(h);$('#l2d').hidden=false;l2dBtns()}
-function l2dBtns(){$('#l2dun').hidden=!l2HasBk(L2D)}
-function l2dClose(){$('#l2d').hidden=true;$('#vres').appendChild($('#vdet'));$('#vdet').innerHTML='';L2D='';l2Render()}
-$('#l2dx').onclick=l2dClose;$('#l2dai').onclick=()=>l2Open([L2D]);
+function l2dOpen(h){L2D=h;VS.sel=h;if(l2Wide()){$('#l2sbody').appendChild($('#vdet'));$('#l2st').textContent=h;$('#l2side').hidden=false;$('.l2wrap').classList.add('has-side');vDetail(h);l2dBtns();l2Render();return}
+ $('#l2dt').textContent=h;$('#l2dbody').appendChild($('#vdet'));vDetail(h);$('#l2d').hidden=false;l2dBtns()}
+function l2dBtns(){const b=l2HasBk(L2D);$('#l2dun').hidden=!b;$('#l2sun').hidden=!b}
+function l2dClose(){$('#l2d').hidden=true;$('#l2side').hidden=true;$('.l2wrap').classList.remove('has-side');l2Home();$('#vdet').innerHTML='';L2D='';l2Render()}
+$('#l2dx').onclick=l2dClose;$('#l2dai').onclick=()=>l2Open([L2D]);$('#l2sx').onclick=l2dClose;$('#l2sai').onclick=()=>l2Open([L2D]);
+$('#l2sun').onclick=()=>{if(!L2D||!confirm('Khôi phục toàn bộ dữ liệu của từ này về trước lần làm mới gần nhất?'))return;l2Undo(L2D);vDetail(L2D);l2dBtns();l2Render()};
 $('#l2dun').onclick=()=>{if(!L2D||!confirm('Khôi phục toàn bộ dữ liệu của từ này về trước lần làm mới gần nhất?'))return;l2Undo(L2D);vDetail(L2D);l2dBtns();l2Render()};
 /* --- popup ChatGPT 3 bước --- */
 let L2P=null;
 function l2Open(ws){ws=[...new Set(ws.filter(Boolean))];if(!ws.length)return;L2P={ws,step:1,tsv:'',res:null,sel:new Set(),done:{},msg:'',prompt:l2Prompt(ws)};$('#l2m').hidden=false;l2Pop()}
-function l2Close(){$('#l2m').hidden=true;L2P=null;if(!$('#l2d').hidden){vDetail(L2D);l2dBtns()}else if(!$('#l2list').hidden)l2Render();else vrefresh()}
-function l2Steps(s){return '<div class="l2steps">'+['1 · Sao chép prompt','2 · Dán kết quả','3 · Xem trước và lưu'].map((t,i)=>`<span class="${i+1===s?'on':i+1<s?'ok':''}">${t}</span>`).join('')+'</div>'}
+function l2Close(){$('#l2m').hidden=true;L2P=null;if(L2D&&(!$('#l2d').hidden||!$('#l2side').hidden)){vDetail(L2D);l2dBtns()}else if(!$('#l2list').hidden)l2Render();else vrefresh()}
+function l2Steps(s){const L=['Sao chép prompt','Dán kết quả TSV','Xem trước và lưu'];return '<div class="l2steps">'+L.map((t,i)=>{const n=i+1,c=n===s?'on':n<s?'ok':'';return `<div class="l2sp ${c}"><span class="l2num">${n<s?'✓':n}</span><b>${t}</b></div>`}).join('<span class="l2arr" aria-hidden="true">→</span>')+'</div>'}
 function l2ErrList(items){return items.length?'<ul class="l2err">'+items.map(x=>`<li>${x.h?'<b class="zh">'+esc(x.h)+'</b> · ':''}${x.line?'dòng '+x.line+' · ':''}${x.field?'trường <b>'+esc(x.field)+'</b> · ':''}${esc(x.msg)}</li>`).join('')+'</ul>':''}
-function l2Pop(){const P=L2P;if(!P)return;let o=`<div class="bar l2hd"><b>Làm mới toàn bộ dữ liệu bằng ChatGPT</b><span class="sp"></span><button class="btn ghost sm" type="button" data-l2="close">Đóng</button></div>`+l2Steps(P.step)+'<div class="l2bd">';
- if(P.step===1){o+=`<p class="c" style="text-align:left">ChatGPT sẽ tạo lại <b>toàn bộ</b> dữ liệu cho ${P.ws.length} từ: <span class="zh">${P.ws.map(esc).join('、')}</span> (kể cả từ đã có đủ dữ liệu). Sao chép prompt bên dưới, dán vào ChatGPT.</p><textarea class="l2ta zh" rows="12" readonly aria-label="Prompt">${esc(P.prompt)}</textarea><div class="bar"><button class="btn sm" type="button" data-l2="copy">Sao chép prompt</button><button class="btn ghost sm" type="button" data-l2="s2">Tiếp tục: dán kết quả</button></div>`}
- else if(P.step===2){o+=`<p class="c" style="text-align:left">Dán toàn bộ TSV ChatGPT trả về (nên nằm trong khối code) vào ô bên dưới.</p><textarea class="l2ta zh" id="l2tsv" rows="14" placeholder="Dán TSV từ ChatGPT vào đây" aria-label="Dán TSV">${esc(P.tsv)}</textarea><div class="bar"><button class="btn ghost sm" type="button" data-l2="s1">Quay lại prompt</button><button class="btn sm" type="button" data-l2="analyze">Phân tích dữ liệu</button></div>`+(P.msg?`<p class="no" style="text-align:left;margin:6px 0">${esc(P.msg)}</p>`:'')+l2ErrList(P.errs||[])}
- else{o+=l2PrevAll()}
- $('#l2mb').innerHTML=o+'</div>'}
+function l2Pop(){const P=L2P;if(!P)return;const st=P.step,okN=P.res?P.ws.filter(h=>P.res.by[h].data).length:0,selN=[...P.sel].filter(h=>!P.done[h]).length,cc=n=>n===st?' on':n<st?' ok':'';
+ let o=`<div class="l2mh"><b>Làm mới dữ liệu bằng ChatGPT</b><button class="btn ghost sm" type="button" data-l2="close" aria-label="Đóng">✕</button></div>`+l2Steps(st)+
+ `<div class="l2cols"><div class="l2col${cc(1)}"><div class="l2coh"><b>Bước 1: Sao chép prompt</b><small>Prompt đã được tạo sẵn, gồm cấu trúc dữ liệu, chủ đề hợp lệ và quy tắc TSV.</small></div><textarea class="l2ta zh" rows="7" readonly aria-label="Prompt">${esc(P.prompt)}</textarea><div class="l2cb"><button class="btn sm" type="button" data-l2="copy">Sao chép prompt</button><button class="btn ghost sm" type="button" data-l2="s2">Tiếp tục</button></div></div>
+ <div class="l2col${cc(2)}"><div class="l2coh"><b>Bước 2: Dán kết quả TSV</b><small>Dán nội dung ChatGPT trả về để phân tích.</small></div><textarea class="l2ta zh" id="l2tsv" rows="7" placeholder="Dán TSV từ ChatGPT vào đây" aria-label="Dán TSV">${esc(P.tsv)}</textarea><div class="l2cb"><button class="btn ghost sm" type="button" data-l2="s1">Quay lại prompt</button><button class="btn sm" type="button" data-l2="analyze">Phân tích dữ liệu</button></div></div>
+ <div class="l2col${cc(3)}"><div class="l2coh"><b>Bước 3: Xem trước và lưu</b><small>Kiểm tra dữ liệu mới và chọn những từ muốn lưu.</small></div><div class="l2note">${okN?`Đã phân tích <b>${okN}</b> từ hợp lệ. <span class="tier t-int">AI tạo · Chưa xác minh</span>`:'Chưa có dữ liệu để lưu.'}</div><div class="l2cb"><button class="btn sm" type="button" data-l2="save" ${selN?'':'disabled'}>Lưu ${selN} từ đã chọn</button></div></div></div>`+
+ (P.msg?`<p class="l2msg">${esc(P.msg)}</p>`:'')+l2ErrList(P.errs||[]);
+ if(st===3)o+=l2PrevAll();
+ o+=`<div class="l2foot"><span>Lưu ý: luôn kiểm tra kỹ dữ liệu trước khi lưu.</span><button class="btn ghost sm" type="button" data-l2="close">Đóng</button></div>`;
+ $('#l2mb').innerHTML=o}
 function l2Analyze(){const P=L2P;P.tsv=$('#l2tsv')?$('#l2tsv').value:P.tsv;const r=P.res=l2Parse(P.tsv,P.ws);const errs=r.general.map(x=>({line:x.line,msg:x.msg}));
  const okc=P.ws.filter(h=>r.by[h].data).length;P.sel=new Set(P.ws.filter(h=>r.by[h].data));
  if(!okc){P.errs=errs.concat(P.ws.flatMap(h=>r.by[h].errs.map(e=>Object.assign({h},e))));P.msg='Không có từ nào hợp lệ để lưu. Kiểm tra các lỗi bên dưới rồi dán lại.';P.res=null;l2Pop();return}
@@ -6813,9 +6849,8 @@ function l2Tree(d){let o=`<div class="l2tree"><div class="c">Dữ liệu do Chat
  (d.dict.use||[]).forEach((u,i)=>{o+=`<div class="l2tp"><b>U${i+1} · ${esc(u.title)}</b>${u.expl?'<div class="c">'+esc(u.expl)+'</div>':''}${(u.ex||[]).map((e,k)=>`<div class="l2te"><small>U${i+1}.${k+1}</small> <span class="zh">${esc(e.zh)}</span><div class="p">${esc(e.py)}</div><div>${esc(e.vi)}</div></div>`).join('')}</div>`});
  [['syn','Đồng nghĩa'],['ant','Trái nghĩa'],['col','Hay đi cùng'],['rel','Liên quan']].forEach(([k,l])=>{if((d.dict[k]||[]).length)o+=`<div class="c">${l}: <span class="zh">${d.dict[k].map(esc).join('; ')}</span></div>`});
  return o+'</div>'}
-function l2PrevAll(){const P=L2P,r=P.res;const okH=P.ws.filter(h=>r.by[h].data),badH=P.ws.filter(h=>!r.by[h].data),pend=okH.filter(h=>!P.done[h]),n=[...P.sel].filter(h=>!P.done[h]).length;
- let o=`<div class="l2bar"><span class="c">${okH.length} từ hợp lệ · đã chọn lưu <b>${n}</b></span><button class="btn ghost sm" type="button" data-l2="all">Chọn tất cả</button><button class="btn ghost sm" type="button" data-l2="none">Bỏ chọn tất cả</button><button class="btn sm" type="button" data-l2="save" ${n?'':'disabled'}>Lưu ${n} từ đã chọn</button></div>`;
- if(P.msg)o+=`<p class="c" style="text-align:left;margin:4px 0">${esc(P.msg)}</p>`;
+function l2PrevAll(){const P=L2P,r=P.res;const okH=P.ws.filter(h=>r.by[h].data),badH=P.ws.filter(h=>!r.by[h].data),n=[...P.sel].filter(h=>!P.done[h]).length;
+ let o=`<div class="l2bar"><span class="c">${okH.length} từ hợp lệ · đã chọn lưu <b>${n}</b></span><button class="btn ghost sm" type="button" data-l2="all">Chọn tất cả</button><button class="btn ghost sm" type="button" data-l2="none">Bỏ chọn tất cả</button></div>`;
  if(badH.length||P.gen&&P.gen.length)o+='<div class="l2bad"><b>Không đọc được, sẽ không được lưu:</b>'+l2ErrList((P.gen||[]).concat(badH.flatMap(h=>r.by[h].errs.map(e=>Object.assign({h},e)))))+'</div>';
  okH.forEach(h=>{o+=l2PrevHTML(h,r.by[h])});
  return o+'<div class="bar"><button class="btn ghost sm" type="button" data-l2="s2">Quay lại dán lại</button></div>'}
@@ -6833,7 +6868,7 @@ $('#l2m').addEventListener('click',async e=>{const b=e.target.closest('[data-l2]
   P.sel=new Set();P.msg=n?'Đã lưu '+n+' từ. Từ không chọn không bị thay đổi. Có thể "Hoàn tác" từng từ.':'Không có từ nào được lưu.';l2Pop();l2AfterSave()}});
 $('#l2m').addEventListener('change',e=>{const c=e.target.closest('[data-l2w]');if(!c||!L2P)return;if(c.checked)L2P.sel.add(c.dataset.l2w);else L2P.sel.delete(c.dataset.l2w);l2Pop()});
 $('#l2m').addEventListener('input',e=>{if(e.target.id==='l2tsv'&&L2P)L2P.tsv=e.target.value});
-function l2AfterSave(){try{vlist()}catch(e){}if(!$('#l2d').hidden){vDetail(L2D);l2dBtns()}l2Render()}
+function l2AfterSave(){try{vlist()}catch(e){}if(L2D&&(!$('#l2d').hidden||!$('#l2side').hidden)){vDetail(L2D);l2dBtns()}l2Render()}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#l2m').hidden)l2Close();else if(!$('#l2d').hidden)l2dClose()}});
 
 $('#gptcp').onclick=gptCopy;$('#gptgo').onclick=()=>gptAnalyze();
