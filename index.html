@@ -7093,7 +7093,8 @@ window.addEventListener('popstate',()=>{if(!$('#vadd').hidden)awBack()});
 /* Dữ liệu người dùng nhập hoặc đã thay đổi so với gốc: dùng ở mọi danh sách và chi tiết */
 function userTouched(h){return !!((CW.ov&&CW.ov[h]&&Object.keys(CW.ov[h]).length)||CW.words[h])}
 const UTAG='<span class="tier t-int">Người dùng bổ sung</span>';
-function ovRows(h){const ov=(CW.ov||{})[h]||{};const ks=Object.keys(ov).filter(k=>OV_LBL[k]&&String(ov[k]).trim());
+function ovRows(h){return ''; /* đã bỏ khối "Người dùng bổ sung" lặp lại trường; dữ liệu CW.ov vẫn giữ nguyên, lịch sử xem ở popup từng nhóm */
+ const ov=(CW.ov||{})[h]||{};const ks=Object.keys(ov).filter(k=>OV_LBL[k]&&String(ov[k]).trim());
  return ks.length?`<div class="vdr col ovr"><span class="k">Người dùng bổ sung</span>${ks.map(k=>`<div class="ovi"><span>${OV_LBL[k]}: ${esc(ov[k])}${lkAI(h,k)}</span><button class="btn ghost sm" type="button" data-rfld="${k}" data-rh="${esc(h)}">Khôi phục dữ liệu gốc</button></div>`).join('')}</div>`:''}
 /* ===== Chi tiết từ vựng kiểu từ điển: Chữ Hán → Từ loại → Nghĩa → Ví dụ; Lượng từ riêng =====
    Một bộ hiển thị dùng chung cho mọi từ (HSK, tự thêm, kho chủ đề, Sổ từ).
@@ -7338,7 +7339,8 @@ async function aiAuto(h,force){
  try{const a=await aiSenseFill(h);if(a.err){AIA.err[h]=a.err}else{aiRepaint(h);const b=await aiExFill(h);if(b.err)AIA.err[h]=b.err}}
  catch(e){AIA.err[h]='AI gặp lỗi.'}
  AIA.busy[h]=0;aiRepaint(h)}
-function dvAiBar(U){const h=U.hw;if(!U.frameSenses.length&&!(window.CW&&CW.sv&&CW.sv[h]))return '';
+function dvAiBar(U){return ''; /* đã bỏ khối hiển thị dư: Chạy lại AI diễn giải / Xóa nội dung / Tự động / thông báo lỗi AI. Dữ liệu CW.sv vẫn giữ nguyên. */
+ const h=U.hw;if(!U.frameSenses.length&&!(window.CW&&CW.sv&&CW.sv[h]))return '';
  const st=AIA.busy[h]?'<span class="c">AI đang diễn giải nghĩa Việt và dịch ví dụ (chưa xác minh)…</span>':AIA.err[h]?'<span class="c">AI chưa chạy được: '+esc(AIA.err[h])+' Dữ liệu từ nguồn vẫn hiển thị bình thường.</span>':'';
  return `<div class="dvact" style="margin:8px 0;align-items:center;gap:8px;flex-wrap:wrap"><button class="btn ghost" type="button" data-aisv="${esc(h)}" ${AIA.busy[h]?'disabled':''} title="Dùng Ollama trên máy bạn; kết quả có nhãn AI, chưa xác minh, lưu riêng và không ghi đè dữ liệu nguồn">${AIA.busy[h]?'AI đang chạy…':'Chạy lại AI diễn giải'}</button>${(CW.sv&&CW.sv[h])||(CW.xv&&U.G.some(g=>g.s.some(s=>(s.ex||[]).some(x=>CW.xv[x.zh]))))?`<button class="btn ghost" type="button" data-aisvx="${esc(h)}">Xóa nội dung do AI diễn giải</button>`:''}<label class="c" style="display:flex;gap:4px;align-items:center;white-space:nowrap"><input type="checkbox" data-aiauto ${aiAutoOn()?'checked':''}> Tự động khi tra từ</label>${st}</div>`}
 document.addEventListener('click',e=>{
