@@ -6443,8 +6443,7 @@ const GPT_FIELDS=[
  {id:'pos',path:'pos',label:'Từ loại',type:'string',guide:'Từ loại tiếng Việt, ví dụ: danh từ, động từ, tính từ.'},
  {id:'vi',path:'vi',label:'Nghĩa tiếng Việt',type:'string',req:1,guide:'Nghĩa tiếng Việt ngắn; giữ mọi nghĩa, ngăn cách bằng "; ".'},
  {id:'ex',path:'ex',label:'Câu ví dụ',type:'examples',guide:'Tối đa 2 câu, mỗi câu có đúng từ, kèm pinyin và bản dịch tiếng Việt.'},
- {id:'topic',path:'topic',label:'Chủ đề',type:'enum',values:TOPIC_AI,guide:'Chọn đúng một chủ đề trong danh sách; để "" nếu không chắc.'},
- {id:'note',path:'note',label:'Ghi chú',type:'string',guide:'Ghi chú ngắn về cách dùng; để "" nếu không cần.'},
+  {id:'note',path:'note',label:'Ghi chú',type:'string',guide:'Ghi chú ngắn về cách dùng; để "" nếu không cần.'},
  {id:'senses',path:'senses',label:'Nghĩa và ví dụ theo từng nghĩa (sense id)',type:'senses',guide:'Mỗi phần tử gắn với MỘT nghĩa bằng "id" lấy nguyên văn từ danh sách nghĩa của từ; chỉ điền "vi" (nghĩa tiếng Việt) và "ex" (ví dụ riêng của nghĩa đó). Không tạo id mới, không ghép theo thứ tự.'},
  {id:'dict',path:'dict',label:'Chi tiết theo từ loại',type:'dict',guide:'Nghĩa nhóm theo từ loại (t là mã trong POS_CODES), mỗi nghĩa có vi, expl và ví dụ; để {} nếu không chắc.'}
 ];
@@ -6683,8 +6682,8 @@ $('#vdet').addEventListener('input',e=>{const j=e.target.closest('[data-lkjson]'
    Dùng lại: dictClean (kiểm tra/chuẩn hoá dict), CW.words.dict (hiển thị sẵn có), CW.ov + lkMark (nhãn nguồn từng trường),
    cwLoad/cwSave. Dữ liệu từ điển gốc không bị sửa. Thay thế toàn bộ luôn có ảnh chụp (CW.l2bk) để khôi phục. */
 const L2_SRC='ChatGPT (TSV) · AI tạo, chưa xác minh';
-const L2_WF=[['p','Pinyin có dấu thanh của cả từ, không dùng số thanh',1],['trad','Dạng phồn thể của từ; null nếu giống giản thể'],['han_viet','Âm Hán Việt của từ, VIẾT HOA TOÀN BỘ và có đủ dấu tiếng Việt (ví dụ 智商 → TRÍ THƯƠNG, 挪 → NA, 假模假式 → GIẢ MÔ GIẢ THỨC); không viết thường, không dùng pinyin hoặc chữ Hán thay cho Hán Việt; null nếu không chắc'],['topic','Đúng một chủ đề trong danh sách chủ đề hợp lệ bên dưới; null nếu không có chủ đề phù hợp'],['note','Ghi chú ngắn về cách dùng; null nếu không cần'],['syn','Từ đồng nghĩa, cách nhau "; "; null nếu không có'],['ant','Từ trái nghĩa, cách nhau "; "; null nếu không có'],['col','Cụm từ hay đi cùng, cách nhau "; "; null nếu không có'],['rel','Từ liên quan, cách nhau "; "; null nếu không có']];
-const L2_SF=[['vi','Nghĩa tiếng Việt ngắn của nghĩa này',1],['py','Pinyin/cách đọc của riêng nghĩa này (null nếu giống pinyin của cả từ)'],['zhdef','Định nghĩa tiếng Trung ngắn'],['en','Nghĩa tiếng Anh ngắn'],['expl','Giải thích tiếng Việt'],['nuance','Sắc thái, ngữ cảnh dùng'],['diff','Phân biệt với từ gần nghĩa']];
+const L2_WF=[['p','Pinyin có dấu thanh của cả từ, không dùng số thanh',1],['trad','Dạng phồn thể của từ; null nếu giống giản thể'],['han_viet','Âm Hán Việt của từ, VIẾT HOA TOÀN BỘ và có đủ dấu tiếng Việt (ví dụ 智商 → TRÍ THƯƠNG, 挪 → NA, 假模假式 → GIẢ MÔ GIẢ THỨC); không viết thường, không dùng pinyin hoặc chữ Hán thay cho Hán Việt; null nếu không chắc'],['note','Ghi chú ngắn về cách dùng; null nếu không cần'],['syn','Từ đồng nghĩa, cách nhau "; "; null nếu không có'],['ant','Từ trái nghĩa, cách nhau "; "; null nếu không có'],['col','Cụm từ hay đi cùng, cách nhau "; "; null nếu không có'],['rel','Từ liên quan, cách nhau "; "; null nếu không có']];
+const L2_SF=[['vi','Nghĩa tiếng Việt ngắn của nghĩa này',1],['py','Pinyin/cách đọc của riêng nghĩa này (null nếu giống pinyin của cả từ)'],['zhdef','Định nghĩa tiếng Trung ngắn'],['en','Nghĩa tiếng Anh ngắn'],['diff','Phân biệt với từ gần nghĩa']];
 const L2_CF=[['zh','Lượng từ (chữ Hán)',1],['py','Pinyin của lượng từ'],['vi','Nghĩa của lượng từ'],['nouns','Danh từ thường đi kèm']];
 const L2_UF=[['title','Tiêu đề cách dùng hoặc điểm ngữ pháp',1],['expl','Giải thích'],['k','CHỈ được là đúng một trong hai giá trị: usage (cấu trúc và cách dùng từ) hoặc grammar (điểm ngữ pháp). Không ghi nội dung khác vào k; nội dung cụ thể để ở title, expl']];
 const L2_WK=L2_WF.map(x=>x[0]),L2_SK=L2_SF.map(x=>x[0]),L2_CK=L2_CF.map(x=>x[0]),L2_UK=L2_UF.map(x=>x[0]);
@@ -6704,7 +6703,6 @@ Giữ nguyên schema_version "${ver}" ở dòng tiêu đề của mọi từ. C�
 CÁC LOẠI DÒNG (mã là định danh do bạn đặt, duy nhất trong từng từ):
 1) word${T}-${T}<trường>${T}<giá trị> — thông tin đầu từ. Trường:
 ${rl(L2_WF)}
-   Danh sách chủ đề hợp lệ cho "topic" (chỉ chọn đúng nguyên văn một mục, hoặc null): ${TOPIC_AI.join(' | ')}
 2) pos${T}P1${T}t${T}<mã từ loại> — khai báo từ loại, mỗi từ loại một mã P1, P2… Mã hợp lệ: ${POS_CODES.join(' | ')}
 3) sense${T}S1${T}pos${T}P1 — khai báo một nghĩa và từ loại chứa nó. Sau đó mô tả nghĩa bằng sense${T}S1${T}<trường>${T}<giá trị>, trường:
 ${rl(L2_SF)}
@@ -6723,12 +6721,11 @@ QUY TẮC DỮ LIỆU (BẮT BUỘC):
 - Ví dụ thuộc đúng nghĩa cùng mã. Không dùng ví dụ của nghĩa này cho nghĩa khác.
 - Trường nghĩa tiếng Việt và pinyin không chứa chữ Hán.
 - Mã S, P, C, U do bạn đặt theo đúng mẫu (S1, P1, C1, U1). Không tạo ID dạng khác.
-- Trước khi trả kết quả, tự kiểm tra: (1) mỗi dòng có đúng 4 cột; (2) mỗi mã được khai báo trước khi dùng; (3) mỗi nghĩa có pos và vi; (4) mỗi ví dụ có đủ zh, py, vi; (5) topic nằm trong danh sách hoặc null; (6) k chỉ là usage hoặc grammar. Nếu một mục không đạt, sửa hoặc bỏ mục đó trước khi xuất.
+- Trước khi trả kết quả, tự kiểm tra: (1) mỗi dòng có đúng 4 cột; (2) mỗi mã được khai báo trước khi dùng; (3) mỗi nghĩa có pos và vi; (4) mỗi ví dụ có đủ zh, py, vi; (5) k chỉ là usage hoặc grammar. Nếu một mục không đạt, sửa hoặc bỏ mục đó trước khi xuất.
 
 VÍ DỤ CẤU TRÚC (chỉ minh họa, không sao chép nội dung):
 #hanzi-ai-tsv${T}${ver}${T}好
 word${T}-${T}p${T}hǎo
-word${T}-${T}topic${T}null
 pos${T}P1${T}t${T}形容词
 sense${T}S1${T}pos${T}P1
 sense${T}S1${T}vi${T}tốt; hay
@@ -6832,7 +6829,7 @@ function l2Undo(h){CW=cwLoad();const L=(CW.l2bk||{})[h];if(!L||!L.length)return 
 const l2HasBk=h=>!!((CW.l2bk||{})[h]||[]).length;
 /* ===== L2-C/D: quản lý theo nhóm thông tin, lịch sử riêng, popup chỉnh sửa ===== */
 const L2G={meta:'Phiên âm và ghi chú',pos:'Từ loại, nghĩa và ví dụ',cls:'Lượng từ',use:'Cách dùng',rel:'Từ liên quan'};
-const L2G_META=['p','han_viet','topic','note'],L2G_REL=['trad','syn','ant','col','rel'],L2G_MAPS=['uv','sx','exo','sv'];
+const L2G_META=['p','han_viet','note'],L2G_REL=['trad','syn','ant','col','rel'],L2G_MAPS=['uv','sx','exo','sv'];
 const l2gClone=x=>x===undefined?undefined:JSON.parse(JSON.stringify(x));
 function l2gPosIds(h){const o=new Set(),d=(CW.words[h]||{}).dict||{};(d.pos||[]).forEach(p=>{o.add(p.id);p.s.forEach(s=>{o.add(s.id);(s.ex||[]).forEach(e=>o.add(e.id))})});return o}
 function l2gSnap(h,g){CW=cwLoad();const rec=CW.words[h]||null,d=(rec&&rec.dict)||{};
@@ -6872,7 +6869,7 @@ function l2geNode(sch,item,path,depth){let o=`<div class="l2gn l2gd${depth}">`;
  if(sch.kids){const arr=item[sch.kids.key]||[];arr.forEach((it,i)=>{o+=l2geNode(sch.kids,it,path+'.'+sch.kids.key+'.'+i,depth+1).replace('<div class="l2gn',`<div data-del="${path}.${sch.kids.key}.${i}" hidden></div><div class="l2gn`)});o+=`<button type="button" class="btn sm" data-add="${path}.${sch.kids.key}">+ Thêm ${esc(sch.kids.label.toLowerCase())}</button>`}
  return o+`<button type="button" class="btn sm l2gdel" data-rm="${path}">Xóa ${esc(sch.label.toLowerCase())} này</button></div>`}
 function l2geBody(){const {g,M}=L2GE;let o='';
- if(g==='meta'){[['p','Pinyin'],['han_viet','Hán Việt (VIẾT HOA)'],['topic','Chủ đề'],['note','Ghi chú']].forEach(([k,l])=>o+=`<label class="l2gl">${l}<input type="text" data-path="${k}" value="${esc(M[k]||'')}"></label>`)}
+ if(g==='meta'){[['p','Pinyin'],['han_viet','Hán Việt (VIẾT HOA)'],['note','Ghi chú']].forEach(([k,l])=>o+=`<label class="l2gl">${l}<input type="text" data-path="${k}" value="${esc(M[k]||'')}"></label>`)}
  else if(g==='rel'){[['trad','Phồn thể'],['syn','Đồng nghĩa (cách nhau bằng ;)'],['ant','Trái nghĩa'],['col','Kết hợp thường gặp'],['rel','Từ liên quan']].forEach(([k,l])=>{const v=Array.isArray(M[k])?M[k].join('; '):(M[k]||'');o+=`<label class="l2gl">${l}<input type="text" data-path="${k}" value="${esc(v)}"></label>`})}
  else{M.forEach((it,i)=>{o+=l2geNode(L2SCH[g],it,String(i),0)});o+=`<button type="button" class="btn sm" data-add="">+ Thêm ${esc(L2SCH[g].label.toLowerCase())}</button>`}
  return o}
@@ -7130,7 +7127,7 @@ function dvEx(L,c){const out=(L||[]).filter(e=>e&&e.zh).map(e=>{
  return out?`<div class="dvxs">${out}</div>`:''}
 function dvSense(s,j,c){
  const line=(k,v,z)=>v?`<div class="dvsl"><span class="dvk">${k}</span> <span${z?' class="zh"':''}>${esc(v)}</span></div>`:'';
- return `<li class="dvs"><span class="dvn">${j+1}</span><div class="dvsb"><div class="dvvi">${esc(s.vi||'Chưa có nghĩa tiếng Việt')}${s.unsure?' <span class="tier t-unk">AI chưa chắc chắn</span>':''}</div>${line('Pinyin của nghĩa:',s.py)}${line('Định nghĩa tiếng Trung:',s.zhdef,1)}${line('Tiếng Anh:',s.en)}${line('Giải thích:',s.expl)}${line('Sắc thái, ngữ cảnh:',s.nuance)}${line('Phân biệt:',s.diff)}${dvEx(s.ex,c)}</div></li>`}
+ return `<li class="dvs"><span class="dvn">${j+1}</span><div class="dvsb"><div class="dvvi">${esc(s.vi||'Chưa có nghĩa tiếng Việt')}${s.unsure?' <span class="tier t-unk">AI chưa chắc chắn</span>':''}</div>${line('Pinyin của nghĩa:',s.py)}${line('Định nghĩa tiếng Trung:',s.zhdef,1)}${line('Tiếng Anh:',s.en)}${''}${''}${line('Phân biệt:',s.diff)}${dvEx(s.ex,c)}</div></li>`}
 function dvGroup(g,c){
  const n=g.s.length;
  return `<details class="dvg" open><summary><span class="dvgt">${esc(g.label)}</span>${g.zh?`<span class="dvgz zh">${esc(g.zh)}</span>`:''}<span class="dvgc">${n} nghĩa</span>${g.note?`<span class="dvgn">${esc(g.note)}</span>`:''}</summary><div class="dvgb">${n?`<ol class="dvsl2">${g.s.map((s,j)=>dvSense(s,j,c)).join('')}</ol>`:''}${g.en&&g.en.length?`<div class="dvsl"><span class="dvk">Nghĩa tiếng Anh:</span> ${esc(g.en.join('; '))}</div>`:''}${g.exs&&g.exs.length?`<div class="dvsl"><span class="dvk">Ví dụ chung của từ:</span></div>${dvEx(g.exs,c)}`:''}</div></details>`}
@@ -7420,7 +7417,7 @@ function dvSense2(s,j,c){
  const empty=!s.vi&&!s.zhdef&&!s.en&&!s.mem?`<div class="dvvi">Chưa có nghĩa tiếng Việt ${chip}</div>`:enHead?`<div class="dvvi">${esc(s.en)} ${dvChip(s.enSrc||s.src,s.ref)}</div>`:'';
  const en=s.en&&!enHead?`<div class="dvsl"><span class="dvk">Tiếng Anh:</span> <span>${esc(s.en)}</span> ${dvChip(s.enSrc||s.src,s.ref)}</div>`:'';
  const tags=(s.tags||[]).length?`<div class="dvsl"><span class="dvk">Nhãn trong nguồn:</span> ${s.tags.map(x=>`<span class="st">${esc(x)}</span>`).join(' ')}</div>`:'';
- return `<li class="dvs"><span class="dvn">${j+1}</span><div class="dvsb">${head}${empty}${s.vi?line('Pinyin của nghĩa:',s.py):''}${zh}${line('Cùng nhóm nghĩa (synset):',s.mem,1)}${line('Cách đọc trong nguồn:',s.rd)}${line('Mục Wiktionary viết là:',s.trad,1)}${tags}${en}${line('Giải thích:',s.expl)}${line('Sắc thái, ngữ cảnh:',s.nuance)}${line('Phân biệt:',s.diff)}${line('Cách viết khác của:',s.alt,1)}${line('Dạng của:',s.form,1)}${line('Lượng từ (Wiktionary):',s.cl,1)}${dvEx(s.ex,c)}${(s.exOld||[]).length?`<details class="dvsrc"><summary>Trích dẫn cổ văn từ Wiktionary (${s.exOld.length})</summary>${dvEx(s.exOld,c)}</details>`:''}</div></li>`}
+ return `<li class="dvs"><span class="dvn">${j+1}</span><div class="dvsb">${head}${empty}${s.vi?line('Pinyin của nghĩa:',s.py):''}${zh}${line('Cùng nhóm nghĩa (synset):',s.mem,1)}${line('Cách đọc trong nguồn:',s.rd)}${line('Mục Wiktionary viết là:',s.trad,1)}${tags}${en}${''}${''}${line('Phân biệt:',s.diff)}${line('Cách viết khác của:',s.alt,1)}${line('Dạng của:',s.form,1)}${line('Lượng từ (Wiktionary):',s.cl,1)}${dvEx(s.ex,c)}${(s.exOld||[]).length?`<details class="dvsrc"><summary>Trích dẫn cổ văn từ Wiktionary (${s.exOld.length})</summary>${dvEx(s.exOld,c)}</details>`:''}</div></li>`}
 const dvMore=(L,n,fn,lab)=>L.length>n?L.slice(0,n).map(fn).join('')+`<details class="dvsrc"><summary>Xem thêm ${L.length-n} ${lab}</summary>${L.slice(n).map(fn).join('')}</details>`:L.map(fn).join('');
 function dvGroups2(U,c){
  return U.G.map(g=>{
@@ -7616,7 +7613,7 @@ function vDetail(h){const own=CW.words[h]||(CW.ov&&CW.ov[h])||(!hskRow(h)&&!vInd
 /* --- hiển thị chi tiết từ điển --- */
 function dExHTML(L){return (L||[]).map(e=>`<div class="vex"><div class="zh">${esc(e.zh)} ${e.src?`<span class="tier t-int">${esc(e.src)}</span> `:''}${e.unsure?'<span class="tier t-unk">AI chưa chắc chắn</span> ':''}<button class="ic sm" data-s="${esc(e.zh)}" aria-label="Nghe câu ví dụ" title="Nghe">🔊</button></div>${e.py?`<div class="p">${esc(e.py)}${e.pa?' <span class="tier t-unk">Tự ghép, cần kiểm tra</span>':''}</div>`:''}${e.vi?`<div>${esc(e.vi)}</div>`:''}</div>`).join('')}
 function dictDetailHTML(c){const D=c.dict;if(!D)return '';let n=0,o='';const rn=()=>(RNUM[n++]||String(n))+'.';
- (D.pos||[]).forEach(p=>{o+=`<section class="dsec"><h3 class="dh3"><span class="dn">${rn()}</span> ${esc((POSV[p.t]||'Khác').toUpperCase())} <small>(${esc(p.t)})</small> <span class="dcnt">${(p.s||[]).length} nghĩa</span></h3>${(p.s||[]).map((s,j)=>`<div class="dsn"><div class="dsv"><b>Nghĩa ${j+1}:</b> ${esc(s.vi)}${s.unsure?' <span class="tier t-unk">AI chưa chắc chắn</span>':''}</div>${s.zhdef?`<div class="dsx"><span class="k2">Định nghĩa tiếng Trung:</span> <span class="zh">${esc(s.zhdef)}</span></div>`:''}${s.en?`<div class="dsx"><span class="k2">Nghĩa tiếng Anh:</span> ${esc(s.en)}</div>`:''}${s.expl?`<div class="dsx">${esc(s.expl)}</div>`:''}${s.nuance?`<div class="dsx"><span class="k2">Sắc thái, ngữ cảnh:</span> ${esc(s.nuance)}</div>`:''}${s.diff?`<div class="dsx"><span class="k2">Phân biệt:</span> ${esc(s.diff)}</div>`:''}${dExHTML(s.ex)}</div>`).join('')}</section>`});
+ (D.pos||[]).forEach(p=>{o+=`<section class="dsec"><h3 class="dh3"><span class="dn">${rn()}</span> ${esc((POSV[p.t]||'Khác').toUpperCase())} <small>(${esc(p.t)})</small> <span class="dcnt">${(p.s||[]).length} nghĩa</span></h3>${(p.s||[]).map((s,j)=>`<div class="dsn"><div class="dsv"><b>Nghĩa ${j+1}:</b> ${esc(s.vi)}${s.unsure?' <span class="tier t-unk">AI chưa chắc chắn</span>':''}</div>${s.zhdef?`<div class="dsx"><span class="k2">Định nghĩa tiếng Trung:</span> <span class="zh">${esc(s.zhdef)}</span></div>`:''}${s.en?`<div class="dsx"><span class="k2">Nghĩa tiếng Anh:</span> ${esc(s.en)}</div>`:''}${s.diff?`<div class="dsx"><span class="k2">Phân biệt:</span> ${esc(s.diff)}</div>`:''}${dExHTML(s.ex)}</div>`).join('')}</section>`});
  if((D.cls||[]).length)o+=`<section class="dsec"><h3 class="dh3"><span class="dn">${rn()}</span> LƯỢNG TỪ <small>(量词)</small></h3>${D.cls.map(x=>`<div class="dsn"><div class="dsv"><b class="zh">${esc(x.zh)}</b>${x.py?' <span class="dpy">'+esc(x.py)+'</span>':''}${x.vi?' – '+esc(x.vi):''}</div>${x.nouns?`<div class="dsx"><span class="k2">Thường đi với:</span> <span class="zh">${esc(x.nouns)}</span></div>`:''}${dExHTML(x.ex)}</div>`).join('')}</section>`;
  if((D.use||[]).length)o+=`<section class="dsec"><h3 class="dh3"><span class="dn">${rn()}</span> CÁCH DÙNG <small>(用法)</small> VÀ CẤU TRÚC NGỮ PHÁP</h3>${D.use.map(u=>`<div class="dsn"><div class="dsv">${u.k==='grammar'?'<span class="st st-lv">Cấu trúc</span> ':''}${u.title?`<b class="zh">${esc(u.title)}</b>`:''}</div>${u.expl?`<div class="dsx">${esc(u.expl)}</div>`:''}${dExHTML(u.ex)}</div>`).join('')}</section>`;
  const ch=(lab,L)=>(L||[]).length?`<div class="vdr"><span class="k">${lab}</span><span class="dchips">${L.map(x=>`<span>${esc(x)}</span>`).join('')}</span></div>`:'';
