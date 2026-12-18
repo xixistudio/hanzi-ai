@@ -4133,6 +4133,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
 #gsCard .row>*{min-width:0}
 @media(max-width:640px){#gsCard .row{display:flex;flex-direction:column;align-items:stretch}}
 
+#gsCard .gsr .btn{white-space:nowrap}
 #gsCard .gsr{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid rgba(0,0,0,.08)}
 #gsCard .gsnew{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 #gsCard .gsnew input{flex:1 1 200px}
@@ -4189,6 +4190,77 @@ body>.topbar::after{order:5!important;min-height:170px}}
 :root[data-theme=dark] #g2Card .g2fb.bad{background:#5b2521;border-color:#9b4a40;color:#f8d7d3}
 #g2Card .vh2{white-space:nowrap}
 @media(max-width:640px){#g2Card .g2opts{grid-template-columns:repeat(2,1fr)}}
+</style>
+<style id="gsKawaii">
+#gsCard{background:linear-gradient(180deg,#FFF9F2 0%,#F6F1FD 100%);border:1px solid #EAE2FA;border-radius:24px;box-shadow:0 6px 20px rgba(127,103,180,.14)}
+#gsCard .gsmk{background:#FFFDF8;border:2px dashed #D9CFFB;border-radius:20px;padding:14px;margin:10px 0;display:grid;gap:10px}
+#gsCard .gsmkh{display:flex;align-items:center;gap:10px}
+#gsCard .gsmkh img{width:64px;height:auto}
+#gsCard .gsmk textarea{width:100%;border-radius:14px;border:1px solid #D9CFFB;background:#fff;padding:10px;font:inherit}
+#gsCard .gsmk .bar .btn{border-radius:999px;background:#A994D8;color:#fff;box-shadow:0 3px 0 #7F67B4}
+#gsCard .gsc{border-radius:999px;padding:3px 10px;font-size:.82rem;border:1px solid transparent}
+#gsCard .gsc.s-ok{background:#E0F0E6;color:#1F7A45}
+#gsCard .gsc.s-learn{background:#F8DDE2;color:#8A3B52}
+#gsCard .gsc.s-new{background:#EAE2FA;color:#5B3FA8}
+#gsCard .gsc.s-err{background:#FBE3E3;color:#8A1F12}
+#gsPop{position:fixed;inset:0;background:rgba(40,30,70,.35);display:flex;align-items:center;justify-content:center;padding:14px;z-index:60}
+#gsPop[hidden]{display:none}
+#gsPop .gspsheet{background:#FFF9F2;border-radius:24px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:18px;box-shadow:0 10px 30px rgba(60,40,110,.25);display:grid;gap:10px}
+#gsPop .gsph{display:flex;align-items:center;gap:10px}
+#gsPop .gsph>div{flex:1}
+#gsPop .gsf{display:grid;gap:4px;font-size:.92rem}
+#gsPop .gsf input{border-radius:12px;border:1px solid #D9CFFB;padding:8px 10px;font:inherit;background:#fff}
+#gsPop .gspsum{display:flex;gap:6px;flex-wrap:wrap}
+#gsPop .gspl{list-style:none;padding:0;margin:0;display:grid;gap:6px;max-height:40vh;overflow:auto}
+#gsPop .gspi{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:center;background:#FFFDF8;border:1px solid #EAE2FA;border-radius:14px;padding:8px 10px}
+#gsPop .gspnote{font-size:.85rem;margin:0}
+#gsPop .bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+#gsPop .bar .btn{border-radius:999px}
+#gsPop .bar .btn.soft{background:#F8DDE2;color:#8A3B52;border:1px solid #F0C4CF}
+#gsPop .bar .btn:not(.soft){background:#A994D8;color:#fff;box-shadow:0 3px 0 #7F67B4}
+:root[data-theme=dark] #gsCard{background:linear-gradient(180deg,#2D2738,#241F33);border-color:#4A3D6B}
+:root[data-theme=dark] #gsCard .gsmk,:root[data-theme=dark] #gsPop .gspsheet,:root[data-theme=dark] #gsPop .gspi,:root[data-theme=dark] #gsPop .gsf input,:root[data-theme=dark] #gsCard .gsmk textarea{background:#2D2738;color:#ECE6F8;border-color:#4A3D6B}
+:root[data-theme=dark] #gsCard .gsc.s-ok{background:#1F4D37;color:#D7EFE0}
+:root[data-theme=dark] #gsCard .gsc.s-learn{background:#5B2D3F;color:#F8DDE2}
+:root[data-theme=dark] #gsCard .gsc.s-new{background:#3B2F66;color:#EAE2FA}
+@media(max-width:640px){#gsPop{padding:8px}#gsPop .gspsheet{padding:14px}}
+
+/* L1 preview (chế độ TSV riêng cho tạo bộ) */
+.l1prev{margin-top:14px;display:grid;gap:10px}
+.l1prev>b{font-size:14px}
+.l1pv{background:#fff;border:1px solid #d9cffb;border-radius:16px;padding:10px 12px}
+.l1h{display:flex;gap:8px;align-items:center;justify-content:flex-start}.l1h input{width:auto;margin:0}.l1h b{font-size:16px}
+.l1pv ul{margin:6px 0 0 4px;padding:0;list-style:none;font-size:13px;line-height:1.5}
+.l1pv li{padding-left:14px;position:relative}
+.l1pv li::before{content:"•";position:absolute;left:0}
+.l1pv li.add{color:#2f7a52}
+.l1pv li.keep{color:#6b6480}
+.l1pv li.bad{color:#b0423d}.l1pv li.manual{color:#9a5b00;font-weight:600}
+.l1pv li.manual::before{content:"⚠"}
+.l1pv li.bad::before{content:"✕"}
+.l1h .l1nc{font-size:12px;color:#8a84a0}
+[data-theme="dark"] .l1pv{background:#2D2738;border-color:#4a4160}
+
+/* Danh sách bộ: dùng lại thẻ lvc của tab Từ vựng (kho HSK) */
+#gsCard .gsl.gsTiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+#gsCard .gsTiles>.gsr{padding:0;border:0;background:none;display:block}
+#gsCard .gst{width:100%;min-height:118px;font:inherit;align-items:flex-start;justify-content:flex-start;gap:4px;margin:0}
+#gsCard .gst .lvn{font-size:17px;word-break:break-word;padding-right:20px}
+#gsCard .gst .lvt{font-size:13px;color:var(--k-purd);font-weight:700}
+#gsCard .gsd{display:block;font-size:12.5px;line-height:1.35;color:var(--k-ink);opacity:.82;word-break:break-word}
+#gsCard .gsgo{margin-top:auto;padding-top:6px;font-size:13px;font-weight:700;color:var(--k-purd)}
+
+/* Khung thông báo và khối phụ: nền trong suốt theo chủ đề tối */
+:root[data-theme=dark] #gsCard .gsimp,:root[data-theme=dark] #gsCard .gsp,:root[data-theme=dark] #gsCard .gsm{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #gsCard .gsimp,:root:not([data-theme=light]) #gsCard .gsp,:root:not([data-theme=light]) #gsCard .gsm{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);color:var(--ink)}}
+
+/* Dòng từ trong popup: lưới 3 cột, nghĩa rút gọn một dòng để không xuống dòng lộn xộn trên mobile */
+#gsPop .gspi{display:grid;grid-template-columns:auto minmax(0,1fr) auto;justify-content:stretch}
+#gsPop .gspi .c{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#gsPop .gspi .gsc{white-space:nowrap}
+
+/* Dòng thành viên: tự xuống dòng gọn trên màn hình hẹp */
+@media(max-width:640px){#gsCard .gsr{flex-wrap:wrap}#gsCard .gsr>div:first-child{flex:1 1 100%}#gsCard .gsr .btn{font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -6950,6 +7022,101 @@ function l2Apply(h,r){CW=cwLoad();const now=Date.now(),ver=l2Version(),c0=curInf
   if(rec.kind==='new'){rec.ex=e;rec.src.ex=L2_SRC}else{setOv(h,'ex0zh',e[0].zh);setOv(h,'ex0py',e[0].py);setOv(h,'ex0vi',e[0].vi);lkMark(h,'ex0zh',ver)}}
  rec.dict=d.dict;rec.src.dict=L2_SRC;rec.l2={t:now,v:ver};rec.updated=now;CW.words[h]=rec;lkMark(h,'dict',ver);
  VIX=null;cwSave();try{histCount()}catch(e){}return true}
+
+/* ===== L1 (tạo bộ sổ từ): TSV riêng. Chỉ bổ sung trường trống; đồng bộ trường phẳng với cấu trúc dict; không ghi đè ===== */
+const L1_LBL={p:'Pinyin',han_viet:'Hán Việt',topic:'Chủ đề',note:'Ghi chú',pos:'Từ loại',vi:'Nghĩa',ex:'Ví dụ'};
+const l1Has=v=>Array.isArray(v)?v.length>0:!!String(v==null?'':v).trim();
+const l1Clone=x=>JSON.parse(JSON.stringify(x));
+const l1Senses=D=>(D&&D.pos||[]).flatMap(p=>(p.s||[]).map(s=>({p,s})));
+/* Giá trị đầu tiên của cấu trúc: dùng để đồng bộ ngược sang trường phẳng khi trường phẳng đang trống */
+function l1Mirror(D){
+ const o={vi:'',ex:null,pos:'',p:''};
+ (D&&D.pos||[]).forEach(p=>{if(!o.pos&&p.t)o.pos=POSV[p.t]||p.t});
+ l1Senses(D).forEach(({s})=>{if(!o.vi&&l1Has(s.vi))o.vi=String(s.vi);
+  if(!o.ex)(s.ex||[]).forEach(e=>{if(!o.ex&&e&&e.zh)o.ex={zh:e.zh,py:e.py||'',vi:e.vi||''}})});
+ const R=(D&&D.readings)||[];if(R[0]&&l1Has(R[0].p))o.p=R[0].p;
+ return o}
+const l1AnyEx=D=>l1Senses(D).some(({s})=>(s.ex||[]).some(e=>e&&e.zh));
+/* Tính kế hoạch L1 một lần; trả về các dòng hiển thị và phần cần ghi. Không ghi gì vào dữ liệu ở bước này. */
+function l1Compute(h,r){
+ const d=(r&&r.data)||null,c=curInfo(h)||{},wasKho=!!c.inKho;
+ const out={h,isNew:!wasKho,rows:[],flat:{},ex:null,dict:null,bad:[]};
+ ((r&&r.errs)||[]).forEach(e=>out.bad.push((e.field?e.field+': ':'')+e.msg));
+ if(!d){if(!out.bad.length)out.bad.push('Không có dữ liệu hợp lệ');return out}
+ if(!wasKho){out.rows.push({t:'add',label:'Từ mới',text:'lưu đầy đủ theo TSV L2 (từ chưa có trong kho)'});return out}
+ const rec=CW.words[h]||{};
+ const cdict=(rec.dict&&(rec.dict.pos||[]).length)?rec.dict:null;
+ const dIn=(d.dict&&(d.dict.pos||[]).length)?d.dict:null;
+ let D=cdict?l1Clone(cdict):null, dChanged=false;
+ /* 1. Cấu trúc: nếu từ chưa có dict thì dùng dict từ TSV, và giữ nghĩa/ví dụ cũ vào trong cấu trúc */
+ if(!cdict&&dIn){
+  D=l1Clone(dIn);dChanged=true;
+  const n=D.pos.length,ns=D.pos.reduce((a,p)=>a+(p.s||[]).length,0);
+  out.rows.push({t:'add',label:'Cấu trúc đọc, từ loại, nghĩa',text:'thêm mới ('+n+' từ loại, '+ns+' nghĩa)'});
+  if(l1Has(c.vi)&&!l1Senses(D).some(({s})=>String(s.vi||'').trim()===String(c.vi).trim())){
+   const tgt=D.pos[0];const sn={id:'S'+cwUid(),vi:String(c.vi),zhdef:'',ex:[]};tgt.s=[sn].concat(tgt.s||[]);
+   out.rows.push({t:'add',label:'Nghĩa cũ',text:'giữ "'+c.vi+'" làm nghĩa 1 của cấu trúc (không bị thay bằng TSV)'})}
+  if(c.ex&&c.ex[0]&&c.ex[0].zh&&!l1AnyEx(D)){
+   const first=l1Senses(D)[0];first.s.ex=(first.s.ex||[]).concat([{id:'E'+cwUid(),zh:c.ex[0].zh,py:c.ex[0].py||'',vi:c.ex[0].vi||''}]);
+   out.rows.push({t:'add',label:'Ví dụ cũ',text:'giữ câu ví dụ hiện có trong cấu trúc, nghĩa 1'})}
+ }else if(cdict){
+  out.rows.push({t:'keep',label:'Cấu trúc đọc, từ loại, nghĩa',text:'giữ nguyên, không thay bằng TSV'});
+  /* Dict đã có nhưng chưa có ví dụ, trường phẳng có ví dụ: đưa vào nghĩa 1 để hiển thị được */
+  if(c.ex&&c.ex[0]&&c.ex[0].zh&&!l1AnyEx(D)){
+   const first=l1Senses(D)[0];if(first){first.s.ex=(first.s.ex||[]).concat([{id:'E'+cwUid(),zh:c.ex[0].zh,py:c.ex[0].py||'',vi:c.ex[0].vi||''}]);dChanged=true;
+    out.rows.push({t:'add',label:'Ví dụ cũ',text:'đưa vào cấu trúc (nghĩa 1) để hiển thị đồng bộ'})}}
+ }
+ /* 2. Trường phẳng: chỉ điền trường đang trống; trường đã có thì giữ nguyên */
+ const M=D?l1Mirror(D):{vi:'',ex:null,pos:'',p:''};
+ const tsv={p:d.p,han_viet:d.han_viet,topic:d.topic,note:d.note,pos:d.pos,vi:d.vi};
+ const mir={p:M.p,pos:M.pos,vi:M.vi};
+ for(const k of ['p','han_viet','topic','note','pos','vi']){
+  const cur=c[k]; const tv=tsv[k]; const mv=mir[k]||'';
+  if(l1Has(cur)){
+   if(l1Has(tv)&&String(tv).trim()!==String(cur).trim())out.rows.push({t:'keep',label:L1_LBL[k],text:'giữ nguyên — đang có: '+cur+' (TSV: '+tv+', không áp dụng)'});
+   else if(k==='vi'&&D&&!l1Senses(D).some(({s})=>String(s.vi||'').trim()===String(cur).trim()))out.rows.push({t:'manual',label:L1_LBL[k],text:'nghĩa phẳng "'+cur+'" không khớp nghĩa trong cấu trúc, giữ nguyên, cần xử lý thủ công'});
+   else out.rows.push({t:'keep',label:L1_LBL[k],text:String(String(tv||'').trim()===String(cur).trim()?'giữ nguyên — đã khớp: ':'giữ nguyên — đang có: ')+cur})}
+  else if(l1Has(mv)){/* cấu trúc đã có giá trị: đồng bộ phẳng theo cấu trúc, không dùng TSV */
+   out.flat[k]=mv;out.rows.push({t:'add',label:L1_LBL[k],text:'đồng bộ từ cấu trúc — '+mv});
+   if(l1Has(tv)&&String(tv).trim()!==String(mv).trim())out.rows.push({t:'keep',label:L1_LBL[k],text:'TSV "'+tv+'" khác cấu trúc, không áp dụng'})}
+  else if(l1Has(tv)){out.flat[k]=tv;out.rows.push({t:'add',label:L1_LBL[k],text:'sẽ bổ sung — '+tv});
+   if(k==='vi'&&D){const sn=l1Senses(D).find(({s})=>!l1Has(s.vi));if(sn){sn.s.vi=String(tv);dChanged=true;out.rows.push({t:'add',label:'Nghĩa',text:'bổ sung vào nghĩa trống của cấu trúc'})}}}
+ }
+ /* 3. Ví dụ phẳng */
+ let exInj=false;
+ if(!l1Has(c.ex&&c.ex[0]&&c.ex[0].zh)){
+  if(D&&!l1AnyEx(D)&&d.dict&&(d.dict.pos||[]).length){/* TSV có ví dụ nhưng dict hiện tại chưa có: đưa ví dụ TSV vào nghĩa 1 */
+   const fx=[];(d.dict.pos||[]).forEach(p=>p.s.forEach(s=>(s.ex||[]).forEach(e=>fx.push(e))));
+   if(fx.length){const first=l1Senses(D)[0];if(first){first.s.ex=(first.s.ex||[]).concat([{id:'E'+cwUid(),zh:fx[0].zh,py:fx[0].py||'',vi:fx[0].vi||''}]);dChanged=true;exInj=true}}}
+  const fm=D?l1Mirror(D).ex:null;
+  if(fm){out.ex=[{zh:fm.zh,py:fm.py,vi:fm.vi}];out.rows.push({t:'add',label:'Ví dụ',text:exInj?'sẽ bổ sung — '+fm.zh+' (đưa vào nghĩa 1 của cấu trúc)':'đồng bộ từ cấu trúc — '+fm.zh})}
+ }else if(D&&!l1AnyEx(D)){/* không làm gì, ví dụ phẳng vẫn hiển thị trong bản ghi */}
+ else if(D&&l1AnyEx(D)&&!l1Senses(D).some(({s})=>(s.ex||[]).some(e=>e&&e.zh===c.ex[0].zh))){out.rows.push({t:'manual',label:'Ví dụ',text:'ví dụ phẳng "'+c.ex[0].zh+'" không có trong cấu trúc, giữ nguyên, cần xử lý thủ công'})}
+ if(d.dict&&cdict&&dIn&&!out.rows.some(x=>x.label==='Cấu trúc đọc, từ loại, nghĩa'&&x.t==='add')){/* dict có sẵn, không đổi */}
+ if(dChanged)out.dict=D;
+ return out}
+function l1Plan(h,r){const C=l1Compute(h,r);return {add:C.rows.filter(x=>x.t==='add')}}
+function l1Apply(h,r){
+ if(!curInfo(h).inKho)return l2Apply(h,r);
+ const C=l1Compute(h,r);if(!C.rows.some(x=>x.t==='add'))return true;
+ CW=cwLoad();const now=Date.now(),ver=l2Version();
+ const snap={};L2_LAY.forEach(k=>{snap[k]=l2J((CW[k]||{})[h])});
+ CW.l2bk=CW.l2bk||{};(CW.l2bk[h]=CW.l2bk[h]||[]).push({t:now,snap,isNew:false,ver});CW.l2bk[h]=CW.l2bk[h].slice(-5);
+ const rec=Object.assign({},CW.words[h]);rec.src=Object.assign({},rec.src||{});
+ for(const k in C.flat){rec[k]=C.flat[k];rec.src[k]=L2_SRC}
+ if(C.ex){rec.ex=C.ex;rec.src.ex=L2_SRC}
+ if(C.dict){rec.dict=C.dict;rec.src.dict=L2_SRC}
+ rec.l1={t:now,v:ver};rec.updated=now;CW.words[h]=rec;VIX=null;cwSave();try{histCount()}catch(e){}return true}
+function l1PrevAll(){const P=L2P;
+ const rows=P.ws.map(h=>{const r=P.res.by[h];if(!r)return '';const C=l1Compute(h,r),on=P.sel.has(h);
+  const cls={add:'add',keep:'keep',manual:'manual'};
+  let body=C.isNew?'<li class="add">Từ mới: lưu đầy đủ theo TSV L2.</li>':'';
+  body+=C.rows.filter(x=>!C.isNew).map(x=>`<li class="${cls[x.t]||'keep'}"><b>${esc(x.label)}:</b> ${esc(x.text)}</li>`).join('');
+  body+=C.bad.map(m=>`<li class="bad">Không áp dụng: ${esc(m)}</li>`).join('');
+  if(!body)body='<li class="keep">Không có trường nào thay đổi.</li>';
+  const hasAdd=C.rows.some(x=>x.t==='add');
+  return `<div class="l1pv"><div class="l1h"><input type="checkbox" data-l2w="${esc(h)}" ${on?'checked':''} ${hasAdd||C.isNew?'':'disabled'} aria-label="Chọn ${esc(h)}"><b class="zh">${esc(h)}</b>${hasAdd||C.isNew?'':'<small class="l1nc">không có thay đổi, chỉ liên kết</small>'}</div><ul>${body}</ul></div>`}).join('');
+ return `<div class="l1prev"><b>Xem trước (chế độ L1: chỉ bổ sung trường trống, đồng bộ phẳng ↔ cấu trúc, không ghi đè)</b>${rows}</div>`}
 function l2Undo(h){CW=cwLoad();const L=(CW.l2bk||{})[h];if(!L||!L.length)return false;const b=L.pop();
  L2_LAY.forEach(k=>{if(b.snap[k]==null){if(CW[k]){delete CW[k][h]}}else{CW[k]=CW[k]||{};CW[k][h]=b.snap[k]}});
  if(!L.length){delete CW.l2bk[h];if(!Object.keys(CW.l2bk).length)delete CW.l2bk}
@@ -7083,8 +7250,8 @@ $('#l2sun').onclick=()=>{if(!L2D||!confirm('Khôi phục toàn bộ dữ liệu 
 $('#l2dun').onclick=()=>{if(!L2D||!confirm('Khôi phục toàn bộ dữ liệu của từ này về trước lần làm mới gần nhất?'))return;l2Undo(L2D);vDetail(L2D);l2dBtns();l2Render()};
 /* --- popup ChatGPT 3 bước --- */
 let L2P=null;
-function l2Open(ws){ws=[...new Set(ws.filter(Boolean))];if(!ws.length)return;L2P={ws,step:1,tsv:'',res:null,sel:new Set(),done:{},msg:'',prompt:l2Prompt(ws),ed:{},eds:new Set(),open:{},kept:0,lost:[]};$('#l2m').hidden=false;l2Pop()}
-function l2Close(){$('#l2m').hidden=true;L2P=null;if(L2D&&(!$('#l2d').hidden||!$('#l2side').hidden)){vDetail(L2D);l2dBtns()}else if(!$('#l2list').hidden)l2Render();else vrefresh()}
+function l2Open(ws,o){ws=[...new Set(ws.filter(Boolean))];if(!ws.length)return;L2P={ws,l1:!!(o&&o.l1),step:1,tsv:'',res:null,sel:new Set(),done:{},msg:'',prompt:l2Prompt(ws),ed:{},eds:new Set(),open:{},kept:0,lost:[]};$('#l2m').hidden=false;l2Pop()}
+function l2Close(){if(window.gsPopResume)setTimeout(window.gsPopResume,0);$('#l2m').hidden=true;L2P=null;if(L2D&&(!$('#l2d').hidden||!$('#l2side').hidden)){vDetail(L2D);l2dBtns()}else if(!$('#l2list').hidden)l2Render();else vrefresh()}
 function l2Steps(s){const L=['Sao chép prompt','Dán kết quả TSV','Xem trước và lưu'];return '<div class="l2steps">'+L.map((t,i)=>{const n=i+1,c=n===s?'on':n<s?'ok':'';return `<div class="l2sp ${c}"><span class="l2num">${n<s?'✓':n}</span><b>${t}</b></div>`}).join('<span class="l2arr" aria-hidden="true">→</span>')+'</div>'}
 function l2ErrList(items){return items.length?'<ul class="l2err">'+items.map(x=>`<li>${x.h?'<b class="zh">'+esc(x.h)+'</b> · ':''}${x.line?'dòng '+x.line+' · ':''}${x.field?'trường <b>'+esc(x.field)+'</b> · ':''}${esc(x.msg)}</li>`).join('')+'</ul>':''}
 function l2Pop(){const P=L2P;if(!P)return;const st=P.step,okN=P.res?P.ws.filter(h=>P.res.by[h].data).length:0,selN=[...P.sel].filter(h=>!P.done[h]).length,cc=n=>n===st?' on':n<st?' ok':'';
@@ -7093,11 +7260,11 @@ function l2Pop(){const P=L2P;if(!P)return;const st=P.step,okN=P.res?P.ws.filter(
  <div class="l2col${cc(2)}"><div class="l2coh"><b>Bước 2: Dán kết quả TSV</b><small>Dán nội dung ChatGPT trả về để phân tích.</small></div><textarea class="l2ta zh" id="l2tsv" rows="7" placeholder="Dán TSV từ ChatGPT vào đây" aria-label="Dán TSV">${esc(P.tsv)}</textarea><div class="l2cb"><button class="btn ghost sm" type="button" data-l2="s1">Quay lại prompt</button><button class="btn sm" type="button" data-l2="analyze">Phân tích dữ liệu</button></div></div>
  <div class="l2col${cc(3)}"><div class="l2coh"><b>Bước 3: Xem trước và lưu</b><small>Kiểm tra dữ liệu mới và chọn những từ muốn lưu.</small></div><div class="l2note">${okN?`Đã phân tích <b>${okN}</b> từ hợp lệ. <span class="tier t-int">AI tạo · Chưa xác minh</span>`:'Chưa có dữ liệu để lưu.'}</div><div class="l2cb"><button class="btn sm" type="button" data-l2="save" ${selN?'':'disabled'}>Lưu ${selN} từ đã chọn</button></div></div></div>`+
  (P.msg?`<p class="l2msg">${esc(P.msg)}</p>`:'')+l2ErrList(P.errs||[]);
- if(st===3)o+=l2PrevAll();
+ if(st===3)o+=P.l1?l1PrevAll():l2PrevAll();
  o+=`<div class="l2foot"><span>Lưu ý: luôn kiểm tra kỹ dữ liệu trước khi lưu.</span><button class="btn ghost sm" type="button" data-l2="close">Đóng</button></div>`;
  $('#l2mb').innerHTML=o}
 function l2Analyze(){const P=L2P;P.tsv=$('#l2tsv')?$('#l2tsv').value:P.tsv;const r=P.res=l2Parse(P.tsv,P.ws);P.cand={};P.mode={};l2Keep(r);const errs=r.general.map(x=>({line:x.line,msg:x.msg}));
- const okc=P.ws.filter(h=>r.by[h].data).length;P.sel=new Set(P.ws.filter(h=>r.by[h].data));
+ const okc=P.ws.filter(h=>r.by[h].data).length;P.sel=new Set(P.ws.filter(h=>r.by[h].data&&(!P.l1||l1Compute(h,r.by[h]).rows.some(x=>x.t==='add'))));
  if(!okc){P.errs=errs.concat(P.ws.flatMap(h=>r.by[h].errs.map(e=>Object.assign({h},e))));P.msg='Không có từ nào hợp lệ để lưu. Kiểm tra các lỗi bên dưới rồi dán lại.';P.res=null;l2Pop();return}
  P.step=3;P.msg='';P.gen=errs;l2Pop()}
 const L2_FL=[['p','Pinyin'],['trad','Phồn thể'],['han_viet','Hán Việt'],['pos','Từ loại'],['vi','Nghĩa'],['note','Ghi chú']];
@@ -7178,14 +7345,14 @@ $('#l2m').addEventListener('click',async e=>{const b=e.target.closest('[data-l2]
  else if(a==='drop'){P.res.by[h].dropped=true;delete P.res.by[h].data;delete P.ed[h];for(const k of [...P.eds])if(k.startsWith(h+'|'))P.eds.delete(k);P.res.by[h].errs.push({line:0,field:'',msg:'Đã loại bỏ đề xuất theo lựa chọn của bạn.'});P.sel.delete(h);l2Pop()}
  else if(a==='undo'){if(l2Undo(h)){delete P.done[h];P.msg='Đã hoàn tác '+h+': khôi phục dữ liệu trước khi thay.';l2Pop();l2AfterSave()}}
  else if(a==='save'){let n=0;{const badW=Object.keys(P.res.by).filter(x=>P.res.by[x].errs.length&&P.res.by[x].ln&&!P.res.by[x].dropped);if(P.res.general.length||badW.length){P.msg='Từ chối toàn bộ lần nhập, chưa lưu từ nào. Lỗi ở: '+(P.res.general.length?'dòng chung':'')+(badW.length?(P.res.general.length?'; ':'')+badW.join(', '):'')+'. Sửa hết lỗi rồi lưu lại.';l2Render();return}}
-  const pend=[...P.sel].filter(x=>!P.done[x]&&P.res.by[x].data&&l2Mode(x).need&&!P.mode[x]);if(pend.length){P.msg='Chưa chọn cách cập nhật cho: '+pend.join(', ')+'. Chưa lưu từ nào.';l2Pop();return}
-  [...P.sel].forEach(x=>{if(P.done[x]||!P.res.by[x].data)return;const m=P.mode&&P.mode[x];let ok=false;try{ok=(m&&m.startsWith('group:'))?l2ApplyGroup(x,P.res.by[x],m.slice(6)):l2Apply(x,P.res.by[x])}catch(er){P.msg='Không lưu được '+x+': '+er.message;return}if(ok){P.done[x]=true;n++}});
+  const pend=[...P.sel].filter(x=>!P.done[x]&&P.res.by[x].data&&!P.l1&&l2Mode(x).need&&!P.mode[x]);if(pend.length){P.msg='Chưa chọn cách cập nhật cho: '+pend.join(', ')+'. Chưa lưu từ nào.';l2Pop();return}
+  [...P.sel].forEach(x=>{if(P.done[x]||!P.res.by[x].data)return;const m=P.mode&&P.mode[x];let ok=false;try{ok=P.l1?l1Apply(x,P.res.by[x]):((m&&m.startsWith('group:'))?l2ApplyGroup(x,P.res.by[x],m.slice(6)):l2Apply(x,P.res.by[x]))}catch(er){P.msg='Không lưu được '+x+': '+er.message;return}if(ok){P.done[x]=true;n++}});
   P.sel=new Set();if(n){toast('Đã lưu '+n+' từ.');l2Close();l2AfterSave()}else{P.msg='Không lưu được từ nào. Dữ liệu chưa thay đổi; hãy kiểm tra lỗi rồi thử lại.';toast('Lưu thất bại. Popup vẫn mở.');l2Pop()}}});
 $('#l2m').addEventListener('change',e=>{const c=e.target.closest('[data-l2w]');if(!c||!L2P)return;if(c.checked)L2P.sel.add(c.dataset.l2w);else L2P.sel.delete(c.dataset.l2w);l2Pop()});
 $('#l2m').addEventListener('input',e=>{if(e.target.id==='l2tsv'&&L2P)L2P.tsv=e.target.value});
 $('#l2m').addEventListener('change',e=>{const t=e.target;if(!L2P||!t.dataset||t.dataset.l2mode===undefined)return;L2P.mode=L2P.mode||{};L2P.mode[t.dataset.l2mode]=t.value;l2Pop()});
 $('#l2mb').addEventListener('toggle',e=>{const t=e.target;if(L2P&&t.dataset&&t.dataset.dh)L2P.open[t.dataset.dh]=t.open},true);
-function l2AfterSave(){try{vlist()}catch(e){}if(L2D&&(!$('#l2d').hidden||!$('#l2side').hidden)){vDetail(L2D);l2dBtns()}l2Render()}
+function l2AfterSave(){if(window.gsAfterL2)setTimeout(window.gsAfterL2,0);try{vlist()}catch(e){}if(L2D&&(!$('#l2d').hidden||!$('#l2side').hidden)){vDetail(L2D);l2dBtns()}l2Render()}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#l2m').hidden)l2Close();else if(!$('#l2d').hidden)l2dClose()}});
 
 $('#gptcp').onclick=gptCopy;$('#gptgo').onclick=()=>gptAnalyze();
@@ -9656,7 +9823,7 @@ function gsList(vs){
 function gsRowsHTML(vs){
   const {L,cnt}=gsList(vs);
   if(!L.length)return vs.sets.length?'<p class="c">Không có bộ nào khớp tìm kiếm.</p>':'<p class="c">Chưa có bộ nào. Tạo bộ đầu tiên ở trên.</p>';
-  return '<ul class="gsl">'+L.map(s=>`<li class="gsr"><div><b>${esc(s.name)}</b>${s.description?` <span class="c">${esc(s.description)}</span>`:''}<div class="c">${cnt.get(s.id)||0} từ</div></div><button class="btn ghost sm" type="button" data-gsopen="${esc(s.id)}">Mở</button></li>`).join('')+'</ul>';
+  return '<ul class="gsl gsTiles">'+L.map((s,i)=>`<li class="gsr"><button class="lvc lv${(i%6)+1} gst" type="button" data-gsopen="${esc(s.id)}"><span class="lvn">${esc(s.name)}</span><span class="lvt">${cnt.get(s.id)||0} từ</span>${s.description?`<span class="gsd">${esc(s.description)}</span>`:''}<span class="gsgo">Mở bộ ›</span></button></li>`).join('')+'</ul>';
 }
 function gsMemberHTML(vs,s){
   const mem=vs.memberships.filter(m=>m.setId===s.id);
@@ -9665,7 +9832,9 @@ function gsMemberHTML(vs,s){
   const body=rows.map(m=>{const st=GSST.st[m.wordKey]||'loading',i=gsInfo(m.wordKey);
     const chip=`<span class="gsc s-${st}">${GS_LBL[st]}</span>`;
     const retry=st==='err'?` <button class="btn ghost sm" type="button" data-gsretry="1">Thử lại</button>`:'';
-    return `<li class="gsr"><div><span class="zh">${esc(m.wordKey)}</span> ${st==='missing'?'':`<span class="c">${esc(i.p||'')} ${esc(i.vi?String(i.vi).slice(0,60):'')}</span>`} ${chip}${retry}</div><button class="btn ghost sm" type="button" data-gsrm="${esc(m.wordKey)}">Gỡ khỏi bộ</button></li>`}).join('');
+    const pin=st==='missing'?'':`<span class="c">${esc(i.p||'')}</span>`;
+    const view=st==='missing'?'':` <button class="btn ghost sm" type="button" data-gsview="${esc(m.wordKey)}">Xem trong Tra cứu</button>`;
+    return `<li class="gsr"><div><span class="zh">${esc(m.wordKey)}</span> ${pin} ${chip}${retry}${view}</div><button class="btn ghost sm" type="button" data-gsrm="${esc(m.wordKey)}">Gỡ khỏi bộ</button></li>`}).join('');
   return rows.length?`<ul class="gsl">${body}</ul>`:`<p class="c">${mem.length?'Không có từ nào khớp.':'Bộ này chưa có từ. Thêm từ từ mục Tra cứu bằng nút “Thêm vào bộ”.'}</p>`;
 }
 function gsPickHTML(vs){
@@ -9741,9 +9910,11 @@ function gsRender(){
   if(GSST.view==='set'&&!sel){GSST.view='list';GSST.sel=null}
   if(GSST.pick)h+=gsPickHTML(vs);
   if(GSST.view==='list'){
+    h+=`<section class="gsmk" aria-label="Tạo bộ sổ từ mới"><div class="gsmkh"><img src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="64" height="68"><div><b>Tạo bộ sổ từ mới</b><p class="c">Nhập từ vựng, mỗi từ một dòng hoặc cách nhau bằng dấu phẩy.</p></div></div><textarea id="gsWords" class="zh" rows="3" aria-label="Nhập từ vựng" placeholder="例如：&#10;爱&#10;公司">${esc(GSST.words||'')}</textarea><div class="bar"><button class="btn" type="button" data-gswords="1">+ Tạo bộ sổ từ</button></div></section>`;
     h+=`<form class="gsnew" onsubmit="return false"><input id="gsNew" placeholder="Tên bộ, ví dụ: Công việc" aria-label="Tên bộ mới" value="${esc(GSST.newName)}"><input id="gsNewD" placeholder="Mô tả (không bắt buộc)" aria-label="Mô tả bộ mới" value="${esc(GSST.newDesc)}"><button class="btn" type="button" data-gsc="1">Tạo bộ</button></form>`;
     h+=`<div class="row"><input id="gsQ" placeholder="Tìm tên bộ…" aria-label="Tìm tên bộ" value="${esc(GSST.q)}"><select id="gsSort" aria-label="Sắp xếp bộ">${[['name','Tên'],['count','Số từ'],['created','Ngày tạo'],['updated','Cập nhật gần nhất']].map(([k,l])=>`<option value="${k}" ${GSST.sort===k?'selected':''}>${l}</option>`).join('')}</select></div>`;
     h+=gsRowsHTML(vs);
+    if(!rd.absent&&(vs.sets.length||vs.memberships.length))h+=`<div class="bar"><button class="btn ghost sm" type="button" data-gsreset="1">Đặt lại Bộ sổ từ</button></div>`;
   }else{
     const cnt=vs.memberships.filter(m=>m.setId===sel.id).length;
     h+=`<div class="bar"><button class="btn ghost sm" type="button" data-gsback="1">← Danh sách bộ</button></div>
@@ -9838,6 +10009,69 @@ const impEl=document.getElementById('imp');
 if(impEl)impEl.addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();
   r.onload=()=>{try{const d=JSON.parse(r.result);if(d&&Object.prototype.hasOwnProperty.call(d,'vocabSets'))toast('File có Bộ sổ từ: dùng mục “Nhập hoặc phục hồi Bộ sổ từ” trong phần Sổ từ.')}catch(x){}};r.readAsText(f)});
 /* ---- khởi động ---- */
+/* ===== Tạo bộ sổ từ mới: nhập từ → popup kiểm tra trạng thái → TSV của L2 cho từ thiếu/mới → lưu liên kết ===== */
+const GSP_ST={ok:'Đã có dữ liệu',miss:'Thiếu thông tin',new:'Từ mới',bad:'Không hợp lệ'};
+const GSP_CLS={ok:'s-ok',miss:'s-learn',new:'s-new',bad:'s-err'};
+let GSP=null;
+function gspParse(text){const raw=String(text||'').split(/[\n,，、;；\s]+/).map(x=>x.trim()).filter(Boolean),seen=new Set(),out=[];
+  for(const w of raw){if(!seen.has(w)){seen.add(w);out.push(w)}}return out.slice(0,60)}
+const gspHan=w=>[...w].length>0&&[...w].every(c=>/\p{Script=Han}/u.test(c));
+/* thông tin cơ bản = pinyin, nghĩa, ví dụ; từ loại (pos) là trường bổ sung, không bắt buộc để coi là đầy đủ */
+function gspStatus(h){if(!gspHan(h))return 'bad';const c=curInfo(h)||{};if(!c.inKho)return 'new';return (c.missing||[]).some(f=>f!=='pos')?'miss':'ok'}
+function gspRows(){return GSP.words.map(h=>{const st=gspStatus(h),c=st==='bad'?{}:(curInfo(h)||{});return {h,st,p:String(c.p||''),vi:String(c.vi||'')}})}
+function gspEnsure(){let el=document.getElementById('gsPop');if(!el){el=document.createElement('div');el.id='gsPop';el.className='modal gspop';el.hidden=true;document.body.appendChild(el)}return el}
+function gspRender(){const el=gspEnsure();if(!GSP){el.hidden=true;el.innerHTML='';return}
+  const rows=gspRows(),cnt=k=>rows.filter(r=>r.st===k).length,need=cnt('miss')+cnt('new'),link=cnt('ok')+cnt('miss');
+  el.innerHTML=`<div class="sheet gspsheet" role="dialog" aria-modal="true" aria-label="Tạo bộ sổ từ">
+    <div class="gsph"><img src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="56" height="60"><div><h3 class="gsh">Tạo bộ sổ từ</h3><p class="c">Kiểm tra từng từ rồi đặt tên bộ.</p></div><button class="btn ghost sm" type="button" data-gspx="1" aria-label="Đóng">✕</button></div>
+    <label class="gsf">Tên bộ sổ <input id="gsPN" value="${esc(GSP.name)}" placeholder="Ví dụ: Công việc" aria-label="Tên bộ sổ"></label>
+    <label class="gsf">Mô tả (không bắt buộc) <input id="gsPD" value="${esc(GSP.desc)}" aria-label="Mô tả bộ"></label>
+    <div class="gspsum" aria-live="polite"><span class="gsc s-ok">Đã có dữ liệu: ${cnt('ok')}</span><span class="gsc s-learn">Thiếu thông tin: ${cnt('miss')}</span><span class="gsc s-new">Từ mới: ${cnt('new')}</span>${cnt('bad')?`<span class="gsc s-err">Không hợp lệ: ${cnt('bad')}</span>`:''}</div>
+    <ul class="gspl">${rows.map(r=>`<li class="gspi"><span class="zh">${esc(r.h)}</span> <span class="c">${esc(r.p)}${r.p&&r.vi?' · ':''}${esc(r.vi?r.vi.slice(0,40):'')}</span> <span class="gsc ${GSP_CLS[r.st]}">${GSP_ST[r.st]}</span></li>`).join('')}</ul>
+    <p class="c gspnote">Từ đã đầy đủ chỉ được liên kết vào bộ, không ghi đè. Từ thiếu thông tin và từ mới được hoàn thiện bằng TSV ở bước tra cứu, trước khi lưu.</p>
+    ${GSP.msg?`<p class="gsm${GSP.msgErr?' err':''}" role="status">${esc(GSP.msg)}</p>`:''}
+    <div class="bar"><button class="btn soft" type="button" data-gspl="1" ${need?'':'disabled'}>Tra cứu &amp; hoàn thiện bằng TSV (${need})</button><button class="btn" type="button" data-gspsave="1" ${link||GSP.words.length?'':'disabled'}>Lưu bộ sổ từ</button></div>
+  </div>`;
+  el.hidden=false}
+window.gsPopResume=()=>{if(GSP&&GSP.l2){GSP.l2=false;gspRender()}};
+window.gsAfterL2=()=>{if(GSP)gspRender()};
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='gsWords'){GSST.words=t.value}
+  else if(t.id==='gsPN'&&GSP){GSP.name=t.value}else if(t.id==='gsPD'&&GSP){GSP.desc=t.value}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&GSP&&!GSP.l2){GSP=null;gspRender()}});
+async function gspSave(){
+  const name=(document.getElementById('gsPN')||{}).value??GSP.name,desc=(document.getElementById('gsPD')||{}).value??GSP.desc;
+  const rows=gspRows(),link=rows.filter(r=>r.st==='ok'||r.st==='miss').map(r=>r.h),skip=rows.filter(r=>r.st==='new'||r.st==='bad').map(r=>r.h);
+  const made=await gsCore.gsOpCreate(name,desc);
+  if(!made||made.ok===false||!made.id){GSP.name=name;GSP.desc=desc;GSP.msg=(made&&made.msg)||'Không tạo được bộ.';GSP.msgErr=true;gspRender();return}
+  let added=0;for(const h of link){const r=await gsCore.gsOpAdd([made.id],h);if(r&&r.ok!==false)added++}
+  const sk=skip.length?'; '+skip.length+' từ chưa có trong kho, chưa thêm vào bộ (hoàn thiện bằng TSV trước): '+skip.join(' '):'';
+  GSP=null;GSST.words='';GSST.view='list';GSST.sel=null;
+  GSST.msg='Đã tạo bộ “'+made.name+'” với '+added+' từ'+sk+'.';GSST.msgErr=false;
+  gsRender();gspRender()}
+/* đặt lại G1: chỉ xóa khóa hanziai.sets.v1 (bộ, thành viên, snapshot, undo của G1) */
+async function gsResetAll(){
+  if(!window.confirm('Xóa toàn bộ bộ sổ cá nhân và các liên kết từ với bộ? Kho từ vựng, L2, G2 – Học từ, tiến độ và Leitner KHÔNG bị ảnh hưởng. Không thể hoàn tác.'))return;
+  if(!navigator.locks){GSST.msg=gsCore.GS_MSG.nolock;GSST.msgErr=true;gsRender();return}
+  await navigator.locks.request(GS_LOCK,async()=>{try{localStorage.removeItem(GS_K)}catch(e){GSST.msg=gsCore.GS_MSG.storage||'Không xóa được dữ liệu.';GSST.msgErr=true}});
+  GSST.view='list';GSST.sel=null;GSST.pick=null;GSST.ed=false;GSST.mq='';GSST.q='';
+  GSST.msg='Đã đặt lại Bộ sổ từ. Kho từ vựng và các dữ liệu khác không bị ảnh hưởng.';GSST.msgErr=false;
+  gsRender();
+}
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-gswords],[data-gspx],[data-gspl],[data-gspsave]');
+  if(t){const d=t.dataset;
+    if(d.gswords!==undefined){const words=gspParse(document.getElementById('gsWords')?document.getElementById('gsWords').value:GSST.words);
+      if(!words.length){GSST.msg='Hãy nhập ít nhất một từ.';GSST.msgErr=true;gsRender();return}
+      GSP={name:'',desc:'',words,msg:'',msgErr:false,l2:false};gspRender();return}
+    if(d.gspx!==undefined){GSP=null;gspRender();return}
+    if(d.gspl!==undefined){const need=gspRows().filter(r=>r.st==='miss'||r.st==='new').map(r=>r.h);if(!need.length)return;
+      GSP.name=(document.getElementById('gsPN')||{}).value??GSP.name;GSP.desc=(document.getElementById('gsPD')||{}).value??GSP.desc;
+      GSP.l2=true;gspEnsure().hidden=true;l2Open(need,{l1:true});return}
+    if(d.gspsave!==undefined){gspSave();return}
+  }
+  const rb=e.target.closest&&e.target.closest('[data-gsreset]');if(rb){gsResetAll();return}
+  const b=e.target.closest&&e.target.closest('[data-gsview]');if(!b)return;
+  const h=b.dataset.gsview;VS.f='all';$('#vflt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x.dataset.vf==='all'));
+  $('#vq').value=h;VS.sel=h;vrefresh();$('#vsearch').scrollIntoView({block:'start'})});
 document.addEventListener('DOMContentLoaded',()=>gsRender());
 if(document.readyState!=='loading')gsRender();
 window.gsRenderNow=gsRender;
