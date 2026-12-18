@@ -4261,6 +4261,17 @@ body>.topbar::after{order:5!important;min-height:170px}}
 /* Dòng thành viên: tự xuống dòng gọn trên màn hình hẹp */
 @media(max-width:640px){#gsCard .gsr{flex-wrap:wrap}#gsCard .gsr>div:first-child{flex:1 1 100%}#gsCard .gsr .btn{font-size:12.5px}}
 </style>
+<style id="traTuDrop">
+#vocab #vres{grid-template-columns:1fr}
+#vocab .vq{position:relative}
+#vocab .vdrop{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:40;max-height:300px;overflow:auto;padding:6px;display:grid;gap:2px;background:var(--k-paper);border:2px solid var(--k-line);border-radius:16px;box-shadow:0 10px 24px rgba(68,59,86,.2)}
+#vocab .vdrop[hidden]{display:none}
+#vocab #vsearch .vcnt{z-index:60}
+#vocab .vdrop .vri{border-radius:12px;margin:0}
+#vocab .vdrop .vri.hi,#vocab .vdrop .vri:hover{background:var(--k-lav)}
+#vocab .vdrop .vri.on{background:var(--k-butter)}
+@media(max-width:520px){#vocab .vdrop{max-height:240px}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -4300,10 +4311,10 @@ body>.topbar::after{order:5!important;min-height:170px}}
   <!-- 1. Tra cứu -->
   <div class="card vsec" id="vsearch">
     <img class="vpd" src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="130" height="137"><div class="nbh"><div class="mgt"><img src="tab-vocabulary.webp" alt="" width="92" height="92"><div><h2>Từ vựng</h2><p class="slg">Một chữ trong tay, ngàn lời muốn nói.</p></div></div><div class="vold"><h2 class="vh2">Tra cứu từ vựng</h2><p class="vsub" style="margin:0">Tìm theo chữ Hán, pinyin hoặc nghĩa tiếng Việt.</p></div></div>
-    <div class="vcnt"><div class="vq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><textarea id="vq" class="zh" rows="2" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa tiếng Việt. Mỗi dòng một từ…" aria-label="Tra cứu từ vựng" autocomplete="off" spellcheck="false"></textarea></div><button class="btn sm" id="vqgo" type="button">Tra từ</button>
+    <div class="vcnt"><div class="vq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><textarea id="vq" class="zh" rows="2" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa tiếng Việt. Mỗi dòng một từ…" aria-label="Tra cứu từ vựng" autocomplete="off" spellcheck="false"></textarea><div class="vdrop" id="vdrop" role="listbox" aria-label="Gợi ý từ" hidden></div></div><button class="btn sm" id="vqgo" type="button">Tra từ</button>
     <div class="chips" id="vflt" role="tablist" aria-label="Lọc kết quả"><button data-vf="all" aria-selected="true">Tất cả từ vựng</button><button data-vf="hsk" aria-selected="false">Từ HSK</button><button data-vf="own" aria-selected="false">Từ tự thêm</button></div></div>
     <div class="vrecent" id="vrecent" hidden><div class="vrh"><b>Vừa tra</b><button class="btn ghost sm" id="vrclr" type="button">Xóa lịch sử tra</button></div><div class="chips" id="vrchips" aria-label="Các từ vừa tra"></div></div>
-    <div class="vres" id="vres" hidden><div class="vlist" id="vrl" role="listbox" aria-label="Kết quả tra cứu"></div><div class="vdet" id="vdet" aria-live="polite"></div></div><div class="l2list" id="l2list" hidden><div class="l2wrap"><div id="l2main" class="l2main"></div><aside class="l2side" id="l2side" hidden aria-label="Chi tiết từ"><div class="l2sh"><b id="l2st" class="zh l2hz"></b><span class="sp"></span><button class="btn sm" type="button" id="l2sai">Nhờ ChatGPT cập nhật</button><button class="btn ghost sm" type="button" id="l2sun" hidden>Khôi phục</button><button class="btn ghost sm" type="button" id="l2sx" aria-label="Đóng panel">✕</button></div><div id="l2sbody" class="l2sbody"></div></aside></div></div>
+    <div class="vres" id="vres" hidden><div class="vdet" id="vdet" aria-live="polite"></div></div><div class="l2list" id="l2list" hidden><div class="l2wrap"><div id="l2main" class="l2main"></div><aside class="l2side" id="l2side" hidden aria-label="Chi tiết từ"><div class="l2sh"><b id="l2st" class="zh l2hz"></b><span class="sp"></span><button class="btn sm" type="button" id="l2sai">Nhờ ChatGPT cập nhật</button><button class="btn ghost sm" type="button" id="l2sun" hidden>Khôi phục</button><button class="btn ghost sm" type="button" id="l2sx" aria-label="Đóng panel">✕</button></div><div id="l2sbody" class="l2sbody"></div></aside></div></div>
   </div>
   <!-- 2. Kho HSK -->
   <div class="card vsec">
@@ -5711,14 +5722,18 @@ function vSearch(q){const qn=NS(q.trim()),qs=qn.replace(/\s+/g,'');if(!qn)return
     if(sc>=0){seen.add(x.h);out.push([sc,x])}}
   return out.sort((a,b)=>a[0]-b[0]||(+(a[1].lv||9))-(+(b[1].lv||9))||a[1].h.length-b[1].h.length).slice(0,40).map(a=>a[1])}
 const vEmpty=(m,img,sub)=>'<div class="vempty"><img src="assets/review/pandas/'+img+'" alt="" width="96" height="84"><p><b>'+m+'</b>'+(sub?'<span>'+sub+'</span>':'')+'</p></div>';
-let VS={sel:null,f:'all'};
+let VS={sel:null,f:'all',open:false,hi:-1};
 function ownList(){const L=cwNew().map(c=>({h:c.h,p:c.p||'',lv:'',m:c.vi||'',own:1}));S.words.forEach(w=>{if(!hskRow(w.h)&&!L.some(x=>x.h===w.h))L.push({h:w.h,p:w.p,lv:'',m:w.m,own:1})});return L}
-function vrefresh(){const q=vqNorm();l2HideList();const mw=l2Words(q);if(mw.length){l2ShowList(mw);return}if(!q.trim()&&VS.f!=='own'){$('#vres').hidden=true;return}
+function vrefresh(){const q=vqNorm();l2HideList();const mw=l2Words(q);if(mw.length){closeVDrop();l2ShowList(mw);return}if(!q.trim()&&VS.f!=='own'){$('#vres').hidden=true;closeVDrop();return}
   const r=q.trim()?vSearch(q):ownList(),have=haveSet();$('#vres').hidden=false;
-  if(!r.length){$('#vrl').innerHTML=q.trim()?vEmpty('Không tìm thấy từ phù hợp.','panda-curious.png','Thử gõ chữ Hán, pinyin không dấu hoặc một phần nghĩa tiếng Việt.'):vEmpty('Chưa có từ tự thêm.','panda-sleeping.png','Nhập từ ở ô tra cứu rồi bấm Tra từ.');$('#vdet').innerHTML=q.trim()?lkgNewHTML(q.trim()):'';return}
+  if(!r.length){closeVDrop();$('#vdet').innerHTML=q.trim()?lkgNewHTML(q.trim()):'';return}
   if(!VS.sel||!r.some(x=>x.h===VS.sel))VS.sel=r[0].h;
-  $('#vrl').innerHTML=r.map(x=>`<button role="option" class="vri${x.h===VS.sel?' on':''}" aria-selected="${x.h===VS.sel}" data-v="${esc(x.h)}"><b class="zh">${esc(x.h)}</b><span class="p">${esc(x.p)}</span><span class="m">${esc(String(x.m).split(/\s*;\s*/)[0])}</span>${userTouched(x.h)?UTAG:''}${have.has(x.h)?'<i class="dot" title="Đã có trong sổ"></i>':''}</button>`).join('');
+  VS.hi=-1;const dr=$('#vdrop');dr.innerHTML=r.map(x=>`<button role="option" class="vri${x.h===VS.sel?' on':''}" aria-selected="${x.h===VS.sel}" data-v="${esc(x.h)}"><b class="zh">${esc(x.h)}</b><span class="p">${esc(x.p)}</span><span class="m">${esc(String(x.m).split(/\s*;\s*/)[0])}</span>${userTouched(x.h)?UTAG:''}${have.has(x.h)?'<i class="dot" title="Đã có trong sổ"></i>':''}</button>`).join('');
+  dr.hidden=!VS.open;
   vDetail(VS.sel)}
+function closeVDrop(){VS.open=false;VS.hi=-1;const d=$('#vdrop');if(d){d.hidden=true;d.innerHTML=''}}
+/* Chọn một gợi ý: điền từ vào ô, đóng danh sách, tra cứu từ đó */
+function selectSug(h){lkAdd(h);VS.sel=h;VS.open=false;VS.hi=-1;$('#vq').value=h;vrefresh();if(innerWidth<800)$('#vdet').scrollIntoView({block:'start',behavior:'smooth'})}
 function wordLevel(h){const L=window.HSK||{};for(const lv of LVS)if((L[lv]||[]).some(r=>r[0]===h))return lv;return ''}
 /* Lượng từ và nghĩa tiếng Anh từ dữ liệu HSK gốc (window.HSK_D). Không dịch, không suy diễn; luôn gắn nhãn nguồn. */
 function vExtraHTML(h){const D=(window.HSK_D||{})[h];if(!D||!D[2])return '';
@@ -5727,12 +5742,20 @@ function vExtraHTML(h){const D=(window.HSK_D||{})[h];if(!D||!D[2])return '';
  let o='';
  if(cl.length)o+=`<div class="vdr"><span class="k">Lượng từ</span><span class="dchips">${cl.map(c=>`<span class="zh">${esc(c)}</span>`).join('')}${tierTag('Nguồn mở')}</span></div>`;
  return o}
-$('#vflt').onclick=e=>{const b=e.target.closest('[data-vf]');if(!b)return;VS.f=b.dataset.vf;VS.sel=null;$('#vflt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));vrefresh()};
+$('#vflt').onclick=e=>{const b=e.target.closest('[data-vf]');if(!b)return;VS.f=b.dataset.vf;VS.sel=null;VS.open=true;$('#vflt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));vrefresh()};
 /* Ô nhiều dòng: Enter chỉ xuống dòng; tra cứu khi bấm "Tra từ". Gõ một dòng vẫn tra trực tiếp. */
 function vqNorm(){return $('#vq').value.split(/\n/).map(x=>x.trim()).filter(Boolean).join(' ')}
-let vqT;$('#vq').oninput=()=>{clearTimeout(vqT);if($('#vq').value.includes('\n'))return;vqT=setTimeout(()=>{if($('#vq').value.includes('\n'))return;VS.sel=null;vrefresh()},120)};
-$('#vq').addEventListener('keydown',e=>{if(e.key==='Enter')clearTimeout(vqT)});
-$('#vqgo').onclick=()=>{const L=[...new Set($('#vq').value.split(/\n/).map(x=>x.trim()).filter(Boolean))];$('#vq').value=L.join('\n');VS.sel=null;const q=vqNorm();vrefresh();if(q&&VS.sel&&!l2Words(q).length)lkAdd(VS.sel)};
+let vqT;$('#vq').oninput=()=>{clearTimeout(vqT);VS.open=!$('#vq').value.includes('\n');if($('#vq').value.includes('\n')){closeVDrop();return}vqT=setTimeout(()=>{if($('#vq').value.includes('\n'))return;VS.sel=null;vrefresh()},120)};
+$('#vq').addEventListener('keydown',e=>{if(e.key==='Enter')clearTimeout(vqT);
+ const d=$('#vdrop'),items=[...d.querySelectorAll('[data-v]')];
+ if(e.key==='Escape'){if(!d.hidden){e.preventDefault();closeVDrop()}return}
+ if(d.hidden||!items.length){if((e.key==='ArrowDown')&&vqNorm()&&!VS.open){VS.open=true;vrefresh()}return}
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const n=items.length;VS.hi=e.key==='ArrowDown'?(VS.hi+1)%n:(VS.hi<=0?n-1:VS.hi-1);items.forEach((x,i)=>{x.classList.toggle('hi',i===VS.hi);x.setAttribute('aria-selected',i===VS.hi)});items[VS.hi].scrollIntoView({block:'nearest'});return}
+ if(e.key==='Enter'&&VS.hi>=0&&items[VS.hi]){e.preventDefault();selectSug(items[VS.hi].dataset.v)}});
+$('#vdrop').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;selectSug(b.dataset.v)};
+/* Nhấn ra ngoài ô tra cứu: đóng danh sách nhưng giữ nguyên từ đang nhập và kết quả */
+document.addEventListener('mousedown',e=>{if(!e.target.closest('#vsearch .vq')&&!$('#vdrop').hidden)closeVDrop()});
+$('#vqgo').onclick=()=>{VS.open=false;const L=[...new Set($('#vq').value.split(/\n/).map(x=>x.trim()).filter(Boolean))];$('#vq').value=L.join('\n');VS.sel=null;const q=vqNorm();vrefresh();if(q&&VS.sel&&!l2Words(q).length)lkAdd(VS.sel)};
 /* Lịch sử tra từ: lưu localStorage 'hanziai.lookup.v1' = {v:1,l:[{h,t}]}, tối đa 30 từ, từ mới nhất đứng đầu */
 const LK='hanziai.lookup.v1';
 function lkLoad(){try{const r=JSON.parse(localStorage.getItem(LK));if(r&&Array.isArray(r.l))return r.l.filter(x=>x&&typeof x.h==='string'&&x.h)}catch(e){}return []}
@@ -5744,7 +5767,6 @@ $('#vrclr').onclick=()=>{if(!confirm('Xóa lịch sử tra từ? Sổ từ và t
 $('#vq').addEventListener('input',()=>setTimeout(lkRender,160));
 lkRender();
 $('#vres').onclick=e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.v){lkAdd(b.dataset.v);VS.sel=b.dataset.v;vrefresh();if(innerWidth<800)$('#vdet').scrollIntoView({block:'start',behavior:'smooth'});return}
   if(b.dataset.rfld){restoreOv(b.dataset.rh,b.dataset.rfld);vDetail(b.dataset.rh);toast('Đã khôi phục dữ liệu gốc cho trường này.');return}
   if(b.dataset.s){speak(b.dataset.s);return}if(b.dataset.o){openDetail(b.dataset.o);return}
   if(b.dataset.editc){awOpen(b.dataset.editc);return}
