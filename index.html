@@ -4261,46 +4261,6 @@ body>.topbar::after{order:5!important;min-height:170px}}
 /* Dòng thành viên: tự xuống dòng gọn trên màn hình hẹp */
 @media(max-width:640px){#gsCard .gsr{flex-wrap:wrap}#gsCard .gsr>div:first-child{flex:1 1 100%}#gsCard .gsr .btn{font-size:12.5px}}
 </style>
-<style id="g2Kawaii">
-#g2Card{position:relative;background:var(--k-paper);border:2px solid var(--k-line);border-radius:22px;box-shadow:4px 4px 0 var(--k-line);padding:18px 20px 22px;color:var(--k-ink)}
-#g2Card .g2pd{position:absolute;right:14px;top:-22px;width:92px;height:auto;pointer-events:none}
-#g2Card .nbh{padding-right:100px;flex-wrap:wrap}
-#g2Card .g2h{color:var(--k-ink)}
-#g2Card .g2play{gap:14px}
-#g2Card .g2top{padding-right:84px}
-#g2Card .g2top b{color:var(--k-purd);font-size:1.05rem}
-#g2Card .g2top .c{color:var(--k-ink);opacity:.75}
-#g2Card .g2bar{height:12px;background:var(--k-lav);border:1px solid var(--k-line);border-radius:999px}
-#g2Card .g2bar i{background:linear-gradient(90deg,var(--k-pur),#F3A6C0)}
-#g2Card .g2stats{display:flex;flex-wrap:wrap;gap:8px}
-#g2Card .g2s{border-radius:999px;padding:4px 12px;font-size:.85rem;background:var(--k-cream);border:1px solid var(--k-line)}
-#g2Card .g2s b{color:var(--k-purd)}
-#g2Card .g2s.ok{background:var(--k-mint)}
-#g2Card .g2s.ok b{color:var(--k-oktx)}
-#g2Card .g2s.bad{background:var(--k-peach)}
-#g2Card .g2s.bad b{color:var(--k-notx)}
-#g2Card .g2card{background:linear-gradient(160deg,var(--k-paper),var(--k-cream));border:2px solid var(--k-line);border-radius:26px;box-shadow:0 6px 0 var(--k-line);color:var(--k-ink);padding:26px 10px}
-#g2Card .g2opt,#g2Card .g2tok{background:var(--k-lav);border:2px solid transparent;border-radius:16px;box-shadow:0 4px 0 var(--k-pur);color:var(--k-ink);transition:transform .08s}
-#g2Card .g2opt:not(:disabled):hover,#g2Card .g2tok:not(:disabled):hover{transform:translateY(-1px)}
-#g2Card .g2opt:not(:disabled):active,#g2Card .g2tok:not(:disabled):active{transform:translateY(2px);box-shadow:0 2px 0 var(--k-pur)}
-#g2Card .g2line{background:var(--k-cream);border:2px dashed var(--k-pur);border-radius:16px}
-#g2Card .g2fb{border-radius:16px;padding:12px 14px}
-#g2Card .g2fb.ok{background:var(--k-mint);border:2px solid #9fd3b1;color:var(--k-oktx)}
-#g2Card .g2fb.bad{background:var(--k-peach);border:2px solid #e3a59b;color:var(--k-notx)}
-#g2Card .g2rev{background:var(--k-butter);border:2px solid var(--k-line);border-radius:16px;color:var(--k-ink)}
-#g2Card .g2msg{color:var(--k-ink)}
-#g2Card .g2msg.err{color:var(--k-notx)}
-#g2Card .g2row input{border-radius:14px;border:2px solid var(--k-line);background:var(--k-paper);color:var(--k-ink);padding:10px 12px}
-#g2Card .g2row input:focus{outline:none;border-color:var(--k-pur)}
-#g2Card .g2chips button{border-radius:999px;border:2px solid var(--k-line);background:var(--k-paper);color:var(--k-ink)}
-#g2Card .g2chips button[aria-selected=true]{background:var(--k-pur);color:#fff;border-color:transparent}
-#g2Card .g2banner{background:var(--k-lav);border:2px solid var(--k-line);border-radius:16px;color:var(--k-ink)}
-#g2Card .g2hist li{border-bottom:1px dashed var(--k-line);color:var(--k-ink)}
-#g2Card .g2bar+.g2stats+.g2card,#g2Card .g2play .bar .btn{border-radius:999px}
-#g2Card .g2play .bar .btn:not(.ghost){background:linear-gradient(135deg,var(--k-pur),var(--k-purd));color:#fff;border:0;border-radius:999px;padding:10px 22px;font-weight:800;box-shadow:0 4px 0 var(--k-purd)}
-#g2Card .g2play .bar .btn.ghost{border-radius:999px;border:2px solid var(--k-line);color:var(--k-ink);background:var(--k-paper)}
-@media(max-width:480px){#g2Card{padding:14px 12px 16px}#g2Card .g2top{padding-right:70px}#g2Card .g2pd{width:64px;top:-14px;right:8px;opacity:.9}#g2Card .nbh{padding-right:64px}#g2Card .g2card{padding:18px 6px}}
-</style>
 <style id="traTuDrop">
 #vocab #vres{grid-template-columns:1fr}
 #vocab .vq{position:relative}
@@ -4386,7 +4346,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
     </details>
   </div>
   <div class="card vsec" id="gsCard" aria-labelledby="gsH"><div class="nbh"><h2 class="vh2" id="gsH">Bộ sổ từ</h2><span class="c" id="gsStat"></span></div><p class="vsub">Nhóm các từ đã có để ôn theo chủ đề. Một từ có thể thuộc nhiều bộ. Tạo bộ hoặc thêm từ vào bộ không tạo thẻ ôn mới.</p><div id="gsBody"></div></div>
-  <div class="card vsec" id="g2Card" aria-labelledby="g2H"><img class="g2pd" src="assets/review/pandas/panda-reading.png" alt="" width="92" height="92"><div class="nbh"><h2 class="vh2" id="g2H">Học từ</h2><span class="c">Chỉ hiện chữ Hán trước khi trả lời</span></div><div id="g2Body"></div></div>
+  <div class="card vsec" id="g2Card" aria-labelledby="g2H"><div class="nbh"><h2 class="vh2" id="g2H">Học từ</h2><span class="c">Chỉ hiện chữ Hán trước khi trả lời</span></div><div id="g2Body"></div></div>
  </div>
  <!-- Màn hình cấp HSK -->
  <div id="vlevel" hidden>
@@ -5773,7 +5733,7 @@ function vrefresh(){const q=vqNorm();l2HideList();const mw=l2Words(q);if(mw.leng
   vDetail(VS.sel)}
 function closeVDrop(){VS.open=false;VS.hi=-1;const d=$('#vdrop');if(d){d.hidden=true;d.innerHTML=''}}
 /* Chọn một gợi ý: điền từ vào ô, đóng danh sách, tra cứu từ đó */
-function selectSug(h){lkAdd(h);VS.sel=h;VS.open=true;VS.hi=-1;$('#vq').value=h;vrefresh()}
+function selectSug(h){lkAdd(h);VS.sel=h;VS.open=false;VS.hi=-1;$('#vq').value=h;vrefresh();if(innerWidth<800)$('#vdet').scrollIntoView({block:'start',behavior:'smooth'})}
 function wordLevel(h){const L=window.HSK||{};for(const lv of LVS)if((L[lv]||[]).some(r=>r[0]===h))return lv;return ''}
 /* Lượng từ và nghĩa tiếng Anh từ dữ liệu HSK gốc (window.HSK_D). Không dịch, không suy diễn; luôn gắn nhãn nguồn. */
 function vExtraHTML(h){const D=(window.HSK_D||{})[h];if(!D||!D[2])return '';
@@ -10324,7 +10284,6 @@ function g2RenderPlay(){
   if(!G2ST.fb&&idx>=s.items.length){G2ST.view='summary';G2ST.sid=s.id;return g2RenderSummary(s)}
   const it=s.items[idx];const tot=s.items.length;
   const pct=Math.round(idx/tot*100);
-  const rsv=Object.values(s.results||{}).filter(Boolean);const nOk=rsv.filter(r=>r.ok).length,nBad=rsv.length-nOk;
   let body='';
   const done=G2ST.fb;
   if(it.fmt==='flash'){
@@ -10348,7 +10307,6 @@ function g2RenderPlay(){
   box.innerHTML=`<div class="g2play">
     <div class="g2top"><b>Câu ${idx+1}/${tot}</b><span class="c">${FMT_LBL[it.fmt]}</span></div>
     <div class="g2bar"><i style="width:${pct}%"></i></div>
-    <div class="g2stats"><span class="g2s ok">Đúng <b>${nOk}</b></span><span class="g2s bad">Chưa đúng <b>${nBad}</b></span><span class="g2s">Còn lại <b>${tot-rsv.length}</b></span></div>
     ${body}${fb}${reveal}${msgNow}
     <div class="bar">${done?`<button class="btn" type="button" data-g2next="1" id="g2Next">${idx+1>=tot?'Xem kết quả':'Câu tiếp'}</button>`:''}<button class="btn ghost" type="button" data-g2quit="${g2Esc(s.id)}">Thoát giữa chừng</button></div>
   </div>`;
