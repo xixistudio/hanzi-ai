@@ -5773,7 +5773,7 @@ function vrefresh(){const q=vqNorm();l2HideList();const mw=l2Words(q);if(mw.leng
   vDetail(VS.sel)}
 function closeVDrop(){VS.open=false;VS.hi=-1;const d=$('#vdrop');if(d){d.hidden=true;d.innerHTML=''}}
 /* Chọn một gợi ý: điền từ vào ô, đóng danh sách, tra cứu từ đó */
-function selectSug(h){lkAdd(h);VS.sel=h;VS.open=false;VS.hi=-1;$('#vq').value=h;vrefresh();if(innerWidth<800)$('#vdet').scrollIntoView({block:'start',behavior:'smooth'})}
+function selectSug(h){lkAdd(h);VS.sel=h;VS.open=true;VS.hi=-1;$('#vq').value=h;vrefresh()}
 function wordLevel(h){const L=window.HSK||{};for(const lv of LVS)if((L[lv]||[]).some(r=>r[0]===h))return lv;return ''}
 /* Lượng từ và nghĩa tiếng Anh từ dữ liệu HSK gốc (window.HSK_D). Không dịch, không suy diễn; luôn gắn nhãn nguồn. */
 function vExtraHTML(h){const D=(window.HSK_D||{})[h];if(!D||!D[2])return '';
