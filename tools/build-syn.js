@@ -10,6 +10,11 @@
 'use strict';
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const R=path.resolve(__dirname,'..')+'/';
+const {kkStableKey}=require(path.join(__dirname,'kk-stable-key.js'));
+/* Quan hệ gắn vào ĐÚNG một nghĩa (cr). COW: rel của chính entry (id entry = id nghĩa). Kaikki: rt của chính nghĩa.
+   Không gắn theo từ, không gắn theo POS hay Hanzi. Trường rỗng không được ghi. */
+const COW_REL_GRP={eq_synonym:'syn',antonym:'ant'};
+function crOf(rel,h){const out=[];for(const k of Object.keys(rel||{}))for(const t of (rel[k]||[])){const w=(t.w||[]).filter(x=>x!==h);if(w.length)out.push({t:COW_REL_GRP[k]||'rel',ty:k,w,src:'cow'})}return out.length?out:null}
 const load=f=>{const w={};const c={window:w,self:w,globalThis:w};vm.createContext(c);vm.runInContext(fs.readFileSync(R+f,'utf8'),c);return w};
 const HSK_D=load('hsk-detail.js').HSK_D,KK=load('kaikki-dict.js').KAIKKI_D.w,COW=load('cow-dict.js').COW_D.w,UD=load('cau/cau-pos-ud.js').CAU_POS_UD||{};
 const H=Object.keys(HSK_D);
@@ -131,10 +136,12 @@ for(const h of H){
   for(const s of e.s){ST.kk.rawSenses++;const zh=(s.g||[]).join(' › ');
    if(!keep){cand.kk.push({id:s.id,why,py:(e.py||[]).join(' / ')});ST.kk.cand++;continue}
    const ex=(s.ex||[]).filter(x=>x&&x.zh&&!x.ref&&!CITE_RE.test(x.zh)).map(x=>({zh:x.zh,...(x.py&&!/[⁰¹²³⁴⁵⁶⁷⁸⁹]/.test(x.py)?{py:x.py}:{}),...(x.tr?{trn:x.tr}:{})}));
-   const S={id:s.id,src:'kk',p:P,ref:e.url,...(e.py&&e.py.length?{rd:e.py.join(' / ')}:{}),...(zh?{zh}:{}),...((s.en||[]).length?{en:s.en.join('; ')}:{}),...(ex.length?{ex}:{}),...((s.cl||[]).length?{cl:s.cl}:{})};
+   const S={id:s.id,src:'kk',kid:kkStableKey(h,e,s),p:P,ref:e.url,...(e.py&&e.py.length?{rd:e.py.join(' / ')}:{}),...(zh?{zh}:{}),...((s.en||[]).length?{en:s.en.join('; ')}:{}),...(ex.length?{ex}:{}),...((s.cl||[]).length?{cl:s.cl}:{})};
    const tg=[...(s.tg||[]),...(s.rt||[]),...(s.tp||[])];if(tg.length)S.tg=tg;
+   if((s.rt||[]).length){const w=s.rt.map(String).filter(x=>x!==h);if(w.length)S.cr=[{t:'rel',ty:'rt',w,src:'kk'}]}
    if(!zh&&!S.en&&!ex.length){cand.kk.push({id:s.id,why:'rỗng',py:''});ST.kk.cand++;continue}
    senses.push(S);ST.kk.main++}}
+ {const cnt={};senses.forEach(S=>{if(S.kid)cnt[S.kid]=(cnt[S.kid]||0)+1});senses.forEach(S=>{if(S.kid&&cnt[S.kid]>1)S.kamb=1})}
  /* C. COW */
  for(const x of COW[h]||[]){ST.cow.rawSenses++;const has=(x.def&&x.def.length)||(x.mem&&x.mem.length)||(x.ex&&x.ex.length);
   if(!has){ST.cow.noContent++;cand.cow.push({id:x.id,why:'rỗng'});ST.cow.cand++;continue}
@@ -145,10 +152,11 @@ for(const h of H){
   if(!keep){cand.cow.push({id:x.id,sy:x.sy,py:x.py,why});ST.cow.cand++;continue}
   if(!(x.def&&x.def.length)){cand.cow.push({id:x.id,sy:x.sy,py:x.py,why:'thiếu-định-nghĩa'+(x.m===0?':'+DEC[x.sy+'|'+h+'|'+x.py].g:''),mem:(x.mem||[]).length});ST.cow.cand++;ST.cow.noDef=(ST.cow.noDef||0)+1;if(x.m===1)ST.cow.m1--;else ST.cow.restored[DEC[x.sy+'|'+h+'|'+x.py].g]--;continue}
   const S={id:x.id,src:'cow',p:CW2[x.pos]||'unk',zh:x.def.join('；'),...(x.py?{rd:x.py}:{}),...(x.m===0?{rs:DEC[x.sy+'|'+h+'|'+x.py].g}:{})};
+  {const crc=crOf(x.rel,h);if(crc)S.cr=crc}
   const au=RAUD[x.id];ST.cow.rdAud=ST.cow.rdAud||{};
   if(au){ST.cow.rdAud[au.c]=(ST.cow.rdAud[au.c]||0)+1;
    if(au.c==='corroborated')S.rv='wn';
-   else if(au.c==='contradicted-1'){S.rdCow=S.rd;S.rd=au.rd2;S.rv='fix'}
+   else if(au.c==='contradicted-1'){S.rdCow=S.rd;S.rd=au.rd2;S.rv='fix';S.rvSrc='audit';S.rdPrevSrc='cow'}
    else S.ru=1}
   else if(x.m===0&&S.rs==='A2')S.rv='wn';
   if(x.ex&&x.ex.length)S.ex=x.ex.map(z=>({zh:z,pa:1}));
@@ -182,22 +190,22 @@ for(const h of H){
  {const reals=rec.pos.map(x=>x.p).filter(x=>x&&x!=='affix'&&x!=='onom');const one=reals.length===1?reals[0]:null;
   const XR=/^((old|erhua|archaic|Taiwan pr\.|also written|also pr\.)\s*)?(variant|form|abbr\.|short for|see|see also|same as|equivalent to|CL:)\b|^(variant|old variant|erhua variant|archaic variant) of\b/i;
   for(const S of senses){if(S.p!=='unk')continue;ST.pos=ST.pos||{g:0,w:0,n:0,left:0,leftMulti:0,leftNone:0};
-   const en=S.en||'';let np=null,ps=null;
+   const en=S.en||'';let np=null,ps=null,pb=null;
    if(S.src==='ced'){
     const en0=en.replace(/^(\([^)]*\)\s*)+/,'');
-    if(/^to [a-z(]/i.test(en0)){np='verb';ps='g'}
-    else if(/^(classifier|measure word) for\b/i.test(en)){np='classifier';ps='g'}
-    else if(/^(surname|family name|(a )?given name)\b/i.test(en)){np='name';ps='g'}}
+    if(/^to [a-z(]/i.test(en0)){np='verb';ps='g';pb='g:gloss-to'}
+    else if(/^(classifier|measure word) for\b/i.test(en)){np='classifier';ps='g';pb='g:gloss-classifier'}
+    else if(/^(surname|family name|(a )?given name)\b/i.test(en)){np='name';ps='g';pb='g:gloss-name'}}
    if(!np&&S.src==='kk'&&H13.has(h)){const zh=S.zh||'';/* HSK1-3: gloss Wiktionary tự ghi rõ từ loại ở đầu câu (quy ước, không suy đoán) */
-    if(/^姓/.test(zh)){np='name';ps='g'}
-    else if(/^量[詞词]|[的之]分[類类][詞词](?:[。\s⇒]|$)/.test(zh)){np='classifier';ps='g'}
-    else if(/^[副][詞词]/.test(zh)){np='adv';ps='g'}
-    else if(/^連詞|^连词/.test(zh)){np='conj';ps='g'}
-    else if(/^助[詞词]/.test(zh)){np='particle';ps='g'}
-    else if(/^[嘆叹][詞词]/.test(zh)){np='intj';ps='g'}}
-   if(!np&&S.src==='ced'&&reals.length>1&&reals.includes('verb')&&!XR.test(en)&&!/^to\b/i.test(en.replace(/^(\([^)]*\)\s*)+/,''))){const rest=reals.filter(x=>x!=='verb'&&x!=='phrase'&&x!=='name'&&x!=='classifier');if(rest.length===1){np=rest[0];ps='n'}}
-   if(!np&&one&&!(S.src==='ced'&&XR.test(en))&&(rec.r.length<2||cls(S.rd||'',rec.r[0])==='exact')){np=one;ps='w'}
-   if(np){S.p=np;S.ps=ps;ST.pos[ps]++}else{ST.pos.left++;if(reals.length>1)ST.pos.leftMulti++;else ST.pos.leftNone++}}
+    if(/^姓/.test(zh)){np='name';ps='g';pb='g:wd-hsk-gloss'}
+    else if(/^量[詞词]|[的之]分[類类][詞词](?:[。\s⇒]|$)/.test(zh)){np='classifier';ps='g';pb='g:wd-hsk-gloss'}
+    else if(/^[副][詞词]/.test(zh)){np='adv';ps='g';pb='g:wd-hsk-gloss'}
+    else if(/^連詞|^连词/.test(zh)){np='conj';ps='g';pb='g:wd-hsk-gloss'}
+    else if(/^助[詞词]/.test(zh)){np='particle';ps='g';pb='g:wd-hsk-gloss'}
+    else if(/^[嘆叹][詞词]/.test(zh)){np='intj';ps='g';pb='g:wd-hsk-gloss'}}
+   if(!np&&S.src==='ced'&&reals.length>1&&reals.includes('verb')&&!XR.test(en)&&!/^to\b/i.test(en.replace(/^(\([^)]*\)\s*)+/,''))){const rest=reals.filter(x=>x!=='verb'&&x!=='phrase'&&x!=='name'&&x!=='classifier');if(rest.length===1){np=rest[0];ps='n';pb='n:only-non-verb:'+reals.join('+')}}
+   if(!np&&one&&!(S.src==='ced'&&XR.test(en))&&(rec.r.length<2||cls(S.rd||'',rec.r[0])==='exact')){np=one;ps='w';pb='w:single-hsk-pos:'+one+':'+(rec.pos.find(x=>x.p===one)||{s:[]}).s.join('+')}
+   if(np){S.p=np;S.ps=ps;S.psBasis=pb;ST.pos[ps]++}else{ST.pos.left++;if(reals.length>1)ST.pos.leftMulti++;else ST.pos.leftNone++}}
   if(reals.length>1)rec.pc=reals}
  /* D2. Nghĩa Việt cho nghĩa COW qua WordNet: lemma WordNet của synset COW khớp (chuỗi nghĩa Anh) đúng MỘT nghĩa CC-CEDICT cùng cách đọc,
     từ loại không mâu thuẫn, nghĩa CC-CEDICT đã có tiếng Việt. Bằng chứng nội dung độc lập (WordNet không dẫn xuất từ CC-CEDICT). */
@@ -250,7 +258,7 @@ for(const h of H){
   for(const S of senses){let to=null,rv='rr';const o=(OVR.sense||{})[S.id];
    if(o&&rk(S.rd)===rk(o.from)){to=o.to;rv=o.rv||'rr'}
    else if(mg){for(const k in mg)if(rk(S.rd)===rk(k)){to=mg[k];break}}
-   if(to&&to!==S.rd&&rec.r.includes(to)){const old=S.rd;if(rv==='fix'){S.rdCow=S.rdCow||old}else{S.rdKk=S.rdKk||old}S.rd=to;S.rv=rv;ST.rdOvr=(ST.rdOvr||0)+1}}}
+   if(to&&to!==S.rd&&rec.r.includes(to)){const old=S.rd;if(rv==='fix'){S.rdCow=S.rdCow||old;S.rvSrc='rd57'}else{S.rdKk=S.rdKk||old}S.rdPrevSrc=S.rdPrevSrc||(rv==='fix'?'cow':S.src);S.rd=to;S.rv=rv;ST.rdOvr=(ST.rdOvr||0)+1}}}
  /* I. Đợt 2: sửa ex[j].py theo data-sources/overrides/ex-py-dot2.json; chỉ áp khi py hiện tại khớp 'from' */
  {const EO=(OVR2.senses)||{};for(const S of senses){const m=EO[S.id];if(!m||!S.ex)continue;for(const j in m){const e=S.ex[+j];if(e&&e.py===m[j].from&&m[j].to!==e.py){e.py=m[j].to;ST.exPyOvr=(ST.exPyOvr||0)+1}}}}
  /* I2. Đợt 4: khôi phục ví dụ đã ẩn (data-sources/overrides/ex-restore-dot3.json): đổi chữ Hán đã làm sạch và pinyin AI, gắn nhãn chưa xác minh */

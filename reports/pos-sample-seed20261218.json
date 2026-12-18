@@ -1,0 +1,732 @@
+{
+ "w": {
+  "pool": 16259,
+  "sample": [
+   {
+    "h": "沉着",
+    "id": "沉着@ced:chén zhuó:1:#2",
+    "p": "adj",
+    "rd": "chén zhuó",
+    "en": "calm and collected",
+    "vi": "điềm tĩnh và bình tĩnh",
+    "basis": "w:single-hsk-pos:adj:hd"
+   },
+   {
+    "h": "鳄鱼",
+    "id": "鳄鱼@ced:è yú:1:#2",
+    "p": "noun",
+    "rd": "è yú",
+    "en": "crocodile",
+    "vi": "cá sấu",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "韵味",
+    "id": "韵味@ced:yùn wèi:1:#1",
+    "p": "noun",
+    "rd": "yùn wèi",
+    "en": "implicit charm in rhyme or sound",
+    "vi": "sức hấp dẫn ngầm trong vần điệu hoặc âm ",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "瘦",
+    "id": "瘦@ced:shòu:1:#1",
+    "p": "adj",
+    "rd": "shòu",
+    "en": "thin",
+    "vi": "mỏng; gầy",
+    "basis": "w:single-hsk-pos:adj:hd"
+   },
+   {
+    "h": "点心",
+    "id": "点心@ced:diǎn xin:1:#2",
+    "p": "noun",
+    "rd": "diǎn xin",
+    "en": "pastry",
+    "vi": "bánh ngọt",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "党",
+    "id": "党@ced:dǎng:2:#3",
+    "p": "noun",
+    "rd": "dǎng",
+    "en": "club",
+    "vi": "dùi cui",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "同志",
+    "id": "同志@ced:tóng zhì:1:#1",
+    "p": "noun",
+    "rd": "tóng zhì",
+    "en": "comrade",
+    "vi": "đồng chí",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "孕妇",
+    "id": "孕妇@ced:yùn fù:1:#1",
+    "p": "noun",
+    "rd": "yùn fù",
+    "en": "pregnant woman",
+    "vi": "phụ nữ mang thai",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "一晃",
+    "id": "一晃@ced:yī huǎng:1:#2",
+    "p": "verb",
+    "rd": "yī huǎng",
+    "en": "(of a sight) in a flash",
+    "vi": "(cảnh tượng) thoáng qua",
+    "basis": "w:single-hsk-pos:verb:hd"
+   },
+   {
+    "h": "病毒",
+    "id": "病毒@ced:bìng dú:1:#1",
+    "p": "noun",
+    "rd": "bìng dú",
+    "en": "virus",
+    "vi": "vi-rút",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "教练",
+    "id": "教练@ced:jiào liàn:1:#1",
+    "p": "noun",
+    "rd": "jiào liàn",
+    "en": "instructor",
+    "vi": "người hướng dẫn",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "年代",
+    "id": "年代@ced:nián dài:1:#1",
+    "p": "noun",
+    "rd": "nián dài",
+    "en": "a decade of a century (e.g. the Sixties)",
+    "vi": "một thập kỷ của một thế kỷ (ví dụ những ",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "赞同",
+    "id": "赞同@ced:zàn tóng:1:#3",
+    "p": "verb",
+    "rd": "zàn tóng",
+    "en": "(vote) in favor",
+    "vi": "(bỏ phiếu) tán thành",
+    "basis": "w:single-hsk-pos:verb:hd"
+   },
+   {
+    "h": "男方",
+    "id": "男方@ced:nánfāng:1:#1",
+    "p": "noun",
+    "rd": "nánfāng",
+    "en": "the man's side",
+    "vi": "bên nhà trai",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "会诊",
+    "id": "会诊@ced:huì zhěn:1:#1",
+    "p": "verb",
+    "rd": "huì zhěn",
+    "en": "consultation (medical)",
+    "vi": "hội chẩn (y học)",
+    "basis": "w:single-hsk-pos:verb:hd"
+   },
+   {
+    "h": "纵深",
+    "id": "纵深@ced:zòng shēn:1:#2",
+    "p": "noun",
+    "rd": "zòng shēn",
+    "en": "depth (into a territory)",
+    "vi": "chiều sâu (vào lãnh thổ)",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "眼神",
+    "id": "眼神@ced:yǎn shén:1:#4",
+    "p": "noun",
+    "rd": "yǎn shén",
+    "en": "eyesight (dialect)",
+    "vi": "thị lực (phương ngữ)",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "尺度",
+    "id": "尺度@ced:chǐ dù:1:#2",
+    "p": "noun",
+    "rd": "chǐ dù",
+    "en": "yardstick",
+    "vi": "thước đo; chuẩn mực",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "翘",
+    "id": "kaikki-zh:翹:unknown:1#s8",
+    "p": "verb",
+    "rd": "qiáo",
+    "en": "",
+    "vi": "",
+    "basis": "w:single-hsk-pos:verb:hd"
+   },
+   {
+    "h": "铺",
+    "id": "铺@ced:pù:3:#3",
+    "p": "verb",
+    "rd": "pù",
+    "en": "shop",
+    "vi": "cửa tiệm",
+    "basis": "w:single-hsk-pos:verb:hd"
+   },
+   {
+    "h": "情境",
+    "id": "情境@ced:qíngjìng:1:#1",
+    "p": "noun",
+    "rd": "qíngjìng",
+    "en": "situation",
+    "vi": "tình hình",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "豁达",
+    "id": "豁达@ced:huò dá:1:#1",
+    "p": "adj",
+    "rd": "huò dá",
+    "en": "optimistic",
+    "vi": "lạc quan",
+    "basis": "w:single-hsk-pos:adj:hd"
+   },
+   {
+    "h": "自立",
+    "id": "自立@ced:zì lì:1:#2",
+    "p": "verb",
+    "rd": "zì lì",
+    "en": "self-reliant",
+    "vi": "tự lực",
+    "basis": "w:single-hsk-pos:verb:hd"
+   },
+   {
+    "h": "杂乱无章",
+    "id": "杂乱无章@ced:zá luàn wú zhāng:1:#1",
+    "p": "phrase",
+    "rd": "zá luàn wú zhāng",
+    "en": "disordered and in a mess (idiom); all mixed up and chaotic",
+    "vi": "lộn xộn rối tung (thành ngữ); lẫn lộn hỗ",
+    "basis": "w:single-hsk-pos:phrase:hs2"
+   },
+   {
+    "h": "天才",
+    "id": "天才@ced:tiān cái:1:#3",
+    "p": "noun",
+    "rd": "tiān cái",
+    "en": "genius",
+    "vi": "thiên tài",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "善意",
+    "id": "善意@ced:shàn yì:1:#1",
+    "p": "noun",
+    "rd": "shàn yì",
+    "en": "goodwill",
+    "vi": "thiện ý",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "一",
+    "id": "一@ced:yī:1:#5",
+    "p": "num",
+    "rd": "yī",
+    "en": "entire; whole; all; throughout",
+    "vi": "toàn bộ; cả; suốt",
+    "basis": "w:single-hsk-pos:num:hd"
+   },
+   {
+    "h": "得力",
+    "id": "得力@ced:dé lì:1:#3",
+    "p": "adj",
+    "rd": "dé lì",
+    "en": "competent",
+    "vi": "đủ năng lực",
+    "basis": "w:single-hsk-pos:adj:hd"
+   },
+   {
+    "h": "纸币",
+    "id": "纸币@ced:zhǐbì:1:#1",
+    "p": "noun",
+    "rd": "zhǐbì",
+    "en": "paper money",
+    "vi": "tiền giấy",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "一辈子",
+    "id": "一辈子@ced:yī bèi zi:1:#1",
+    "p": "noun",
+    "rd": "yī bèi zi",
+    "en": "(for) a lifetime",
+    "vi": "(trong) cả đời",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "扩张",
+    "id": "扩张@ced:kuò zhāng:1:#2",
+    "p": "verb",
+    "rd": "kuò zhāng",
+    "en": "dilation",
+    "vi": "sự giãn nở",
+    "basis": "w:single-hsk-pos:verb:hd+ud"
+   },
+   {
+    "h": "性",
+    "id": "性@ced:xìng:1:#10",
+    "p": "noun",
+    "rd": "xìng",
+    "en": "suffix forming noun from adjective, corresponding to -ness or -ity",
+    "vi": "hậu tố tạo danh từ từ tính từ, tương ứng",
+    "basis": "w:single-hsk-pos:noun:ud"
+   },
+   {
+    "h": "积极",
+    "id": "积极@ced:jī jí:1:#4",
+    "p": "adj",
+    "rd": "jī jí",
+    "en": "positive (outlook)",
+    "vi": "tích cực (quan điểm)",
+    "basis": "w:single-hsk-pos:adj:hd+ud"
+   },
+   {
+    "h": "尊严",
+    "id": "尊严@ced:zūn yán:1:#1",
+    "p": "noun",
+    "rd": "zūn yán",
+    "en": "dignity",
+    "vi": "phẩm giá",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "难关",
+    "id": "难关@ced:nán guān:1:#2",
+    "p": "noun",
+    "rd": "nán guān",
+    "en": "crisis",
+    "vi": "khủng hoảng",
+    "basis": "w:single-hsk-pos:noun:hd"
+   },
+   {
+    "h": "幼稚",
+    "id": "幼稚@ced:yòu zhì:1:#1",
+    "p": "adj",
+    "rd": "yòu zhì",
+    "en": "young",
+    "vi": "trẻ",
+    "basis": "w:single-hsk-pos:adj:hd"
+   },
+   {
+    "h": "战争",
+    "id": "战争@ced:zhàn zhēng:1:#1",
+    "p": "noun",
+    "rd": "zhàn zhēng",
+    "en": "war",
+    "vi": "chiến tranh",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   },
+   {
+    "h": "优异",
+    "id": "kaikki-zh:優異:unknown:1#s0",
+    "p": "adj",
+    "rd": "yōuyì",
+    "en": "",
+    "vi": "",
+    "basis": "w:single-hsk-pos:adj:hd+ud"
+   },
+   {
+    "h": "超标",
+    "id": "超标@ced:chāo biāo:1:#3",
+    "p": "verb",
+    "rd": "chāo biāo",
+    "en": "excessive",
+    "vi": "",
+    "basis": "w:single-hsk-pos:verb:hd"
+   },
+   {
+    "h": "条件",
+    "id": "条件@ced:tiáo jiàn:1:#3",
+    "p": "noun",
+    "rd": "tiáo jiàn",
+    "en": "situation; state; condition",
+    "vi": "tình hình; trạng thái; điều kiện",
+    "basis": "w:single-hsk-pos:noun:hd+ud"
+   }
+  ]
+ },
+ "n": {
+  "pool": 2154,
+  "sample": [
+   {
+    "h": "晕",
+    "id": "晕@ced:yùn:2:#2",
+    "p": "adj",
+    "rd": "yùn",
+    "en": "halo",
+    "vi": "quầng",
+    "basis": "n:only-non-verb:adj+verb"
+   },
+   {
+    "h": "编剧",
+    "id": "编剧@ced:biān jù:1:#2",
+    "p": "noun",
+    "rd": "biān jù",
+    "en": "scenario",
+    "vi": "kịch bản",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "考古",
+    "id": "考古@ced:kǎo gǔ:1:#1",
+    "p": "noun",
+    "rd": "kǎo gǔ",
+    "en": "archaeology",
+    "vi": "khảo cổ học",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "补助",
+    "id": "补助@ced:bǔ zhù:1:#3",
+    "p": "noun",
+    "rd": "bǔ zhù",
+    "en": "allowance",
+    "vi": "phụ cấp",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "无关",
+    "id": "无关@ced:wú guān:1:#2",
+    "p": "adj",
+    "rd": "wú guān",
+    "en": "having nothing to do (with sth else)",
+    "vi": "không liên quan (đến việc khác)",
+    "basis": "n:only-non-verb:verb+adj"
+   },
+   {
+    "h": "分",
+    "id": "分@ced:fèn:2:#4",
+    "p": "noun",
+    "rd": "fèn",
+    "en": "component",
+    "vi": "bộ phận; linh kiện",
+    "basis": "n:only-non-verb:classifier+verb+noun"
+   },
+   {
+    "h": "当",
+    "id": "当@ced:dāng:2:#10",
+    "p": "prep",
+    "rd": "dāng",
+    "en": "equal",
+    "vi": "bằng nhau",
+    "basis": "n:only-non-verb:verb+prep"
+   },
+   {
+    "h": "供奉",
+    "id": "供奉@ced:gòng fèng:1:#3",
+    "p": "noun",
+    "rd": "gòng fèng",
+    "en": "an offering (to one's ancestors)",
+    "vi": "",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "住宿",
+    "id": "住宿@ced:zhù sù:1:#2",
+    "p": "noun",
+    "rd": "zhù sù",
+    "en": "lodging",
+    "vi": "chỗ trọ",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "系",
+    "id": "系@ced:xì:2:#3",
+    "p": "noun",
+    "rd": "xì",
+    "en": "faculty",
+    "vi": "khoa",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "向",
+    "id": "向@ced:xiàng:4:#2",
+    "p": "prep",
+    "rd": "xiàng",
+    "en": "direction",
+    "vi": "hướng",
+    "basis": "n:only-non-verb:verb+prep"
+   },
+   {
+    "h": "试点",
+    "id": "试点@ced:shì diǎn:1:#1",
+    "p": "noun",
+    "rd": "shì diǎn",
+    "en": "test point",
+    "vi": "điểm thí điểm",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "间隔",
+    "id": "间隔@ced:jiàn gé:1:#2",
+    "p": "noun",
+    "rd": "jiàn gé",
+    "en": "interval",
+    "vi": "khoảng cách",
+    "basis": "n:only-non-verb:noun+verb"
+   },
+   {
+    "h": "制约",
+    "id": "制约@ced:zhì yuē:1:#2",
+    "p": "noun",
+    "rd": "zhì yuē",
+    "en": "condition",
+    "vi": "điều kiện",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "议论",
+    "id": "议论@ced:yì lùn:1:#4",
+    "p": "noun",
+    "rd": "yì lùn",
+    "en": "discussion",
+    "vi": "sự thảo luận",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "同伙",
+    "id": "同伙@ced:tóng huǒ:1:#2",
+    "p": "noun",
+    "rd": "tóng huǒ",
+    "en": "co-conspirator",
+    "vi": "đồng phạm",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "演示",
+    "id": "演示@ced:yǎn shì:1:#4",
+    "p": "noun",
+    "rd": "yǎn shì",
+    "en": "demonstration",
+    "vi": "sự trình diễn mẫu",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "袭击",
+    "id": "袭击@ced:xí jī:1:#2",
+    "p": "noun",
+    "rd": "xí jī",
+    "en": "raid",
+    "vi": "đột kích",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "侧",
+    "id": "侧@ced:cè:1:#5",
+    "p": "noun",
+    "rd": "cè",
+    "en": "lateral",
+    "vi": "bên cạnh; ngang",
+    "basis": "n:only-non-verb:noun+verb"
+   },
+   {
+    "h": "医疗",
+    "id": "医疗@ced:yī liáo:1:#1",
+    "p": "noun",
+    "rd": "yī liáo",
+    "en": "medical treatment",
+    "vi": "điều trị y tế",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "堆",
+    "id": "堆@ced:duī:1:#4",
+    "p": "noun",
+    "rd": "duī",
+    "en": "pile",
+    "vi": "",
+    "basis": "n:only-non-verb:verb+noun+classifier"
+   },
+   {
+    "h": "投机",
+    "id": "投机@ced:tóu jī:1:#4",
+    "p": "adj",
+    "rd": "tóu jī",
+    "en": "agreeable",
+    "vi": "dễ chịu",
+    "basis": "n:only-non-verb:adj+verb"
+   },
+   {
+    "h": "顶",
+    "id": "顶@ced:dǐng:1:#5",
+    "p": "noun",
+    "rd": "dǐng",
+    "en": "most",
+    "vi": "nhất",
+    "basis": "n:only-non-verb:noun+verb+classifier"
+   },
+   {
+    "h": "严肃",
+    "id": "严肃@ced:yán sù:1:#2",
+    "p": "adj",
+    "rd": "yán sù",
+    "en": "grave",
+    "vi": "nghiêm trọng",
+    "basis": "n:only-non-verb:adj+verb"
+   },
+   {
+    "h": "死",
+    "id": "死@ced:sǐ:1:#2",
+    "p": "adj",
+    "rd": "sǐ",
+    "en": "impassable",
+    "vi": "không thể đi qua",
+    "basis": "n:only-non-verb:verb+adj"
+   },
+   {
+    "h": "冲",
+    "id": "冲@ced:chòng:3:#3",
+    "p": "prep",
+    "rd": "chòng",
+    "en": "pungent",
+    "vi": "hăng",
+    "basis": "n:only-non-verb:verb+prep+name"
+   },
+   {
+    "h": "调和",
+    "id": "调和@ced:tiáo hé:1:#6",
+    "p": "adj",
+    "rd": "tiáo hé",
+    "en": "blended",
+    "vi": "được pha trộn",
+    "basis": "n:only-non-verb:adj+verb"
+   },
+   {
+    "h": "制服",
+    "id": "制服@ced:zhì fú:1:#5",
+    "p": "noun",
+    "rd": "zhì fú",
+    "en": "uniform (army, party, school etc)",
+    "vi": "đồng phục (quân đội, đảng, trường học, v",
+    "basis": "n:only-non-verb:noun+verb"
+   },
+   {
+    "h": "卡",
+    "id": "卡@ced:kǎ:1:#6",
+    "p": "noun",
+    "rd": "kǎ",
+    "en": "calorie (abbr. for 里)",
+    "vi": "",
+    "basis": "n:only-non-verb:noun+verb"
+   },
+   {
+    "h": "代表",
+    "id": "代表@ced:dài biǎo:1:#1",
+    "p": "noun",
+    "rd": "dài biǎo",
+    "en": "representative",
+    "vi": "đại diện",
+    "basis": "n:only-non-verb:noun+verb"
+   },
+   {
+    "h": "偏向",
+    "id": "偏向@ced:piān xiàng:1:#4",
+    "p": "noun",
+    "rd": "piān xiàng",
+    "en": "erroneous tendencies (Leftist or Revisionist deviation)",
+    "vi": "khuynh hướng sai lầm (lệch tả hoặc xét l",
+    "basis": "n:only-non-verb:noun+verb"
+   },
+   {
+    "h": "手术",
+    "id": "手术@ced:shǒu shù:1:#1",
+    "p": "noun",
+    "rd": "shǒu shù",
+    "en": "(surgical) operation",
+    "vi": "(phẫu thuật) ca mổ",
+    "basis": "n:only-non-verb:noun+verb"
+   },
+   {
+    "h": "志愿",
+    "id": "志愿@ced:zhì yuàn:1:#1",
+    "p": "noun",
+    "rd": "zhì yuàn",
+    "en": "aspiration",
+    "vi": "khát vọng",
+    "basis": "n:only-non-verb:noun+verb"
+   },
+   {
+    "h": "广播",
+    "id": "广播@ced:guǎng bō:1:#1",
+    "p": "noun",
+    "rd": "guǎng bō",
+    "en": "broadcast",
+    "vi": "chương trình phát sóng",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "流动",
+    "id": "流动@ced:liú dòng:1:#5",
+    "p": "noun",
+    "rd": "liú dòng",
+    "en": "(of assets) liquid",
+    "vi": "(nói về tài sản) có tính thanh khoản",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "遍地",
+    "id": "遍地@ced:biàn dì:1:#2",
+    "p": "adv",
+    "rd": "biàn dì",
+    "en": "all over",
+    "vi": "khắp",
+    "basis": "n:only-non-verb:verb+adv"
+   },
+   {
+    "h": "有些",
+    "id": "有些@ced:yǒu xiē:1:#1",
+    "p": "pron",
+    "rd": "yǒu xiē",
+    "en": "some",
+    "vi": "một vài",
+    "basis": "n:only-non-verb:pron+verb"
+   },
+   {
+    "h": "需要",
+    "id": "需要@ced:xū yào:1:#2",
+    "p": "noun",
+    "rd": "xū yào",
+    "en": "needs",
+    "vi": "nhu cầu",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "忌讳",
+    "id": "忌讳@ced:jì huì:1:#1",
+    "p": "noun",
+    "rd": "jì huì",
+    "en": "taboo",
+    "vi": "điều cấm kỵ",
+    "basis": "n:only-non-verb:verb+noun"
+   },
+   {
+    "h": "低",
+    "id": "低@ced:dī:1:#1",
+    "p": "adj",
+    "rd": "dī",
+    "en": "low",
+    "vi": "thấp",
+    "basis": "n:only-non-verb:adj+verb"
+   }
+  ]
+ }
+}

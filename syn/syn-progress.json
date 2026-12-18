@@ -1,0 +1,405 @@
+{
+ "at": "2026-12-13T05:34:45.013Z",
+ "levels": {
+  "HSK1": {
+   "pos": {
+    "total": 2710,
+    "done": 2398,
+    "src": {
+     "chưa có": 312,
+     "AI": 199,
+     "nguồn (Kaikki/COW/HSK)": 956,
+     "quy ước CC-CEDICT": 294,
+     "HSK một từ loại": 865,
+     "suy từ phủ định": 84
+    }
+   },
+   "vi": {
+    "total": 2710,
+    "done": 2329,
+    "src": {
+     "HSK_GL (kho nội bộ)": 1197,
+     "AI": 970,
+     "CVDICT": 162,
+     "chưa có": 381
+    }
+   },
+   "ex": {
+    "total": 2710,
+    "done": 133,
+    "src": {
+     "chưa có": 2577,
+     "HSK_EX (chắc)": 4,
+     "AI": 112,
+     "HSK_EX (lk vi, cần xem xét)": 15,
+     "HSK_EX (lk vi, chắc)": 2
+    }
+   },
+   "cl": {
+    "total": 2710,
+    "done": 54,
+    "src": {
+     "chưa có": 2656,
+     "Wiktionary": 54
+    }
+   },
+   "rd": {
+    "total": 331,
+    "done": 315,
+    "src": {
+     "đối chiếu COW/WordNet": 41,
+     "cách đọc cấp từ": 209,
+     "pinyin ví dụ": 35,
+     "chưa có": 16,
+     "AI": 30
+    }
+   }
+  },
+  "HSK2": {
+   "pos": {
+    "total": 1817,
+    "done": 1427,
+    "src": {
+     "HSK một từ loại": 480,
+     "nguồn (Kaikki/COW/HSK)": 528,
+     "suy từ phủ định": 94,
+     "quy ước CC-CEDICT": 325,
+     "chưa có": 390
+    }
+   },
+   "vi": {
+    "total": 1817,
+    "done": 1115,
+    "src": {
+     "HSK_GL (kho nội bộ)": 1010,
+     "chưa có": 702,
+     "CVDICT": 105
+    }
+   },
+   "ex": {
+    "total": 1817,
+    "done": 17,
+    "src": {
+     "HSK_EX (lk vi, cần xem xét)": 10,
+     "chưa có": 1800,
+     "HSK_EX (chắc)": 7
+    }
+   },
+   "cl": {
+    "total": 1817,
+    "done": 14,
+    "src": {
+     "chưa có": 1803,
+     "Wiktionary": 14
+    }
+   },
+   "rd": {
+    "total": 196,
+    "done": 196,
+    "src": {
+     "cách đọc cấp từ": 150,
+     "đối chiếu COW/WordNet": 28,
+     "pinyin ví dụ": 12,
+     "AI": 6
+    }
+   }
+  },
+  "HSK3": {
+   "pos": {
+    "total": 3407,
+    "done": 3028,
+    "src": {
+     "quy ước CC-CEDICT": 505,
+     "suy từ phủ định": 150,
+     "chưa có": 379,
+     "nguồn (Kaikki/COW/HSK)": 1408,
+     "HSK một từ loại": 965
+    }
+   },
+   "vi": {
+    "total": 3407,
+    "done": 2006,
+    "src": {
+     "HSK_GL (kho nội bộ)": 1855,
+     "chưa có": 1401,
+     "CVDICT": 151
+    }
+   },
+   "ex": {
+    "total": 3407,
+    "done": 75,
+    "src": {
+     "chưa có": 3332,
+     "HSK_EX (lk vi, cần xem xét)": 60,
+     "HSK_EX (chắc)": 12,
+     "HSK_EX (lk vi, chắc)": 3
+    }
+   },
+   "cl": {
+    "total": 3407,
+    "done": 63,
+    "src": {
+     "chưa có": 3344,
+     "Wiktionary": 63
+    }
+   },
+   "rd": {
+    "total": 304,
+    "done": 297,
+    "src": {
+     "cách đọc cấp từ": 223,
+     "pinyin ví dụ": 11,
+     "đối chiếu COW/WordNet": 27,
+     "AI": 36,
+     "chưa có": 7
+    }
+   }
+  },
+  "HSK4": {
+   "pos": {
+    "total": 6343,
+    "done": 5522,
+    "src": {
+     "quy ước CC-CEDICT": 1154,
+     "chưa có": 821,
+     "nguồn (Kaikki/COW/HSK)": 2406,
+     "HSK một từ loại": 1704,
+     "suy từ phủ định": 258
+    }
+   },
+   "vi": {
+    "total": 6343,
+    "done": 4019,
+    "src": {
+     "HSK_GL (kho nội bộ)": 3755,
+     "chưa có": 2324,
+     "CVDICT": 264
+    }
+   },
+   "ex": {
+    "total": 6343,
+    "done": 159,
+    "src": {
+     "HSK_EX (chắc)": 40,
+     "chưa có": 6184,
+     "HSK_EX (lk vi, cần xem xét)": 106,
+     "HSK_EX (lk vi, chắc)": 13
+    }
+   },
+   "cl": {
+    "total": 6343,
+    "done": 95,
+    "src": {
+     "chưa có": 6248,
+     "Wiktionary": 95
+    }
+   },
+   "rd": {
+    "total": 442,
+    "done": 439,
+    "src": {
+     "cách đọc cấp từ": 359,
+     "AI": 39,
+     "pinyin ví dụ": 8,
+     "chưa có": 3,
+     "đối chiếu COW/WordNet": 33
+    }
+   }
+  },
+  "HSK?": {
+   "pos": {
+    "total": 431,
+    "done": 365,
+    "src": {
+     "HSK một từ loại": 245,
+     "quy ước CC-CEDICT": 111,
+     "chưa có": 66,
+     "suy từ phủ định": 9
+    }
+   },
+   "vi": {
+    "total": 431,
+    "done": 431,
+    "src": {
+     "HSK_GL (kho nội bộ)": 381,
+     "CVDICT": 50
+    }
+   },
+   "ex": {
+    "total": 431,
+    "done": 102,
+    "src": {
+     "HSK_EX (chắc)": 82,
+     "chưa có": 329,
+     "HSK_EX (lk vi, cần xem xét)": 20
+    }
+   },
+   "cl": {
+    "total": 431,
+    "done": 0,
+    "src": {
+     "chưa có": 431
+    }
+   }
+  },
+  "HSK5": {
+   "pos": {
+    "total": 9051,
+    "done": 8159,
+    "src": {
+     "HSK một từ loại": 2329,
+     "nguồn (Kaikki/COW/HSK)": 3551,
+     "quy ước CC-CEDICT": 1780,
+     "suy từ phủ định": 499,
+     "chưa có": 892
+    }
+   },
+   "vi": {
+    "total": 9051,
+    "done": 5800,
+    "src": {
+     "CVDICT": 360,
+     "chưa có": 3251,
+     "HSK_GL (kho nội bộ)": 5440
+    }
+   },
+   "ex": {
+    "total": 9051,
+    "done": 285,
+    "src": {
+     "HSK_EX (lk vi, chắc)": 11,
+     "chưa có": 8766,
+     "HSK_EX (chắc)": 68,
+     "HSK_EX (lk vi, cần xem xét)": 206
+    }
+   },
+   "cl": {
+    "total": 9051,
+    "done": 138,
+    "src": {
+     "chưa có": 8913,
+     "Wiktionary": 138
+    }
+   },
+   "rd": {
+    "total": 453,
+    "done": 451,
+    "src": {
+     "cách đọc cấp từ": 372,
+     "đối chiếu COW/WordNet": 28,
+     "pinyin ví dụ": 14,
+     "AI": 37,
+     "chưa có": 2
+    }
+   }
+  },
+  "HSK6": {
+   "pos": {
+    "total": 8984,
+    "done": 8270,
+    "src": {
+     "quy ước CC-CEDICT": 1941,
+     "chưa có": 714,
+     "HSK một từ loại": 2624,
+     "nguồn (Kaikki/COW/HSK)": 3266,
+     "suy từ phủ định": 439
+    }
+   },
+   "vi": {
+    "total": 8984,
+    "done": 5973,
+    "src": {
+     "HSK_GL (kho nội bộ)": 5533,
+     "chưa có": 3011,
+     "CVDICT": 440
+    }
+   },
+   "ex": {
+    "total": 8984,
+    "done": 418,
+    "src": {
+     "HSK_EX (chắc)": 114,
+     "chưa có": 8566,
+     "HSK_EX (lk vi, cần xem xét)": 285,
+     "HSK_EX (lk vi, chắc)": 19
+    }
+   },
+   "cl": {
+    "total": 8984,
+    "done": 84,
+    "src": {
+     "chưa có": 8900,
+     "Wiktionary": 84
+    }
+   },
+   "rd": {
+    "total": 463,
+    "done": 456,
+    "src": {
+     "đối chiếu COW/WordNet": 35,
+     "pinyin ví dụ": 16,
+     "AI": 36,
+     "cách đọc cấp từ": 369,
+     "chưa có": 7
+    }
+   }
+  },
+  "HSK7": {
+   "pos": {
+    "total": 20549,
+    "done": 19535,
+    "src": {
+     "HSK một từ loại": 7103,
+     "nguồn (Kaikki/COW/HSK)": 6859,
+     "quy ước CC-CEDICT": 4952,
+     "suy từ phủ định": 621,
+     "chưa có": 1014
+    }
+   },
+   "vi": {
+    "total": 20549,
+    "done": 14066,
+    "src": {
+     "HSK_GL (kho nội bộ)": 13203,
+     "chưa có": 6483,
+     "CVDICT": 863
+    }
+   },
+   "ex": {
+    "total": 20549,
+    "done": 1791,
+    "src": {
+     "HSK_EX (chắc)": 712,
+     "chưa có": 18758,
+     "HSK_EX (lk vi, cần xem xét)": 1006,
+     "HSK_EX (lk vi, chắc)": 73
+    }
+   },
+   "cl": {
+    "total": 20549,
+    "done": 124,
+    "src": {
+     "chưa có": 20425,
+     "Wiktionary": 124
+    }
+   },
+   "rd": {
+    "total": 944,
+    "done": 932,
+    "src": {
+     "cách đọc cấp từ": 783,
+     "AI": 120,
+     "pinyin ví dụ": 19,
+     "đối chiếu COW/WordNet": 10,
+     "chưa có": 12
+    }
+   }
+  }
+ },
+ "pending": {
+  "pos": 3381,
+  "vi": 17553,
+  "rd": 47,
+  "ex": 29660
+ }
+}
