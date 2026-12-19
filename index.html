@@ -8193,19 +8193,19 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
  const ua=document.getElementById('mdlUn');if(ua)ua.innerHTML=mdlUnassigned(h,MR,ex)});
 function showDetail(h){
   const f=findRow(h),w=S.words.find(x=>x.h===h),D=(window.HSK_D||{})[h],vi=HV()[h]||(w&&w.m)||'',pin=f?f.r[1]:(w?w.p:'');
-  const vg=!$('#vocab').hidden;const D0=D,MR=mdlReadings(h,D0),ex0=(window.HSK_EX||{})[h];const pinShow=MR.multi?MR.g[MR.sel][1]:pin;
+  const vg=!$('#vocab').hidden;const D0=D,MR=mdlReadings(h,D0),ex0=(window.HSK_EX||{})[h];const pinShow=MR.multi?MR.g[MR.sel][1]:pin;const trad=(D&&MR.g.length)?((MR.g.find(g=>g[0]&&g[0]!==h)||[])[0]||''):'';
   let x=`<div class="big zh" style="margin:0">${esc(h)}</div><p class="c" style="margin:0">${MR.multi?'':'<b id="mdlPin">'+esc(pinShow)+'</b>'}${f?(MR.multi?'':' · ')+'HSK '+LVN(f.lv):''}</p>`;
   {const pt=posTags(h);x+='<div class="bar" style="justify-content:center">'+(pt||'<span class="c">Từ loại: chưa xác định</span>')+'</div>'}
   if(vi&&!MR.multi)x+=`<h2 style="margin-top:14px">Nghĩa tiếng Việt</h2><p style="margin:0">${esc(vi)}</p>`;
-  if(vg)x=`<div class="vgh"><img class="vgpd" src="assets/review/pandas/panda-reading-hd.webp" alt="" width="112" height="140"><div class="vgz zh">${esc(h)}</div>${MR.multi?'':'<div class="vgp" id="mdlPin2">'+esc(pinShow)+'</div>'}<div class="vgt">${f?'<span class="st st-lv">HSK '+LVN(f.lv)+'</span>':'<span class="st">Từ tự thêm</span>'}${D?D[0].map(p=>`<span class="tag">${esc(POS[p]||p)}</span>`).join(''):''}${w?nbStatus(w):''}</div><div class="vga">${MR.multi?'':'<button class="btn" id="msp">🔊 Nghe phát âm</button>'}${f&&!w?'<button class="btn ghost" id="madd">＋ Thêm vào Sổ từ</button>':(w?'<span class="vgsaved">✓ Đã có trong Sổ từ</span>':'')}</div></div><div class="vgb">`+'';
-  if(D){if(MR.multi)x+=mdlTabsHTML(h,MR);x+=`<div id="mdlRd">${mdlBlockHTML(h,MR,D,ex0)}</div>`;if(D[1])x+=`<p class="c" style="text-align:left">Bộ thủ: <span class="zh">${esc(D[1])}</span></p>`}
+  if(vg)x=`<div class="vgh"><img class="vgpd" src="assets/review/pandas/panda-reading-hd.webp" alt="" width="112" height="140"><div class="vgz zh">${esc(h)}</div>${MR.multi?'':'<div class="vgp" id="mdlPin2">'+esc(pinShow)+'</div>'}<div class="vgt">${f?'<span class="st st-lv">HSK '+LVN(f.lv)+'</span>':'<span class="st">Từ tự thêm</span>'}${trad?'<span class="st">Phồn thể: <span class="zh">'+esc(trad)+'</span></span>':''}${D&&D[1]?'<span class="st">Bộ thủ: <span class="zh">'+esc(D[1])+'</span></span>':''}${w?nbStatus(w):''}</div>${D?'<div class="vgpos" style="margin-top:6px">Từ loại: '+D[0].map(p=>'<span class="tag">'+esc(POS[p]||p)+'</span>').join(' ')+'</div>':''}<div class="vga">${MR.multi?'':'<button class="btn" id="msp">🔊 Nghe phát âm</button>'}${f&&!w?'<button class="btn ghost" id="madd">＋ Thêm vào Sổ từ</button>':(w?'<span class="vgsaved">✓ Đã có trong Sổ từ</span>':'')}</div></div><div class="vgb">`+'';
+  if(D){if(MR.multi)x+=mdlTabsHTML(h,MR);x+=`<div id="mdlRd">${mdlBlockHTML(h,MR,D,ex0)}</div>`;if(D[1]&&!vg)x+=`<p class="c" style="text-align:left">Bộ thủ: <span class="zh">${esc(D[1])}</span></p>`}
   x+='<h2 style="margin-top:14px">Cách viết</h2><div id="wr" class="bar"></div><div class="bar"><button class="btn ghost" id="wanim">Xem lại nét</button><button class="btn ghost" id="wquiz">Tập viết</button></div>';
-  x+=hzSection(h);
+  const hzB0=hzBtn(h),hzS=hzSection(h),lkp=window.LK_POP===h;
   const ex=(window.HSK_EX||{})[h];
   if(ex&&!MR.multi)x+='<h2 style="margin-top:14px">Ví dụ</h2>'+ex.map(e=>`<div class="ex"><div class="zh" style="font-size:1.15rem">${vg?esc(e[0]).split(esc(h)).join('<mark class="vhl">'+esc(h)+'</mark>'):esc(e[0])}</div><div class="c" style="text-align:left">${esc(e[1])}</div><div>${esc(e[2])}</div></div>`).join('');
   if(ex&&MR.multi)x+=`<div id="mdlUn">${mdlUnassigned(h,MR,ex)}</div>`;
-  if(vg)x+=vgNav('h',h)+'</div>';else x+='<div class="bar">'+(MR.multi?'':'<button class="btn ghost" id="msp">🔊 Nghe</button>')+(f&&!w?'<button class="btn" id="madd">Thêm vào Sổ từ</button>':'')+'</div>';
-  if(window.LK_POP===h)x+=`<div class="lkpopf"><button class="btn ghost" type="button" id="lkpopFull">Xem đầy đủ</button><button class="btn" type="button" id="lkpopAdd" data-gsadd="${esc(h)}">Thêm vào bộ sổ từ</button></div>`;
+  if(vg){if(!lkp)x+='<div class="bar" style="justify-content:flex-end">'+hzB0+'</div>'+hzS;x+=vgNav('h',h)+'</div>'}else x+='<div class="bar">'+(MR.multi?'':'<button class="btn ghost" id="msp">🔊 Nghe</button>')+(f&&!w?'<button class="btn" id="madd">Thêm vào Sổ từ</button>':'')+(lkp?'':hzB0)+'</div>'+(lkp?'':hzS);
+  if(window.LK_POP===h)x+=`<div class="lkpopf"><button class="btn ghost" type="button" id="lkpopFull">Xem đầy đủ</button><button class="btn" type="button" id="lkpopAdd" data-gsadd="${esc(h)}">Thêm vào bộ sổ từ</button>${hzB0}</div>${hzS}`;
   $('#mbody').innerHTML=x;if(window.LK_POP===h){const m0=$('#madd');if(m0)m0.remove()}$('#modal').hidden=false;$('#modal').scrollTop=0;vgMark(vg);
   if($('#msp'))$('#msp').onclick=()=>speak(h);
   if($('#madd'))$('#madd').onclick=()=>{if(hadd(f.r,f.lv)){save();vlist();hrender();if(!$('#vres').hidden)vrefresh();$('#madd').remove();toast('Đã thêm vào Sổ từ.')}};
@@ -8221,8 +8221,9 @@ function showDetail(h){
 function hzLoadJs(src,opt){return new Promise(ok=>{const s=document.createElement('script');s.src=src;s.onload=()=>ok(true);s.onerror=()=>{if(opt)(window.HZ_MISSING=window.HZ_MISSING||[]).push(src);else toast('Chưa tải được '+src+'. Hãy tải file này lên cùng chỗ với index.html.');ok(false)};document.head.appendChild(s)})}
 function loadHz(cb){if(window.HZ)return cb();hzLoadJs('hz-data.js').then(()=>hzLoadJs('hz-mmah.js',1)).then(()=>hzLoadJs('hz-unihan.js',1)).then(()=>hzLoadJs('hz-hv.js',1)).then(()=>hzLoadJs('hz-vi.js',1)).then(()=>hzLoadJs('hz-extra.js',1)).then(()=>hzLoadJs('hz-vocab-index.js',1)).then(()=>{window.HZ_READY=1}).then(cb)}
 const HZH=ch=>/[㐀-䶿一-鿿]/.test(ch);
+function hzBtn(h){const u=[...new Set([...h].filter(HZH))].slice(0,8);return u.length?'<button class="btn ghost" type="button" id="hzbtn" aria-expanded="false" aria-controls="hzsec">Chiết tự</button>':''}
 function hzSection(h){const u=[...new Set([...h].filter(HZH))].slice(0,8);if(!u.length)return '';
-  return '<h2 style="margin-top:14px">Chiết tự</h2><p class="c" style="text-align:left;margin:0 0 4px">Bấm vào một chữ để xem cấu tạo, nguồn gốc và mẹo ghi nhớ.</p><div class="bar" style="justify-content:center">'+u.map(c=>`<button class="btn ghost zh" data-hz="${esc(c)}" data-from="${esc(h)}" aria-label="Xem chiết tự chữ ${esc(c)}" style="font-size:1.4rem">${esc(c)}</button>`).join('')+'</div>'}
+  return '<div id="hzsec" hidden><p class="c" style="text-align:left;margin:8px 0 4px">Bấm vào một chữ để xem cấu tạo, nguồn gốc và mẹo ghi nhớ.</p><div class="bar" style="justify-content:center">'+u.map(c=>`<button class="btn ghost zh" data-hz="${esc(c)}" data-from="${esc(h)}" aria-label="Xem chiết tự chữ ${esc(c)}" style="font-size:1.4rem">${esc(c)}</button>`).join('')+'</div></div>'}
 
 const HZST={verified:'Đã xác minh',partially_verified:'Một phần',unverified:'Chưa xác minh',missing:'Chưa có dữ liệu'};
 const hzt=(st,why)=>`<span class="tag" title="${esc(why||'')}">${esc(HZST[st])}</span>`;
@@ -8257,6 +8258,7 @@ function hzLevelHTML(ch,f){const L=[['Đã nhận diện trong từ vựng',f.vo
   const note=f.data?(f.ids?'':'<p class="fine" style="margin:4px 0">Có thông tin chữ Hán nhưng chưa có dữ liệu cấu tạo; không tự suy diễn sơ đồ.</p>'):(f.vocab?'<p class="fine" style="margin:4px 0">Chưa có dữ liệu trong các nguồn đã nạp. Chữ này được ghi vào danh sách cần bổ sung.</p>':'<p class="fine" style="margin:4px 0">Chữ này chưa xuất hiện trong từ vựng đã nạp và chưa có dữ liệu.</p>');
   return `<div class="hzlvl" aria-label="Mức dữ liệu của chữ">${chips}</div>${note}`}
 function hzRow(k,v,t){return `<p style="margin:6px 0"><b>${esc(k)}:</b> ${v} ${t||''}</p>`}
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('#hzbtn');if(!t)return;const sec=document.getElementById('hzsec');if(!sec)return;sec.hidden=!sec.hidden;t.setAttribute('aria-expanded',String(!sec.hidden))});
 $('#mbody').addEventListener('click',e=>{const b=e.target.closest('[data-hz]');if(b){openHz(b.dataset.hz,b.dataset.from||'');return}const w=e.target.closest('[data-hzw]');if(w)openDetail(w.dataset.hzw)});
 /* Chiết tự – tab riêng. Dữ liệu và nhãn xác minh giữ nguyên như bản cũ (hz-data.js, hz-mmah.js, hz-unihan.js, hz-hv.js; hz-ids.js đã gỡ 2026-12-12 vì dữ liệu GPL v2) */
 let HZCUR=null,HZMORE=12,HZQ=null;
