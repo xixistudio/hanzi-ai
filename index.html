@@ -4362,6 +4362,37 @@ body>.topbar::after{order:5!important;min-height:170px}}
 #vmain.lkf-on>*:not(#vsearch):not(#lkfull){display:none!important}
 #vmain.lkf-on #vres{display:none!important}
 </style>
+<style id="cuteSoTuHocTu">
+/* Sổ từ & Học từ: giao diện dễ thương (chỉ CSS, không đổi cấu trúc) */
+#gsCard,#g2Card{position:relative;overflow:hidden;background:radial-gradient(#ebe2d2 1px,transparent 1.2px) 0 0/20px 20px,linear-gradient(180deg,#FFF9F2 0%,#F6F1FD 100%);border:2px solid #EAE2FA;border-radius:26px;box-shadow:0 6px 0 #ECE4F8}
+#gsCard .nbh h2,#g2Card .nbh h2,#g2Card>.nbh h2{font-weight:800;letter-spacing:.01em}
+#gsCard .vsub{color:#6F6785}
+#gsCard>.nbh #gsStat,#g2Card>.nbh>.c{display:inline-block;background:#EAE2FA;color:#5B3FA8;border-radius:999px;padding:3px 12px;font-weight:700;font-size:.85rem}
+#gsCard .gsmk{background:#FFFDF8;border:2px dashed #CDBDF2;border-radius:22px;box-shadow:0 4px 0 #EFE8FB}
+#gsCard .gsl.gsTiles{gap:16px}
+#gsCard .gst{background:#fff;border:2px solid #EFE8FB;border-radius:22px;box-shadow:0 5px 0 #EFE8FB;padding:14px;transition:transform .15s ease,box-shadow .15s ease}
+#gsCard .gst:hover{transform:translateY(-2px);box-shadow:0 7px 0 #E2D6F7}
+#gsCard .gst:active{transform:translateY(3px);box-shadow:0 2px 0 #E2D6F7}
+#gsCard .gst .lvn{color:#3F3A52;font-weight:800}
+#gsCard .gst .lvt{background:#F3EEFF;border-radius:999px;align-self:flex-start;padding:2px 10px;color:#6A4FB0}
+#gsCard .gsc.s-ok{background:#E0F4E8;color:#1F7A45}
+#gsCard .gsTiles>.gsr:nth-child(3n+2) .gst{background:#FFF8EC}
+#gsCard .gsTiles>.gsr:nth-child(3n+3) .gst{background:#F2FBF6}
+#g2Card .g2chips button{border:2px solid #E3D9F5;border-radius:999px;background:#fff;box-shadow:0 3px 0 #E3D9F5;font-weight:700;color:#4F4670;transition:transform .12s ease}
+#g2Card .g2chips button:active{transform:translateY(2px);box-shadow:0 1px 0 #E3D9F5}
+#g2Card .g2chips button[aria-selected=true]{background:#A994D8;color:#fff;border-color:#A994D8;box-shadow:0 3px 0 #7F67B4}
+#g2Card select,#g2Card input{border-radius:16px;border:2px solid #E3D9F5;background:#fff;padding:9px 12px}
+#g2Card label{font-weight:700;color:#4F4670}
+#g2Card .g2hist{background:#fff;border:2px solid #EFE8FB;border-radius:20px;padding:6px 14px}
+#g2Card .g2banner{background:#F3EEFF;border:2px dashed #CDBDF2;border-radius:20px}
+#g2Card button.btn,#g2Card .btn:not(.ghost){border-radius:999px;background:#A994D8;color:#fff;box-shadow:0 5px 0 #7F67B4;font-weight:800;padding:12px 26px;border:0}
+#g2Card button.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #7F67B4}
+#g2Card .g2pd{filter:drop-shadow(0 4px 6px rgba(127,103,180,.2))}
+:root[data-theme=dark] #gsCard,:root[data-theme=dark] #g2Card{background:linear-gradient(180deg,#2D2738,#241F33);border-color:#4A3D6B;box-shadow:0 6px 0 #1B1726}
+:root[data-theme=dark] #gsCard .gst,:root[data-theme=dark] #g2Card .g2hist,:root[data-theme=dark] #g2Card .g2chips button{background:#2D2738;border-color:#4A3D6B;box-shadow:0 4px 0 #1B1726;color:#ECE6F8}
+:root[data-theme=dark] #gsCard .gst .lvt{background:#3B2F66;color:#EAE2FA}
+@media(max-width:640px){#gsCard .gsl.gsTiles{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header class="topbar">
