@@ -8180,9 +8180,12 @@ function mdlReadings(h,D){const raw=D?pyGroups(h,D[2]):[];const m=new Map();raw.
 function mdlExMatch(e,pin){const k=mdlNorm(pin);if(!k||!e)return false;return String(e[1]||'').normalize('NFC').toLowerCase().split(/[\s,，。.!?！？]+/).some(t=>t===k)}
 function mdlPosFor(h,pin){try{if(!window.synRec||!synRec(h))return null;const U=synUnion(h),k=mdlNorm(pin),labs=[];U.G.forEach(gr=>{if(!gr.unk&&gr.s.some(s=>mdlNorm(s.rd)===k))labs.push(gr.label)});return labs}catch(er){return null}}
 const mdlExHTML=e=>`<div class="ex"><div class="zh" style="font-size:1.15rem">${esc(e[0])}</div><div class="c" style="text-align:left">${esc(e[1])}</div><div>${esc(e[2])}</div></div>`;
+/* Ví dụ theo âm đọc lấy từ dữ liệu TSV đã lưu của người dùng (CW.words[h].dict); null nếu không có */
+function mdlTsvEx(h,pin){try{const cw=(typeof CW!=='undefined'&&CW)?CW:cwLoad();const d=((cw.words||{})[h]||{}).dict;if(!d||!(d.readings||[]).length)return null;const k=mdlNorm(pin);const r=d.readings.find(x=>mdlNorm(x.p)===k);if(!r)return null;const out=[];(d.pos||[]).filter(p=>p.rid===r.id).forEach(p=>(p.s||[]).forEach(s=>(s.ex||[]).forEach(e=>{if(e&&e.zh)out.push([e.zh,e.py||'',e.vi||''])})));return out}catch(er){return null}}
 function mdlGroupHTML(h,g,MR,ex){const posLine=MR.multi?(()=>{const p=mdlPosFor(h,g[1]);return p===null?'':`<p class="c" style="text-align:left;margin:6px 0 0">Từ loại theo âm đọc này: ${p.length?esc(p.join(', ')):'chưa có dữ liệu'}</p>`})():'';
  const m=`<p style="margin:8px 0 2px">${g[0]!==h&&$('#vocab').hidden?' · phồn thể <span class="zh">'+esc(g[0])+'</span>':''}</p>${posLine}<ol class="def">${g[2].map(x=>`<li>${glossLi(x)}</li>`).join('')}</ol>`+(g[3].length?`<p class="c" style="text-align:left;margin:0">Lượng từ: <span class="zh">${g[3].map(esc).join(', ')}</span></p>`:'');
- const xs=(MR.multi&&ex)?ex.filter(e=>mdlExMatch(e,g[1])).slice(0,1):[];
+ const tv=MR.multi?mdlTsvEx(h,g[1]):null;
+ const xs=MR.multi?(tv&&tv.length?tv.slice(0,1):((ex||[]).filter(e=>mdlExMatch(e,g[1])).slice(0,1))):[];
  return m+(xs.length?'<h3 class="dh3" style="margin-top:10px">Ví dụ của âm đọc này</h3>'+xs.map(mdlExHTML).join(''):'')}
 function mdlBlockHTML(h,MR,D,ex){if(!MR.g.length)return '';if(MR.multi)return mdlGroupHTML(h,MR.g[MR.sel],MR,ex);return MR.g.map(g=>mdlGroupHTML(h,g,MR,ex)).join('')}
 function mdlTabsHTML(h,MR){return `<div class="mdlwrap" role="tablist" aria-label="Âm đọc">${MR.g.map((x,i)=>`<button type="button" role="tab" class="mdltab${i===MR.sel?' on':''}" aria-selected="${i===MR.sel}" data-mi="${i}" data-h="${esc(h)}"><span class="zh">${esc(x[1])}</span> <small>${x[2].length} nghĩa</small></button>`).join('')}</div>`}
