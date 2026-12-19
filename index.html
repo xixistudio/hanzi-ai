@@ -9379,6 +9379,7 @@ window.spkTab=function(){
 (function(){
 const K='hanziai.compare.v1',A='assets/phan-biet/',q=s=>document.querySelector(s);
 const C={g:'all',t:'all',pos:'all',hsk:'all',s:'all',sort:'new',q:'',open:null,draft:null,ds:'cmp',order:[]};
+window.cmpRefresh=()=>{if(C.ds==='own')list()};window.cmpDs=()=>C.ds;
 const img=(n,w,h,cls)=>`<img src="${A}${/\./.test(n)?n:n+'.png'}" width="${w}" height="${h}" alt="" class="cmp-img ${cls||''}" loading="lazy" decoding="async">`;
 const IC={
  swap:'<path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/>',
@@ -9404,7 +9405,9 @@ const KIND={grammar:'Sai ngữ pháp',unnatural:'Đúng ngữ pháp nhưng khôn
 function st(){try{const o=JSON.parse(localStorage.getItem(K))||{};return {v:1,ov:o.ov||{},learned:o.learned||{},fav:o.fav||{},col:o.col||{}}}catch(e){return {v:1,ov:{},learned:{},fav:{},col:{}}}}
 function put(s){try{localStorage.setItem(K,JSON.stringify(s));return true}catch(e){toast('Không lưu được trên trình duyệt này.');return false}}
 /* tab Phân biệt: toàn bộ bài (3 nhóm). Tab Gần nghĩa: chỉ nhóm Có thể thay thế */
-function base(){const seen=new Set();const src=C.ds==='own'?(window.HSK_OWN||[]):C.ds==='syn'?(window.HSK_SYN||[]):(window.HSK_CMP||[]).concat(window.HSK_SYN||[]);return src.filter(x=>x&&x.id&&!seen.has(x.id)&&seen.add(x.id))}
+/* Ngữ pháp tự thêm (gm) hiển thị như thẻ Bài tự chọn; id có tiền tố gm- để mở đúng màn chi tiết gm */
+function gmOwnCards(){try{if(typeof window.gmOwnItems!=='function')return [];return (window.gmOwnItems()||[]).map(it=>({id:'gm-'+it.id,type:'structure',updated:String(it.updated||''),summary:String(it.meaning||'').slice(0,200),items:[{w:String(it.name||''),p:'',vi:String(it.meaning||'').slice(0,80)}],deep:[],_gm:1,_hay:[it.name,it.meaning,it.structure,it.usage,it.note,it.contrast].concat((it.examples||[]).flatMap(x=>[x.zh,x.py,x.vi])).map(x=>String(x||'')).join(' ')}))}catch(er){return []}}
+function base(){const seen=new Set();const src=C.ds==='own'?(window.HSK_OWN||[]).concat(gmOwnCards()):C.ds==='syn'?(window.HSK_SYN||[]):(window.HSK_CMP||[]).concat(window.HSK_SYN||[]);return src.filter(x=>x&&x.id&&!seen.has(x.id)&&seen.add(x.id))}
 /* Nhóm phân loại (theo sổ tay): 1 = có thể thay thế (dữ liệu Gần nghĩa); 3 = khác văn phong; còn lại = 2 */
 const GRP3=new Set(['cmp-yi-ye','cmp-yu-he-ji-yiji','cmp-zhi-de-dinh-ngu','cmp-wei-meiyou','cmp-ci-zhe','cmp-jin-zhi','cmp-qi-ta','cmp-bi-na','cmp-ba-jiang','cmp-shang-hai','cmp-ruo-ruguo','cmp-yinwei-youyu','cmp-ranran-keshi-danshi','cmp-jiang-hui-tuonglai','cmp-cong-dao-zi-dao','cmp-cong-yilai-zi-yilai']);
 /* HSK của bài = cấp cao nhất trong các từ của bài, tra từ bảng từ vựng HSK sẵn có của app (window.HSK). Cấu trúc nhiều vế như 只要……就…… được tra theo từng vế. Không tra được thì để trống */
@@ -9441,7 +9444,7 @@ function setTab(t){const cmp=t==='cmp'||t==='syn'||t==='own',ds=t==='syn'?'syn':
 /* ---- danh mục ---- */
 function visible(A_){const qq=fold(C.q),syn=C.ds!=='cmp';
  let L=A_.filter(l=>(syn||C.g==='all'||l._g===+C.g)&&(C.t==='all'||(C.t==='vocab')===(l.type==='vocab'))&&(C.pos==='all'||l._pos.includes(C.pos))&&(C.hsk==='all'||(C.hsk==='0'?!l._hsk:l._hsk===+C.hsk))&&(C.s==='all'||(C.s==='done'&&l._done)||(C.s==='todo'&&!l._done)||(C.s==='fav'&&l._fav)));
- if(qq)L=L.filter(l=>fold([title(l),l.summary,...(l.items||[]).flatMap(x=>[x.w,x.p,x.vi,x.hv])].join(' ')).includes(qq));
+ if(qq)L=L.filter(l=>fold([title(l),l.summary,l._hay,...(l.items||[]).flatMap(x=>[x.w,x.p,x.vi,x.hv])].join(' ')).includes(qq));
  const py=l=>fold(((l.items||[])[0]||{}).p);
  L.sort(C.sort==='name'?(a,b)=>py(a).localeCompare(py(b))||a._i-b._i:C.sort==='hsk'?(a,b)=>((a._hsk||99)-(b._hsk||99))||a._i-b._i:(a,b)=>String(b.updated||'').localeCompare(String(a.updated||''))||a._i-b._i);
  return L}
@@ -9649,7 +9652,7 @@ q('#cmpList').addEventListener('click',e=>{
  if(f){if(toggleFav(f.dataset.fav)){const id=f.dataset.fav;list();const nb=[...document.querySelectorAll('#cmpList [data-fav]')].find(x=>x.dataset.fav===id);if(nb)nb.focus()}return}
  const c=e.target.closest('[data-col]');
  if(c){const g=c.dataset.col,s=st(),open=c.getAttribute('aria-expanded')==='true';if(open)s.col[g]=1;else delete s.col[g];if(put(s)){c.setAttribute('aria-expanded',String(!open));const gr=c.nextElementSibling;if(gr)gr.hidden=open}return}
- const b=e.target.closest('[data-open]');if(!b)return;C.open=b.dataset.open;view();window.scrollTo(0,0)});
+ const b=e.target.closest('[data-open]');if(!b)return;if(String(b.dataset.open).startsWith('gm-')){gmShow('detail',b.dataset.open.slice(3));window.scrollTo(0,0);return}C.open=b.dataset.open;view();window.scrollTo(0,0)});
 q('#cmpView').addEventListener('click',e=>{const b=e.target.closest('[data-act],[data-add],[data-rm],[data-fav],[data-go]');if(!b)return;const d=C.draft;
  if(b.dataset.go){C.open=b.dataset.go;view();window.scrollTo(0,0);return}
  if(b.dataset.fav){if(toggleFav(b.dataset.fav))view('[data-fav]');return}
@@ -10741,12 +10744,10 @@ function gmHay(it){
 function gmMsg(t,bad){const el=gEl('gmMsg');if(!el)return;el.textContent=t||'';el.classList.toggle('bad',!!bad)}
 function gmFormMsg(t,bad){const el=gEl('gmFormMsg');if(!el)return;el.textContent=t||'';el.classList.toggle('bad',!!bad)}
 function gmRenderList(){
-  const r=gmRead(),items=r.items,f=gmNorm(GMS.q);
-  const list=items.filter(it=>!f||gmHay(it).includes(f)).sort((a,b)=>String(b.updated||'').localeCompare(String(a.updated||'')));
-  gEl('gmList').innerHTML=list.length
-    ? list.map(it=>`<button type="button" class="gm-card" data-open="${esc(it.id)}"><b class="zh" lang="zh">${esc(it.name)}</b><span>${esc(String(it.meaning||'').slice(0,120))}</span><small>${(it.examples||[]).length} ví dụ</small></button>`).join('')
-    : `<p class="gm-empty">${items.length?'Không có bài phù hợp với từ khóa.':'Chưa có điểm ngữ pháp tự thêm. Nhấn "Thêm điểm ngữ pháp" để bắt đầu.'}</p>`;
-  if(!r.ok)gmMsg(GM_BROKEN,true);
+  const r=gmRead();
+  gEl('gmList').hidden=true;gEl('gmList').innerHTML='';if(!r.ok)gmMsg(GM_BROKEN,true);
+  {const lq=gEl('gmq'),lb=lq&&lq.closest('label');if(lb)lb.hidden=true}
+  if(GMS.on&&typeof window.cmpRefresh==='function')window.cmpRefresh();
 }
 
 /* chi tiết: dùng đúng renderer của bài HSK (gmain), thêm mục Phân biệt riêng */
@@ -10793,6 +10794,7 @@ function gmTab(on){
   if(on)gmRoute();
 }
 window.gmTab=gmTab;
+window.gmShow=gmShow;window.gmOwnItems=()=>{const r=gmRead();return r.ok?r.items:[]};
 
 /* ---------- thêm / sửa ---------- */
 function gmOpenForm(id){
@@ -10841,7 +10843,7 @@ function gmRenderPreview(){
     `<div><b>Ví dụ</b><div class="gm-exs">${exs||'<p class="gm-empty">Chưa có ví dụ.</p>'}</div><div class="gm-acts"><button type="button" class="gm-btn" data-addex>+ Thêm ví dụ</button></div></div>`+
     fld('note','Lưu ý')+fld('contrast','Phân biệt')+
     `<details class="gm-raw"><summary>Nội dung gốc đã dán</summary><pre>${esc(P.raw||'(không có)')}</pre></details>`+
-    `<div class="gm-acts">${dup}<button type="button" class="gm-btn" data-back1>← Dán lại</button><button type="button" class="gm-btn" data-cancel>Hủy</button><button type="button" class="gm-btn pri" data-save>Lưu điểm ngữ pháp</button></div>`;
+    `<div class="gm-acts">${dup}<button type="button" class="gm-btn" data-back1>Tra lại bằng ChatGPT</button><button type="button" class="gm-btn" data-cancel>Hủy</button><button type="button" class="gm-btn pri" data-save>Lưu điểm ngữ pháp</button></div>`;
 }
 function gmSave(){
   const P=GMS.P;if(!P)return;
