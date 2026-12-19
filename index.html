@@ -7156,7 +7156,8 @@ function l1PrevAll(){const P=L2P;
   body+=C.bad.map(m=>`<li class="bad">Không áp dụng: ${esc(m)}</li>`).join('');
   if(!body)body='<li class="keep">Không có trường nào thay đổi.</li>';
   const hasAdd=C.rows.some(x=>x.t==='add');
-  return `<div class="l1pv"><div class="l1h"><input type="checkbox" data-l2w="${esc(h)}" ${on?'checked':''} ${hasAdd||C.isNew?'':'disabled'} aria-label="Chọn ${esc(h)}"><b class="zh">${esc(h)}</b>${hasAdd||C.isNew?'':'<small class="l1nc">không có thay đổi, chỉ liên kết</small>'}</div><ul>${body}</ul></div>`}).join('');
+  const det=r.data?`<details class="l2dt l1dt" data-dh="${esc(h)}"${P.open[h]?' open':''}><summary>Xem chi tiết và sửa thông tin ChatGPT</summary>${l2Tree(h,r.data)}</details>`:'';
+  return `<div class="l1pv"><div class="l1h"><input type="checkbox" data-l2w="${esc(h)}" ${on?'checked':''} ${hasAdd||C.isNew?'':'disabled'} aria-label="Chọn ${esc(h)}"><b class="zh">${esc(h)}</b>${hasAdd||C.isNew?'':'<small class="l1nc">không có thay đổi, chỉ liên kết</small>'}${on?'':'<small class="l1nc">chưa chọn: sẽ vẫn ở trong bộ với nhãn chưa có thông tin</small>'}</div><ul>${body}</ul>${det}</div>`}).join('');
  return `<div class="l1prev"><b>Xem trước (chế độ L1: chỉ bổ sung trường trống, đồng bộ phẳng ↔ cấu trúc, không ghi đè)</b>${rows}</div>`}
 function l2Undo(h){CW=cwLoad();const L=(CW.l2bk||{})[h];if(!L||!L.length)return false;const b=L.pop();
  L2_LAY.forEach(k=>{if(b.snap[k]==null){if(CW[k]){delete CW[k][h]}}else{CW[k]=CW[k]||{};CW[k][h]=b.snap[k]}});
@@ -9765,7 +9766,7 @@ function gsKick(hs){
   todo.forEach(h=>GSST.st[h]='loading');
   Promise.all(todo.map(async h=>{GSST.st[h]=await gsResolve(h)})).then(()=>gsRender());
 }
-const GS_LBL={ok:'Đã phân giải',loading:'Đang tải',err:'Lỗi tải nguồn',missing:'Thiếu dữ liệu'};
+const GS_LBL={ok:'Đã phân giải',loading:'Đang tải',err:'Lỗi tải nguồn',missing:'Chưa có thông tin'};
 const gsInfo=h=>{try{return curInfo(h)||{}}catch(e){return {}}};
 
 /* ---- kiểm và hiển thị file nhập ---- */
@@ -10112,11 +10113,11 @@ document.addEventListener('input',e=>{const t=e.target;if(t.id==='gsWords'){GSST
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&GSP&&!GSP.l2){GSP=null;gspRender()}});
 async function gspSave(){
   const name=(document.getElementById('gsPN')||{}).value??GSP.name,desc=(document.getElementById('gsPD')||{}).value??GSP.desc;
-  const rows=gspRows(),link=rows.filter(r=>r.st==='ok'||r.st==='miss').map(r=>r.h),skip=rows.filter(r=>r.st==='new'||r.st==='bad').map(r=>r.h);
+  const rows=gspRows(),link=rows.filter(r=>r.st!=='bad').map(r=>r.h),pend=rows.filter(r=>r.st==='new').map(r=>r.h),skip=rows.filter(r=>r.st==='bad').map(r=>r.h);
   const made=await gsCore.gsOpCreate(name,desc);
   if(!made||made.ok===false||!made.id){GSP.name=name;GSP.desc=desc;GSP.msg=(made&&made.msg)||'Không tạo được bộ.';GSP.msgErr=true;gspRender();return}
   let added=0;for(const h of link){const r=await gsCore.gsOpAdd([made.id],h);if(r&&r.ok!==false)added++}
-  const sk=skip.length?'; '+skip.length+' từ chưa có trong kho, chưa thêm vào bộ (hoàn thiện bằng ChatGPT trước): '+skip.join(' '):'';
+  const sk=(pend.length?'; '+pend.length+' từ chưa có thông tin, vẫn ở trong bộ và được gắn nhãn chưa có thông tin: '+pend.join(' '):'')+(skip.length?'; '+skip.length+' từ không hợp lệ, chưa thêm vào bộ: '+skip.join(' '):'');
   GSP=null;GSST.words='';GSST.view='list';GSST.sel=null;
   GSST.msg='Đã tạo bộ “'+made.name+'” với '+added+' từ'+sk+'.';GSST.msgErr=false;
   gsRender();gspRender()}
