@@ -4482,6 +4482,30 @@ body>.topbar::after{order:5!important;min-height:170px}}
     <button role="tab" data-g="syn" aria-selected="false" aria-controls="gCmp"><img src="assets/phan-biet/icon_lightbulb_flower.png" width="46" height="46" alt=""><em>Gần nghĩa<span>Nhóm từ cùng nghĩa</span></em></button>
     <button role="tab" data-g="own" aria-selected="false" aria-controls="gCmp"><img src="assets/phan-biet/icon_scroll_brush.png" width="46" height="46" alt=""><em>Tự chọn<span>Bài không theo cấp HSK</span></em></button>
   </div></div>
+  <div id="gMine" class="gm" hidden>
+   <div id="gmHome">
+    <div class="gm-bar">
+     <label class="gm-q"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="gmq" type="search" placeholder="Tìm theo tên hoặc nội dung" aria-label="Tìm điểm ngữ pháp tự thêm"></label>
+     <button type="button" class="gm-btn pri" id="gmAdd">+ Thêm điểm ngữ pháp</button>
+     <button type="button" class="gm-btn" id="gmExport">Sao lưu</button>
+     <label class="gm-btn">Khôi phục<input id="gmImport" type="file" accept=".json,application/json" hidden></label>
+    </div>
+    <p class="gm-msg" id="gmMsg" role="status"></p>
+    <div id="gmList" class="gm-list"></div>
+   </div>
+   <div id="gmForm" class="gm-form" hidden>
+    <p class="gm-formmsg" id="gmFormMsg" role="status"></p>
+    <div id="gmStep1">
+     <label>Tên điểm ngữ pháp<input id="gmTen" type="text" placeholder="Ví dụ: 把字句" autocomplete="off"></label>
+     <div class="gm-acts"><button type="button" class="gm-btn pri" id="gmCopy">Sao chép prompt</button></div>
+     <details><summary>Xem nội dung prompt</summary><pre id="gmTplPre"></pre></details>
+     <label>Dán kết quả ChatGPT<textarea id="gmPaste" rows="10" placeholder="Dán toàn bộ kết quả ChatGPT vào đây"></textarea></label>
+     <div class="gm-acts"><button type="button" class="gm-btn" id="gmCancel1">Hủy</button><button type="button" class="gm-btn pri" id="gmParse">Xem trước</button></div>
+    </div>
+    <div id="gmStep2" hidden></div>
+   </div>
+   <article id="gmDetail" class="gh-main" hidden></article>
+  </div>
   <div id="gHSK" role="tabpanel">
   <div class="gh-bar" id="ghBar">
     <label class="gh-search"><svg class="gh-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="gq" type="search" placeholder="Hán, pinyin, nghĩa" aria-label="Tìm ngữ pháp theo chữ Hán, pinyin hoặc tiếng Việt"></label>
@@ -9357,7 +9381,8 @@ function setTab(t){const cmp=t==='cmp'||t==='syn'||t==='own',ds=t==='syn'?'syn':
   if(ch)ch.textContent=ds==='own'?'Chọn điều bạn đang cần học, học xong đánh dấu để nhớ lâu hơn nhé!':ds==='syn'?'Hiểu từ nào nhẹ hơn, từ nào trang trọng hơn, bạn sẽ chọn từ tự nhiên hơn nhé!':'Mỗi ngày phân biệt rõ một nhóm từ, bạn sẽ nói tự nhiên hơn nhé!';
   if(pd)pd.src='assets/phan-biet/'+(ds==='own'?'mascot_panda_open_book.png':ds==='syn'?'mascot_panda_pencil.png':'panda-reading-hd.webp');
   if(pp)pp.textContent=ds==='own'?'Các bài ngữ pháp bạn tự chọn, không xếp theo cấp HSK. Mỗi bài có cách dùng, ví dụ và bảng ghi nhớ.':ds==='syn'?'Các từ và cấu trúc có thể dùng thay nhau trong một số ngữ cảnh, kèm ghi chú những chỗ vẫn khác biệt.':'Hiểu đúng sắc thái, cách dùng và sự khác biệt giữa các từ tiếng Trung.';
-  C.open?view():list()}}
+  C.open?view():list()}
+ if(typeof gmTab==='function')gmTab(t==='own')}
 
 /* ---- danh mục ---- */
 function visible(A_){const qq=fold(C.q),syn=C.ds!=='cmp';
@@ -10542,6 +10567,389 @@ window.g2Export=function(){const rd=g2Read();if(!rd.ok||!rd.rec.sessions.length)
 window.g2Test={G2ST,g2Read,g2Learned,g2Judge,g2Pool,g2Build,g2Start,g2Record,g2Quit,g2Plan,g2MakeItem,pyOk,g2Tok,g2Preview,g2Current,g2Finish,g2Pick,g2Check,g2RenderSetup,g2RenderPlay,G2K,G2LOCK};
 document.addEventListener('DOMContentLoaded',()=>g2RenderSetup());
 if(document.readyState!=='loading')g2RenderSetup();
+})();
+</script>
+<script>
+/* ===== Ngữ pháp cá nhân (mục Tự chọn): prompt cố định → dán kết quả ChatGPT → xem trước → lưu local → sao lưu/khôi phục ===== */
+(()=>{
+const GM_K='hanzi.grammar.personal.v1';
+const GM_BACKUP_APP='hanzi-ai-personal-grammar';
+const GM_TPL=`Hãy viết nội dung cho điểm ngữ pháp tiếng Trung: {TEN}
+
+Yêu cầu:
+- Giải thích chính xác điểm ngữ pháp, không nêu nội dung ngoài phạm vi điểm được yêu cầu.
+- Nêu ý nghĩa và sắc thái sử dụng.
+- Nêu cấu trúc.
+- Giải thích cách dùng và điều kiện sử dụng.
+- Có 2 đến 4 ví dụ tiếng Trung, kèm pinyin và bản dịch tiếng Việt cho từng ví dụ.
+- Có lưu ý khi sử dụng nếu cần.
+- Có phân biệt với cấu trúc gần nghĩa nếu thực sự hữu ích.
+- Không tự bịa quy tắc hoặc ví dụ sai.
+
+Trình bày đúng định dạng sau, dùng các nhãn trong ngoặc vuông, không dùng JSON, không dùng bảng, không thêm lời dẫn:
+
+[GRAMMAR]
+Tên điểm ngữ pháp
+
+[MEANING]
+Giải thích ý nghĩa.
+
+[STRUCTURE]
+Cấu trúc ngữ pháp.
+
+[USAGE]
+Cách dùng và điều kiện sử dụng.
+
+[EXAMPLE]
+[ZH] Câu tiếng Trung.
+[PY] Pinyin.
+[VI] Bản dịch tiếng Việt.
+
+[NOTE]
+Lưu ý khi sử dụng.
+
+[CONTRAST]
+Điểm khác biệt với cấu trúc gần nghĩa nếu có.
+
+[END]`;
+const GM_TAG=/^\s*\[(GRAMMAR|MEANING|STRUCTURE|USAGE|EXAMPLE|ZH|PY|VI|NOTE|CONTRAST|END)\](.*)$/i;
+const GM_SEC={GRAMMAR:'name',MEANING:'meaning',STRUCTURE:'structure',USAGE:'usage',NOTE:'note',CONTRAST:'contrast'};
+const GM_BROKEN='Dữ liệu ngữ pháp cá nhân trên trình duyệt này không đọc được. Chưa thể thêm, sửa hoặc khôi phục, để tránh ghi đè dữ liệu cũ.';
+const GMS={on:false,view:'list',id:null,q:'',step:1,P:null,scroll:false};
+const gEl=id=>document.getElementById(id);
+const gmId=()=>'gm-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7);
+const gmNorm=s=>String(s||'').replace(/\s+/g,' ').trim().toLowerCase();
+const gmTplFor=ten=>GM_TPL.replace('{TEN}',()=>ten);
+
+/* ---------- phân tích văn bản ChatGPT theo nhãn ---------- */
+function gmParse(text){
+  const f={name:'',meaning:'',structure:'',usage:'',note:'',contrast:'',examples:[]};
+  const warn=[],unk=[];
+  let sec='',ex=null,fld=null;
+  const add=(k,s)=>{f[k]=f[k]?(k==='name'?f[k]+' '+s:f[k]+'\n'+s):s};
+  String(text||'').replace(/\r/g,'').split('\n').forEach(line=>{
+    const m=line.match(GM_TAG);
+    if(m){
+      const t=m[1].toUpperCase(),rest=m[2].trim();
+      if(t==='ZH'){ex={zh:rest,py:'',vi:''};f.examples.push(ex);fld='zh';sec='EX';return}
+      if(t==='PY'){if(!ex||ex.py){ex={zh:'',py:'',vi:''};f.examples.push(ex)}ex.py=rest;fld='py';sec='EX';return}
+      if(t==='VI'){if(!ex||ex.vi){ex={zh:'',py:'',vi:''};f.examples.push(ex)}ex.vi=rest;fld='vi';sec='EX';return}
+      if(t==='END'){sec='END';fld=null;return}
+      if(t==='EXAMPLE'){sec='EX';fld=null;ex=null;return}
+      sec=t;fld=GM_SEC[t];
+      if(rest&&fld)add(fld,rest);
+      return;
+    }
+    const s=line.trim();
+    if(!s)return;
+    if(sec==='EX'){if(ex&&fld){ex[fld]=ex[fld]?ex[fld]+' '+s:s}else unk.push(s);return}
+    if(sec==='END'||!fld){unk.push(s);return}
+    add(fld,s);
+  });
+  if(!f.name)warn.push('Không thấy nhãn [GRAMMAR] hoặc tên trống. Hãy nhập tên điểm ngữ pháp ở bước trên.');
+  if(!f.meaning&&!f.structure&&!f.usage&&!f.examples.length)warn.push('Không nhận được nội dung nào. Kiểm tra lại phần đã dán.');
+  f.examples.forEach((e,i)=>{
+    const miss=[];if(!e.zh)miss.push('[ZH]');if(!e.py)miss.push('[PY]');if(!e.vi)miss.push('[VI]');
+    if(miss.length)warn.push('Ví dụ '+(i+1)+' thiếu '+miss.join(', ')+'. Có thể bổ sung ở bước sau.');
+  });
+  if(unk.length)warn.push(unk.length+' dòng không thuộc nhãn nào. Nội dung gốc vẫn được giữ, bạn có thể chuyển vào đúng ô.');
+  return {fields:f,warnings:warn};
+}
+
+/* ---------- lưu trữ ---------- */
+function gmRead(){
+  try{
+    const r=localStorage.getItem(GM_K);
+    if(r===null)return {ok:true,items:[]};
+    const o=JSON.parse(r);
+    if(o&&Array.isArray(o.items))return {ok:true,items:o.items};
+    return {ok:false,items:[]};
+  }catch(e){return {ok:false,items:[]}}
+}
+function gmWrite(items){
+  try{localStorage.setItem(GM_K,JSON.stringify({v:1,items}));return true}
+  catch(e){toast('Không lưu được trên trình duyệt này.');return false}
+}
+function gmFind(id){return gmRead().items.find(x=>x.id===id)||null}
+function gmHay(it){
+  return gmNorm([it.name,it.meaning,it.structure,it.usage,it.note,it.contrast].concat((it.examples||[]).map(e=>[e.zh,e.py,e.vi].join(' '))).join(' '));
+}
+
+/* ---------- hiển thị danh sách ---------- */
+function gmMsg(t,bad){const el=gEl('gmMsg');if(!el)return;el.textContent=t||'';el.classList.toggle('bad',!!bad)}
+function gmFormMsg(t,bad){const el=gEl('gmFormMsg');if(!el)return;el.textContent=t||'';el.classList.toggle('bad',!!bad)}
+function gmRenderList(){
+  const r=gmRead(),items=r.items,f=gmNorm(GMS.q);
+  const list=items.filter(it=>!f||gmHay(it).includes(f)).sort((a,b)=>String(b.updated||'').localeCompare(String(a.updated||'')));
+  gEl('gmList').innerHTML=list.length
+    ? list.map(it=>`<button type="button" class="gm-card" data-open="${esc(it.id)}"><b class="zh" lang="zh">${esc(it.name)}</b><span>${esc(String(it.meaning||'').slice(0,120))}</span><small>${(it.examples||[]).length} ví dụ</small></button>`).join('')
+    : `<p class="gm-empty">${items.length?'Không có bài phù hợp với từ khóa.':'Chưa có điểm ngữ pháp tự thêm. Nhấn "Thêm điểm ngữ pháp" để bắt đầu.'}</p>`;
+  if(!r.ok)gmMsg(GM_BROKEN,true);
+}
+
+/* chi tiết: dùng đúng renderer của bài HSK (gmain), thêm mục Phân biệt riêng */
+function gmEntry(it){
+  return {key:'gm-'+it.id,kind:'own',p:[it.name,it.structure||'',it.meaning||'',(it.examples||[]).map(x=>[x.zh||'',x.py||'',x.vi||'']),{py:'',use:it.usage||'',note:it.note||''}],ids:[],tags:[],l20:'',l30:'',dup:''};
+}
+function gmDetailHTML(it){
+  S.g=S.g||{};
+  let h=gmain(gmEntry(it),null,null);
+  h=h.replace(/<button class="gh-toc"[\s\S]*?<\/button>/,'');
+  h=h.replace('<span>Ngữ pháp HSK</span>','<span>Ngữ pháp tự thêm</span>');
+  const ctr=it.contrast?`<section class="gh-sec gm-contrast"><h4>${ghi('layers')}Phân biệt</h4><div class="gm-ctext">${esc(it.contrast).replace(/\n/g,'<br>')}</div></section>`:'';
+  h=h.replace('<footer class="gh-foot">',ctr+'<footer class="gh-foot">');
+  const top=`<div class="gm-top"><button type="button" class="gm-btn" data-back>← Danh sách</button><span class="gm-sp"></span><button type="button" class="gm-btn" data-edit="${esc(it.id)}">Sửa</button><button type="button" class="gm-btn danger" data-del="${esc(it.id)}">Xóa</button></div>`;
+  return top+h;
+}
+
+/* ---------- điều hướng ---------- */
+function gmRoute(){
+  const mine=gEl('gMine');if(!mine)return;
+  const cmp=gEl('gCmp');
+  gEl('gmHome').hidden=GMS.view!=='list';
+  gEl('gmForm').hidden=GMS.view!=='form';
+  gEl('gmDetail').hidden=GMS.view!=='detail';
+  if(GMS.on&&cmp)cmp.hidden=GMS.view!=='list';
+  if(GMS.view==='list')gmRenderList();
+  if(GMS.view==='detail'){
+    const it=gmFind(GMS.id);
+    if(!it){GMS.view='list';return gmRoute()}
+    gEl('gmDetail').innerHTML=gmDetailHTML(it);
+  }
+  if(GMS.view==='form')gmRenderStep();
+  if(GMS.scroll){GMS.scroll=false;mine.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+}
+function gmShow(view,id){
+  GMS.view=view;if(id!==undefined)GMS.id=id;GMS.scroll=view!=='list';
+  if(view!=='form')GMS.P=null;
+  gmRoute();
+}
+function gmTab(on){
+  GMS.on=!!on;
+  const mine=gEl('gMine');if(!mine)return;
+  mine.hidden=!on;
+  if(on)gmRoute();
+}
+window.gmTab=gmTab;
+
+/* ---------- thêm / sửa ---------- */
+function gmOpenForm(id){
+  const r=gmRead();
+  if(!r.ok){gmMsg(GM_BROKEN,true);return}
+  const it=id?r.items.find(x=>x.id===id):null;
+  GMS.P={editId:it?it.id:null,created:it?it.created:null,raw:it?(it.raw||''):'',warnings:[],dupOf:null,
+    data:it?{name:it.name,meaning:it.meaning||'',structure:it.structure||'',usage:it.usage||'',note:it.note||'',contrast:it.contrast||'',examples:(it.examples||[]).map(x=>({zh:x.zh||'',py:x.py||'',vi:x.vi||''}))}:null};
+  GMS.step=it?2:1;
+  gmFormMsg('');
+  gEl('gmTen').value=it?it.name:'';
+  gEl('gmPaste').value='';
+  gmTplUpdate();
+  gmShow('form');
+}
+function gmTplUpdate(){
+  const ten=gEl('gmTen').value.trim();
+  gEl('gmTplPre').textContent=gmTplFor(ten||'{TEN}');
+}
+function gmRenderStep(){
+  gEl('gmStep1').hidden=GMS.step!==1;
+  gEl('gmStep2').hidden=GMS.step!==2;
+  if(GMS.step===2&&GMS.P)gmRenderPreview();
+}
+function gmDoParse(){
+  const ten=gEl('gmTen').value.trim(),raw=gEl('gmPaste').value;
+  if(!raw.trim()){gmFormMsg('Hãy dán kết quả ChatGPT vào ô bên dưới.',true);return}
+  const pr=gmParse(raw),f=pr.fields;
+  const warn=pr.warnings.slice();
+  if(ten&&f.name&&gmNorm(ten)!==gmNorm(f.name))warn.push('Tên đã nhập "'+ten+'" khác tên trong [GRAMMAR] "'+f.name+'". Đang dùng tên bạn đã nhập.');
+  GMS.P={editId:null,created:null,raw,warnings:warn,dupOf:null,
+    data:{name:ten||f.name,meaning:f.meaning,structure:f.structure,usage:f.usage,note:f.note,contrast:f.contrast,examples:f.examples}};
+  GMS.step=2;
+  gmFormMsg('');
+  gmRenderStep();
+}
+function gmRenderPreview(){
+  const P=GMS.P,d=P.data;
+  const fld=(k,label,rows)=>`<label>${label}<textarea rows="${rows||3}" data-f="${k}">${esc(d[k]||'')}</textarea></label>`;
+  const exs=d.examples.map((x,i)=>`<div class="gm-ex"><input data-ex="${i}" data-k="zh" class="zh" lang="zh" value="${esc(x.zh)}" placeholder="Câu tiếng Trung" aria-label="Ví dụ ${i+1}: tiếng Trung"><input data-ex="${i}" data-k="py" value="${esc(x.py)}" placeholder="Pinyin" aria-label="Ví dụ ${i+1}: pinyin"><input data-ex="${i}" data-k="vi" value="${esc(x.vi)}" placeholder="Bản dịch" aria-label="Ví dụ ${i+1}: tiếng Việt"><button type="button" class="gm-btn danger" data-rmex="${i}">Xóa</button></div>`).join('');
+  const dup=P.dupOf?`<button type="button" class="gm-btn" data-opendup="${esc(P.dupOf)}">Mở bài đã có</button>`:'';
+  gEl('gmStep2').innerHTML=
+    (P.warnings.length?`<div class="gm-warn" role="status">${P.warnings.map(w=>`<div>${esc(w)}</div>`).join('')}</div>`:'')+
+    `<label>Tên điểm ngữ pháp<input type="text" data-f="name" value="${esc(d.name||'')}"></label>`+
+    fld('meaning','Ý nghĩa')+fld('structure','Cấu trúc',2)+fld('usage','Cách dùng')+
+    `<div><b>Ví dụ</b><div class="gm-exs">${exs||'<p class="gm-empty">Chưa có ví dụ.</p>'}</div><div class="gm-acts"><button type="button" class="gm-btn" data-addex>+ Thêm ví dụ</button></div></div>`+
+    fld('note','Lưu ý')+fld('contrast','Phân biệt')+
+    `<details class="gm-raw"><summary>Nội dung gốc đã dán</summary><pre>${esc(P.raw||'(không có)')}</pre></details>`+
+    `<div class="gm-acts">${dup}<button type="button" class="gm-btn" data-back1>← Dán lại</button><button type="button" class="gm-btn" data-cancel>Hủy</button><button type="button" class="gm-btn pri" data-save>Lưu điểm ngữ pháp</button></div>`;
+}
+function gmSave(){
+  const P=GMS.P;if(!P)return;
+  const d=P.data,name=String(d.name||'').replace(/\s+/g,' ').trim();
+  if(!name){gmFormMsg('Cần nhập tên điểm ngữ pháp.',true);return}
+  const r=gmRead();
+  if(!r.ok){gmFormMsg(GM_BROKEN,true);return}
+  const n=gmNorm(name);
+  const dup=r.items.find(x=>x.id!==P.editId&&gmNorm(x.name)===n);
+  if(dup){P.dupOf=dup.id;gmFormMsg('Đã có điểm ngữ pháp "'+name+'" trong danh sách. Chưa lưu. Hãy đổi tên hoặc mở bài cũ để xem.',true);gmRenderPreview();return}
+  const now=new Date().toISOString();
+  const it={id:P.editId||gmId(),name,
+    meaning:String(d.meaning||'').trim(),structure:String(d.structure||'').trim(),usage:String(d.usage||'').trim(),
+    note:String(d.note||'').trim(),contrast:String(d.contrast||'').trim(),
+    examples:d.examples.map(x=>({zh:x.zh.trim(),py:x.py.trim(),vi:x.vi.trim()})).filter(x=>x.zh||x.py||x.vi),
+    raw:P.raw||'',created:P.created||now,updated:now};
+  const items=P.editId?r.items.map(x=>x.id===P.editId?it:x):r.items.concat([it]);
+  if(!gmWrite(items))return;
+  toast('Đã lưu điểm ngữ pháp.');
+  GMS.P=null;
+  gmShow('detail',it.id);
+}
+function gmCopy(){
+  const ten=gEl('gmTen').value.trim();
+  if(!ten){gmFormMsg('Hãy nhập tên điểm ngữ pháp trước khi sao chép prompt.',true);return}
+  const txt=gmTplFor(ten);
+  const fallback=()=>{
+    const ta=document.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+    ta.remove();toast(ok?'Đã sao chép prompt.':'Không sao chép được. Hãy mở "Xem nội dung prompt" và sao chép thủ công.');
+  };
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(()=>toast('Đã sao chép prompt.'),fallback);
+  }else fallback();
+}
+
+/* ---------- xóa ---------- */
+function gmDelete(id){
+  const r=gmRead();
+  if(!r.ok){gmMsg(GM_BROKEN,true);return}
+  const it=r.items.find(x=>x.id===id);if(!it)return;
+  if(!confirm('Xóa điểm ngữ pháp "'+it.name+'"? Chỉ xóa bài này, các bài khác không bị ảnh hưởng.'))return;
+  if(!gmWrite(r.items.filter(x=>x.id!==id)))return;
+  if(S.g&&S.g['gm-'+id]){delete S.g['gm-'+id];save()}
+  toast('Đã xóa điểm ngữ pháp.');
+  gmMsg('');
+  gmShow('list');
+}
+
+/* ---------- sao lưu / khôi phục ---------- */
+function gmExport(){
+  const r=gmRead();
+  if(!r.ok){gmMsg(GM_BROKEN,true);return}
+  const doc={app:GM_BACKUP_APP,v:1,exported:new Date().toISOString(),items:r.items};
+  const blob=new Blob([JSON.stringify(doc,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;a.download='hanzi-ngu-phap-ca-nhan.json';
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+  gmMsg('Đã tạo file sao lưu gồm '+r.items.length+' bài.');
+}
+function gmValidateBackup(o){
+  if(!o||typeof o!=='object'||Array.isArray(o))return 'File không đúng định dạng.';
+  if(o.app!==GM_BACKUP_APP)return 'File này không phải bản sao lưu ngữ pháp cá nhân của Hanzi AI.';
+  if(!Array.isArray(o.items))return 'File thiếu danh sách bài.';
+  for(let i=0;i<o.items.length;i++){
+    const x=o.items[i];
+    if(!x||typeof x!=='object'||typeof x.id!=='string'||typeof x.name!=='string'||!x.name.trim())return 'Bài thứ '+(i+1)+' thiếu mã hoặc tên.';
+    if(x.examples!==undefined&&!Array.isArray(x.examples))return 'Bài "'+x.name+'" có phần ví dụ không hợp lệ.';
+  }
+  return '';
+}
+function gmImportFile(file){
+  const fr=new FileReader();
+  fr.onload=()=>{
+    let o;
+    try{o=JSON.parse(String(fr.result))}catch(e){gmMsg('File không phải JSON hợp lệ. Dữ liệu hiện tại không thay đổi.',true);return}
+    const err=gmValidateBackup(o);
+    if(err){gmMsg(err+' Dữ liệu hiện tại không thay đổi.',true);return}
+    const r=gmRead();
+    if(!r.ok){gmMsg(GM_BROKEN,true);return}
+    const ids=new Set(r.items.map(x=>x.id)),names=new Set(r.items.map(x=>gmNorm(x.name)));
+    const merged=r.items.slice();let add=0,skip=0;
+    o.items.forEach(x=>{
+      if(ids.has(x.id)||names.has(gmNorm(x.name))){skip++;return}
+      const ex=(x.examples||[]).map(e=>{e=e||{};return {zh:String(e.zh||''),py:String(e.py||''),vi:String(e.vi||'')}});
+      merged.push({id:x.id,name:x.name.trim(),meaning:String(x.meaning||''),structure:String(x.structure||''),usage:String(x.usage||''),
+        note:String(x.note||''),contrast:String(x.contrast||''),examples:ex,raw:String(x.raw||''),
+        created:x.created||new Date().toISOString(),updated:x.updated||new Date().toISOString()});
+      ids.add(x.id);names.add(gmNorm(x.name));add++;
+    });
+    if(!add){gmMsg('Không có bài mới để thêm ('+skip+' bài đã có, bỏ qua).');return}
+    if(!gmWrite(merged)){gmMsg('Không ghi được dữ liệu. Dữ liệu hiện tại vẫn giữ nguyên.',true);return}
+    gmMsg('Đã khôi phục '+add+' bài. Bỏ qua '+skip+' bài trùng.');
+    gmRenderList();
+  };
+  fr.onerror=()=>gmMsg('Không đọc được file. Dữ liệu hiện tại không thay đổi.',true);
+  fr.readAsText(file);
+}
+
+/* ---------- kiểu dáng (chỉ trong khối Tự chọn) ---------- */
+const css=document.createElement('style');
+css.id='gmCss';
+css.textContent=`
+#gMine{margin:14px 0 6px}
+#gMine [hidden]{display:none!important}
+#gMine .gm-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
+#gMine .gm-q{flex:1 1 220px;display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:999px;padding:0 14px;min-height:44px;background:var(--card)}
+#gMine .gm-q input{flex:1;min-width:0;border:0;background:transparent;font:inherit;color:inherit;min-height:40px;outline:0}
+#gMine .gm-btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:inherit;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+#gMine .gm-btn.pri{background:var(--lav);color:var(--on);border-color:var(--lav)}
+#gMine .gm-btn.danger{color:#b3261e}
+#gMine .gm-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+#gMine .gm-card{display:flex;flex-direction:column;gap:4px;text-align:left;padding:14px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);color:inherit;font:inherit;cursor:pointer}
+#gMine .gm-card b{font-size:1.25rem}
+#gMine .gm-card span{color:var(--mute);font-size:.9rem;line-height:1.4}
+#gMine .gm-card small{color:var(--mute)}
+#gMine .gm-card:hover{transform:translateY(-2px)}
+#gMine .gm-empty,#gMine .gm-msg{color:var(--mute);margin:6px 0}
+#gMine .gm-msg.bad,#gMine .gm-formmsg.bad{color:#b3261e;font-weight:600}
+#gMine .gm-form{display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+#gMine .gm-form label,#gMine .gm-form>div>b{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.92rem}
+#gMine .gm-form input,#gMine .gm-form textarea{font:inherit;font-weight:400;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:transparent;color:inherit;width:100%;box-sizing:border-box}
+#gMine .gm-form textarea{min-height:70px;resize:vertical}
+#gMine .gm-form pre{white-space:pre-wrap;font-size:.85rem;border:1px dashed var(--line);border-radius:12px;padding:10px;max-height:260px;overflow:auto}
+#gMine .gm-ex{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:8px;align-items:start;margin-bottom:8px}
+#gMine .gm-exs{margin-top:4px}
+#gMine .gm-acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+#gMine .gm-warn{background:#fff6dc;color:#4a3a00;border:1px solid #e9c46a;border-radius:12px;padding:10px 12px;font-size:.9rem}
+#gMine .gm-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 12px}
+#gMine .gm-sp{flex:1}
+#gMine .gm-ctext{line-height:1.6}
+@media(max-width:600px){#gMine .gm-ex{grid-template-columns:1fr}}
+`;
+document.head.appendChild(css);
+
+/* ---------- gắn sự kiện ---------- */
+gEl('gmAdd').onclick=()=>gmOpenForm(null);
+gEl('gmq').oninput=e=>{GMS.q=e.target.value;gmRenderList()};
+gEl('gmExport').onclick=gmExport;
+gEl('gmImport').onchange=e=>{const f=e.target.files&&e.target.files[0];e.target.value='';if(f)gmImportFile(f)};
+gEl('gmList').onclick=e=>{const b=e.target.closest('[data-open]');if(b)gmShow('detail',b.dataset.open)};
+gEl('gmTen').oninput=gmTplUpdate;
+gEl('gmCopy').onclick=gmCopy;
+gEl('gmParse').onclick=gmDoParse;
+gEl('gmCancel1').onclick=()=>gmShow('list');
+gEl('gmStep2').addEventListener('input',e=>{
+  const t=e.target;if(!GMS.P)return;
+  if(t.dataset.f)GMS.P.data[t.dataset.f]=t.value;
+  if(t.dataset.ex!==undefined)GMS.P.data.examples[+t.dataset.ex][t.dataset.k]=t.value;
+});
+gEl('gmStep2').addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t||!GMS.P)return;
+  if(t.dataset.addex!==undefined){GMS.P.data.examples.push({zh:'',py:'',vi:''});gmRenderPreview();return}
+  if(t.dataset.rmex!==undefined){GMS.P.data.examples.splice(+t.dataset.rmex,1);gmRenderPreview();return}
+  if(t.dataset.back1!==undefined){GMS.step=1;gmRenderStep();return}
+  if(t.dataset.save!==undefined){gmSave();return}
+  if(t.dataset.cancel!==undefined){gmShow(GMS.P.editId?'detail':'list');return}
+  if(t.dataset.opendup!==undefined){gmShow('detail',t.dataset.opendup);return}
+});
+gEl('gmDetail').addEventListener('click',e=>{
+  const t=e.target;
+  const s=t.closest('[data-s]');if(s){speak(s.dataset.s);return}
+  const lr=t.closest('[data-learn]');if(lr){const k=lr.dataset.learn;S.g=S.g||{};if(S.g[k])delete S.g[k];else S.g[k]=1;save();gmRoute();return}
+  const mb=t.closest('[data-more]');if(mb){const bx=mb.previousElementSibling.querySelector('.gh-exmore');if(bx){bx.hidden=!bx.hidden;mb.setAttribute('aria-expanded',String(!bx.hidden));mb.textContent=bx.hidden?mb.dataset.t:'Thu gọn ví dụ'}return}
+  if(t.closest('[data-back]')){gmShow('list');return}
+  const ed=t.closest('[data-edit]');if(ed){gmOpenForm(ed.dataset.edit);return}
+  const dl=t.closest('[data-del]');if(dl){gmDelete(dl.dataset.del);return}
+});
+gmTplUpdate();
 })();
 </script>
 </body>
