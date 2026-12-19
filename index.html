@@ -8181,8 +8181,8 @@ function mdlExMatch(e,pin){const k=mdlNorm(pin);if(!k||!e)return false;return St
 function mdlPosFor(h,pin){try{if(!window.synRec||!synRec(h))return null;const U=synUnion(h),k=mdlNorm(pin),labs=[];U.G.forEach(gr=>{if(!gr.unk&&gr.s.some(s=>mdlNorm(s.rd)===k))labs.push(gr.label)});return labs}catch(er){return null}}
 const mdlExHTML=e=>`<div class="ex"><div class="zh" style="font-size:1.15rem">${esc(e[0])}</div><div class="c" style="text-align:left">${esc(e[1])}</div><div>${esc(e[2])}</div></div>`;
 function mdlGroupHTML(h,g,MR,ex){const posLine=MR.multi?(()=>{const p=mdlPosFor(h,g[1]);return p===null?'':`<p class="c" style="text-align:left;margin:6px 0 0">Từ loại theo âm đọc này: ${p.length?esc(p.join(', ')):'chưa có dữ liệu'}</p>`})():'';
- const m=`<p style="margin:8px 0 2px">${MR.multi?'<b>'+esc(g[1])+'</b>':''}${g[0]!==h&&$('#vocab').hidden?' · phồn thể <span class="zh">'+esc(g[0])+'</span>':''}</p>${posLine}<ol class="def">${g[2].map(x=>`<li>${glossLi(x)}</li>`).join('')}</ol>`+(g[3].length?`<p class="c" style="text-align:left;margin:0">Lượng từ: <span class="zh">${g[3].map(esc).join(', ')}</span></p>`:'');
- const xs=(MR.multi&&ex)?ex.filter(e=>mdlExMatch(e,g[1])):[];
+ const m=`<p style="margin:8px 0 2px">${g[0]!==h&&$('#vocab').hidden?' · phồn thể <span class="zh">'+esc(g[0])+'</span>':''}</p>${posLine}<ol class="def">${g[2].map(x=>`<li>${glossLi(x)}</li>`).join('')}</ol>`+(g[3].length?`<p class="c" style="text-align:left;margin:0">Lượng từ: <span class="zh">${g[3].map(esc).join(', ')}</span></p>`:'');
+ const xs=(MR.multi&&ex)?ex.filter(e=>mdlExMatch(e,g[1])).slice(0,1):[];
  return m+(xs.length?'<h3 class="dh3" style="margin-top:10px">Ví dụ của âm đọc này</h3>'+xs.map(mdlExHTML).join(''):'')}
 function mdlBlockHTML(h,MR,D,ex){if(!MR.g.length)return '';if(MR.multi)return mdlGroupHTML(h,MR.g[MR.sel],MR,ex);return MR.g.map(g=>mdlGroupHTML(h,g,MR,ex)).join('')}
 function mdlTabsHTML(h,MR){return `<div class="mdlwrap" role="tablist" aria-label="Âm đọc">${MR.g.map((x,i)=>`<button type="button" role="tab" class="mdltab${i===MR.sel?' on':''}" aria-selected="${i===MR.sel}" data-mi="${i}" data-h="${esc(h)}"><span class="zh">${esc(x[1])}</span> <small>${x[2].length} nghĩa</small></button>`).join('')}</div>`}
@@ -8222,9 +8222,8 @@ function showDetail(h){
 function hzLoadJs(src,opt){return new Promise(ok=>{const s=document.createElement('script');s.src=src;s.onload=()=>ok(true);s.onerror=()=>{if(opt)(window.HZ_MISSING=window.HZ_MISSING||[]).push(src);else toast('Chưa tải được '+src+'. Hãy tải file này lên cùng chỗ với index.html.');ok(false)};document.head.appendChild(s)})}
 function loadHz(cb){if(window.HZ)return cb();hzLoadJs('hz-data.js').then(()=>hzLoadJs('hz-mmah.js',1)).then(()=>hzLoadJs('hz-unihan.js',1)).then(()=>hzLoadJs('hz-hv.js',1)).then(()=>hzLoadJs('hz-vi.js',1)).then(()=>hzLoadJs('hz-extra.js',1)).then(()=>hzLoadJs('hz-vocab-index.js',1)).then(()=>{window.HZ_READY=1}).then(cb)}
 const HZH=ch=>/[㐀-䶿一-鿿]/.test(ch);
-function hzBtn(h){const u=[...new Set([...h].filter(HZH))].slice(0,8);return u.length?'<button class="btn ghost" type="button" id="hzbtn" aria-expanded="false" aria-controls="hzsec">Chiết tự</button>':''}
-function hzSection(h){const u=[...new Set([...h].filter(HZH))].slice(0,8);if(!u.length)return '';
-  return '<div id="hzsec" hidden><p class="c" style="text-align:left;margin:8px 0 4px">Bấm vào một chữ để xem cấu tạo, nguồn gốc và mẹo ghi nhớ.</p><div class="bar" style="justify-content:center">'+u.map(c=>`<button class="btn ghost zh" data-hz="${esc(c)}" data-from="${esc(h)}" aria-label="Xem chiết tự chữ ${esc(c)}" style="font-size:1.4rem">${esc(c)}</button>`).join('')+'</div></div>'}
+function hzBtn(h){const u=[...new Set([...h].filter(HZH))].slice(0,8);return u.length?'<button class="btn ghost" type="button" id="hzbtn" data-word="'+esc(h)+'">Chiết tự</button>':''}
+function hzSection(h){return ''}
 
 const HZST={verified:'Đã xác minh',partially_verified:'Một phần',unverified:'Chưa xác minh',missing:'Chưa có dữ liệu'};
 const hzt=(st,why)=>`<span class="tag" title="${esc(why||'')}">${esc(HZST[st])}</span>`;
@@ -8259,7 +8258,7 @@ function hzLevelHTML(ch,f){const L=[['Đã nhận diện trong từ vựng',f.vo
   const note=f.data?(f.ids?'':'<p class="fine" style="margin:4px 0">Có thông tin chữ Hán nhưng chưa có dữ liệu cấu tạo; không tự suy diễn sơ đồ.</p>'):(f.vocab?'<p class="fine" style="margin:4px 0">Chưa có dữ liệu trong các nguồn đã nạp. Chữ này được ghi vào danh sách cần bổ sung.</p>':'<p class="fine" style="margin:4px 0">Chữ này chưa xuất hiện trong từ vựng đã nạp và chưa có dữ liệu.</p>');
   return `<div class="hzlvl" aria-label="Mức dữ liệu của chữ">${chips}</div>${note}`}
 function hzRow(k,v,t){return `<p style="margin:6px 0"><b>${esc(k)}:</b> ${v} ${t||''}</p>`}
-document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('#hzbtn');if(!t)return;const sec=document.getElementById('hzsec');if(!sec)return;sec.hidden=!sec.hidden;t.setAttribute('aria-expanded',String(!sec.hidden))});
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('#hzbtn');if(!t)return;const w=t.dataset.word||'';const u=[...new Set([...w].filter(HZH))].slice(0,8);if(!u.length)return;HZQ=u;openHz(u[0],w)});
 $('#mbody').addEventListener('click',e=>{const b=e.target.closest('[data-hz]');if(b){openHz(b.dataset.hz,b.dataset.from||'');return}const w=e.target.closest('[data-hzw]');if(w)openDetail(w.dataset.hzw)});
 /* Chiết tự – tab riêng. Dữ liệu và nhãn xác minh giữ nguyên như bản cũ (hz-data.js, hz-mmah.js, hz-unihan.js, hz-hv.js; hz-ids.js đã gỡ 2026-12-12 vì dữ liệu GPL v2) */
 let HZCUR=null,HZMORE=12,HZQ=null;
