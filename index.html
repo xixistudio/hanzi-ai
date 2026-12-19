@@ -9693,7 +9693,7 @@ document.querySelectorAll('#tabs button').forEach(b=>{if(b.dataset.t==='trans')b
 /* ===== G1 · Bộ sổ từ (Giai đoạn 1) — lõi dữ liệu ===== */
 (function(){
 const GS_K='hanziai.sets.v1', GS_V=1, GS_LOCK='hanziai-sets-v1';
-const GSST={view:'list',sel:null,q:'',sort:'name',pick:null,ed:false,mq:'',st:{},imp:null,undo:null,msg:'',msgErr:false,newName:'',newDesc:''};
+const GSST={view:'list',sel:null,q:'',sort:'name',pick:null,ed:false,mq:'',more:false,st:{},imp:null,undo:null,msg:'',msgErr:false,newName:'',newDesc:''};
 
 /* ---- tên: trim khoảng trắng Unicode, NFC; khóa so tên có chữ thường tiếng Việt ---- */
 const gsNorm=s=>String(s).replace(/^\s+|\s+$/g,'').normalize('NFC');
@@ -10004,13 +10004,16 @@ function gsMemberHTML(vs,s){
   const mem=vs.memberships.filter(m=>m.setId===s.id);
   const mq=gsCore.gsFold(GSST.mq);
   const rows=mem.filter(m=>{if(!mq)return true;const i=gsInfo(m.wordKey);return gsCore.gsFold(m.wordKey).includes(mq)||gsCore.gsFold(String(i.p||'')).includes(mq)||gsCore.gsFold(String(i.vi||'')).includes(mq)});
-  const body=rows.map(m=>{const st=GSST.st[m.wordKey]||'loading',i=gsInfo(m.wordKey);
-    const chip=`<span class="gsc s-${st}">${GS_LBL[st]}</span>`;
+  const LIM=5,lim=!mq&&!GSST.more&&rows.length>LIM;
+  const shown=lim?rows.slice(0,LIM):rows;
+  const more=!mq&&rows.length>LIM?`<div class="bar"><button class="btn ghost sm" type="button" data-gsmore="1" aria-expanded="${GSST.more}">${GSST.more?'Thu gọn':'Xem tiếp ('+(rows.length-LIM)+' từ còn lại)'}</button></div>`:'';
+  const body=shown.map(m=>{const st=GSST.st[m.wordKey]||'loading',i=gsInfo(m.wordKey);
+    const chip=st==='ok'?'':`<span class="gsc s-${st}">${GS_LBL[st]}</span>`;
     const retry=st==='err'?` <button class="btn ghost sm" type="button" data-gsretry="1">Thử lại</button>`:'';
     const view=st==='missing'?'':`<button class="btn sm" type="button" data-gsview="${esc(m.wordKey)}">Xem</button>`;
     const info=st==='missing'?'':`<b>${esc(i.p||'')}</b><span>${esc(i.vi||'')}</span>`;
     return `<li class="gsr"><div class="wr gsw"><div class="wh zh" lang="zh">${esc(m.wordKey)}</div><div class="wi">${info}</div><div class="wm">${chip}${retry}</div><div class="wa">${view}<button class="btn ghost sm" type="button" data-gsrm="${esc(m.wordKey)}">Gỡ khỏi bộ</button></div></div></li>`}).join('');
-  return rows.length?`<ul class="gsl">${body}</ul>`:`<p class="c">${mem.length?'Không có từ nào khớp.':'Bộ này chưa có từ. Thêm từ từ mục Tra cứu bằng nút “Thêm vào bộ”.'}</p>`;
+  return rows.length?`<ul class="gsl">${body}</ul>${more}`:`<p class="c">${mem.length?'Không có từ nào khớp.':'Bộ này chưa có từ. Thêm từ từ mục Tra cứu bằng nút “Thêm vào bộ”.'}</p>`;
 }
 function gsPickHTML(vs){
   const P=GSST.pick;const sets=vs.sets.map(s=>{const has=vs.memberships.some(m=>m.setId===s.id&&m.wordKey===P.h);
@@ -10124,7 +10127,7 @@ document.addEventListener('click',async e=>{
     const c=document.getElementById('gsCard');if(c)c.scrollIntoView({block:'start'});return}
   const b=e.target.closest('#gsCard button,#gsCard [data-gsack],#gsCard [data-gsundoack]');if(!b)return;
   const d=b.dataset;
-  if(d.gsopen){GSST.view='set';GSST.sel=d.gsopen;GSST.ed=false;GSST.mq='';GSST.pick=null;GSST.st={};GSST.msg='';return gsRender()}
+  if(d.gsopen){GSST.view='set';GSST.sel=d.gsopen;GSST.ed=false;GSST.mq='';GSST.more=false;GSST.pick=null;GSST.st={};GSST.msg='';return gsRender()}
   if(d.gsback){GSST.view='list';GSST.sel=null;GSST.ed=false;GSST.st={};return gsRender()}
   if(d.gsed){GSST.ed=!GSST.ed;GSST.edRev=gsCore.gsRead().rec?.revision;return gsRender()}
   if(d.gssave){const r=await gsCore.gsOpEdit(GSST.sel,{name:document.getElementById('gsEN').value,description:document.getElementById('gsED').value},GSST.edRev);
@@ -10134,6 +10137,7 @@ document.addEventListener('click',async e=>{
     if(!confirm('Xóa bộ “'+s.name+'” và '+n+' quan hệ thuộc bộ? Từ không bị xóa khỏi Sổ từ hay các bộ khác.'))return;
     const r=await gsCore.gsOpDelete(s.id);if(r.ok&&r.changed){GSST.view='list';GSST.sel=null}return gsDoneMsg(r,'Đã xóa bộ ('+(r.removed||0)+' quan hệ).')}
   if(d.gsrm!==undefined){const r=await gsCore.gsOpRemove(GSST.sel,d.gsrm);return gsDoneMsg(r,r.res==='alreadyAbsent'?'Từ không có trong bộ này.':'Đã gỡ khỏi bộ.')}
+  if(d.gsmore){GSST.more=!GSST.more;return gsRender()}
   if(d.gsretry){GSST.st={};return gsRender()}
   if(d.gspkx){GSST.pick=null;return gsRender()}
   if(d.gspkgo){const P=GSST.pick;if(!P)return;const ids=P.checked.slice();if(!ids.length){GSST.msgErr=true;GSST.msg='Chọn ít nhất một bộ.';return gsRender()}
