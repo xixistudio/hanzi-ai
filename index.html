@@ -4133,6 +4133,8 @@ body>.topbar::after{order:5!important;min-height:170px}}
 @media(max-width:640px){#gsCard .row{display:flex;flex-direction:column;align-items:stretch}}
 
 #gsCard .gsr .btn{white-space:nowrap}
+#gsCard .gsr:has(>.gsw){display:block;padding:0;border:0}
+#gsCard .gsr>.gsw{width:100%;box-sizing:border-box}
 #gsCard .gsr{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid rgba(0,0,0,.08)}
 #gsCard .gsnew{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 #gsCard .gsnew input{flex:1 1 200px}
@@ -9972,9 +9974,9 @@ function gsMemberHTML(vs,s){
   const body=rows.map(m=>{const st=GSST.st[m.wordKey]||'loading',i=gsInfo(m.wordKey);
     const chip=`<span class="gsc s-${st}">${GS_LBL[st]}</span>`;
     const retry=st==='err'?` <button class="btn ghost sm" type="button" data-gsretry="1">Thử lại</button>`:'';
-    const pin=st==='missing'?'':`<span class="c">${esc(i.p||'')}</span>`;
-    const view=st==='missing'?'':` <button class="btn ghost sm" type="button" data-gsview="${esc(m.wordKey)}">Xem trong Tra cứu</button>`;
-    return `<li class="gsr"><div><span class="zh">${esc(m.wordKey)}</span> ${pin} ${chip}${retry}${view}</div><button class="btn ghost sm" type="button" data-gsrm="${esc(m.wordKey)}">Gỡ khỏi bộ</button></li>`}).join('');
+    const view=st==='missing'?'':`<button class="btn sm" type="button" data-gsview="${esc(m.wordKey)}">Xem</button>`;
+    const info=st==='missing'?'':`<b>${esc(i.p||'')}</b><span>${esc(i.vi||'')}</span>`;
+    return `<li class="gsr"><div class="wr gsw"><div class="wh zh" lang="zh">${esc(m.wordKey)}</div><div class="wi">${info}</div><div class="wm">${chip}${retry}</div><div class="wa">${view}<button class="btn ghost sm" type="button" data-gsrm="${esc(m.wordKey)}">Gỡ khỏi bộ</button></div></div></li>`}).join('');
   return rows.length?`<ul class="gsl">${body}</ul>`:`<p class="c">${mem.length?'Không có từ nào khớp.':'Bộ này chưa có từ. Thêm từ từ mục Tra cứu bằng nút “Thêm vào bộ”.'}</p>`;
 }
 function gsPickHTML(vs){
@@ -10207,7 +10209,7 @@ document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest
   const rb=e.target.closest&&e.target.closest('[data-gsreset]');if(rb){gsResetAll();return}
   const b=e.target.closest&&e.target.closest('[data-gsview]');if(!b)return;
   const h=b.dataset.gsview;VS.f='all';$('#vflt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x.dataset.vf==='all'));
-  $('#vq').value=h;VS.sel=h;vrefresh();$('#vsearch').scrollIntoView({block:'start'})});
+  $('#vq').value=h;VS.sel=h;lkFullOpen(h)});
 document.addEventListener('DOMContentLoaded',()=>gsRender());
 if(document.readyState!=='loading')gsRender();
 window.gsRenderNow=gsRender;
