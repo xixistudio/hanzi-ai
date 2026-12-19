@@ -8707,14 +8707,15 @@ function gsit(text,ws){text=String(text||'');const st=[];
   return out}
 /* công thức thành các ô dễ quét: [第] + [số] + [lượng từ] + [(danh từ)] */
 /* Làm sạch văn bản ngữ pháp (áp dụng cả dữ liệu cũ): bỏ escape Markdown (\. \* …), bỏ ** và __ đậm, bỏ dấu \ cuối dòng */
-const gClean=s=>String(s||'').replace(/\r\n?/g,'\n').replace(/\\([.*_\-()\[\]#>+!`])/g,'$1').replace(/\*\*([^*\n]+)\*\*/g,'$1').replace(/__([^_\n]+)__/g,'$1').replace(/\\[ \t]*$/gm,'').replace(/[ \t]+$/gm,'');
+const gClean=s=>String(s||'').replace(/\r\n?/g,'\n').replace(/\\([.*_\-()\[\]#>+!`])/g,'$1').replace(/\*\*([^*\n]+)\*\*/g,'$1').replace(/__([^_\n]+)__/g,'$1').replace(/\\[ \t]*$/gm,'').replace(/[ \t]+$/gm,'').replace(/([。！？.!?])[ \t]*(\d{1,2})[.)、]\s*(?=[^\s\d])/g,'$1\n$2. ').replace(/^(\d{1,2})[.)、][ \t]*\n\s*/gm,'$1. ');
 /* tách thành từng dòng; số thứ tự đầu dòng ("1." "2)" "3、") được tách riêng */
-const gLines=s=>gClean(s).split('\n').map(x=>x.trim()).filter(Boolean);
+const gSplitNum=l=>{const t=String(l).trim();if(!/^\d{1,2}[.)、]\s/.test(t)||!/\s\d{1,2}[.)、]\s+\S/.test(t))return [t];return t.split(/\s+(?=\d{1,2}[.)、]\s+\S)/)};
+const gLines=s=>gClean(s).split('\n').flatMap(gSplitNum).map(x=>x.trim()).filter(Boolean);
 const gNum=l=>{const m=String(l).match(/^(\d{1,2})[.)、]\s*(.*)$/);return m?{n:m[1],t:m[2]}:{n:'',t:String(l)}};
 const gTxt=s=>gLines(s).map(esc).join('<br>');
 const gBlocks=(s,cls)=>{const L=gLines(s);return L.length?`<div class="${cls}">${L.map(l=>{const g=gNum(l);return `<div class="gh-li">${g.n?`<span class="gh-no">${g.n}.</span>`:''}<span class="gh-lt">${esc(g.t)}</span></div>`}).join('')}</div>`:''};
 const gpM=(lb,tx)=>{const L=gLines(tx);if(!L.length)return '';if(L.length===1)return gp_(lb,esc(L[0]));return `<div class="gh-pm"><p><b>${lb}</b></p>${gBlocks(tx,'gh-lst')}</div>`};
-window.gClean=gClean;window.gLines=gLines;window.gTxt=gTxt;
+window.gClean=gClean;window.gLines=gLines;window.gTxt=gTxt;window.gBlocks=gBlocks;
 function gchips(st){const lines=gLines(st).flatMap(x=>x.split(/[；;]/)).map(x=>x.trim()).filter(Boolean);let any=false;
   const html=lines.map(raw=>{const g=gNum(raw),l=g.t,no=g.n?`<span class="gh-no">${g.n}.</span>`:'';const parts=[];let d=0,cur='';for(const ch of l){if('（('.includes(ch))d++;if('）)'.includes(ch))d=Math.max(0,d-1);if(ch==='+'&&d===0){parts.push(cur);cur=''}else cur+=ch}parts.push(cur);
     const ps=parts.map(x=>x.trim()).filter(Boolean);if(ps.length<2)return `<div class="gh-fl">${no}<span class="gh-chip2 w zh" lang="zh">${esc(l)}</span></div>`;any=true;
@@ -8755,8 +8756,8 @@ function gmain(e,next,prev){const k=e.key,done=!!S.g[k],t=gtitle(e),py=gpy(e);
   if(!quick&&exs.length){const a=exs[0];used.add(a);open=`<section class="gh-sec gh-open"><div class="gh-ocard"><span class="gh-olab">CÂU MẪU</span><div class="gh-ozh zh" lang="zh">${ghz(a[0],ghtok(t))}</div><div class="gh-opy">${esc(a[1])}</div><div class="gh-ovi">${esc(a[2])}</div>${gsay(a)}${GA('decorations/decor-tape-mint.png','gh-tape o')}${GA('pandas-256/panda-reading.png','gh-omas')}</div></section>`}
   const rest=exs.filter(a=>!used.has(a));
   /* cấu trúc */
-  const ch=struct?gchips(struct):null;
-  const sHtml=struct?`<section class="gh-sec gh-struct"><h4>${ghi('layers')}Cấu trúc</h4>${ch.any?`<div class="gh-fm">${ch.html}</div>`:`<div class="gh-fm"><div class="gh-fl"><span class="gh-chip2 w zh" lang="zh">${esc(struct)}</span></div></div>`}</section>`:'';
+  const ch=struct&&e.kind!=='own'?gchips(struct):null;
+  const sHtml=struct?`<section class="gh-sec gh-struct"><h4>${ghi('layers')}Cấu trúc</h4>${e.kind==='own'?`<div class="gh-fm gm-stl zh" lang="zh">${gBlocks(struct,'gm-stlines')}</div>`:ch.any?`<div class="gh-fm">${ch.html}</div>`:`<div class="gh-fm"><div class="gh-fl"><span class="gh-chip2 w zh" lang="zh">${esc(struct)}</span></div></div>`}</section>`:'';
   /* cách dùng: phần chính luôn hiện, giải thích dài thu gọn */
   const paras=[];
   if(func)paras.push(gp_('Chức năng:',esc(func)));
@@ -8769,7 +8770,8 @@ function gmain(e,next,prev){const k=e.key,done=!!S.g[k],t=gtitle(e),py=gpy(e);
   const sp=gsplitLong(paras);
   const uHtml=gsec('info','Cách dùng',paras.length?`<div class="gh-use">${sp.vis.join('')}${sp.more.length?`<details class="gh-more"><summary><span class="gh-s1">Xem thêm giải thích</span><span class="gh-s2">Thu gọn</span></summary>${sp.more.join('')}</details>`:''}</div>${feat?'':GA('pandas-256/panda-thinking.png','gh-emas')}`:'','gh-expl');
   /* ví dụ: hiện 3 câu đầu, còn lại sau nút */
-  const exList=rest.length?`<div class="gh-exs">${rest.slice(0,3).map((a,n)=>gex(a,ghtok(t),n)).join('')}${rest.length>3?`<div class="gh-exmore" hidden>${rest.slice(3).map((a,n)=>gex(a,ghtok(t),n+3)).join('')}</div>`:''}</div>${rest.length>3?`<button class="gh-morebtn" data-more type="button" aria-expanded="false" data-t="Xem thêm ví dụ (${rest.length-3})">Xem thêm ví dụ (${rest.length-3})</button>`:''}`:'';
+  const gexA=(a,n)=>e.kind==='own'?gex(a,ghtok(t),n).replace('class="gh-ex c','class="gh-ex gh-exo c'):gex(a,ghtok(t),n);
+  const exList=rest.length?`<div class="gh-exs">${rest.slice(0,3).map((a,n)=>gexA(a,n)).join('')}${rest.length>3?`<div class="gh-exmore" hidden>${rest.slice(3).map((a,n)=>gexA(a,n+3)).join('')}</div>`:''}</div>${rest.length>3?`<button class="gh-morebtn" data-more type="button" aria-expanded="false" data-t="Xem thêm ví dụ (${rest.length-3})">Xem thêm ví dụ (${rest.length-3})</button>`:''}`:'';
   const exHtml=gsec('book',open||quick?'Thêm ví dụ':'Ví dụ',exList,'gh-ex-s');
   /* lỗi thường gặp: chỉ tách "dễ nhầm → đúng" khi ghi chú có đúng mẫu câu */
   let nHtml='';if(note){const er=gerr(note);
@@ -10887,7 +10889,7 @@ function gmParse(text){
   const warn=[],unk=[];
   let sec='',ex=null,fld=null;
   const add=(k,s)=>{f[k]=f[k]?(k==='name'?f[k]+' '+s:f[k]+'\n'+s):s};
-  (window.gClean?window.gClean(text):String(text||'').replace(/\r/g,'')).split('\n').forEach(line=>{
+  (window.gClean?window.gClean(text):String(text||'').replace(/\r/g,'')).replace(/[ \t]*(?=\[(?:ZH|PY|VI)\])/gi,'\n').split('\n').forEach(line=>{
     const m=line.match(GM_TAG);
     if(m){
       const t=m[1].toUpperCase(),rest=m[2].trim();
@@ -10946,15 +10948,18 @@ function gmRenderList(){
 }
 
 /* chi tiết: dùng đúng renderer của bài HSK (gmain), thêm mục Phân biệt riêng */
+const gmSplitEx=x=>{const o={zh:String(x.zh||''),py:String(x.py||''),vi:String(x.vi||'')};if(!/\[(ZH|PY|VI)\]/i.test(o.zh+o.py+o.vi))return o;
+  const parts=('[ZH] '+o.zh+'\n[PY] '+o.py+'\n[VI] '+o.vi).split(/\[(ZH|PY|VI)\]/i),r={zh:'',py:'',vi:''};let cur='zh';
+  parts.forEach((t,i)=>{if(i%2){cur=t.toLowerCase();return}const v=t.replace(/\s+/g,' ').trim();if(v)r[cur]=(r[cur]?r[cur]+' ':'')+v});return r};
 function gmEntry(it){
-  return {key:'gm-'+it.id,kind:'own',p:[it.name,it.structure||'',it.meaning||'',(it.examples||[]).map(x=>[x.zh||'',x.py||'',x.vi||'']),{py:'',use:it.usage||'',note:it.note||''}],ids:[],tags:[],l20:'',l30:'',dup:''};
+  return {key:'gm-'+it.id,kind:'own',p:[it.name,it.structure||'',it.meaning||'',(it.examples||[]).map(x=>{const o=gmSplitEx(x);return [o.zh,o.py,o.vi]}),{py:'',use:it.usage||'',note:it.note||''}],ids:[],tags:[],l20:'',l30:'',dup:''};
 }
 function gmDetailHTML(it){
   S.g=S.g||{};
   let h=gmain(gmEntry(it),null,null);
   h=h.replace(/<button class="gh-toc"[\s\S]*?<\/button>/,'');
   h=h.replace('<span>Ngữ pháp HSK</span>','<span>Ngữ pháp tự thêm</span>');
-  const ctr=it.contrast?`<section class="gh-sec gm-contrast"><h4>${ghi('layers')}Phân biệt</h4><div class="gm-ctext">${window.gTxt(it.contrast)}</div></section>`:'';
+  const ctr=it.contrast?`<section class="gh-sec gm-contrast"><h4>${ghi('layers')}Phân biệt</h4><div class="gm-ctext">${window.gBlocks(it.contrast,'gm-clines')}</div></section>`:'';
   h=h.replace('<footer class="gh-foot">',ctr+'<footer class="gh-foot">');
   const top=`<div class="gm-top"><button type="button" class="gm-btn" data-back>← Danh sách</button><span class="gm-sp"></span><button type="button" class="gm-btn" data-edit="${esc(it.id)}">Sửa</button><button type="button" class="gm-btn danger" data-del="${esc(it.id)}">Xóa</button></div>`;
   return top+h;
@@ -11172,6 +11177,11 @@ css.textContent=`
 #gMine .gm-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 12px}
 #gMine .gm-sp{flex:1}
 #gMine .gm-ctext{line-height:1.6}
+.gh-main .gh-ex.gh-exo{display:flex!important;flex-direction:column;align-items:flex-start;grid-template-columns:none!important;gap:4px}
+.gh-main .gh-ex.gh-exo>*{grid-column:auto!important;grid-row:auto!important;width:100%}
+.gh-main .gh-ex.gh-exo .gh-exvi{display:flex;flex-direction:column;gap:4px;width:100%}
+.gh-main .gh-ex.gh-exo .gh-exvi span,.gh-main .gh-ex.gh-exo .gh-expy{display:block}
+.gh-main .gh-ex.gh-exo .gh-say{width:auto;align-self:flex-end;grid-column:auto!important;grid-row:auto!important}
 @media(max-width:600px){#gMine .gm-ex{grid-template-columns:1fr}}
 `;
 document.head.appendChild(css);
