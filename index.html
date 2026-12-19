@@ -4423,6 +4423,8 @@ body>.topbar::after{order:5!important;min-height:170px}}
 #g2Card .g2bar i{border-radius:99px;background:linear-gradient(90deg,#A994D8,#CDBDF2)}
 @media(max-width:640px){#g2Card .g2fmts{grid-template-columns:1fr}#gsCard .gsHead{flex-direction:column;text-align:center}}
 :root[data-theme=dark] #gsCard .gsHead,:root[data-theme=dark] #g2Card .g2fmt,:root[data-theme=dark] #g2Card .g2s,:root[data-theme=dark] #g2Card .g2go{background:#2D2738;border-color:#4A3D6B;color:#ECE6F8}
+.vg .vgpr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.vg .vgpr .vgsp{position:static;top:auto;right:auto;margin:0;width:40px;height:40px}
 </style>
 </head>
 <body>
@@ -8275,7 +8277,7 @@ function showDetail(h){
   {const pt=tsvPos?tsvPos.map(p=>'<span class="tag">'+esc(p)+'</span>').join(' '):posTags(h);x+='<div class="bar" style="justify-content:center">'+(pt||'<span class="c">Từ loại: chưa xác định</span>')+'</div>'}
   if(upd&&!vg)x=`<p><span class="st st-lv">Đã cập nhật bằng ChatGPT</span></p>`+x;
   if(vi&&!MR.multi&&!MR.tsv)x+=`<h2 style="margin-top:14px">Nghĩa tiếng Việt</h2><p style="margin:0">${esc(vi)}</p>`;
-  if(vg)x=`<div class="vgh"><img class="vgpd" src="assets/review/pandas/panda-reading-hd.webp" alt="" width="112" height="140">${MR.multi?'':'<button class="vgsp" id="msp" aria-label="Nghe phát âm" title="Nghe phát âm">🔊</button>'}<div class="vgz zh">${esc(h)}</div>${MR.multi?'':'<div class="vgp" id="mdlPin2">'+esc(pinShow)+'</div>'}<div class="vgt">${upd?'<span class="st st-lv">Đã cập nhật bằng ChatGPT</span>':''}${f?'<span class="st st-lv">HSK '+LVN(f.lv)+'</span>':'<span class="st">Từ tự thêm</span>'}${trad?'<span class="st st-lv">Phồn thể: <span class="zh">'+esc(trad)+'</span></span>':''}${D&&D[1]?'<span class="st st-lv">Bộ thủ: <span class="zh">'+esc(D[1])+'</span></span>':''}</div>${tsvPos?(tsvPos.length?'<div class="vgpos" style="margin-top:6px">Từ loại: '+tsvPos.map(p=>'<span class="tag">'+esc(p)+'</span>').join(' ')+'</div>':''):(D?'<div class="vgpos" style="margin-top:6px">Từ loại: '+D[0].map(p=>'<span class="tag">'+esc(POS[p]||p)+'</span>').join(' ')+'</div>':'')}<div class="vga">${f&&!w?'<button class="btn ghost" id="madd">＋ Thêm vào Sổ từ</button>':(w?'<span class="vgsaved">✓ Đã có trong Sổ từ</span>':'')}</div></div><div class="vgb">`+'';
+  if(vg)x=`<div class="vgh"><img class="vgpd" src="assets/review/pandas/panda-reading-hd.webp" alt="" width="112" height="140"><div class="vgz zh">${esc(h)}</div>${MR.multi?'':'<div class="vgpr"><div class="vgp" id="mdlPin2">'+esc(pinShow)+'</div><button class="vgsp" id="msp" aria-label="Nghe phát âm" title="Nghe phát âm">🔊</button></div>'}<div class="vgt">${upd?'<span class="st st-lv">Đã cập nhật bằng ChatGPT</span>':''}${f?'<span class="st st-lv">HSK '+LVN(f.lv)+'</span>':'<span class="st">Từ tự thêm</span>'}${trad?'<span class="st st-lv">Phồn thể: <span class="zh">'+esc(trad)+'</span></span>':''}${D&&D[1]?'<span class="st st-lv">Bộ thủ: <span class="zh">'+esc(D[1])+'</span></span>':''}</div>${tsvPos?(tsvPos.length?'<div class="vgpos" style="margin-top:6px">Từ loại: '+tsvPos.map(p=>'<span class="tag">'+esc(p)+'</span>').join(' ')+'</div>':''):(D?'<div class="vgpos" style="margin-top:6px">Từ loại: '+D[0].map(p=>'<span class="tag">'+esc(POS[p]||p)+'</span>').join(' ')+'</div>':'')}<div class="vga">${f&&!w?'<button class="btn ghost" id="madd">＋ Thêm vào Sổ từ</button>':(w?'<span class="vgsaved">✓ Đã có trong Sổ từ</span>':'')}</div></div><div class="vgb">`+'';
   if(D||MR.tsv){if(MR.multi)x+=mdlTabsHTML(h,MR);x+=`<div id="mdlRd">${mdlBlockHTML(h,MR,D,ex0)}</div>`;if(D&&D[1]&&!vg)x+=`<p class="c" style="text-align:left">Bộ thủ: <span class="zh">${esc(D[1])}</span></p>`}
   x+='<h2 style="margin-top:14px">Cách viết</h2><div id="wr" class="bar"></div><div class="bar"><button class="btn ghost" id="wanim">Xem lại nét</button><button class="btn ghost" id="wquiz">Tập viết</button></div>';
   const hzB0=hzBtn(h),hzS=hzSection(h),lkp=window.LK_POP===h;
@@ -10892,7 +10894,8 @@ function gmDoParse(){
   const pr=gmParse(raw),f=pr.fields;
   const warn=pr.warnings.slice();
   if(ten&&f.name&&gmNorm(ten)!==gmNorm(f.name))warn.push('Tên đã nhập "'+ten+'" khác tên trong [GRAMMAR] "'+f.name+'". Đang dùng tên bạn đã nhập.');
-  GMS.P={editId:null,created:null,raw,warnings:warn,dupOf:null,
+  const prev=GMS.P&&GMS.P.editId?GMS.P:null;
+  GMS.P={editId:prev?prev.editId:null,created:prev?prev.created:null,raw,warnings:warn,dupOf:null,
     data:{name:ten||f.name,meaning:f.meaning,structure:f.structure,usage:f.usage,note:f.note,contrast:f.contrast,examples:f.examples}};
   GMS.step=2;
   gmFormMsg('');
