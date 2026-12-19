@@ -4351,10 +4351,12 @@ body>.topbar::after{order:5!important;min-height:170px}}
 </style>
 <style id="lkFlow">
 #modal .lkpopf{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px dashed var(--k-pur,#A994D8)}
-#lkfull{position:fixed;inset:0;z-index:70;background:var(--k-paper,#FFF9F2);overflow:auto;padding:0 14px 24px}
+#lkfull{margin:14px 0 0;padding:0}
 #lkfull[hidden]{display:none}
-#lkfull .lkfbar{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-start;padding:10px 0;background:inherit}
-#lkfull .lkfbody{max-width:880px;margin:0 auto}
+#lkfull .lkfbar{display:flex;justify-content:flex-start;padding:0 0 10px}
+#lkfull .lkfbody{max-width:none;margin:0}
+#vmain.lkf-on>*:not(#vsearch):not(#lkfull){display:none!important}
+#vmain.lkf-on #vres{display:none!important}
 </style>
 </head>
 <body>
@@ -5822,10 +5824,10 @@ function closeVDrop(){VS.open=false;VS.hi=-1;const d=$('#vdrop');if(d){d.hidden=
 /* Chọn một gợi ý: điền từ vào ô, đóng danh sách, tra cứu từ đó */
 /* Trang riêng Layout 1: chuyển #vdet vào trang, không tạo bản sao; quay lại trả #vdet về danh sách tra cứu */
 window.LK_POP=null;window.LK_FULL=null;
-function lkFullOpen(h){if(!h)return;mclose();window.LK_FULL=h;VS.sel=h;VS.open=false;
- let ov=document.getElementById('lkfull');if(!ov){ov=document.createElement('section');ov.id='lkfull';ov.className='lkfull';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','Chi tiết từ vựng');ov.innerHTML='<div class="lkfbar"><button class="btn ghost" type="button" id="lkfBack">← Quay lại tra cứu</button></div><div class="lkfbody" id="lkfbody"></div>';($('#vocab')||document.body).appendChild(ov)}
- ov.hidden=false;$('#lkfbody').appendChild($('#vdet'));vDetail(h);window.scrollTo(0,0)}
-function lkFullClose(){const ov=document.getElementById('lkfull');if(ov)ov.hidden=true;window.LK_FULL=null;const v=$('#vdet');if(v){v.innerHTML='';l2Home()}vrefresh()}
+function lkFullOpen(h){if(!h)return;mclose();vShow('vmain');window.LK_FULL=h;VS.sel=h;VS.open=false;
+ let ov=document.getElementById('lkfull');if(!ov){ov=document.createElement('section');ov.id='lkfull';ov.className='lkfull';ov.setAttribute('aria-label','Chi tiết từ vựng');ov.innerHTML='<div class="lkfbar"><button class="btn ghost" type="button" id="lkfBack">← Quay lại tra cứu</button></div><div class="lkfbody" id="lkfbody"></div>';$('#vsearch').after(ov)}
+ $('#vmain').classList.add('lkf-on');ov.hidden=false;$('#lkfbody').appendChild($('#vdet'));vDetail(h);ov.scrollIntoView({block:'start'})}
+function lkFullClose(){const ov=document.getElementById('lkfull');if(ov)ov.hidden=true;$('#vmain').classList.remove('lkf-on');window.LK_FULL=null;const v=$('#vdet');if(v){v.innerHTML='';l2Home()}vrefresh()}
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#lkpopFull')){lkFullOpen(window.LK_POP);return}if(e.target.closest&&e.target.closest('#lkpopAdd'))mclose();if(e.target.closest&&e.target.closest('#lkfBack'))lkFullClose()});
 /* Luồng mới: chọn từ mở popup Layout 2; không hiển thị Layout 1 dưới ô tra cứu */
 function lkPopOpen(h){VS.sel=h;window.LK_POP=h;window.LK_FULL=null;const v=$('#vdet');if(v&&v.parentNode===$('#vres'))v.innerHTML='';openDetail(h)}
