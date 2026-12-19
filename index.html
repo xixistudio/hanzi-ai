@@ -4504,6 +4504,11 @@ body>.topbar::after{order:5!important;min-height:170px}}
 #g2Card .g2flip .g2card{width:min(100%,520px);height:auto;min-height:170px;max-width:100%;box-sizing:border-box;padding:24px 40px;display:flex;align-items:center;justify-content:center;white-space:nowrap;word-break:keep-all;font-size:clamp(2.4rem,6.5vw,4.6rem);line-height:1.2;overflow:hidden}
 @media(max-width:600px){#g2Card .g2flip .g2card{padding:20px 14px;font-size:clamp(1.9rem,8vw,2.4rem)}}
 </style>
+<style id="lkpopFootFix">
+/* chân popup tra từ: bỏ đường kẻ, rộng hết khung, nâng lên khỏi mép dưới */
+#modal .lkpopf{width:100%;box-sizing:border-box;border-top:0;margin-top:10px;padding:14px 16px 26px;gap:10px}
+@media(max-width:480px){#modal .lkpopf{padding:14px 12px 26px}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -8357,7 +8362,7 @@ function showDetail(h){
   {const pt=tsvPos?tsvPos.map(p=>'<span class="tag">'+esc(p)+'</span>').join(' '):posTags(h);x+='<div class="bar" style="justify-content:center">'+(pt||'<span class="c">Từ loại: chưa xác định</span>')+'</div>'}
   if(upd&&!vg)x=`<p><span class="st st-lv">Đã cập nhật bằng ChatGPT</span></p>`+x;
   if(vi&&!MR.multi&&!MR.tsv)x+=`<h2 style="margin-top:14px">Nghĩa tiếng Việt</h2><p style="margin:0">${esc(vi)}</p>`;
-  if(vg)x=`<div class="vgh"><img class="vgpd" src="assets/review/pandas/panda-reading-hd.webp" alt="" width="112" height="140"><div class="vgz zh">${esc(h)}</div>${MR.multi?'':'<div class="vgpr"><div class="vgp" id="mdlPin2">'+esc(pinShow)+'</div><button class="vgsp" id="msp" aria-label="Nghe phát âm" title="Nghe phát âm">🔊</button></div>'}<div class="vgt">${f?'<span class="st st-lv">HSK '+LVN(f.lv)+'</span>':'<span class="st">Từ tự thêm</span>'}${trad?'<span class="st st-lv">Phồn thể: <span class="zh">'+esc(trad)+'</span></span>':''}${D&&D[1]?'<span class="st st-lv">Bộ thủ: <span class="zh">'+esc(D[1])+'</span></span>':''}</div>${tsvPos?(tsvPos.length?'<div class="vgpos" style="margin-top:6px">Từ loại: '+tsvPos.map(p=>'<span class="tag">'+esc(p)+'</span>').join(' ')+'</div>':''):(D?'<div class="vgpos" style="margin-top:6px">Từ loại: '+D[0].map(p=>'<span class="tag">'+esc(POS[p]||p)+'</span>').join(' ')+'</div>':'')}${upd?'<div class="vgchg"><span class="st st-lv">Đã cập nhật bằng ChatGPT</span></div>':''}<div class="vga">${f&&!w?'<button class="btn ghost" id="madd">＋ Thêm vào Sổ từ</button>':(w?'<span class="vgsaved">✓ Đã có trong Sổ từ</span>':'')}</div></div><div class="vgb">`+'';
+  if(vg)x=`<div class="vgh"><img class="vgpd" src="assets/review/pandas/panda-reading-hd.webp" alt="" width="112" height="140"><div class="vgz zh">${esc(h)}</div>${MR.multi?'':'<div class="vgpr"><div class="vgp" id="mdlPin2">'+esc(pinShow)+'</div><button class="vgsp" id="msp" aria-label="Nghe phát âm" title="Nghe phát âm">🔊</button></div>'}<div class="vgt">${f?'<span class="st st-lv">HSK '+LVN(f.lv)+'</span>':''}${trad?'<span class="st st-lv">Phồn thể: <span class="zh">'+esc(trad)+'</span></span>':''}${D&&D[1]?'<span class="st st-lv">Bộ thủ: <span class="zh">'+esc(D[1])+'</span></span>':''}${upd?'<span class="st st-lv">Đã cập nhật bằng ChatGPT</span>':''}</div>${tsvPos?(tsvPos.length?'<div class="vgpos" style="margin-top:6px">Từ loại: '+tsvPos.map(p=>'<span class="tag">'+esc(p)+'</span>').join(' ')+'</div>':''):(D?'<div class="vgpos" style="margin-top:6px">Từ loại: '+D[0].map(p=>'<span class="tag">'+esc(POS[p]||p)+'</span>').join(' ')+'</div>':'')}<div class="vga">${f&&!w?'<button class="btn ghost" id="madd">＋ Thêm vào Sổ từ</button>':(w?'<span class="vgsaved">✓ Đã có trong Sổ từ</span>':'')}</div></div><div class="vgb">`+'';
   if(D||MR.tsv){if(MR.multi)x+=mdlTabsHTML(h,MR);x+=`<div id="mdlRd">${mdlBlockHTML(h,MR,D,ex0)}</div>`;if(D&&D[1]&&!vg)x+=`<p class="c" style="text-align:left">Bộ thủ: <span class="zh">${esc(D[1])}</span></p>`}
   x+='<h2 style="margin-top:14px">Cách viết</h2><div id="wr" class="bar"></div><div class="bar"><button class="btn ghost" id="wanim">Xem lại nét</button><button class="btn ghost" id="wquiz">Tập viết</button></div>';
   const hzB0=hzBtn(h),hzS=hzSection(h),lkp=window.LK_POP===h;
