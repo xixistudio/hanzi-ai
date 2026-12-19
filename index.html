@@ -4425,6 +4425,48 @@ body>.topbar::after{order:5!important;min-height:170px}}
 :root[data-theme=dark] #gsCard .gsHead,:root[data-theme=dark] #g2Card .g2fmt,:root[data-theme=dark] #g2Card .g2s,:root[data-theme=dark] #g2Card .g2go{background:#2D2738;border-color:#4A3D6B;color:#ECE6F8}
 .vg .vgpr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .vg .vgpr .vgsp{position:static;top:auto;right:auto;margin:0;width:40px;height:40px}
+
+/* ---- khớp bản nháp: Sổ từ ---- */
+#gsCard .gsTop{display:flex;align-items:center;gap:14px;position:relative;margin:4px 0 8px}
+#gsCard .gsTop img.gsTopPd{width:84px;height:84px;object-fit:contain;flex:0 0 auto}
+#gsCard .gsTop img.gsCloud{position:absolute;right:0;top:0;width:110px;opacity:.9;pointer-events:none}
+#gsCard #gsStat{display:none}
+#gsCard .gsflt,#gsCard .gsmf{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 12px}
+#gsCard .gsflt button,#gsCard .gsmf button{border:2px solid #E3D9F5;border-radius:999px;background:#fff;box-shadow:0 3px 0 #E3D9F5;font-weight:700;padding:7px 16px;color:#4F4670}
+#gsCard .gsflt button[aria-pressed=true],#gsCard .gsmf button[aria-pressed=true]{background:#A994D8;color:#fff;border-color:#A994D8;box-shadow:0 3px 0 #7F67B4}
+#gsCard .gsTiles{display:grid;grid-template-columns:1fr 1fr;gap:16px;list-style:none;padding:0;margin:0}
+#gsCard .gst{cursor:default;display:flex;flex-direction:column;align-items:flex-start;gap:6px;position:relative;min-height:170px}
+#gsCard .gsAct{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+#gsCard .gsNew{background:#FFFDF8;border:2px dashed #CDBDF2;border-radius:22px;padding:18px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;min-height:170px;justify-content:center}
+#gsCard .gsw .wh{min-width:64px;height:64px;padding:0 10px;border-radius:20px;background:#EDE7FB;color:#5B4A9A;display:flex;align-items:center;justify-content:center;font-size:1.8rem;font-weight:700;flex:0 0 auto}
+#gsCard .gsHead .gsChip.g-ok{background:#E0F4E8;color:#1F7A45}
+#gsCard .gsHead .gsChip.g-l{background:#FFF0C7;color:#7A5200;margin-left:6px}
+/* ---- khớp bản nháp: Học từ ---- */
+#g2Card .g2flower{position:absolute;right:6px;top:-8px;width:64px;pointer-events:none}
+#g2Card .g2srcRow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#g2Card .g2lbl{font-weight:700}
+#g2Card .g2modes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+#g2Card .g2mode{display:grid;justify-items:center;gap:4px;background:#fff;border:2px solid #EFE8FB;border-radius:22px;padding:14px 8px;box-shadow:0 5px 0 #EFE8FB;cursor:pointer;text-align:center;font:inherit;color:inherit}
+#g2Card .g2mode[aria-pressed=true]{background:#F3EEFF;border-color:#A994D8;box-shadow:0 5px 0 #A994D8}
+#g2Card .g2mode img{width:56px;height:56px;object-fit:contain}
+#g2Card .g2go{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+#g2Card .g2setsum{display:grid;gap:2px}
+#g2Card .g2top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#g2Card .g2cnt{font-weight:800;background:#fff;border:2px solid #EFE8FB;border-radius:999px;padding:4px 14px}
+#g2Card .g2main{display:grid;grid-template-columns:1fr 150px;gap:16px;align-items:start}
+#g2Card .g2pandaC{display:grid;justify-items:center;gap:8px}
+#g2Card .g2toast{background:#fff;border-radius:16px;padding:8px 12px;box-shadow:0 4px 0 #EFE8FB;font-weight:700;font-size:.9rem;text-align:center}
+#g2Card .g2flip{display:grid;justify-items:center;gap:10px;background:#fff;border:3px solid #EFE8FB;border-radius:28px;padding:22px;box-shadow:0 8px 0 #EFE8FB;min-height:260px;align-content:center}
+#g2Card .g2flip .g2card{width:220px;height:220px;display:flex;align-items:center;justify-content:center;font-size:7rem;line-height:1;background:#FFFDF8;border:2px solid #EFE8FB;border-radius:24px;box-shadow:0 6px 0 #EFE8FB}
+#g2Card .g2pd{position:absolute;left:14px;top:12px;width:84px;height:84px;object-fit:contain}
+#g2Card>.nbh{padding-left:100px}
+#g2Card .g2top{padding-right:64px}
+#g2Card .g2back{display:grid;gap:4px;text-align:center}
+#g2Card .g2rate{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+#g2Card .g2chip{display:inline-block;background:#E0F4E8;color:#1F7A45;border-radius:999px;padding:3px 10px;font-weight:700;font-size:.85rem;margin-right:6px}
+#g2Card .g2card{font-size:4.5rem}
+#g2Card .g2card.zh{line-height:1.15}
+@media(max-width:640px){#g2Card .g2modes{grid-template-columns:1fr}#g2Card .g2main{grid-template-columns:1fr}#gsCard .gsTiles{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -4482,8 +4524,8 @@ body>.topbar::after{order:5!important;min-height:170px}}
     <p class="vsub">Từ vựng chuyên ngành, tách riêng khỏi kho HSK. Chọn một chủ đề để xem toàn bộ từ.</p>
     <div class="lvgrid" id="tpgrid"></div>
   </div>
-  <div class="card vsec" id="gsCard" aria-labelledby="gsH"><div class="nbh"><h2 class="vh2" id="gsH">Bộ sổ từ</h2><span class="c" id="gsStat"></span></div><p class="vsub">Nhóm các từ đã có để ôn theo chủ đề. Một từ có thể thuộc nhiều bộ. Tạo bộ hoặc thêm từ vào bộ không tạo thẻ ôn mới.</p><div id="gsBody"></div></div>
-  <div class="card vsec" id="g2Card" aria-labelledby="g2H"><img class="g2pd" src="assets/review/pandas/panda-reading.png" alt="" width="92" height="92"><div class="nbh"><h2 class="vh2" id="g2H">Học từ</h2><span class="c">Chỉ hiện chữ Hán trước khi trả lời</span></div><div id="g2Body"></div></div>
+  <div class="card vsec" id="gsCard" aria-labelledby="gsH"><div class="gsTop"><img class="gsTopPd" src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="84" height="84"><img class="gsCloud" src="assets/review/hn/decor-small-cloud.png" alt=""><div><div class="nbh"><h2 class="vh2" id="gsH">Sổ từ của tôi</h2><span class="c" id="gsStat"></span></div><p class="vsub" id="gsSub">Gom từ theo chủ đề, học lúc nào cũng được.</p></div></div><div id="gsBody"></div></div>
+  <div class="card vsec" id="g2Card" aria-labelledby="g2H"><img class="g2pd" src="assets/phan-biet/mascot_panda_pencil.png" alt="" width="104" height="104"><div class="nbh"><h2 class="vh2" id="g2H">Học từ hôm nay</h2><span class="c">Chọn nguồn từ, rồi bắt đầu một buổi học. Chỉ hiện chữ Hán trước khi trả lời.</span></div><img class="g2flower" src="assets/review/hn/decor-flower.png" alt=""><div id="g2Body"></div></div>
  </div>
  <!-- Màn hình cấp HSK -->
  <div id="vlevel" hidden>
@@ -9775,7 +9817,7 @@ document.querySelectorAll('#tabs button').forEach(b=>{if(b.dataset.t==='trans')b
 /* ===== G1 · Bộ sổ từ (Giai đoạn 1) — lõi dữ liệu ===== */
 (function(){
 const GS_K='hanziai.sets.v1', GS_V=1, GS_LOCK='hanziai-sets-v1';
-const GSST={view:'list',sel:null,q:'',sort:'name',pick:null,ed:false,mq:'',more:false,st:{},imp:null,undo:null,msg:'',msgErr:false,newName:'',newDesc:''};
+const GSST={view:'list',sel:null,q:'',sort:'name',pick:null,ed:false,mq:'',more:false,st:{},imp:null,undo:null,msg:'',msgErr:false,newName:'',newDesc:'',mk:false,flt:'all',mf:'all'};
 
 /* ---- tên: trim khoảng trắng Unicode, NFC; khóa so tên có chữ thường tiếng Việt ---- */
 const gsNorm=s=>String(s).replace(/^\s+|\s+$/g,'').normalize('NFC');
@@ -9870,7 +9912,7 @@ function gsOpCreate(name,desc){
     if(rec.vocabSets.sets.some(s=>gsKey(s.name)===k))return {ok:false,code:'dup',msg:'Đã có bộ tên “'+nm+'”. Hãy chọn tên khác.'};
     const now=gsNow(),vs=gsClone(rec.vocabSets),id=gsId();
     vs.sets.push({id,name:nm,description:String(desc||''),createdAt:now,updatedAt:now});
-    return {ok:true,changed:true,id,vocabSets:vs,absent:false};
+    return {ok:true,changed:true,id,name:nm,description:String(desc||''),vocabSets:vs,absent:false};
   });
 }
 /* sửa tên/mô tả: chỉ đổi trường được gửi; cần revision đang xem */
@@ -9924,7 +9966,7 @@ window.gsExportPart=function(){
   const rd=gsRead();if(!rd.ok||rd.rec.absent)return {};
   return {vocabSets:{schemaVersion:GS_V,sets:gsClone(rd.rec.vocabSets.sets),memberships:gsClone(rd.rec.vocabSets.memberships)}};
 };
-window.gsCore={GSST,gsNorm,gsKey,gsFold,gsClone,gsRead,gsValidate,gsCanon,gsHash,gsLockRun,gsOpCreate,gsOpEdit,gsOpDelete,gsOpAdd,gsOpRemove,GS_MSG,GS_K};
+window.gsCore={GSST,gsSetProg,gsSetStat,gsNorm,gsKey,gsFold,gsClone,gsRead,gsValidate,gsCanon,gsHash,gsLockRun,gsOpCreate,gsOpEdit,gsOpDelete,gsOpAdd,gsOpRemove,GS_MSG,GS_K};
 /* ---- trạng thái nguồn: đã phân giải / đang tải / lỗi tải / thiếu dữ liệu (không dùng timeout) ---- */
 const gsLocal=h=>!!(hskRow(h)||(window.SYN_X&&SYN_X[h])||(CW.words&&CW.words[h])||S.words.some(w=>w.h===h)||tpEntry(h)||synRec(h));
 const GSCH={};
@@ -10079,26 +10121,34 @@ function gsList(vs){
 }
 function gsSetProg(vs,id){const ws=new Map(S.words.map(w=>[w.h,w]));let n=0,k=0,l=0;vs.memberships.forEach(m=>{if(m.setId!==id)return;n++;const w=ws.get(m.wordKey);if(w){const st=wst(w);if(st==='known')k++;else if(st==='learning')l++}});return{n,k,l}}
 const GS_PANDA=['open_book','graduate','heart','pencil','reading'];
+function gsSetStat(p){return !p.n||(!p.k&&!p.l)?'new':p.k===p.n?'done':'learn'}
+function stateOf(h){const w=S.words.find(x=>x.h===h);return w?wst(w):'new'}
+const SW_LBL={new:'Chưa thuộc',learning:'Đang học',known:'Đã thuộc'};
+function gsFltHTML(){const f=GSST.flt;const b=(k,l)=>`<button type="button" data-gsflt="${k}" aria-pressed="${f===k}">${l}</button>`;return `<div class="gsflt" role="group" aria-label="Lọc bộ">${b('all','Tất cả')}${b('learn','Đang học')}${b('done','Đã xong')}</div>`}
+function gsMfHTML(vs,sel){const p=gsSetProg(vs,sel.id),f=GSST.mf;const b=(k,l)=>`<button type="button" data-gsmf="${k}" aria-pressed="${f===k}">${l}</button>`;return `<div class="gsmf" role="group" aria-label="Lọc từ trong bộ">${b('all','Tất cả '+p.n)}${b('todo','Chưa thuộc '+(p.n-p.k))}</div>`}
 function gsRowsHTML(vs){
-  const {L,cnt}=gsList(vs);
-  if(!L.length)return vs.sets.length?'<p class="c">Không có bộ nào khớp tìm kiếm.</p>':'<p class="c">Chưa có bộ nào. Tạo bộ đầu tiên ở trên.</p>';
-  return '<ul class="gsl gsTiles">'+L.map((s,i)=>{const p=gsSetProg(vs,s.id),pct=p.n?Math.round(p.k/p.n*100):0;
-    const stk=!p.n||(!p.k&&!p.l)?['s-new','Mới']:p.k===p.n?['s-done','Đã xong ✓']:['s-learn','Đang học'];
-    return `<li class="gsr"><button class="lvc lv${(i%6)+1} gst" type="button" data-gsopen="${esc(s.id)}"><span class="gsStk ${stk[0]}">${stk[1]}</span><img class="gsPd" src="assets/phan-biet/mascot_panda_${GS_PANDA[i%5]}.png" alt="" width="64" height="64"><span class="lvn">${esc(s.name)}</span><span class="lvt">${cnt.get(s.id)||0} từ</span>${s.description?`<span class="gsd">${esc(s.description)}</span>`:''}<span class="gsBar"><i style="width:${pct}%"></i></span><span class="gsMeta">${p.k}/${p.n} từ đã thuộc</span><span class="gsgo">Mở bộ ›</span></button></li>`}).join('')+'</ul>';
+  const {L:L0,cnt}=gsList(vs);
+  const L=L0.filter(s=>GSST.flt==='all'||gsSetStat(gsSetProg(vs,s.id))===GSST.flt);
+  if(!L.length)return vs.sets.length?'<p class="c">Không có bộ nào khớp.</p>':'<p class="c">Chưa có bộ nào. Tạo bộ đầu tiên ở trên.</p>';
+  const ST={new:['s-new','Mới','Bắt đầu'],learn:['s-learn','Đang học','Học ngay'],done:['s-done','Đã xong ✓','Ôn lại']};
+  const tiles=L.map((s,i)=>{const p=gsCore.gsSetProg(vs,s.id),pct=p.n?Math.round(p.k/p.n*100):0,k=gsSetStat(p),[sc,sl,lbl]=ST[k];
+    return `<li class="gsr"><div class="lvc lv${(i%6)+1} gst"><span class="gsStk ${sc}">${sl}</span><img class="gsPd" src="assets/phan-biet/mascot_panda_${GS_PANDA[i%5]}.png" alt="" width="64" height="64"><span class="lvn">${esc(s.name)}</span><span class="lvt">${cnt.get(s.id)||0} từ</span>${s.description?`<span class="gsd">${esc(s.description)}</span>`:''}<span class="gsBar"><i style="width:${pct}%"></i></span><span class="gsMeta">${p.k}/${p.n} từ đã thuộc</span><span class="gsAct"><button class="btn sm" type="button" data-gsstudy="${esc(s.id)}">${lbl}</button><button class="btn ghost sm" type="button" data-gsopen="${esc(s.id)}">Mở</button></span></div></li>`}).join('');
+  return '<ul class="gsl gsTiles">'+tiles+'<li class="gsr"><div class="gsNew"><img src="assets/review/hn/decor-sparkle.png" alt="" width="44" height="44"><b>Tạo bộ sổ mới</b><span class="c">Dán danh sách từ, mỗi dòng một từ</span><button class="btn" type="button" data-gsmk="1">+ Tạo bộ</button></div></li></ul>';
 }
 function gsMemberHTML(vs,s){
   const mem=vs.memberships.filter(m=>m.setId===s.id);
   const mq=gsCore.gsFold(GSST.mq);
-  const rows=mem.filter(m=>{if(!mq)return true;const i=gsInfo(m.wordKey);return gsCore.gsFold(m.wordKey).includes(mq)||gsCore.gsFold(String(i.p||'')).includes(mq)||gsCore.gsFold(String(i.vi||'')).includes(mq)});
+  const rows0=mem.filter(m=>{if(!mq)return true;const i=gsInfo(m.wordKey);return gsCore.gsFold(m.wordKey).includes(mq)||gsCore.gsFold(String(i.p||'')).includes(mq)||gsCore.gsFold(String(i.vi||'')).includes(mq)});
+  const rows=rows0.filter(m=>GSST.mf!=='todo'||stateOf(m.wordKey)!=='known');
   const LIM=5,lim=!mq&&!GSST.more&&rows.length>LIM;
   const shown=lim?rows.slice(0,LIM):rows;
-  const more=!mq&&rows.length>LIM?`<div class="bar"><button class="btn ghost sm" type="button" data-gsmore="1" aria-expanded="${GSST.more}">${GSST.more?'Thu gọn':'Xem tiếp ('+(rows.length-LIM)+' từ còn lại)'}</button></div>`:'';
+  const more=!mq&&rows.length>LIM?`<div class="bar"><button class="btn ghost sm" type="button" data-gsmore="1" aria-expanded="${GSST.more}">${GSST.more?'Thu gọn':'Xem thêm '+(rows.length-LIM)+' từ ⌄'}</button></div>`:'';
   const body=shown.map(m=>{const st=GSST.st[m.wordKey]||'loading',i=gsInfo(m.wordKey);
-    const chip=st==='ok'?'':`<span class="gsc s-${st}">${GS_LBL[st]}</span>`;
+    const chip=st==='ok'?`<span class="st st-${stateOf(m.wordKey)}">${SW_LBL[stateOf(m.wordKey)]}</span>`:`<span class="gsc s-${st}">${GS_LBL[st]}</span>`;
     const retry=st==='err'?` <button class="btn ghost sm" type="button" data-gsretry="1">Thử lại</button>`:'';
     const view=st==='missing'?'':`<button class="btn sm" type="button" data-gsview="${esc(m.wordKey)}">Xem</button>`;
     const info=st==='missing'?'':`<b>${esc(i.p||'')}</b><span>${esc(i.vi||'')}</span>`;
-    return `<li class="gsr"><div class="wr gsw"><div class="wh zh" lang="zh">${esc(m.wordKey)}</div><div class="wi">${info}</div><div class="wm">${chip}${retry}</div><div class="wa">${view}<button class="btn ghost sm" type="button" data-gsrm="${esc(m.wordKey)}">Gỡ khỏi bộ</button></div></div></li>`}).join('');
+    return `<li class="gsr"><div class="wr gsw"><div class="wh zh" lang="zh">${esc(m.wordKey)}</div><div class="wi">${info}</div><div class="wm">${chip}${retry}</div><div class="wa">${view}<button class="btn ghost sm" type="button" data-gsrm="${esc(m.wordKey)}">Gỡ</button></div></div></li>`}).join('');
   return rows.length?`<ul class="gsl">${body}</ul>${more}`:`<p class="c">${mem.length?'Không có từ nào khớp.':'Bộ này chưa có từ. Thêm từ từ mục Tra cứu bằng nút “Thêm vào bộ”.'}</p>`;
 }
 function gsPickHTML(vs){
@@ -10169,22 +10219,22 @@ function gsRender(){
   if(GSST.msg)h+=`<p class="gsm${GSST.msgErr?' err':''}" role="status">${esc(GSST.msg)}</p>`;
   if(!rd.ok){card.innerHTML=h+`<p class="gsm err">${esc(gsCore.GS_MSG[rd.code]||rd.code)}</p>`;if(stat)stat.textContent='';gsRenderImpBox(rd);gsRenderUndo(rd);return}
   const vs=rd.rec.vocabSets;
-  if(stat)stat.textContent=vs.sets.length+' bộ';
+  if(stat)stat.textContent=vs.sets.length+' bộ';const sub=document.getElementById('gsSub');if(sub&&GSST.view==='list')sub.textContent='Gom từ theo chủ đề, học lúc nào cũng được. '+vs.sets.length+' bộ · '+new Set(vs.memberships.map(m=>m.wordKey)).size+' từ';
   let sel=GSST.sel&&vs.sets.find(s=>s.id===GSST.sel);
   if(GSST.view==='set'&&!sel){GSST.view='list';GSST.sel=null}
   if(GSST.pick)h+=gsPickHTML(vs);
   if(GSST.view==='list'){
-    h+=`<section class="gsmk" aria-label="Tạo bộ sổ từ mới"><div class="gsmkh"><img src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="64" height="68"><div><b>Tạo bộ sổ từ mới</b><p class="c">Nhập từ vựng, mỗi từ một dòng hoặc cách nhau bằng dấu phẩy.</p></div></div><textarea id="gsWords" class="zh" rows="3" aria-label="Nhập từ vựng" placeholder="例如：&#10;爱&#10;公司">${esc(GSST.words||'')}</textarea><div class="bar"><button class="btn" type="button" data-gswords="1">+ Tạo bộ sổ từ</button></div></section>`;
-    h+=`<div class="row"><input id="gsQ" placeholder="Tìm tên bộ…" aria-label="Tìm tên bộ" value="${esc(GSST.q)}"><select id="gsSort" aria-label="Sắp xếp bộ">${[['name','Tên'],['count','Số từ'],['created','Ngày tạo'],['updated','Cập nhật gần nhất']].map(([k,l])=>`<option value="${k}" ${GSST.sort===k?'selected':''}>${l}</option>`).join('')}</select></div>`;
+    if(GSST.mk||!vs.sets.length)h+=`<section class="gsmk" aria-label="Tạo bộ sổ từ mới"><div class="gsmkh"><img src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="64" height="68"><div><b>Tạo bộ sổ từ mới</b><p class="c">Nhập từ vựng, mỗi từ một dòng hoặc cách nhau bằng dấu phẩy.</p></div></div><textarea id="gsWords" class="zh" rows="3" aria-label="Nhập từ vựng" placeholder="例如：&#10;爱&#10;公司">${esc(GSST.words||'')}</textarea><div class="bar"><button class="btn" type="button" data-gswords="1">+ Tạo bộ sổ từ</button></div></section>`;
+    h+=gsFltHTML()+`<div class="row"><input id="gsQ" placeholder="Tìm tên bộ…" aria-label="Tìm tên bộ" value="${esc(GSST.q)}"><select id="gsSort" aria-label="Sắp xếp bộ">${[['name','Tên'],['count','Số từ'],['created','Ngày tạo'],['updated','Cập nhật gần nhất']].map(([k,l])=>`<option value="${k}" ${GSST.sort===k?'selected':''}>${l}</option>`).join('')}</select></div>`;
     h+=gsRowsHTML(vs);
     if(!rd.absent&&(vs.sets.length||vs.memberships.length))h+=`<div class="bar"><button class="btn ghost sm" type="button" data-gsreset="1">Đặt lại Bộ sổ từ</button></div>`;
   }else{
     const cnt=vs.memberships.filter(m=>m.setId===sel.id).length;
     h+=`<div class="bar"><button class="btn ghost sm" type="button" data-gsback="1">← Danh sách bộ</button></div>
-      <div class="gsHead"><img src="assets/phan-biet/mascot_panda_reading.png" alt="" width="84" height="84"><div><span class="c">Bộ sổ từ</span><h3 class="gsh">${esc(sel.name)} <span class="c">· ${cnt} từ</span></h3>${sel.description?`<p class="c">${esc(sel.description)}</p>`:''}${(()=>{const p=gsSetProg(vs,sel.id),pct=p.n?Math.round(p.k/p.n*100):0;return `<span class="gsChip">${p.k}/${p.n} từ đã thuộc</span><div class="gsBar"><i style="width:${pct}%"></i></div>`})()}</div></div>
-      <div class="bar"><button class="btn soft sm" type="button" data-gsed="1">${GSST.ed?'Đóng sửa':'Sửa tên/mô tả'}</button><button class="btn ghost sm" type="button" data-gsdel="1">Xóa bộ</button></div>`;
+      <div class="gsHead"><img src="assets/phan-biet/mascot_panda_reading.png" alt="" width="84" height="84"><div><span class="c">Bộ sổ từ</span><h3 class="gsh">${esc(sel.name)} <span class="c">· ${cnt} từ</span></h3>${sel.description?`<p class="c">${esc(sel.description)}</p>`:''}${(()=>{const p=gsSetProg(vs,sel.id),pct=p.n?Math.round(p.k/p.n*100):0;return `<span class="gsChip g-ok">${p.k} đã thuộc</span><span class="gsChip g-l">${p.l} đang học</span><div class="gsBar"><i style="width:${pct}%"></i></div>`})()}</div></div>
+      <div class="bar"><button class="btn" type="button" data-gsstudy="${esc(sel.id)}">▶ Học bộ này</button><button class="btn soft sm" type="button" data-gsed="1">${GSST.ed?'Đóng sửa':'✎ Sửa tên'}</button><button class="btn ghost sm" type="button" data-gsdel="1">Xóa bộ</button></div>`;
     if(GSST.ed)h+=`<div class="gsimp"><input id="gsEN" value="${esc(sel.name)}" aria-label="Tên bộ"><textarea id="gsED" aria-label="Mô tả bộ">${esc(sel.description)}</textarea><div class="bar"><button class="btn" type="button" data-gssave="1">Lưu</button></div></div>`;
-    h+=`<input id="gsMQ" placeholder="Tìm trong bộ: chữ Hán, pinyin hoặc nghĩa…" aria-label="Tìm từ trong bộ" value="${esc(GSST.mq)}">`;
+    h+=gsMfHTML(vs,sel)+`<input id="gsMQ" placeholder="Tìm trong bộ: chữ Hán, pinyin hoặc nghĩa…" aria-label="Tìm từ trong bộ" value="${esc(GSST.mq)}">`;
     h+=gsMemberHTML(vs,sel);
     gsKick(vs.memberships.filter(m=>m.setId===sel.id).map(m=>m.wordKey));
     /* gsKick chỉ xử lý từ chưa có trạng thái; mở lại bộ hoặc bấm Thử lại sẽ xóa trạng thái để phân giải lại */
@@ -10213,6 +10263,10 @@ document.addEventListener('click',async e=>{
     const c=document.getElementById('gsCard');if(c)c.scrollIntoView({block:'start'});return}
   const b=e.target.closest('#gsCard button,#gsCard [data-gsack],#gsCard [data-gsundoack]');if(!b)return;
   const d=b.dataset;
+  if(d.gsstudy!==undefined){if(window.g2StartFromSet)window.g2StartFromSet(d.gsstudy);const g=document.getElementById('g2Card');if(g)g.scrollIntoView({block:'start'});return}
+  if(d.gsflt!==undefined){GSST.flt=d.gsflt;return gsRender()}
+  if(d.gsmf!==undefined){GSST.mf=d.gsmf;return gsRender()}
+  if(d.gsmk!==undefined){GSST.mk=true;gsRender();const w=document.getElementById('gsWords');if(w)w.focus();return}
   if(d.gsopen){GSST.view='set';GSST.sel=d.gsopen;GSST.ed=false;GSST.mq='';GSST.more=false;GSST.pick=null;GSST.st={};GSST.msg='';return gsRender()}
   if(d.gsback){GSST.view='list';GSST.sel=null;GSST.ed=false;GSST.st={};return gsRender()}
   if(d.gsed){GSST.ed=!GSST.ed;GSST.edRev=gsCore.gsRead().rec?.revision;return gsRender()}
@@ -10306,7 +10360,7 @@ async function gspSave(){
   if(!made||made.ok===false||!made.id){GSP.name=name;GSP.desc=desc;GSP.msg=(made&&made.msg)||'Không tạo được bộ.';GSP.msgErr=true;gspRender();return}
   let added=0;for(const h of link){const r=await gsCore.gsOpAdd([made.id],h);if(r&&r.ok!==false)added++}
   const sk=(pend.length?'; '+pend.length+' từ chưa có thông tin, vẫn ở trong bộ và được gắn nhãn chưa có thông tin: '+pend.join(' '):'')+(skip.length?'; '+skip.length+' từ không hợp lệ, chưa thêm vào bộ: '+skip.join(' '):'');
-  GSP=null;GSST.words='';GSST.view='list';GSST.sel=null;
+  GSP=null;GSST.mk=false;GSST.words='';GSST.view='list';GSST.sel=null;
   GSST.msg='Đã tạo bộ “'+made.name+'” với '+added+' từ'+sk+'.';GSST.msgErr=false;
   gsRender();gspRender()}
 /* đặt lại G1: chỉ xóa khóa hanziai.sets.v1 (bộ, thành viên, snapshot, undo của G1) */
@@ -10345,7 +10399,7 @@ window.gsTest={gsPlanMerge,gsPlanReplace,gsParseFile,gsStartImp,gsCommitImp,gsCo
 /* ===== G2 · Học từ (Giai đoạn 2) ===== */
 (function(){
 const G2K='hanziai.study.v1', G2LOCK='hanziai-study-v1', G2V=1;
-const G2ST={armed:false,armObs:null,view:'setup',src:'hsk',lv:'1',pack:'',set:'',count:'10',prev:null,msg:'',msgErr:false,attempt:0,picked:[],pending:false,sum:null};
+const G2ST={armed:false,armObs:null,view:'setup',src:'hsk',lv:'1',pack:'',set:'',count:'10',prev:null,msg:'',msgErr:false,attempt:0,picked:[],pending:false,sum:null,mode:null,flipOpen:false,toast:''};
 
 /* ---------- chuẩn hóa so khớp pinyin: có dấu hoặc số thanh; không phân biệt hoa/thường và khoảng trắng ---------- */
 const TONE={'\u0304':'1','\u0301':'2','\u030C':'3','\u0300':'4'};
@@ -10424,6 +10478,8 @@ function g2Distractors(h){
 }
 /* lập kế hoạch dạng bài: xoay vòng theo số thứ tự, rơi về dạng khả dụng; không có ví dụ thì không dùng điền/sắp */
 function g2Plan(idx,j){
+  if(G2ST.mode==='flip')return 'flip';
+  if(G2ST.mode==='fill')return (j.ex&&j.ex.zh&&j.ex.zh.includes(j.h))?'fill':'flash';
   const can={flash:true,fill:!!(j.ex&&j.ex.zh&&j.ex.zh.includes(j.h)),reorder:!!(j.ex&&j.ex.zh&&g2Tok(j.ex.zh).length>=3)};
   const order=['flash','fill','reorder'];const k=idx%3;
   for(let t=0;t<3;t++){const f=order[(k+t)%3];if(can[f])return f}
@@ -10442,6 +10498,7 @@ async function g2Build(){
   const n=G2ST.count==='all'?Infinity:+G2ST.count;
   let pool=await g2Pool(G2ST.src);
   if(G2ST.src==='random')pool=g2Shuffle(pool);
+  if(G2ST.mode==='smart'){const rk=new Map(S.words.map(w=>[w.h,wst(w)]));const r=h=>({learning:0,new:1,known:2})[rk.get(h)||'new'];pool=pool.slice().sort((a,b)=>r(a)-r(b))}
   const picked=[];const missing=[];
   for(const h of pool){
     if(picked.length>=n)break;
@@ -10485,7 +10542,7 @@ async function g2Quit(sid){
 const g2Say=(m,err)=>{G2ST.msg=m||'';G2ST.msgErr=!!err;const el=document.getElementById('g2Msg');if(el){el.textContent=G2ST.msg;el.className='g2msg'+(err?' err':'')}};
 const g2Esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function g2Sources(){
-  return `<div class="g2chips" role="tablist">${[['hsk','HSK'],['topic','Chủ đề'],['set','Bộ sổ từ'],['random','Ngẫu nhiên']].map(([k,l])=>`<button type="button" role="tab" data-g2src="${k}" aria-selected="${G2ST.src===k}">${l}</button>`).join('')}</div>`;
+  return `<div class="g2srcRow"><span class="g2lbl">Nguồn:</span><div class="g2chips" role="tablist">${[['set','Bộ sổ từ'],['hsk','HSK'],['topic','Chủ đề'],['random','Ngẫu nhiên']].map(([k,l])=>`<button type="button" role="tab" data-g2src="${k}" aria-selected="${G2ST.src===k}">${l}</button>`).join('')}</div></div>`;
 }
 function g2SourceSel(){
   if(G2ST.src==='hsk')return `<label>Cấp HSK <select id="g2Lv">${LVS.map(l=>`<option value="${l}" ${G2ST.lv===l?'selected':''}>HSK ${l}</option>`).join('')}</select></label>`;
@@ -10515,8 +10572,8 @@ async function g2RenderSetup(){
   const act=g2Active(rd.rec);
   let h=`<div class="g2set">${g2Sources()}${g2SourceSel()}
     <label>Số từ <select id="g2Count">${[['10','10 từ'],['20','20 từ'],['30','30 từ'],['all','Không giới hạn']].map(([k,l])=>`<option value="${k}" ${G2ST.count===k?'selected':''}>${l}</option>`).join('')}</select></label>
-    <div class="g2fmts" aria-label="Kiểu câu trong buổi học"><div class="g2fmt"><img src="assets/review/icons/card-flashcard.webp" alt="" width="44" height="44"><b>Thẻ lật</b><span class="c">Nhập pinyin</span></div><div class="g2fmt"><img src="assets/review/hn/mode-exercise.png" alt="" width="44" height="44"><b>Điền từ</b><span class="c">Chọn chữ Hán</span></div><div class="g2fmt"><img src="assets/review/icons/icon-book.webp" alt="" width="44" height="44"><b>Sắp câu</b><span class="c">Xếp đúng thứ tự</span></div></div>
-    <div class="g2go"><div class="g2prev" id="g2Prev">Số từ sẽ hiện khi bạn xem thẻ này…</div>
+    ${g2ModeHTML()}
+    <div class="g2go">${g2SetSum()}<div class="g2prev" id="g2Prev">Số từ sẽ hiện khi bạn xem thẻ này…</div>
     <div class="bar"><button class="btn" type="button" data-g2start="1" id="g2Go">▶ Bắt đầu buổi học</button></div></div>
     <p id="g2Msg" class="g2msg ${G2ST.msgErr?'err':''}">${g2Esc(G2ST.msg)}</p></div>`;
   if(act){h=`<div class="g2banner"><b>Đang có buổi học dở:</b> ${g2Esc(act.title)} · ${Object.keys(act.results).length}/${act.items.length} câu
@@ -10541,12 +10598,30 @@ function g2HistoryHTML(rec){
   if(!rec.sessions.length)return '<h4 class="g2h">Lịch sử</h4><p class="c">Chưa có buổi học nào.</p>';
   const L={active:'Đang học',done:'Hoàn thành',quit:'Thoát giữa chừng'};
   return `<h4 class="g2h">Lịch sử</h4><ul class="g2hist">${[...rec.sessions].reverse().map(s=>{const ok=Object.values(s.results).filter(r=>r&&r.ok).length,n=Object.keys(s.results).length;
-    return `<li><div><b>${g2Esc(s.title)}</b> <span class="c">${new Date(s.createdAt).toLocaleDateString('vi-VN')}</span><div class="c">${L[s.status]||s.status} · ${n}/${s.items.length} câu · đúng ${ok}</div></div>${s.status==='active'?`<button class="btn ghost sm" type="button" data-g2resume="${g2Esc(s.id)}">Tiếp</button>`:''}</li>`}).join('')}</ul>`;
+    return `<li><div><span class="g2chip">${g2DayLbl(s.createdAt)} · ${s.items.length} từ · ${ok} đúng</span> <b>${g2Esc(s.title)}</b><div class="c">${L[s.status]||s.status} · ${n}/${s.items.length} câu</div></div>${s.status==='active'?`<button class="btn ghost sm" type="button" data-g2resume="${g2Esc(s.id)}">Tiếp</button>`:''}</li>`}).join('')}</ul>`;
 }
 
+function g2ModeHTML(){const M=[['flip','Thẻ lật','Nhìn chữ, nhớ nghĩa','assets/review/icons/card-flashcard.webp'],['fill','Trắc nghiệm','Chọn đáp án đúng','assets/review/hn/mode-exercise.png'],['smart','Ôn thông minh','Ưu tiên từ đang học','assets/review/icons/icon-book.webp']];
+  return `<div class="g2modes" role="group" aria-label="Chế độ học">${M.map(([k,l,d,img])=>`<button type="button" class="g2mode" data-g2mode="${k}" aria-pressed="${G2ST.mode===k}"><img src="${img}" alt="" width="56" height="56"><b>${l}</b><span class="c">${d}</span></button>`).join('')}</div>`}
+function g2SetSum(){if(G2ST.src!=='set'||!G2ST.set)return '';const rd=gsCore.gsRead();if(!rd.ok)return '';const vs=rd.rec.vocabSets;const s=vs.sets.find(x=>x.id===G2ST.set);if(!s)return '';const p=gsCore.gsSetProg(vs,s.id);return `<div class="g2setsum">Bộ đã chọn: <b>${g2Esc(s.name)}</b><span class="c">${p.n-p.k} từ chưa thuộc · lượt học ${G2ST.count==='all'?'không giới hạn':G2ST.count+' từ'}</span></div>`}
+function g2DayLbl(ts){const d=new Date(ts),t=new Date();const sod=x=>new Date(x.getFullYear(),x.getMonth(),x.getDate()).getTime();const diff=Math.round((sod(t)-sod(d))/864e5);return diff===0?'Hôm nay':diff===1?'Hôm qua':d.toLocaleDateString('vi-VN')}
+/* tự đánh giá thẻ lật: Chưa nhớ = sai; Hơi nhớ và Nhớ rồi = đúng (Hơi nhớ ghi 2 lượt) */
+async function g2Rate(level){
+  if(g2Busy||G2ST.fb)return;g2Busy=true;
+  try{
+    const rd=g2Read();const cur=g2Current(rd.rec,G2ST.sid);if(!cur||cur.idx>=cur.s.items.length)return;
+    const it=cur.s.items[cur.idx];const ok=level>=1;
+    const res=await g2Record(G2ST.sid,cur.idx,ok,level===1?2:1,'flip');
+    if(!res.ok){G2ST.msg=G2MSG[res.code]||'Lỗi ghi.';G2ST.msgErr=true;return g2RenderPlay()}
+    G2ST.flipOpen=false;G2ST.attempt=0;G2ST.picked=[];
+    G2ST.fb={idx:cur.idx,ok,reveal:false,text:ok?'':'Đáp án: '+it.p};
+    G2ST.toast='Đã lưu tiến độ: '+it.h;G2ST.msg='';G2ST.msgErr=false;
+    g2RenderPlay();
+  }finally{g2Busy=false}
+}
 /* ---------- màn chơi ---------- */
 function g2Current(rec,sid){const s=g2Find(rec,sid);if(!s)return null;const idx=s.items.findIndex((_,i)=>!s.results[i]);return {s,idx:idx<0?s.items.length:idx}}
-const FMT_LBL={flash:'Flashcard',fill:'Điền từ',reorder:'Sắp câu'};
+const FMT_LBL={flash:'Flashcard',fill:'Điền từ',reorder:'Sắp câu',flip:'Thẻ lật'};
 function g2RenderPlay(){
   const box=document.getElementById('g2Body');if(!box)return;
   const rd=g2Read();if(!rd.ok){box.innerHTML=`<p class="g2msg err">${g2Esc(G2MSG[rd.code])}</p>`;return}
@@ -10559,7 +10634,12 @@ function g2RenderPlay(){
   const rsv=Object.values(s.results||{}).filter(Boolean);const nOk=rsv.filter(r=>r.ok).length,nBad=rsv.length-nOk;
   let body='';
   const done=G2ST.fb;
-  if(it.fmt==='flash'){
+  if(it.fmt==='flip'){
+    const back=`<div class="g2back"><div><b>Pinyin:</b> ${g2Esc(it.p)}</div><div><b>Nghĩa:</b> ${g2Esc(it.vi)}</div>${it.ex?`<div class="zh">${g2Esc(it.ex.zh)}</div><div>${g2Esc(it.ex.py)}</div><div>${g2Esc(it.ex.vi)}</div>`:''}</div>`;
+    const open=G2ST.flipOpen||done;
+    body=`<div class="g2flip"><div class="g2card zh">${g2Esc(it.h)}</div>${open?back:'<p class="c">Chạm để lật thẻ</p><button type="button" class="btn ghost" data-g2flip="1">Lật thẻ</button>'}</div>
+      ${G2ST.flipOpen&&!done?`<div class="g2rate"><button class="btn ghost" type="button" data-g2rate="0" style="color:#b0496e">Chưa nhớ</button><button class="btn ghost" type="button" data-g2rate="1" style="color:#8a6200">Hơi nhớ</button><button class="btn" type="button" data-g2rate="2">Nhớ rồi ✓</button></div>`:''}`;
+  }else if(it.fmt==='flash'){
     body=`<div class="g2card zh" aria-live="polite">${g2Esc(it.h)}</div>
       <p class="c">Nhập pinyin của chữ trên (có dấu hoặc số thanh).</p>
       ${done?'':`<div class="g2row"><input id="g2In" autocomplete="off" aria-label="Pinyin" placeholder="pinyin"><button class="btn" type="button" data-g2check="1">Kiểm tra</button></div>`}`;
@@ -10578,11 +10658,11 @@ function g2RenderPlay(){
   const reveal=G2ST.fb&&G2ST.fb.reveal?`<div class="g2rev"><div><b>Pinyin:</b> ${g2Esc(it.p)}</div><div><b>Nghĩa:</b> ${g2Esc(it.vi)}</div>${it.ex?`<div class="zh">${g2Esc(it.ex.zh)}</div><div>${g2Esc(it.ex.py)}</div><div>${g2Esc(it.ex.vi)}</div>`:''}</div>`:'';
   const msgNow=G2ST.msg?`<p id="g2Msg" class="g2msg ${G2ST.msgErr?'err':''}">${g2Esc(G2ST.msg)}</p>`:'<p id="g2Msg" class="g2msg"></p>';
   box.innerHTML=`<div class="g2play">
-    <div class="g2top"><b>Câu ${idx+1}/${tot}</b><span class="c">${FMT_LBL[it.fmt]}</span></div>
+    <div class="g2top"><button type="button" class="btn ghost sm" data-g2quit="${g2Esc(s.id)}">✕ Thoát</button><span class="g2cnt">${idx+1} / ${tot} · ${FMT_LBL[it.fmt]}</span></div>
     <div class="g2bar"><i style="width:${pct}%"></i></div>
     <div class="g2stats"><span class="g2s ok">Đúng <b>${nOk}</b></span><span class="g2s bad">Chưa đúng <b>${nBad}</b></span><span class="g2s">Còn lại <b>${tot-rsv.length}</b></span></div>
-    ${body}${fb}${reveal}${msgNow}
-    <div class="bar">${done?`<button class="btn" type="button" data-g2next="1" id="g2Next">${idx+1>=tot?'Xem kết quả':'Câu tiếp'}</button>`:''}<button class="btn ghost" type="button" data-g2quit="${g2Esc(s.id)}">Thoát giữa chừng</button></div>
+    <div class="g2main"><div class="g2mainL">${body}${fb}${reveal}${msgNow}</div><div class="g2pandaC"><img src="${G2ST.fb?(G2ST.fb.ok?'assets/phan-biet/mascot_panda_heart.png':'assets/phan-biet/mascot_panda_pencil.png'):'assets/phan-biet/mascot_panda_reading.png'}" alt="" width="132" height="132">${G2ST.toast?`<div class="g2toast" role="status">${g2Esc(G2ST.toast)}</div>`:''}</div></div>
+    <div class="bar">${done?`<button class="btn" type="button" data-g2next="1" id="g2Next">${idx+1>=tot?'Xem kết quả':'Câu tiếp'}</button>`:''}</div>
   </div>`;
   const inp=document.getElementById('g2In');if(inp){inp.focus();inp.onkeydown=e=>{if(e.key==='Enter')g2Check()}}
   const nx=document.getElementById('g2Next');if(nx)nx.focus();
@@ -10633,13 +10713,16 @@ async function g2Finish(ok,_x,it,choice){
   G2ST.attempt=0;G2ST.picked=[];
   if(!res.ok){G2ST.msg=G2MSG[res.code]||'Lỗi ghi.';G2ST.msgErr=true;return g2RenderPlay()}
   G2ST.fb={idx,ok,reveal:ok||finalFail,text:ok?'':'Đáp án: '+(it.fmt==='flash'?it.p:it.fmt==='fill'?it.h:it.toks.join(''))};
-  G2ST.msg='';G2ST.msgErr=false;
+  G2ST.toast='Đã lưu tiến độ: '+it.h;G2ST.msg='';G2ST.msgErr=false;
   g2RenderPlay();
 }
-async function g2Next(){G2ST.fb=null;G2ST.msg='';g2RenderPlay()}
+async function g2Next(){G2ST.fb=null;G2ST.msg='';G2ST.toast='';G2ST.flipOpen=false;g2RenderPlay()}
 document.addEventListener('click',async e=>{
-  const t=e.target.closest('[data-g2src],[data-g2start],[data-g2resume],[data-g2quit],[data-g2check],[data-g2opt],[data-g2pick],[data-g2back],[data-g2reset],[data-g2next],[data-g2home]');
+  const t=e.target.closest('[data-g2mode],[data-g2flip],[data-g2rate],[data-g2src],[data-g2start],[data-g2resume],[data-g2quit],[data-g2check],[data-g2opt],[data-g2pick],[data-g2back],[data-g2reset],[data-g2next],[data-g2home]');
   if(!t)return;const d=t.dataset;
+  if(d.g2mode!==undefined){G2ST.mode=G2ST.mode===d.g2mode?null:d.g2mode;G2ST.msg='';return g2RenderSetup()}
+  if(d.g2flip!==undefined){G2ST.flipOpen=true;return g2RenderPlay()}
+  if(d.g2rate!==undefined){return g2Rate(+d.g2rate)}
   if(d.g2src){G2ST.src=d.g2src;G2ST.msg='';return g2RenderSetup()}
   if(d.g2start){return g2Start()}
   if(d.g2resume){G2ST.sid=d.g2resume;G2ST.view='play';G2ST.attempt=0;G2ST.picked=[];G2ST.fb=null;return g2RenderPlay()}
@@ -10662,7 +10745,7 @@ document.addEventListener('change',e=>{const t=e.target;
 function g2SaneSession(s){
   if(!s||typeof s.id!=='string'||!Array.isArray(s.items)||!s.results||typeof s.results!=='object')return null;
   if(!['active','done','quit'].includes(s.status))return null;
-  if(!s.items.every(i=>i&&typeof i.h==='string'&&typeof i.p==='string'&&typeof i.vi==='string'&&['flash','fill','reorder'].includes(i.fmt)))return null;
+  if(!s.items.every(i=>i&&typeof i.h==='string'&&typeof i.p==='string'&&typeof i.vi==='string'&&['flash','fill','reorder','flip'].includes(i.fmt)))return null;
   return s;
 }
 async function g2Import(d){
@@ -10680,6 +10763,7 @@ async function g2Import(d){
   });
 }
 window.g2Import=g2Import;
+window.g2StartFromSet=function(id){G2ST.src='set';G2ST.set=id;G2ST.msg='';G2ST.view='setup';G2ST.sid=null;G2ST.fb=null;g2RenderSetup()};
 {const imp2=document.getElementById('imp');
 if(imp2)imp2.addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();
   r.onload=async()=>{let d;try{d=JSON.parse(r.result)}catch(x){return}
