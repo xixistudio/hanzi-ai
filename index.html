@@ -86,7 +86,7 @@ textarea{min-height:90px}
 .l2dt summary{cursor:pointer;color:#5b3fa0;font-size:.88rem}.l2tree{text-align:left;font-size:.88rem}.l2tp{margin:6px 0;padding-left:8px;border-left:3px solid #cfc0ee}.l2ts{margin:4px 0 4px 10px}.l2te{margin:3px 0 3px 12px;padding-left:8px;border-left:2px solid #e5def5}
 .l2dbody #vdet{display:block}
 @media(max-width:640px){.l2cards{grid-template-columns:1fr}.l2sheet{padding:10px}}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:flex-start;justify-content:center;padding:16px 10px;overflow:auto;z-index:5}.modal[hidden]{display:none}.sheet{background:var(--card);border:1px solid var(--line);border-radius:12px;max-width:640px;width:100%;padding:16px}.def{margin:2px 0 6px;padding-left:22px}.ex{border-left:3px solid var(--accent);padding:4px 10px;margin:8px 0}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:flex-start;justify-content:center;padding:16px 10px;overflow:auto;z-index:40}.modal[hidden]{display:none}.sheet{background:var(--card);border:1px solid var(--line);border-radius:12px;max-width:640px;width:100%;padding:16px}.def{margin:2px 0 6px;padding-left:22px}.ex{border-left:3px solid var(--accent);padding:4px 10px;margin:8px 0}
 .gp{border-top:1px solid var(--line);padding:10px 0}.gp:first-child{border-top:0}.gp summary{cursor:pointer;list-style-position:inside}.gp label{display:flex;gap:8px;align-items:center;margin-top:8px;color:var(--mute);font-size:.9rem}.gp input{width:auto}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw}
 #toast.on{opacity:1}
@@ -4335,6 +4335,27 @@ body>.topbar::after{order:5!important;min-height:170px}}
 .srcwrap .srctog{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.85rem;opacity:.85;cursor:pointer;white-space:nowrap}
 .srcwrap:not(.src-on) .ai-src{display:none!important}
 </style>
+<style id="hzHead">
+#vocab .hzhead{display:grid;gap:4px;margin:4px 0 6px}
+#vocab .hzl1{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#vocab .hzbig{font-size:64px;line-height:1.05;font-weight:800;color:var(--k-purd,#5B3FA8)}
+#vocab .hzspk{width:40px;height:40px;flex:0 0 auto}
+#vocab .hzpy{font-size:20px;font-weight:700;color:var(--k-purd,#5B3FA8)}
+#vocab .hzl3{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:14px;color:var(--k-ink,#3b3350);min-width:0}
+#vocab .hzi{overflow-wrap:anywhere}
+#vocab .hzi b{font-weight:700}
+#vocab .hzlv{background:#E0F0E6;color:#1F7A45;border-radius:999px;padding:2px 9px;font-weight:700}
+#vocab .hzsep{color:#B9AFD6}
+:root[data-theme=dark] #vocab .hzlv{background:#1F4D37;color:#D7EFE0}
+@media(max-width:640px){#vocab .hzbig{font-size:52px}#vocab .hzpy{font-size:18px}}
+</style>
+<style id="lkFlow">
+#modal .lkpopf{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px dashed var(--k-pur,#A994D8)}
+#lkfull{position:fixed;inset:0;z-index:70;background:var(--k-paper,#FFF9F2);overflow:auto;padding:0 14px 24px}
+#lkfull[hidden]{display:none}
+#lkfull .lkfbar{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-start;padding:10px 0;background:inherit}
+#lkfull .lkfbody{max-width:880px;margin:0 auto}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -4774,7 +4795,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
 <p class="fine" id="licfoot" style="text-align:center;margin:18px 12px 24px">Nguồn dữ liệu, giấy phép và ghi công: <a href="NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a> · Dữ liệu CC-CEDICT, UD Chinese-GSDSimp, FLORES-200: CC BY-SA 4.0 · Luyện nghe (EverFlow): CC BY-NC-SA 4.0, chỉ phi thương mại.</p>
 </div>
 </div>
-<div id="modal" class="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-label="Chi tiết từ"><div class="bar" style="margin:0 0 6px;justify-content:flex-end"><button class="btn ghost" id="mclose">Đóng</button></div><div id="mbody"></div></div></div>
+<div id="modal" class="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-label="Chi tiết từ"><div class="bar" style="margin:0 0 6px;justify-content:flex-end"><button class="btn ghost" id="mclose" type="button" aria-label="Đóng" title="Đóng">✕</button></div><div id="mbody"></div></div></div>
 <div id="l2d" class="modal" hidden><div class="sheet l2sheet" role="dialog" aria-modal="true" aria-label="Chi tiết từ vựng"><div class="bar l2hd"><b id="l2dt" class="zh l2hz"></b><span class="sp"></span><button class="btn sm" type="button" id="l2dai">Làm mới toàn bộ bằng ChatGPT</button><button class="btn ghost sm" type="button" id="l2dun" hidden>Khôi phục dữ liệu trước khi làm mới</button><button class="btn ghost sm" type="button" id="l2dx">Đóng</button></div><div id="l2dbody" class="l2dbody"></div></div></div>
 <div id="l2m" class="modal" hidden><div class="sheet l2sheet" role="dialog" aria-modal="true" aria-label="Làm mới dữ liệu bằng ChatGPT"><div id="l2mb"></div></div></div>
 <div id="toast" role="status"></div>
@@ -5772,10 +5793,19 @@ function vrefresh(){window.SYN_TAB={};const q=vqNorm();l2HideList();const mw=l2W
   if(!VS.sel||!r.some(x=>x.h===VS.sel))VS.sel=r[0].h;
   VS.hi=-1;const dr=$('#vdrop');dr.innerHTML=r.map(x=>`<button role="option" class="vri${x.h===VS.sel?' on':''}" aria-selected="${x.h===VS.sel}" data-v="${esc(x.h)}"><b class="zh">${esc(x.h)}</b><span class="p">${esc(x.p)}</span><span class="m">${esc(String(x.m).split(/\s*;\s*/)[0])}</span>${userTouched(x.h)?UTAG:''}${have.has(x.h)?'<i class="dot" title="Đã có trong sổ"></i>':''}</button>`).join('');
   dr.hidden=!VS.open;
-  vDetail(VS.sel)}
+  const v0=$('#vdet');if(v0&&v0.parentNode===$('#vres'))v0.innerHTML=''}
 function closeVDrop(){VS.open=false;VS.hi=-1;const d=$('#vdrop');if(d){d.hidden=true;d.innerHTML=''}}
 /* Chọn một gợi ý: điền từ vào ô, đóng danh sách, tra cứu từ đó */
-function selectSug(h){lkAdd(h);VS.sel=h;VS.open=false;VS.hi=-1;$('#vq').value=h;vrefresh();if(innerWidth<800)$('#vdet').scrollIntoView({block:'start',behavior:'smooth'})}
+/* Trang riêng Layout 1: chuyển #vdet vào trang, không tạo bản sao; quay lại trả #vdet về danh sách tra cứu */
+window.LK_POP=null;window.LK_FULL=null;
+function lkFullOpen(h){if(!h)return;mclose();window.LK_FULL=h;VS.sel=h;VS.open=false;
+ let ov=document.getElementById('lkfull');if(!ov){ov=document.createElement('section');ov.id='lkfull';ov.className='lkfull';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','Chi tiết từ vựng');ov.innerHTML='<div class="lkfbar"><button class="btn ghost" type="button" id="lkfBack">← Quay lại tra cứu</button></div><div class="lkfbody" id="lkfbody"></div>';($('#vocab')||document.body).appendChild(ov)}
+ ov.hidden=false;$('#lkfbody').appendChild($('#vdet'));vDetail(h);window.scrollTo(0,0)}
+function lkFullClose(){const ov=document.getElementById('lkfull');if(ov)ov.hidden=true;window.LK_FULL=null;const v=$('#vdet');if(v){v.innerHTML='';l2Home()}vrefresh()}
+document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#lkpopFull')){lkFullOpen(window.LK_POP);return}if(e.target.closest&&e.target.closest('#lkpopAdd'))mclose();if(e.target.closest&&e.target.closest('#lkfBack'))lkFullClose()});
+/* Luồng mới: chọn từ mở popup Layout 2; không hiển thị Layout 1 dưới ô tra cứu */
+function lkPopOpen(h){VS.sel=h;window.LK_POP=h;window.LK_FULL=null;const v=$('#vdet');if(v&&v.parentNode===$('#vres'))v.innerHTML='';openDetail(h)}
+function selectSug(h){lkAdd(h);VS.sel=h;VS.open=false;VS.hi=-1;$('#vq').value=h;vrefresh();lkPopOpen(h)}
 function wordLevel(h){const L=window.HSK||{};for(const lv of LVS)if((L[lv]||[]).some(r=>r[0]===h))return lv;return ''}
 /* Lượng từ và nghĩa tiếng Anh từ dữ liệu HSK gốc (window.HSK_D). Không dịch, không suy diễn; luôn gắn nhãn nguồn. */
 function vExtraHTML(h){const D=(window.HSK_D||{})[h];if(!D||!D[2])return '';
@@ -5797,7 +5827,7 @@ $('#vq').addEventListener('keydown',e=>{if(e.key==='Enter')clearTimeout(vqT);
 $('#vdrop').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;selectSug(b.dataset.v)};
 /* Nhấn ra ngoài ô tra cứu: đóng danh sách nhưng giữ nguyên từ đang nhập và kết quả */
 document.addEventListener('mousedown',e=>{if(!e.target.closest('#vsearch .vq')&&!$('#vdrop').hidden)closeVDrop()});
-$('#vqgo').onclick=()=>{VS.open=false;const L=[...new Set($('#vq').value.split(/\n/).map(x=>x.trim()).filter(Boolean))];$('#vq').value=L.join('\n');VS.sel=null;const q=vqNorm();vrefresh();if(q&&VS.sel&&!l2Words(q).length)lkAdd(VS.sel)};
+$('#vqgo').onclick=()=>{VS.open=false;const L=[...new Set($('#vq').value.split(/\n/).map(x=>x.trim()).filter(Boolean))];$('#vq').value=L.join('\n');VS.sel=null;const q=vqNorm();vrefresh();if(q&&VS.sel){if(!l2Words(q).length)lkAdd(VS.sel);lkPopOpen(VS.sel)}};
 /* Lịch sử tra từ: lưu localStorage 'hanziai.lookup.v1' = {v:1,l:[{h,t}]}, tối đa 30 từ, từ mới nhất đứng đầu */
 const LK='hanziai.lookup.v1';
 function lkLoad(){try{const r=JSON.parse(localStorage.getItem(LK));if(r&&Array.isArray(r.l))return r.l.filter(x=>x&&typeof x.h==='string'&&x.h)}catch(e){}return []}
@@ -6710,10 +6740,9 @@ async function lkClip(txt){let ok=false;try{await navigator.clipboard.writeText(
 /* --- thanh công cụ và các chế độ của từ đã có --- */
 function lkgHTML(h){return `<div id="gptlk" class="awai" data-h="${esc(h)}">${lkgInner(h)}</div>`}
 function lkgInner(h){const S=lkgS(h);let o='';
- o+=`<div class="bar"><button class="btn ghost sm" type="button" data-lk="mode" data-m="edit" ${S.mode==='edit'?'aria-pressed="true"':''}>Sửa thông tin</button><button class="btn sm" type="button" data-lk="mode" data-m="redo" ${S.mode==='redo'?'aria-pressed="true"':''}>Tra lại bằng ChatGPT</button><button class="btn sm" type="button" data-lk="l2">Làm mới toàn bộ bằng ChatGPT (TSV)</button>${l2HasBk(h)?'<button class="btn ghost sm" type="button" data-lk="l2undo">Khôi phục dữ liệu trước khi làm mới</button>':''}${S.mode?'<button class="btn ghost sm" type="button" data-lk="close">Đóng</button>':''}</div>`;
+ o+=`<div class="bar" style="justify-content:flex-end"><button class="btn ghost sm" type="button" data-lk="mode" data-m="edit" ${S.mode==='edit'?'aria-pressed="true"':''}>Sửa thông tin</button><button class="btn sm" type="button" data-lk="l2">Tra bằng ChatGPT (TSV)</button>${l2HasBk(h)?'<button class="btn ghost sm" type="button" data-lk="l2undo">Khôi phục dữ liệu trước khi làm mới</button>':''}${S.mode?'<button class="btn ghost sm" type="button" data-lk="close">Đóng</button>':''}</div>`;
  if(S.msg)o+=`<p class="c" style="text-align:left;margin:4px 0">${esc(S.msg)}</p>`;
  if(S.mode==='edit')o+=lkEditHTML(h,S);
- if(S.mode==='redo')o+=S.cmp?lkCmpHTML(h,S):lkRedoHTML(h,S);
  return o}
 function lkRow(S,h,key,label,val,tag){return S.edit===key?`<div class="ovi"><label class="awf"><span>${esc(label)}</span>${key==='note'?`<textarea data-lkin="v" rows="2">${esc(val)}</textarea>`:`<input data-lkin="v" value="${esc(val)}">`}</label><button class="btn sm" type="button" data-lk="save">Lưu thay đổi</button><button class="btn ghost sm" type="button" data-lk="cancel">Hủy</button></div>`
  :`<div class="ovi"><span><b>${esc(label)}:</b> ${val?esc(val):'<i>(trống)</i>'}${tag||''}</span><button class="btn ghost sm" type="button" data-lk="edit" data-k="${esc(key)}">Sửa</button></div>`}
@@ -7630,7 +7659,7 @@ function dvUnion(h,c,k){
  return {G:out,frameSenses:G.flatMap(g=>g.s.map(s=>({id:s.id,pos:g.label+(g.ord&&g.note?' ('+g.note+')':''),zhdef:s.zhdef,mem:s.mem,en:s.en})))}}
 const AIA={tried:{},busy:{},err:{}};
 const aiAutoOn=()=>{try{return localStorage.getItem('hanziai.auto.ai')!=='0'}catch(e){return true}};
-const aiRepaint=h=>{if(VS.sel===h&&$('#vdet'))$('#vdet').innerHTML=vPaint(h)};
+const aiRepaint=h=>{if(VS.sel===h&&$('#vdet')&&$('#vdet').parentNode!==$('#vres'))$('#vdet').innerHTML=vPaint(h)};
 async function aiCall(sys,usr,schema,np){const cfg=aiCfg(),ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),180000);
  try{const res=await fetch(cfg.url+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},signal:ctl.signal,body:JSON.stringify({model:cfg.model,messages:[{role:'system',content:sys},{role:'user',content:usr}],stream:false,format:schema,think:false,keep_alive:'10m',options:{temperature:0.2,num_predict:np||3000,num_ctx:6144}})});
   if(!res.ok)return {err:'Ollama trả lỗi HTTP '+res.status+'.'};const j=await res.json();let o;try{o=JSON.parse(j.message&&j.message.content||'')}catch(e){return {err:'AI trả về dữ liệu không đọc được.'}}return {ok:1,o,model:cfg.model}}
@@ -7904,14 +7933,14 @@ function l2DictView(h,D,o){
  const ch=(lab,L)=>(L||[]).length?`<div class="vdr"><span class="k">${lab}</span><span class="dchips">${L.map(x=>`<span>${esc(x)}</span>`).join('')}</span></div>`:'';
  const rel=ch('Đồng nghĩa (近义词)',D.syn)+ch('Trái nghĩa (反义词)',D.ant)+ch('Kết hợp (搭配)',D.col)+ch('Từ liên quan (相关词)',D.rel);
  const note=o.note,hv=o.hv;
- return `<div class="dict l2v2">${/AI/.test(src)?'<div class="dfh ai-src"><span class="tier t-int">'+tag+'</span></div>':'<div class="dfh"><span class="tier t-int">'+tag+'</span></div>'}${o.act||''}<div class="dvp"><b class="zh">${esc(o.p||R.p||'')}</b>${hv?` <span class="l2hv">${esc(hv)}</span>`:''}</div>${tabs}<div class="dvp"><span class="k2">Âm đọc đang xem:</span> <span class="zh">${esc(R.p||'')}</span></div>${body}${rel}${D.trad?`<div class="vdr"><span class="k">Phồn thể</span><span class="zh">${esc(D.trad)}</span></div>`:''}${note?`<div class="vdr"><span class="k">Ghi chú</span><span>${esc(note)}</span></div>`:''}</div>`}
-function l2Act(h){const w=S.words.find(z=>z.h===h),c=curInfo(h)||{};return `<div class="dvact"><button class="btn ghost" type="button" data-gsadd="${esc(h)}">Thêm vào bộ</button>${c.kind==='hsk'?`<button class="btn ghost" type="button" data-o="${esc(h)}">Xem đầy đủ</button>`:''}</div>`}
+ return `<div class="dict l2v2">${/AI/.test(src)?'<div class="dfh ai-src"><span class="tier t-int">'+tag+'</span></div>':'<div class="dfh"><span class="tier t-int">'+tag+'</span></div>'}${o.act||''}${hzHead(h,{c:{han_viet:hv||o.hv||'',hsk:(curInfo(h)||{}).hsk||''},poly:RL.length>1,pinyin:R.p||o.p||''})}${tabs}${body}${rel}${D.trad?`<div class="vdr"><span class="k">Phồn thể</span><span class="zh">${esc(D.trad)}</span></div>`:''}${note?`<div class="vdr"><span class="k">Ghi chú</span><span>${esc(note)}</span></div>`:''}</div>`}
+function l2Act(h){const w=S.words.find(z=>z.h===h),c=curInfo(h)||{};if(window.LK_FULL===h)return '';return `<div class="dvact"><button class="btn ghost" type="button" data-gsadd="${esc(h)}">Thêm vào bộ</button>${c.kind==='hsk'?`<button class="btn ghost" type="button" data-o="${esc(h)}">Xem đầy đủ</button>`:''}</div>`}
 /* ===== Hợp nhất hiển thị tra cứu: một renderer duy nhất (vPaint) ===== */
 /* Chế độ xem nguồn: nhãn "AI tạo · Chưa xác minh" chỉ hiện khi bật. Dữ liệu nguồn vẫn được giữ nguyên trong DOM. */
 function srcOn(){try{return localStorage.getItem('hanziai.viewsrc.v1')==='1'}catch(e){return false}}
 function vPaint(h){const on=srcOn();const uvs=Object.values(((CW&&CW.uv)||{})[h]||{}).filter(u=>u&&u.v);
 const kept=(l2HasDict(h)&&uvs.length)?`<section class="dsec"><h3 class="dh3">Nghĩa bạn đã sửa <small>(giữ nguyên, không bị thay bởi bản nhập TSV)</small></h3>${uvs.map(u=>`<div class="dsn"><div class="dsv">• ${esc(u.v)}</div></div>`).join('')}</section>`:'';
-return `<div class="srcwrap${on?' src-on':''}"><label class="srctog"><input type="checkbox" id="vSrcTog"${on?' checked':''}> Xem nguồn</label>${lkgHTML(h)+(l2HasDict(h)?l2v2Detail(h):l2v2Plain(h))}${kept}</div>`}
+return `<div class="srcwrap${on?' src-on':''}">${(l2HasDict(h)?l2v2Detail(h):l2v2Plain(h))}${kept}${lkgHTML(h)}</div>`}
 document.addEventListener('change',e=>{const t=e.target;if(!t||t.id!=='vSrcTog')return;const on=t.checked,w=t.closest('.srcwrap');if(w)w.classList.toggle('src-on',on);try{localStorage.setItem('hanziai.viewsrc.v1',on?'1':'0')}catch(er){}});
 /* Ánh xạ nguồn vào layout mới: nghĩa theo nhóm từ loại (synUnion); chỉ hiện nghĩa tiếng Việt khi có nguồn hoặc người dùng nhập; không tự tạo nghĩa */
 function synPlainHTML(h){
@@ -7969,9 +7998,16 @@ function synPlainHTML(h){
  return o}
 /* Nghĩa Wiktionary/COW không có nhóm từ loại đã ghi nhận: dữ liệu vẫn được giữ, chỉ báo số lượng, không hiển thị nghĩa */
 function unmappedNote(h){const n=cowSenses(h).main.length+kkEntries(h).main.reduce((a,e)=>a+e.s.length,0);return n?`<div class="dvg"><span class="c">Có ${n} nghĩa từ nguồn mở (COW, Wiktionary) chưa ghép được vào từ loại của từ này. Dữ liệu được giữ nguyên trong kho nguồn; không hiển thị để tránh suy diễn.</span></div>`:''}
+/* Khu vực thông tin chung đầu trang tra từ (dùng chung cho l2v2Plain và l2DictView):
+   dòng 1 chữ Hán lớn + nút loa bên phải; dòng 2 pinyin (chỉ khi 1 âm đọc); dòng 3 Hán Việt · Bộ thủ · HSK, trường trống thì ẩn. */
+function hzHead(h,o){const poly=!!o.poly,c=o.c||{};const pin=String(o.pinyin||'').trim();
+ const rad=(()=>{const m=[...h].length===1&&(window.HZ_MMAH||{})[h];return m&&m.rad?m.rad:''})();
+ const hv=String(c.han_viet||'').trim();const lv=String(c.hsk||'').trim();
+ const info=[hv?`<span class="hzi">Hán Việt: <b class="hzv">${esc(hv)}</b></span>`:'',rad?`<span class="hzi">Bộ thủ: <b class="zh">${esc(rad)}</b></span>`:'',lv?`<span class="hzi hzlv">${esc(lv)}</span>`:''].filter(Boolean);
+ return `<div class="hzhead"><div class="hzl1"><span class="hzbig zh">${esc(h)}</span>${poly?'':`<button class="ic hzspk" data-s="${esc(h)}" aria-label="Nghe ${esc(h)}" title="Nghe">🔊</button>`}</div>${poly||!pin?'':`<div class="hzpy">${esc(pin)}</div>`}${info.length?`<div class="hzl3">${info.join('<span class="hzsep">·</span>')}</div>`:''}</div>`}
 function l2v2Plain(h){const c=curInfo(h)||{};const spBody=(synWants(h)&&synRec(h))?synPlainHTML(h):null;const row=(k,v)=>v?`<div class="dvsl"><span class="dvk">${k}</span> <span>${esc(String(v))}</span></div>`:'';
  const ex=(c.ex||[])[0];const src=c.inKho?'Dữ liệu có sẵn trong app · chưa xác minh':'Chưa có dữ liệu chi tiết';
- return `<div class="dict l2v2"><div class="dfh"><span class="tier t-int">${src}</span></div><div class="dvp"><b class="zh">${esc((window.SYN_SEL||{})[h]||c.p||h)}</b>${c.han_viet?` <span class="l2hv">${esc(c.han_viet)}</span>`:''} ${synPoly(synRec(h))?'':`<button class="ic" data-s="${esc(h)}" aria-label="Nghe ${esc(h)}" title="Nghe">🔊</button>`}</div>${l2Act(h)}${row('Cấp HSK 3.0:',c.hsk)}${row('Cấp HSK 2.0:',(c.dict||{}).hsk20)}${spBody!==null?spBody+(ex&&ex.zh?`<section class="dsec"><h3 class="dh3">Ví dụ cấp từ <small>(chưa gắn với nghĩa cụ thể)</small></h3><div class="vex"><div class="zh">${esc(ex.zh)}</div>${ex.py?`<div class="p">${esc(ex.py)}</div>`:''}${ex.vi?`<div>${esc(ex.vi)}</div>`:''}</div></section>`:''):unmappedNote(h)+(synWants(h)?`<div class="dvg"><span class="c">${SYN_ST.fail?'Không tải được dữ liệu tra cứu.':'Đang tải dữ liệu tra cứu…'}</span></div>`:(row('Từ loại:',c.pos)+row('Nghĩa tiếng Việt:',c.vi)+(ex&&ex.zh?`<div class="vex"><div class="zh">${esc(ex.zh)}</div>${ex.py?`<div class="p">${esc(ex.py)}</div>`:''}${ex.vi?`<div>${esc(ex.vi)}</div>`:''}</div>`:'')))}</div>`}
+ return `<div class="dict l2v2"><div class="dfh"><span class="tier t-int">${src}</span></div>${hzHead(h,{c,poly:synPoly(synRec(h)),pinyin:(window.SYN_SEL||{})[h]||c.p||''})}${l2Act(h)}${row('Cấp HSK 2.0:',(c.dict||{}).hsk20)}${spBody!==null?spBody+(ex&&ex.zh?`<section class="dsec"><h3 class="dh3">Ví dụ cấp từ <small>(chưa gắn với nghĩa cụ thể)</small></h3><div class="vex"><div class="zh">${esc(ex.zh)}</div>${ex.py?`<div class="p">${esc(ex.py)}</div>`:''}${ex.vi?`<div>${esc(ex.vi)}</div>`:''}</div></section>`:''):unmappedNote(h)+(synWants(h)?`<div class="dvg"><span class="c">${SYN_ST.fail?'Không tải được dữ liệu tra cứu.':'Đang tải dữ liệu tra cứu…'}</span></div>`:(row('Từ loại:',c.pos)+row('Nghĩa tiếng Việt:',c.vi)+(ex&&ex.zh?`<div class="vex"><div class="zh">${esc(ex.zh)}</div>${ex.py?`<div class="p">${esc(ex.py)}</div>`:''}${ex.vi?`<div>${esc(ex.vi)}</div>`:''}</div>`:'')))}</div>`}
 document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-rd]');if(!t)return;e.preventDefault();if(t.classList.contains('rdt')){window.SYN_TAB=window.SYN_TAB||{};SYN_TAB[t.dataset.h]=t.dataset.rd}else L2RD[t.dataset.h]=t.dataset.rd;if(t.dataset.h.startsWith('pv:')){const box=document.getElementById('gptlk');if(box&&box.dataset.new!==undefined)lkgNewRender(box.dataset.new);return}vDetail(t.dataset.h)});
 /* --- hiển thị chi tiết từ điển --- */
 /* --- Lịch sử thêm từ vựng: tính từ chính bản ghi từ tự thêm (kind 'new') nên bền vững và nằm trong sao lưu --- */
@@ -8108,7 +8144,8 @@ function showDetail(h){
   if(ex&&!MR.multi)x+='<h2 style="margin-top:14px">Ví dụ</h2>'+ex.map(e=>`<div class="ex"><div class="zh" style="font-size:1.15rem">${vg?esc(e[0]).split(esc(h)).join('<mark class="vhl">'+esc(h)+'</mark>'):esc(e[0])}</div><div class="c" style="text-align:left">${esc(e[1])}</div><div>${esc(e[2])}</div></div>`).join('');
   if(ex&&MR.multi)x+=`<div id="mdlUn">${mdlUnassigned(h,MR,ex)}</div>`;
   if(vg)x+=vgNav('h',h)+'</div>';else x+='<div class="bar">'+(MR.multi?'':'<button class="btn ghost" id="msp">🔊 Nghe</button>')+(f&&!w?'<button class="btn" id="madd">Thêm vào Sổ từ</button>':'')+'</div>';
-  $('#mbody').innerHTML=x;$('#modal').hidden=false;$('#modal').scrollTop=0;vgMark(vg);
+  if(window.LK_POP===h)x+=`<div class="lkpopf"><button class="btn ghost" type="button" id="lkpopFull">Xem đầy đủ</button><button class="btn" type="button" id="lkpopAdd" data-gsadd="${esc(h)}">Thêm vào bộ sổ từ</button></div>`;
+  $('#mbody').innerHTML=x;if(window.LK_POP===h){const m0=$('#madd');if(m0)m0.remove()}$('#modal').hidden=false;$('#modal').scrollTop=0;vgMark(vg);
   if($('#msp'))$('#msp').onclick=()=>speak(h);
   if($('#madd'))$('#madd').onclick=()=>{if(hadd(f.r,f.lv)){save();vlist();hrender();if(!$('#vres').hidden)vrefresh();$('#madd').remove();toast('Đã thêm vào Sổ từ.')}};
   WR=[];const wr=$('#wr');
@@ -8353,7 +8390,7 @@ $('#hzbody').addEventListener('click',e=>{if(e.target.closest('[data-hzcourse]')
 $('#gs').addEventListener('submit',e=>{e.preventDefault();const v=$('#gsq').value,hs=[...new Set([...v].filter(HZH))];
   if(!hs.length){toast('Hãy nhập ít nhất một chữ Hán.');{const b=$('#hzbody');if(b){const o=b.querySelector('.hznf');if(o)o.remove();b.insertAdjacentHTML('afterbegin','<div class="hznf" role="status"><img src="assets/writing-atelier/panda-encourage.png" alt="" width="64" height="64"><p>Chưa thấy chữ Hán nào trong ô tìm kiếm. Hãy thử nhập một chữ, ví dụ 好 hoặc 学.</p></div>')}}$('#gsq').focus();return}
   HZQ=hs.length>1?hs.slice(0,16):null;openHz(hs[0],'')});
-const mclose=()=>{$('#modal').hidden=true;WR=[];$('#mbody').innerHTML='';VNAV=null;$('#modal .sheet').classList.remove('vg')};
+const mclose=()=>{window.LK_POP=null;$('#modal').hidden=true;WR=[];$('#mbody').innerHTML='';VNAV=null;$('#modal .sheet').classList.remove('vg')};
 $('#mclose').onclick=mclose;$('#modal').onclick=e=>{if(e.target.id==='modal')mclose()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#modal').hidden)mclose()});
 
