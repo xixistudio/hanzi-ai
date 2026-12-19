@@ -4468,6 +4468,16 @@ body>.topbar::after{order:5!important;min-height:170px}}
 #g2Card .g2card.zh{line-height:1.15}
 @media(max-width:640px){#g2Card .g2modes{grid-template-columns:1fr}#g2Card .g2main{grid-template-columns:1fr}#gsCard .gsTiles{grid-template-columns:1fr}}
 </style>
+<style id="g2HeaderFix">
+#g2Card{position:relative;padding-top:18px}
+#g2Card>.g2pd{position:absolute;left:14px;top:10px;width:88px;height:88px;object-fit:contain;margin:0;z-index:1;pointer-events:none}
+#g2Card>.nbh{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;min-height:92px;padding:0 84px 0 116px;margin:0 0 12px}
+#g2Card>.nbh>div{min-width:0}
+#g2Card>.g2flower{top:6px;right:8px;width:58px}
+#g2Card .g2srcRow,#g2Card .g2modes,#g2Card .g2setsum,#g2Card .g2go,#g2Card .g2main,#g2Card .g2top{position:relative;z-index:0}
+#g2Card .g2top{padding-right:0;margin-top:4px}
+@media(max-width:480px){#g2Card>.g2pd{width:64px;height:64px;left:8px;top:8px}#g2Card>.nbh{min-height:76px;padding:0 62px 0 82px}#g2Card>.g2flower{width:44px}}
+</style>
 </head>
 <body>
 <header class="topbar">
