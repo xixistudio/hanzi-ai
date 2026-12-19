@@ -4217,6 +4217,14 @@ body>.topbar::after{order:5!important;min-height:170px}}
 #gsPop .bar .btn{border-radius:999px}
 #gsPop .bar .btn.soft{background:#F8DDE2;color:#8A3B52;border:1px solid #F0C4CF}
 #gsPop .bar .btn:not(.soft){background:#A994D8;color:#fff;box-shadow:0 3px 0 #7F67B4}
+#gsPop .gsc{border-radius:999px;padding:3px 10px;font-size:.82rem;font-weight:600;white-space:nowrap}
+#gsPop .gsc.s-ok{background:#E6E4EA;color:#4B4753}
+#gsPop .gsc.s-new{background:#D6F2DE;color:#1E6B3A}
+#gsPop .gsc.s-learn{background:#F8D7DC;color:#8A1F2D}
+#gsPop .gsc.s-err{background:#F8D7DC;color:#8A1F2D}
+:root[data-theme=dark] #gsPop .gsc.s-ok{background:#3A3744;color:#D9D6DF}
+:root[data-theme=dark] #gsPop .gsc.s-new{background:#1F4D2E;color:#C9F0D4}
+:root[data-theme=dark] #gsPop .gsc.s-learn,:root[data-theme=dark] #gsPop .gsc.s-err{background:#5B2330;color:#F8D7DC}
 :root[data-theme=dark] #gsCard{background:linear-gradient(180deg,#2D2738,#241F33);border-color:#4A3D6B}
 :root[data-theme=dark] #gsCard .gsmk,:root[data-theme=dark] #gsPop .gspsheet,:root[data-theme=dark] #gsPop .gspi,:root[data-theme=dark] #gsPop .gsf input,:root[data-theme=dark] #gsCard .gsmk textarea{background:#2D2738;color:#ECE6F8;border-color:#4A3D6B}
 :root[data-theme=dark] #gsCard .gsc.s-ok{background:#1F4D37;color:#D7EFE0}
@@ -4382,23 +4390,6 @@ body>.topbar::after{order:5!important;min-height:170px}}
     <h2 class="vh2">Kho từ vựng theo chủ đề</h2>
     <p class="vsub">Từ vựng chuyên ngành, tách riêng khỏi kho HSK. Chọn một chủ đề để xem toàn bộ từ.</p>
     <div class="lvgrid" id="tpgrid"></div>
-  </div>
-  <!-- 3. Sổ từ -->
-  <div class="card vsec" id="nb">
-    <div class="nbh"><h2 class="vh2">Thêm từ thủ công</h2></div>
-    <details class="addbox">
-      <summary>Thêm từ thủ công hoặc nhập nhiều từ</summary>
-      <div class="row3" style="margin-top:10px">
-        <input id="fh" class="zh" placeholder="Chữ Hán (保证)" aria-label="Chữ Hán">
-        <input id="fp" placeholder="Pinyin (bǎozhèng)" aria-label="Pinyin">
-        <input id="fm" class="wide" placeholder="Nghĩa tiếng Việt" aria-label="Nghĩa">
-        <select id="fl" aria-label="Cấp HSK"><option>HSK1</option><option>HSK2</option><option>HSK3</option><option>HSK4</option><option selected>HSK5</option><option>HSK6</option><option>HSK7-9</option></select>
-      </div>
-      <div class="bar"><button class="btn" id="add">Thêm từ</button></div>
-      <p class="c" style="text-align:left;margin:12px 0 4px">Nhập nhiều từ: mỗi dòng một từ, ngăn cách bằng dấu <b>|</b>, ví dụ <span class="zh">保证 | bǎozhèng | đảm bảo</span>. Cấp lấy theo ô chọn cấp ở trên.</p>
-      <textarea id="bulk" class="zh" aria-label="Dán nhiều từ"></textarea>
-      <div class="bar"><button class="btn" id="bulkAdd">Nhập các dòng này</button></div>
-    </details>
   </div>
   <div class="card vsec" id="gsCard" aria-labelledby="gsH"><div class="nbh"><h2 class="vh2" id="gsH">Bộ sổ từ</h2><span class="c" id="gsStat"></span></div><p class="vsub">Nhóm các từ đã có để ôn theo chủ đề. Một từ có thể thuộc nhiều bộ. Tạo bộ hoặc thêm từ vào bộ không tạo thẻ ôn mới.</p><div id="gsBody"></div></div>
   <div class="card vsec" id="g2Card" aria-labelledby="g2H"><img class="g2pd" src="assets/review/pandas/panda-reading.png" alt="" width="92" height="92"><div class="nbh"><h2 class="vh2" id="g2H">Học từ</h2><span class="c">Chỉ hiện chữ Hán trước khi trả lời</span></div><div id="g2Body"></div></div>
@@ -4888,10 +4879,6 @@ function srsGrade(w,q){w.rv=1;
   if(q>=2){w.box=Math.min((w.box||0)+1,INT.length-1);w.due=today()+INT[w.box]}
   else if(q===1){w.box=Math.max(w.box||0,1);w.due=today()+Math.max(1,Math.floor(INT[w.box]/2))}
   else{w.box=0;w.due=today();w.lapse=(w.lapse||0)+1}}
-$('#add').onclick=()=>{
-  if(addWord($('#fh').value,$('#fp').value,$('#fm').value,$('#fl').value)){save();['#fh','#fp','#fm'].forEach(s=>$(s).value='');$('#fh').focus();vlist();toast('Đã thêm từ.')}
-  else toast('Cần nhập chữ Hán và nghĩa, và từ này chưa có trong sổ.')};
-$('#bulkAdd').onclick=()=>{let n=0;$('#bulk').value.split('\n').forEach(r=>{const a=r.split(/[|\t]/);if(a.length>=3&&addWord(a[0],a[1],a.slice(2).join(' '),$('#fl').value))n++});save();vlist();$('#bulk').value='';toast('Đã nhập '+n+' từ.')};
 let NB={f:'all',n:60};
 function nbFilter(w,f){return f==='all'||(f==='hard'?whard(w):wst(w)===f)}
 function nbStatus(w){const s=wst(w);return `<span class="st st-${s}">${STL[s]}</span>${whard(w)?'<span class="st st-hard">Từ khó</span>':''}`}
@@ -10095,7 +10082,7 @@ if(impEl)impEl.addEventListener('change',e=>{const f=e.target.files[0];if(!f)ret
   r.onload=()=>{try{const d=JSON.parse(r.result);if(d&&Object.prototype.hasOwnProperty.call(d,'vocabSets'))toast('File có Bộ sổ từ. Ô phục hồi Bộ sổ từ đã được gỡ khỏi trang này, nên chưa nạp phần Bộ sổ từ.')}catch(x){}};r.readAsText(f)});
 /* ---- khởi động ---- */
 /* ===== Tạo bộ sổ từ mới: nhập từ → popup kiểm tra trạng thái → TSV của L2 cho từ thiếu/mới → lưu liên kết ===== */
-const GSP_ST={ok:'Đã có dữ liệu',miss:'Thiếu thông tin',new:'Từ mới',bad:'Không hợp lệ'};
+const GSP_ST={ok:'Đã có trong kho',miss:'Thiếu thông tin',new:'Từ mới',bad:'Không hợp lệ'};
 const GSP_CLS={ok:'s-ok',miss:'s-learn',new:'s-new',bad:'s-err'};
 let GSP=null;
 function gspParse(text){const raw=String(text||'').split(/[\n,，、;；\s]+/).map(x=>x.trim()).filter(Boolean),seen=new Set(),out=[];
@@ -10111,11 +10098,11 @@ function gspRender(){const el=gspEnsure();if(!GSP){el.hidden=true;el.innerHTML='
     <div class="gsph"><img src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="56" height="60"><div><h3 class="gsh">Tạo bộ sổ từ</h3><p class="c">Kiểm tra từng từ rồi đặt tên bộ.</p></div><button class="btn ghost sm" type="button" data-gspx="1" aria-label="Đóng">✕</button></div>
     <label class="gsf">Tên bộ sổ <input id="gsPN" value="${esc(GSP.name)}" placeholder="Ví dụ: Công việc" aria-label="Tên bộ sổ"></label>
     <label class="gsf">Mô tả (không bắt buộc) <input id="gsPD" value="${esc(GSP.desc)}" aria-label="Mô tả bộ"></label>
-    <div class="gspsum" aria-live="polite"><span class="gsc s-ok">Đã có dữ liệu: ${cnt('ok')}</span><span class="gsc s-learn">Thiếu thông tin: ${cnt('miss')}</span><span class="gsc s-new">Từ mới: ${cnt('new')}</span>${cnt('bad')?`<span class="gsc s-err">Không hợp lệ: ${cnt('bad')}</span>`:''}</div>
+    <div class="gspsum" aria-live="polite"><span class="gsc s-ok">Đã có trong kho: ${cnt('ok')}</span><span class="gsc s-learn">Thiếu thông tin: ${cnt('miss')}</span><span class="gsc s-new">Từ mới: ${cnt('new')}</span>${cnt('bad')?`<span class="gsc s-err">Không hợp lệ: ${cnt('bad')}</span>`:''}</div>
     <ul class="gspl">${rows.map(r=>`<li class="gspi"><span class="zh">${esc(r.h)}</span> <span class="c">${esc(r.p)}${r.p&&r.vi?' · ':''}${esc(r.vi?r.vi.slice(0,40):'')}</span> <span class="gsc ${GSP_CLS[r.st]}">${GSP_ST[r.st]}</span></li>`).join('')}</ul>
-    <p class="c gspnote">Từ đã đầy đủ chỉ được liên kết vào bộ, không ghi đè. Từ thiếu thông tin và từ mới được hoàn thiện bằng TSV ở bước tra cứu, trước khi lưu.</p>
+    <p class="c gspnote">Từ đã đầy đủ chỉ được liên kết vào bộ, không ghi đè. Từ thiếu thông tin và từ mới được hoàn thiện bằng ChatGPT ở bước tra cứu, trước khi lưu.</p>
     ${GSP.msg?`<p class="gsm${GSP.msgErr?' err':''}" role="status">${esc(GSP.msg)}</p>`:''}
-    <div class="bar"><button class="btn soft" type="button" data-gspl="1" ${need?'':'disabled'}>Tra cứu &amp; hoàn thiện bằng TSV (${need})</button><button class="btn" type="button" data-gspsave="1" ${link||GSP.words.length?'':'disabled'}>Lưu bộ sổ từ</button></div>
+    <div class="bar"><button class="btn soft" type="button" data-gspl="1" ${need?'':'disabled'}>Tra cứu và hoàn thiện bằng ChatGPT (${need})</button><button class="btn" type="button" data-gspsave="1" ${link||GSP.words.length?'':'disabled'}>Lưu bộ sổ từ</button></div>
   </div>`;
   el.hidden=false}
 window.gsPopResume=()=>{if(GSP&&GSP.l2){GSP.l2=false;gspRender()}};
@@ -10129,7 +10116,7 @@ async function gspSave(){
   const made=await gsCore.gsOpCreate(name,desc);
   if(!made||made.ok===false||!made.id){GSP.name=name;GSP.desc=desc;GSP.msg=(made&&made.msg)||'Không tạo được bộ.';GSP.msgErr=true;gspRender();return}
   let added=0;for(const h of link){const r=await gsCore.gsOpAdd([made.id],h);if(r&&r.ok!==false)added++}
-  const sk=skip.length?'; '+skip.length+' từ chưa có trong kho, chưa thêm vào bộ (hoàn thiện bằng TSV trước): '+skip.join(' '):'';
+  const sk=skip.length?'; '+skip.length+' từ chưa có trong kho, chưa thêm vào bộ (hoàn thiện bằng ChatGPT trước): '+skip.join(' '):'';
   GSP=null;GSST.words='';GSST.view='list';GSST.sel=null;
   GSST.msg='Đã tạo bộ “'+made.name+'” với '+added+' từ'+sk+'.';GSST.msgErr=false;
   gsRender();gspRender()}
