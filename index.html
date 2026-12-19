@@ -6918,7 +6918,7 @@ const L2_CF=[['zh','Lượng từ (chữ Hán)',1],['py','Pinyin của lượng 
 const L2_UF=[['title','Tiêu đề cách dùng hoặc điểm ngữ pháp',1],['expl','Giải thích'],['k','CHỈ được là đúng một trong hai giá trị: usage (cấu trúc và cách dùng từ) hoặc grammar (điểm ngữ pháp). Không ghi nội dung khác vào k; nội dung cụ thể để ở title, expl']];
 const L2_WK=L2_WF.map(x=>x[0]),L2_SK=L2_SF.map(x=>x[0]),L2_CK=L2_CF.map(x=>x[0]),L2_UK=L2_UF.map(x=>x[0]);
 const L2_LEG={'L2zbn5e5':{w:['topic'],s:['expl','nuance']},'L2e1nd4f':{w:[],s:['expl','nuance']},'L25yjzsm':{w:[],s:[]}};
-function l2Version(){const s=JSON.stringify([L2_WF,L2_SF,L2_CF,L2_UF,TOPIC_AI,POS_CODES,'tsv5']);let h=5381;for(let i=0;i<s.length;i++)h=((h*33)^s.charCodeAt(i))>>>0;return 'L2'+h.toString(36)}
+function l2Version(){const s=JSON.stringify([L2_WF,L2_SF,L2_CF,L2_UF,TOPIC_AI,POS_CODES,'tsv6']);let h=5381;for(let i=0;i<s.length;i++)h=((h*33)^s.charCodeAt(i))>>>0;return 'L2'+h.toString(36)}
 function l2Prompt(words){const ver=l2Version(),T='\t';
  const rl=(a)=>a.map(([k,g,r])=>`  - ${k}${r?' [bắt buộc]':''}: ${g}`).join('\n');
  return `Bạn đang soạn dữ liệu từ vựng tiếng Trung HOÀN CHỈNH cho ứng dụng Hanzi AI (người học là người Việt).
@@ -6934,40 +6934,67 @@ Giữ nguyên schema_version "${ver}" ở dòng tiêu đề của mọi từ. C�
 CÁC LOẠI DÒNG (mã là định danh do bạn đặt, duy nhất trong từng từ):
 1) word${T}-${T}<trường>${T}<giá trị> — thông tin đầu từ. Trường:
 ${rl(L2_WF)}
-2) reading${T}R1${T}p${T}<pinyin có dấu thanh> — mỗi cách đọc một mã R1, R2…; BẮT BUỘC ít nhất R1 cho mọi từ (kể cả từ chỉ có một cách đọc). Trường note tùy chọn.
-2b) pos${T}P1${T}t${T}<mã từ loại> — khai báo từ loại. Mã hợp lệ: ${POS_CODES.join(' | ')}. Mỗi từ loại BẮT BUỘC có thêm dòng pos${T}P1${T}r${T}R1 (âm đọc của từ loại đó).
-3) sense${T}S1${T}pos${T}P1 — khai báo một nghĩa và từ loại chứa nó. Sau đó mô tả nghĩa bằng sense${T}S1${T}<trường>${T}<giá trị>, trường:
+2) reading${T}R1${T}p${T}<pinyin có dấu thanh> — mỗi âm đọc một mã R1, R2…; BẮT BUỘC ít nhất R1 cho mọi từ (kể cả từ chỉ có một âm đọc). Trường note tùy chọn.
+2b) pos${T}P1${T}t${T}<mã từ loại> — khai báo một từ loại trong một âm đọc. Mã hợp lệ: ${POS_CODES.join(' | ')}. Ngay sau đó BẮT BUỘC có dòng pos${T}P1${T}r${T}R1 (âm đọc mà mã P này thuộc về). Mỗi mã P chỉ thuộc đúng MỘT âm đọc.
+3) sense${T}S1${T}pos${T}P1 — khai báo một nghĩa thuộc mã từ loại P1. Ngay sau đó BẮT BUỘC có dòng sense${T}S1${T}r${T}R1 (âm đọc của nghĩa, phải trùng với r của P1). Sau đó mô tả nghĩa bằng sense${T}S1${T}<trường>${T}<giá trị>, trường:
 ${rl(L2_SF)}
    Tùy chọn, mã ổn định: sense${T}S1${T}id${T}<mã> và ex${T}S1.1${T}sense${T}<mã của nghĩa>. Mã chỉ gồm chữ cái không dấu, số và dấu gạch dưới, duy nhất trong từ. Khi có mã nghĩa, ví dụ gắn theo mã này, không theo S1. Không bắt buộc; không tự đặt mã nếu không cần.
 4) ex${T}S1.1${T}<zh|py|vi>${T}<giá trị> — ví dụ số 1 của nghĩa S1 (mã ví dụ = mã nghĩa + dấu chấm + số thứ tự). Mỗi ví dụ BẮT BUỘC đủ ba dòng zh, py (pinyin có dấu thanh), vi (bản dịch tiếng Việt). Chỉ MỘT ví dụ mỗi nghĩa, luôn mã .1; không tạo S1.2. Câu chứa đúng từ đang tra.
 5) cls${T}C1${T}<trường>${T}<giá trị> — lượng từ (nếu có), trường: ${L2_CF.map(x=>x[0]).join(', ')} (zh bắt buộc), scope (word | R<n> | S<n>, mặc định word); ví dụ lượng từ (một, mã .1): ex${T}C1.1${T}zh|py|vi.
 6) use${T}U1${T}<trường>${T}<giá trị> — cách dùng/ngữ pháp (nếu có), trường: ${L2_UF.map(x=>x[0]).join(', ')} (title bắt buộc), scope (word | R<n> | S<n>, mặc định word); ví dụ (một, mã .1): ex${T}U1.1${T}zh|py|vi.
 
-QUY TẮC LIÊN KẾT: ví dụ chỉ thuộc nghĩa có cùng mã (S1.* thuộc S1). Quan hệ KHÔNG dựa vào thứ tự dòng; mã phải khai báo trước khi dùng. Mỗi nghĩa phải có sense…pos và sense…vi. Mọi từ phải có p, ít nhất một reading (R1), ít nhất một từ loại và một nghĩa. Pinyin của từ phải trùng một reading. Mọi từ loại phải có dòng pos r trỏ tới reading tồn tại.
-Mã P1, S1, S1.1, C1, U1 được ứng dụng giữ làm ID bền vững để liên kết từ loại → nghĩa → ví dụ: mỗi mã chỉ dùng một lần trong từng từ, ví dụ S1.1 phải thuộc S1, không đánh lại số, không bỏ mã.
+THỨ TỰ DÒNG KHI XUẤT: từ → âm đọc → từ loại → nghĩa → ví dụ.
+- Dòng word đứng đầu.
+- Lần lượt theo từng âm đọc R1, R2…: dòng reading của âm đọc đó; rồi các mã P thuộc âm đọc đó (mỗi P kèm dòng r); rồi với mỗi P, các nghĩa thuộc P (sense pos, sense r, các trường nghĩa, và ví dụ của từng nghĩa).
+- Sau cùng: cls, use.
+Mỗi khai báo đứng trước khi được dùng: âm đọc trước từ loại, từ loại trước nghĩa, nghĩa trước ví dụ.
+
+VÍ DỤ THỨ TỰ (từ 行; chỉ minh họa cấu trúc và thứ tự, không dùng làm đáp án cho từ khác):
+#hanzi-ai-tsv${T}${ver}${T}行
+word${T}-${T}p${T}xíng
+reading${T}R1${T}p${T}xíng
+pos${T}P1${T}t${T}动词
+pos${T}P1${T}r${T}R1
+sense${T}S1${T}pos${T}P1
+sense${T}S1${T}r${T}R1
+sense${T}S1${T}vi${T}đi; hành động
+ex${T}S1.1${T}zh${T}我们一起行动吧。
+ex${T}S1.1${T}py${T}Wǒmen yīqǐ xíngdòng ba.
+ex${T}S1.1${T}vi${T}Chúng ta cùng hành động đi.
+pos${T}P2${T}t${T}形容词
+pos${T}P2${T}r${T}R1
+sense${T}S2${T}pos${T}P2
+sense${T}S2${T}r${T}R1
+sense${T}S2${T}vi${T}giỏi; được
+ex${T}S2.1${T}zh${T}他的办法很行。
+ex${T}S2.1${T}py${T}Tā de bànfǎ hěn xíng.
+ex${T}S2.1${T}vi${T}Cách của anh ấy rất được.
+reading${T}R2${T}p${T}háng
+pos${T}P3${T}t${T}名词
+pos${T}P3${T}r${T}R2
+sense${T}S3${T}pos${T}P3
+sense${T}S3${T}r${T}R2
+sense${T}S3${T}vi${T}hàng; dãy
+ex${T}S3.1${T}zh${T}第三行是我的名字。
+ex${T}S3.1${T}py${T}Dì sān háng shì wǒ de míngzi.
+ex${T}S3.1${T}vi${T}Dòng thứ ba là tên tôi.
+
+QUY TẮC ÂM ĐỌC VÀ TỪ LOẠI (BẮT BUỘC):
+- Phân nhóm theo âm đọc: chỉ tạo âm đọc thông dụng và có căn cứ đáng tin (từ điển, danh sách HSK); không tạo âm đọc chỉ để minh họa. Mỗi nghĩa gắn đúng MỘT âm đọc (sense…r); không gộp nghĩa thuộc các âm đọc khác nhau vào một nghĩa. Từ đơn âm vẫn phải phân nghĩa và từ loại bình thường, chỉ có R1. Dòng word p ghi cách đọc thông dụng nhất và phải trùng một reading.
+- Phân nhóm theo từ loại: mỗi nghĩa gắn đúng MỘT từ loại (sense…pos), và mã P đó phải thuộc cùng âm đọc với nghĩa (r của P trùng r của nghĩa). Dùng đúng mã trong danh sách ở mục 2b; 其他 chỉ dùng khi không mã nào phù hợp có căn cứ. Không gộp các nghĩa khác từ loại vào cùng một nghĩa.
+- Mã từ loại theo cặp (âm đọc, từ loại): một âm đọc có thể có nhiều mã P; một từ loại có thể xuất hiện ở nhiều âm đọc, khi đó mỗi âm đọc dùng một mã P riêng (ví dụ P1 là 动词 thuộc R1, P2 là 动词 thuộc R2). Một mã P chỉ thuộc một âm đọc. Nhãn t có thể lặp lại giữa các mã P, nhưng không dùng một mã P cho hai âm đọc.
+
+QUY TẮC LIÊN KẾT: ví dụ chỉ thuộc nghĩa có cùng mã (S1.* thuộc S1). Quan hệ KHÔNG dựa vào thứ tự dòng; mã phải khai báo trước khi dùng. Mỗi nghĩa phải có sense…pos, sense…r và sense…vi. Mọi từ phải có p, ít nhất một reading (R1), ít nhất một từ loại và một nghĩa. Pinyin của từ phải trùng một reading. Mọi mã P phải có đúng một dòng r trỏ tới reading tồn tại.
+Mã P, R, S, S1.1, C1, U1 là ID bền vững để liên kết âm đọc → từ loại → nghĩa → ví dụ: mỗi mã chỉ dùng một lần trong từng từ, ví dụ S1.1 phải thuộc S1, không đánh lại số, không bỏ mã.
 
 QUY TẮC DỮ LIỆU (BẮT BUỘC):
-- Không tự bịa dữ liệu. Chỉ điền thông tin có căn cứ đáng tin. Trường không có dữ liệu thì ghi null; riêng nghĩa tiếng Việt và ba dòng của ví dụ là bắt buộc, xem dưới.
+- Không tự bịa dữ liệu. Chỉ điền thông tin có căn cứ đáng tin. Trường không có dữ liệu thì ghi null; riêng nghĩa tiếng Việt và ba dòng của ví dụ là bắt buộc. Không tự ý thêm nghĩa thiếu căn cứ.
 - Mỗi nghĩa BẮT BUỘC có nghĩa tiếng Việt (sense...vi). Nếu không xác định được nghĩa tiếng Việt chắc chắn, KHÔNG tạo nghĩa đó.
-- Mỗi nghĩa thuộc đúng MỘT từ loại (sense...pos). Một từ có nhiều từ loại thì khai báo nhiều P (P1, P2…) và mỗi nghĩa gắn đúng với một P.
 - Ví dụ là câu chứa đúng từ đang tra, có đủ ba dòng zh, py (pinyin có dấu thanh) và vi (bản dịch tiếng Việt). Không có ví dụ đủ ba dòng thì bỏ ví dụ đó, không tạo ví dụ thay thế.
 - Ví dụ thuộc đúng nghĩa cùng mã. Không dùng ví dụ của nghĩa này cho nghĩa khác.
 - Trường nghĩa tiếng Việt và pinyin không chứa chữ Hán.
-- Mã S, P, C, U do bạn đặt theo đúng mẫu (S1, P1, C1, U1). Không tạo ID dạng khác.
-- Trước khi trả kết quả, tự kiểm tra: (1) mỗi dòng có đúng 4 cột; (2) mỗi mã được khai báo trước khi dùng; (3) mỗi nghĩa có pos và vi; (4) mỗi ví dụ có đủ zh, py, vi; (5) k chỉ là usage hoặc grammar. Nếu một mục không đạt, sửa hoặc bỏ mục đó trước khi xuất.
-
-VÍ DỤ CẤU TRÚC (chỉ minh họa, không sao chép nội dung):
-#hanzi-ai-tsv${T}${ver}${T}好
-word${T}-${T}p${T}hǎo
-reading${T}R1${T}p${T}hǎo
-pos${T}P1${T}t${T}形容词
-pos${T}P1${T}r${T}R1
-sense${T}S1${T}pos${T}P1
-sense${T}S1${T}vi${T}tốt; hay
-sense${T}S1${T}zhdef${T}令人满意的
-ex${T}S1.1${T}zh${T}这个办法很好。
-ex${T}S1.1${T}py${T}Zhège bànfǎ hěn hǎo.
-ex${T}S1.1${T}vi${T}Cách này rất hay.
+- Mã S, P, R, C, U do bạn đặt theo đúng mẫu (S1, P1, R1, C1, U1). Không tạo ID dạng khác.
+- Trước khi trả kết quả, tự kiểm tra: (1) mỗi dòng có đúng 4 cột; (2) mỗi mã được khai báo trước khi dùng; (3) mỗi mã P có đúng một dòng r trỏ tới âm đọc tồn tại, và mỗi âm đọc có ít nhất một nghĩa; (4) mỗi nghĩa có đúng một pos, một r (trùng r của P được chọn) và vi; (5) mỗi ví dụ có đủ zh, py, vi; (6) k chỉ là usage hoặc grammar. Nếu một mục không đạt, sửa hoặc bỏ mục đó trước khi xuất.
 `}
 /* --- parser TSV: không đoán quan hệ, không bỏ qua trường lạ, báo rõ từ/dòng/trường --- */
 /* ===== Mục 3: cập nhật theo nhóm âm đọc khi nhập TSV ===== */
@@ -7046,6 +7073,7 @@ function l2Parse(text,words){const res={ver:'',by:{},general:[]},gen=(line,msg)=
   if(type==='sense'){if(!/^S\d+$/.test(ref))return E('Mã nghĩa không hợp lệ: '+ref+' (cần S1, S2…).',f);
    if(f==='pos'){if(cur.sen[ref])return E('Nghĩa '+ref+' khai báo lặp.',f);if(!cur.pos[val])return E('Nghĩa '+ref+' thuộc từ loại "'+(val||'')+'" chưa được khai báo.',f);cur.sen[ref]={ref,g:val,ln,v:{}};cur.so.push(ref);return}
    if(!cur.sen[ref])return E('Nghĩa '+ref+' chưa khai báo (cần dòng: sense, '+ref+', pos, P<n>) trước các trường của nó.',f);
+   if(f==='r'){if(!val||!/^R\d+$/.test(val))return E('Âm đọc của nghĩa '+ref+' phải dạng R<n>.',f);if(cur.sen[ref].r)return E('Nghĩa '+ref+' khai báo r lặp.',f);cur.sen[ref].r=val;return}
    if(f==='id'){if(!val||!/^[A-Za-z][A-Za-z0-9_]{0,31}$/.test(val))return E('Mã nghĩa "id" không hợp lệ: chỉ gồm chữ cái không dấu, số và dấu gạch dưới (tối đa 32 ký tự).',f);if(cur.sen[ref].sid)return E('Nghĩa '+ref+' khai báo id lặp.',f);cur.sen[ref].sid=val;return}
    if(cur.legacy&&cur.legacy.s.includes(f))return;if(!L2_SK.includes(f))return E('Trường nghĩa không được hỗ trợ: '+f+'.',f);if(f in cur.sen[ref].v)return E('Trường '+f+' của '+ref+' bị khai báo lặp.',f);
    cur.sen[ref].v[f]=val;return}
@@ -7071,7 +7099,9 @@ function l2Build(b){const h=b.h,E=(line,msg,field)=>b.errs.push({line,field:fiel
  const rps=rdl.map(r=>nrm(b.rd[r].v.p));if(new Set(rps).size!==rps.length)E(b.ln,'Hai âm đọc trùng pinyin. Mỗi âm đọc phải khác nhau.','reading');
  if(b.w.p&&!rps.includes(nrm(b.w.p)))E(b.ln,'Pinyin của từ ("'+b.w.p+'") không trùng âm đọc nào đã khai báo.','p');
  b.po.forEach(r=>{const q=b.pos[r];if(!q.r)E(q.ln,'Từ loại '+r+' thiếu dòng pos, '+r+', r, <R<n>>.','r');else if(!b.rd[q.r])E(q.ln,'Từ loại '+r+' trỏ tới âm đọc '+q.r+' chưa khai báo.','r')});
+ const pairSeen={};b.po.forEach(r=>{const q=b.pos[r];if(!q.r||!q.t)return;const k=q.r+'|'+q.t;if(pairSeen[k])E(q.ln,'Từ loại '+r+' trùng '+pairSeen[k]+': cùng âm đọc '+q.r+' và cùng nhãn '+q.t+'. Mỗi cặp (âm đọc, từ loại) chỉ một mã P.','t');else pairSeen[k]=r});
  rdl.forEach(r=>{if(!b.po.some(x=>b.pos[x].r===r))E(b.rd[r].ln,'Âm đọc '+r+' chưa có từ loại nào.','reading')});
+ b.so.forEach(s=>{const sn=b.sen[s],qq=b.pos[sn.g],sr=sn.r||(b.legacy&&qq&&qq.r);if(!sr){E(sn.ln,'Nghĩa '+s+' thiếu liên kết âm đọc (sense, '+s+', r, R<n>).','r');return}if(!b.rd[sr]){E(sn.ln,'Nghĩa '+s+' trỏ tới âm đọc '+sr+' chưa khai báo.','r');return}if(qq&&qq.r&&qq.r!==sr){E(sn.ln,'Nghĩa '+s+' thuộc âm đọc '+sr+' nhưng từ loại '+sn.g+' thuộc '+qq.r+'. Hai liên kết phải trùng nhau.','r');return}});
  b.so.forEach(s=>{const sv=b.sen[s].v,q=b.pos[b.sen[s].g];if(sv.py&&q&&q.r&&b.rd[q.r]&&nrm(sv.py)!==nrm(b.rd[q.r].v.p))E(b.sen[s].ln,'Nghĩa '+s+' có pinyin "'+sv.py+'" khác âm đọc của từ loại.','py')});
  const scopeOk=(sc,ln,who)=>{if(sc===undefined||sc==='word')return true;if(/^R\d+$/.test(sc)&&b.rd[sc])return true;if(/^S\d+$/.test(sc)&&b.sen[sc])return true;E(ln,who+' có scope "'+sc+'" không hợp lệ hoặc không tồn tại (word, R<n> hoặc S<n>).','scope');return false};
  b.co.forEach(r=>scopeOk(b.cls[r].v.scope,b.cls[r].ln,'Lượng từ '+r));b.uo.forEach(r=>scopeOk(b.use[r].v.scope,b.use[r].ln,'Cách dùng '+r));
