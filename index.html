@@ -10156,7 +10156,7 @@ function gsRowsHTML(vs){
   const ST={new:['s-new','Mới','Bắt đầu'],learn:['s-learn','Đang học','Học ngay'],done:['s-done','Đã xong ✓','Ôn lại']};
   const tiles=L.map((s,i)=>{const p=gsCore.gsSetProg(vs,s.id),pct=p.n?Math.round(p.k/p.n*100):0,k=gsSetStat(p),[sc,sl,lbl]=ST[k];
     return `<li class="gsr"><div class="lvc lv${(i%6)+1} gst"><span class="gsStk ${sc}">${sl}</span><img class="gsPd" src="assets/phan-biet/mascot_panda_${GS_PANDA[i%5]}.png" alt="" width="64" height="64"><span class="lvn">${esc(s.name)}</span><span class="lvt">${cnt.get(s.id)||0} từ</span>${s.description?`<span class="gsd">${esc(s.description)}</span>`:''}<span class="gsBar"><i style="width:${pct}%"></i></span><span class="gsMeta">${p.k}/${p.n} từ đã thuộc</span><span class="gsAct"><button class="btn sm" type="button" data-gsstudy="${esc(s.id)}">${lbl}</button><button class="btn ghost sm" type="button" data-gsopen="${esc(s.id)}">Mở</button></span></div></li>`}).join('');
-  return '<ul class="gsl gsTiles">'+tiles+'<li class="gsr"><div class="gsNew"><img src="assets/review/hn/decor-sparkle.png" alt="" width="44" height="44"><b>Tạo bộ sổ mới</b><span class="c">Dán danh sách từ, mỗi dòng một từ</span><button class="btn" type="button" data-gsmk="1">+ Tạo bộ</button></div></li></ul>';
+  return '<ul class="gsl gsTiles">'+tiles+'</ul>';
 }
 function gsMemberHTML(vs,s){
   const mem=vs.memberships.filter(m=>m.setId===s.id);
@@ -10624,7 +10624,7 @@ function g2HistoryHTML(rec){
     return `<li><div><span class="g2chip">${g2DayLbl(s.createdAt)} · ${s.items.length} từ · ${ok} đúng</span> <b>${g2Esc(s.title)}</b><div class="c">${L[s.status]||s.status} · ${n}/${s.items.length} câu</div></div>${s.status==='active'?`<button class="btn ghost sm" type="button" data-g2resume="${g2Esc(s.id)}">Tiếp</button>`:''}</li>`}).join('')}</ul>`;
 }
 
-function g2ModeHTML(){const M=[['flip','Thẻ lật','Nhìn chữ, nhớ nghĩa','assets/review/icons/card-flashcard.webp'],['fill','Trắc nghiệm','Chọn đáp án đúng','assets/review/hn/mode-exercise.png'],['smart','Ôn thông minh','Ưu tiên từ đang học','assets/review/icons/icon-book.webp']];
+function g2ModeHTML(){const M=[['flip','Thẻ lật','Nhìn chữ, nhớ nghĩa','assets/review/hn/mode-flashcards-zh.png'],['fill','Trắc nghiệm','Chọn đáp án đúng','assets/review/hn/mode-exercise.png'],['smart','Ôn thông minh','Ưu tiên từ đang học','assets/phan-biet/icon_lightbulb_flower.png']];
   return `<div class="g2modes" role="group" aria-label="Chế độ học">${M.map(([k,l,d,img])=>`<button type="button" class="g2mode" data-g2mode="${k}" aria-pressed="${G2ST.mode===k}"><img src="${img}" alt="" width="56" height="56"><b>${l}</b><span class="c">${d}</span></button>`).join('')}</div>`}
 function g2SetSum(){if(G2ST.src!=='set'||!G2ST.set)return '';const rd=gsCore.gsRead();if(!rd.ok)return '';const vs=rd.rec.vocabSets;const s=vs.sets.find(x=>x.id===G2ST.set);if(!s)return '';const p=gsCore.gsSetProg(vs,s.id);return `<div class="g2setsum">Bộ đã chọn: <b>${g2Esc(s.name)}</b><span class="c">${p.n-p.k} từ chưa thuộc · lượt học ${G2ST.count==='all'?'không giới hạn':G2ST.count+' từ'}</span></div>`}
 function g2DayLbl(ts){const d=new Date(ts),t=new Date();const sod=x=>new Date(x.getFullYear(),x.getMonth(),x.getDate()).getTime();const diff=Math.round((sod(t)-sod(d))/864e5);return diff===0?'Hôm nay':diff===1?'Hôm qua':d.toLocaleDateString('vi-VN')}
