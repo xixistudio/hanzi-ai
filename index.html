@@ -4498,6 +4498,12 @@ body>.topbar::after{order:5!important;min-height:170px}}
 .gh-exvi{display:flex;flex-direction:column;gap:3px}
 .gh-exvi>span{display:block}
 </style>
+<style id="g2FlipWide">
+/* thẻ lật ngang: chữ Hán một hàng, khung co theo chữ */
+#g2Card .g2flip{width:100%;box-sizing:border-box;padding:22px 28px}
+#g2Card .g2flip .g2card{width:min(100%,520px);height:auto;min-height:170px;max-width:100%;box-sizing:border-box;padding:24px 40px;display:flex;align-items:center;justify-content:center;white-space:nowrap;word-break:keep-all;font-size:clamp(2.4rem,6.5vw,4.6rem);line-height:1.2;overflow:hidden}
+@media(max-width:600px){#g2Card .g2flip .g2card{padding:20px 14px;font-size:clamp(1.9rem,8vw,2.4rem)}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -4555,7 +4561,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
     <div class="lvgrid" id="tpgrid"></div>
   </div>
   <div class="card vsec" id="gsCard" aria-labelledby="gsH"><div class="gsTop"><img class="gsTopPd" src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="84" height="84"><img class="gsCloud" src="assets/review/hn/decor-small-cloud.png" alt=""><div><div class="nbh"><h2 class="vh2" id="gsH">Sổ từ của tôi</h2><span class="c" id="gsStat"></span></div><p class="vsub" id="gsSub">Gom từ theo chủ đề, học lúc nào cũng được.</p></div></div><div id="gsBody"></div></div>
-  <div class="card vsec" id="g2Card" aria-labelledby="g2H"><img class="g2pd" src="assets/phan-biet/mascot_panda_pencil.png" alt="" width="104" height="104"><div class="nbh"><h2 class="vh2" id="g2H">Học từ hôm nay</h2><span class="c">Chọn nguồn từ, rồi bắt đầu một buổi học. Chỉ hiện chữ Hán trước khi trả lời.</span></div><img class="g2flower" src="assets/review/hn/decor-flower.png" alt=""><div id="g2Body"></div></div>
+  <div class="card vsec" id="g2Card" aria-labelledby="g2H"><img class="g2pd" src="assets/phan-biet/mascot_panda_pencil.png" alt="" width="104" height="104"><div class="nbh"><h2 class="vh2" id="g2H">Học từ hôm nay</h2><span class="c">Chỉ hiện chữ Hán trước khi trả lời.</span></div><img class="g2flower" src="assets/review/hn/decor-flower.png" alt=""><div id="g2Body"></div></div>
  </div>
  <!-- Màn hình cấp HSK -->
  <div id="vlevel" hidden>
@@ -10268,7 +10274,7 @@ function gsRender(){
   if(GSST.view==='set'&&!sel){GSST.view='list';GSST.sel=null}
   if(GSST.pick)h+=gsPickHTML(vs);
   if(GSST.view==='list'){
-    if(GSST.mk||!vs.sets.length)h+=`<section class="gsmk" aria-label="Tạo bộ sổ từ mới"><div class="gsmkh"><img src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="64" height="68"><div><b>Tạo bộ sổ từ mới</b><p class="c">Nhập từ vựng, mỗi từ một dòng hoặc cách nhau bằng dấu phẩy.</p></div></div><textarea id="gsWords" class="zh" rows="3" aria-label="Nhập từ vựng" placeholder="例如：&#10;爱&#10;公司">${esc(GSST.words||'')}</textarea><div class="bar"><button class="btn" type="button" data-gswords="1">+ Tạo bộ sổ từ</button></div></section>`;
+    h+=`<section class="gsmk" aria-label="Tạo bộ sổ từ mới"><div class="gsmkh"><img src="assets/phan-biet/mascot_panda_open_book.png" alt="" width="64" height="68"><div><b>Tạo bộ sổ từ mới</b></div></div><textarea id="gsWords" class="zh" rows="3" aria-label="Nhập từ vựng" placeholder="例如：&#10;爱&#10;公司">${esc(GSST.words||'')}</textarea><div class="bar"><button class="btn" type="button" data-gswords="1">+ Tạo bộ sổ từ</button></div></section>`;
     h+=gsFltHTML()+`<div class="row"><input id="gsQ" placeholder="Tìm tên bộ…" aria-label="Tìm tên bộ" value="${esc(GSST.q)}"><select id="gsSort" aria-label="Sắp xếp bộ">${[['name','Tên'],['count','Số từ'],['created','Ngày tạo'],['updated','Cập nhật gần nhất']].map(([k,l])=>`<option value="${k}" ${GSST.sort===k?'selected':''}>${l}</option>`).join('')}</select></div>`;
     h+=gsRowsHTML(vs);
     if(!rd.absent&&(vs.sets.length||vs.memberships.length))h+=`<div class="bar"><button class="btn ghost sm" type="button" data-gsreset="1">Đặt lại Bộ sổ từ</button></div>`;
