@@ -7358,7 +7358,7 @@ function l2Pop(){const P=L2P;if(!P)return;const st=P.step,okN=P.res?P.ws.filter(
  if(st===3)o+=P.l1?l1PrevAll():l2PrevAll();
  o+=`<div class="l2foot"><span>Lưu ý: luôn kiểm tra kỹ dữ liệu trước khi lưu.</span><button class="btn ghost sm" type="button" data-l2="close">Đóng</button></div>`;
  $('#l2mb').innerHTML=o}
-function l2Analyze(){const P=L2P;P.tsv=$('#l2tsv')?$('#l2tsv').value:P.tsv;const r=P.res=l2Parse(P.tsv,P.ws);P.cand={};P.mode={};l2Keep(r);const errs=r.general.map(x=>({line:x.line,msg:x.msg}));
+function l2Analyze(){const P=L2P;P.tsv=$('#l2tsv')?$('#l2tsv').value:P.tsv;const r=P.res=l2Parse(P.tsv,P.ws);P.ws.forEach(h=>{if(!r.by[h])r.by[h]={h,ln:0,errs:[{line:0,field:'',msg:'Không có khối dữ liệu cho từ "'+h+'". Hãy dán đủ khối bắt đầu bằng #hanzi-ai-tsv của từ này.'}],warns:[],w:{},rd:{},ro:[],pos:{},po:[],sen:{},so:[],cls:{},co:[],use:{},uo:[],ex:{}}});P.cand={};P.mode={};l2Keep(r);const errs=r.general.map(x=>({line:x.line,msg:x.msg}));
  const okc=P.ws.filter(h=>r.by[h].data).length;P.sel=new Set(P.ws.filter(h=>r.by[h].data&&(!P.l1||l1Compute(h,r.by[h]).rows.some(x=>x.t==='add'))));
  if(!okc){P.errs=errs.concat(P.ws.flatMap(h=>r.by[h].errs.map(e=>Object.assign({h},e))));P.msg='Không có từ nào hợp lệ để lưu. Kiểm tra các lỗi bên dưới rồi dán lại.';P.res=null;l2Pop();return}
  P.step=3;P.msg='';P.gen=errs;l2Pop()}
@@ -7390,14 +7390,16 @@ function l2Keep(r){const P=L2P;P.kept=0;P.lost=[];if(!P||!r)return;
  P.ws.forEach(h=>{const x=r.by[h];if(!x||!x.data||!P.ed[h])return;
   Object.keys(P.ed[h]).forEach(path=>{if(l2SetPath(x.data,path,P.ed[h][path])){P.kept++}else P.lost.push(h+' · '+path)});l2Recalc(x.data)})}
 function l2Ed(h,path){const P=L2P;return !!(P&&P.ed[h]&&Object.prototype.hasOwnProperty.call(P.ed[h],path))}
+const l2ListTxt=v=>Array.isArray(v)?v.map(x=>String(x)).join('; '):(v==null?'':String(v));
+const l2Txt=v=>Array.isArray(v)?l2ListTxt(v):(v==null?'':String(v));
 function l2Field(h,path,lbl,raw,kind){const P=L2P,key=h+'|'+path;
  if(P.eds.has(key)){
   let inp;
   if(kind==='pos')inp=`<select data-l2f="1">${POS_CODES.map(c=>`<option value="${esc(c)}"${c===raw?' selected':''}>${esc(POSV[c]||c)}</option>`).join('')}</select>`;
-  else{const cur=kind==='list'?(raw||[]).join('; '):(raw==null?'':String(raw));
+  else{const cur=kind==='list'?l2ListTxt(raw):l2Txt(raw);
    inp=kind==='long'?`<textarea data-l2f="1" rows="2">${esc(cur)}</textarea>`:`<input data-l2f="1" value="${esc(cur)}">`}
   return `<div class="l2fe l2fe-on" data-h="${esc(h)}" data-p="${esc(path)}"><span class="l2fl">${esc(lbl)}</span>${inp}<div class="l2cb"><button class="btn sm" type="button" data-l2="fsave">Lưu thay đổi</button><button class="btn ghost sm" type="button" data-l2="fcancel">Hủy</button></div></div>`}
- const shown=kind==='pos'?(POSV[raw]||raw||''):kind==='list'?(raw||[]).join('; '):(raw==null?'':String(raw));
+ const shown=kind==='pos'?(POSV[raw]||raw||''):kind==='list'?l2ListTxt(raw):l2Txt(raw);
  return `<div class="l2fe" data-h="${esc(h)}" data-p="${esc(path)}"><span class="l2fl">${esc(lbl)}</span><span class="l2fv${shown?'':' l2emp'}">${shown?esc(shown):'(trống)'}</span>${l2Ed(h,path)?'<span class="l2ed">Đã chỉnh sửa</span>':''}<button class="btn ghost sm" type="button" data-l2="fedit">Sửa</button></div>`}
 function l2Tree(h,d){const G=(p)=>l2Get(d,p),F=(p,l,k)=>l2Field(h,p,l,G(p),k||'');
  let o=`<div class="l2tree"><div class="c">Dữ liệu do ChatGPT tạo · <span class="tier t-int">AI tạo · Chưa xác minh</span></div>`;
@@ -7407,7 +7409,7 @@ function l2Tree(h,d){const G=(p)=>l2Get(d,p),F=(p,l,k)=>l2Field(h,p,l,G(p),k||''
    o+=`<div class="l2ts"><b>S${j+1}</b>${F(sb+'.vi','Nghĩa tiếng Việt')}${F(sb+'.zhdef','Định nghĩa tiếng Trung','long')}${F(sb+'.py','Pinyin nghĩa')}`;
    (s.ex||[]).forEach((e,k)=>{const xb=`${sb}.ex.${k}`;o+=`<div class="l2te"><small>S${j+1}.${k+1}</small>${F(xb+'.zh','Ví dụ (zh)')}${F(xb+'.py','Pinyin ví dụ')}${F(xb+'.vi','Nghĩa ví dụ')}</div>`});
    o+='</div>'});o+='</div>'});
- (d.dict.cls||[]).forEach((c,i)=>{const cb=`dict.cls.${i}`;o+=`<div class="l2tp"><b>C${i+1} · Lượng từ</b>${F(cb+'.zh','Lượng từ (zh)')}${F(cb+'.py','Pinyin lượng từ')}${F(cb+'.vi','Nghĩa lượng từ')}${F(cb+'.nouns','Đi với','list')}`;
+ (d.dict.cls||[]).forEach((c,i)=>{const cb=`dict.cls.${i}`;o+=`<div class="l2tp"><b>C${i+1} · Lượng từ</b>${F(cb+'.zh','Lượng từ (zh)')}${F(cb+'.py','Pinyin lượng từ')}${F(cb+'.vi','Nghĩa lượng từ')}${F(cb+'.nouns','Đi với')}`;
   (c.ex||[]).forEach((e,k)=>{const xb=`${cb}.ex.${k}`;o+=`<div class="l2te"><small>C${i+1}.${k+1}</small>${F(xb+'.zh','Ví dụ (zh)')}${F(xb+'.py','Pinyin ví dụ')}${F(xb+'.vi','Nghĩa ví dụ')}</div>`});o+='</div>'});
  (d.dict.use||[]).forEach((u,i)=>{const ub=`dict.use.${i}`;o+=`<div class="l2tp"><b>U${i+1}</b>${F(ub+'.title','Tiêu đề')}${F(ub+'.expl','Giải thích','long')}`;
   (u.ex||[]).forEach((e,k)=>{const xb=`${ub}.ex.${k}`;o+=`<div class="l2te"><small>U${i+1}.${k+1}</small>${F(xb+'.zh','Ví dụ (zh)')}${F(xb+'.py','Pinyin ví dụ')}${F(xb+'.vi','Nghĩa ví dụ')}</div>`});o+='</div>'});
