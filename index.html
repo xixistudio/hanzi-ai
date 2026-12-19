@@ -4306,14 +4306,20 @@ body>.topbar::after{order:5!important;min-height:170px}}
 #vocab .vq{position:relative}
 #vocab .vdrop{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:40;max-height:300px;overflow:auto;padding:6px;display:grid;gap:2px;background:var(--k-paper);border:2px solid var(--k-line);border-radius:16px;box-shadow:0 10px 24px rgba(68,59,86,.2)}
 #vocab .vdrop[hidden]{display:none}
-#vocab #vsearch .vcnt{z-index:60}
+#vocab #vsearch .vcnt:has(.vdrop:not([hidden])){z-index:60}
 #vocab .vdrop .vri{border-radius:12px;margin:0}
 #vocab .vdrop .vri.hi,#vocab .vdrop .vri:hover{background:var(--k-lav)}
 #vocab .vdrop .vri.on{background:var(--k-butter)}
 @media(max-width:520px){#vocab .vdrop{max-height:240px}}
 </style>
 <style id="srcView">
-.srcwrap .srctog{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.85rem;opacity:.85;cursor:pointer}
+#vocab .rdwrap{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+#vocab .rdt{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:2px solid var(--k-line);background:var(--k-paper);color:var(--k-ink);font-weight:700;cursor:pointer;box-shadow:0 3px 0 var(--k-line);transition:transform .08s}
+#vocab .rdt:hover{transform:translateY(-1px)}
+#vocab .rdt small{font-weight:600;opacity:.75}
+#vocab .rdt.on{background:linear-gradient(135deg,var(--k-pur),var(--k-purd));color:#fff;border-color:transparent;box-shadow:0 3px 0 var(--k-purd)}
+#vocab .rdt:focus-visible{outline:3px solid var(--k-pur);outline-offset:2px}
+.srcwrap .srctog{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.85rem;opacity:.85;cursor:pointer;white-space:nowrap}
 .srcwrap:not(.src-on) .ai-src{display:none!important}
 </style>
 </head>
@@ -5777,7 +5783,7 @@ function vrefresh(){const q=vqNorm();l2HideList();const mw=l2Words(q);if(mw.leng
   vDetail(VS.sel)}
 function closeVDrop(){VS.open=false;VS.hi=-1;const d=$('#vdrop');if(d){d.hidden=true;d.innerHTML=''}}
 /* Chọn một gợi ý: điền từ vào ô, đóng danh sách, tra cứu từ đó */
-function selectSug(h){lkAdd(h);VS.sel=h;VS.open=true;VS.hi=-1;$('#vq').value=h;vrefresh()}
+function selectSug(h){lkAdd(h);VS.sel=h;VS.open=false;VS.hi=-1;$('#vq').value=h;vrefresh();if(innerWidth<800)$('#vdet').scrollIntoView({block:'start',behavior:'smooth'})}
 function wordLevel(h){const L=window.HSK||{};for(const lv of LVS)if((L[lv]||[]).some(r=>r[0]===h))return lv;return ''}
 /* Lượng từ và nghĩa tiếng Anh từ dữ liệu HSK gốc (window.HSK_D). Không dịch, không suy diễn; luôn gắn nhãn nguồn. */
 function vExtraHTML(h){const D=(window.HSK_D||{})[h];if(!D||!D[2])return '';
@@ -6883,6 +6889,7 @@ ${rl(L2_WF)}
 2b) pos${T}P1${T}t${T}<mã từ loại> — khai báo từ loại. Mã hợp lệ: ${POS_CODES.join(' | ')}. Mỗi từ loại BẮT BUỘC có thêm dòng pos${T}P1${T}r${T}R1 (âm đọc của từ loại đó).
 3) sense${T}S1${T}pos${T}P1 — khai báo một nghĩa và từ loại chứa nó. Sau đó mô tả nghĩa bằng sense${T}S1${T}<trường>${T}<giá trị>, trường:
 ${rl(L2_SF)}
+   Tùy chọn, mã ổn định: sense${T}S1${T}id${T}<mã> và ex${T}S1.1${T}sense${T}<mã của nghĩa>. Mã chỉ gồm chữ cái không dấu, số và dấu gạch dưới, duy nhất trong từ. Khi có mã nghĩa, ví dụ gắn theo mã này, không theo S1. Không bắt buộc; không tự đặt mã nếu không cần.
 4) ex${T}S1.1${T}<zh|py|vi>${T}<giá trị> — ví dụ số 1 của nghĩa S1 (mã ví dụ = mã nghĩa + dấu chấm + số thứ tự). Mỗi ví dụ BẮT BUỘC đủ ba dòng zh, py (pinyin có dấu thanh), vi (bản dịch tiếng Việt). Chỉ MỘT ví dụ mỗi nghĩa, luôn mã .1; không tạo S1.2. Câu chứa đúng từ đang tra.
 5) cls${T}C1${T}<trường>${T}<giá trị> — lượng từ (nếu có), trường: ${L2_CF.map(x=>x[0]).join(', ')} (zh bắt buộc), scope (word | R<n> | S<n>, mặc định word); ví dụ lượng từ (một, mã .1): ex${T}C1.1${T}zh|py|vi.
 6) use${T}U1${T}<trường>${T}<giá trị> — cách dùng/ngữ pháp (nếu có), trường: ${L2_UF.map(x=>x[0]).join(', ')} (title bắt buộc), scope (word | R<n> | S<n>, mặc định word); ví dụ (một, mã .1): ex${T}U1.1${T}zh|py|vi.
@@ -7859,9 +7866,10 @@ function synHead(h,c,w,rec,poly){
  const hv=(()=>{const H=window.HZ_HV||{};const cs=[...new Set([...h])].filter(z=>H[z]&&H[z].length);return cs.length?`<span class="st" title="Hán Việt chỉ theo từng chữ (Thiều Chửu, CC0), không ghép thành âm đọc của từ">Hán Việt: ${cs.map(z=>`<span class="zh">${esc(z)}</span> ${esc(H[z].join('/'))}`).join(' · ')}</span> ${synChip('hv')}`:''})();
  const rdOther=rec?rec.r.filter(r=>r&&c.p&&String(c.p).replace(/\s+/g,'').toLowerCase()!==r.replace(/\s+/g,'').toLowerCase()):[];
  const trad=rec&&rec.t.filter(t=>t&&t!==h).length?`<span class="st zh" title="Chữ phồn thể (CC-CEDICT)">Phồn thể: ${esc(rec.t.filter(t=>t&&t!==h).join(' · '))}</span> ${synChip('ced')}`:'';
+ const selRd=(()=>{if(!poly||!rec)return '';const k=(window.SYN_TAB||{})[h];const f=k&&(rec.r||[]).find(x=>String(x).normalize('NFC').toLowerCase()===k);return f||rec.r[0]||''})();
  const rad=(()=>{const m=[...h].length===1&&(window.HZ_MMAH||{})[h];return m&&m.rad?`<span class="st zh" title="Bộ thủ theo Make Me a Hanzi (chỉ cho chữ đơn)">Bộ thủ: ${esc(m.rad)}</span>`:''})();
  const pos=rec&&rec.pos.length?rec.pos.map(p=>`<span class="st" style="white-space:normal;flex-wrap:wrap" title="Từ loại cấp từ, không phải từ loại của từng nghĩa">${esc(SYN_POS[p.p]||p.p)}${p.s.map(x=>synChip(x)).join('')}${p.vf?' <span class="srcb t-L" title="Hai nguồn có dòng dõi khác nhau cùng ghi giá trị này">đối chiếu 2 nguồn</span>':''}</span>`).join(' '):'';
- return `<header class="dvh"><div class="dvh1"><div class="dvz zh">${esc(h)}</div><div class="dvhm"><div class="dvp">${poly?'':`<span>${c.p?esc(c.p):(rec&&rec.r[0]?esc(rec.r[0]):'<span class="c">Chưa có pinyin</span>')}</span> ${c.p?((window.SYN_X&&SYN_X[h])?synChip('ced'):dvChip(srcId((c.src||{}).p))):(rec&&rec.r[0]?synChip(rec.rh?'hsk':'ced'):'')}`} <button class="ic" data-s="${esc(h)}" aria-label="Nghe ${esc(h)}" title="Nghe">🔊</button></div><div class="dvtags">${trad}${rad}${poly?'':hv}<span class="st st-lv">${esc(c.hsk)}</span>${w?nbStatus(w):''}</div>${rdOther.length&&!poly?`<div class="dvsl"><span class="dvk">Cách đọc khác:</span> ${rdOther.map(esc).join(' · ')} ${synChip(rec.rh?'hsk':'ced')}</div>`:''}</div></div><div class="dvact">${w?'<button class="btn soft" type="button" disabled title="Từ này đã có trong Sổ từ">✓ Ôn tập</button>':`<button class="btn" type="button" data-addc="${esc(h)}" title="Thêm vào Sổ từ để ôn tập">Ôn tập</button>`}<button class="btn ghost" type="button" data-editc="${esc(h)}">Tùy chỉnh</button><button class="btn ghost" type="button" data-o="${esc(h)}">Xem đầy đủ</button></div></header>`}
+ return `<header class="dvh"><div class="dvh1"><div class="dvz zh">${esc(h)}</div><div class="dvhm"><div class="dvp">${poly?`<span class="zh">${esc(selRd)}</span>`:`<span>${c.p?esc(c.p):(rec&&rec.r[0]?esc(rec.r[0]):'<span class="c">Chưa có pinyin</span>')}</span> ${c.p?((window.SYN_X&&SYN_X[h])?synChip('ced'):dvChip(srcId((c.src||{}).p))):(rec&&rec.r[0]?synChip(rec.rh?'hsk':'ced'):'')}`} <button class="ic" data-s="${esc(h)}" aria-label="Nghe ${esc(h)}" title="Nghe">🔊</button></div><div class="dvtags">${trad}${rad}${poly?'':hv}<span class="st st-lv">${esc(c.hsk)}</span>${w?nbStatus(w):''}</div>${rdOther.length&&!poly?`<div class="dvsl"><span class="dvk">Cách đọc khác:</span> ${rdOther.map(esc).join(' · ')} ${synChip(rec.rh?'hsk':'ced')}</div>`:''}</div></div><div class="dvact"><button class="btn ghost" type="button" data-o="${esc(h)}">Xem đầy đủ</button></div></header>`}
 function vExtraFill(h,tried){if(synWants(h)){if(!tried)synLoad(h,()=>{if(VS.sel===h){$('#vdet').innerHTML=vPaint(h);vKick(h);if(SYN_ST.fail)vExtraFill(h,0)}});return}if(window.HSK_D&&window.CAU_POS_UD&&window.COW_D&&window.KAIKKI_D)return;if(!tried)loadDetail(()=>loadCow(()=>loadKaikki(()=>{if(VS.sel===h){$('#vdet').innerHTML=vPaint(h);vKick(h)}})))}
 function vKick(h){setTimeout(()=>{if(VS.sel===h){aiAuto(h);radKick(h)}},80)}
 function vDetail(h){const own=CW.words[h]||(CW.ov&&CW.ov[h])||(!hskRow(h)&&!vIndex().some(z=>z.h===h));
@@ -7904,11 +7912,13 @@ function l2DictView(h,D,o){
  const rel=ch('Đồng nghĩa (近义词)',D.syn)+ch('Trái nghĩa (反义词)',D.ant)+ch('Kết hợp (搭配)',D.col)+ch('Từ liên quan (相关词)',D.rel);
  const note=o.note,hv=o.hv;
  return `<div class="dict l2v2">${/AI/.test(src)?'<div class="dfh ai-src"><span class="tier t-int">'+tag+'</span></div>':'<div class="dfh"><span class="tier t-int">'+tag+'</span></div>'}${o.act||''}<div class="dvp"><b class="zh">${esc(o.p||R.p||'')}</b>${hv?` <span class="l2hv">${esc(hv)}</span>`:''}</div>${tabs}<div class="dvp"><span class="k2">Âm đọc đang xem:</span> <span class="zh">${esc(R.p||'')}</span></div>${body}${rel}${D.trad?`<div class="vdr"><span class="k">Phồn thể</span><span class="zh">${esc(D.trad)}</span></div>`:''}${note?`<div class="vdr"><span class="k">Ghi chú</span><span>${esc(note)}</span></div>`:''}</div>`}
-function l2Act(h){const w=S.words.find(z=>z.h===h),c=curInfo(h)||{};return `<div class="dvact">${w?'<button class="btn soft" type="button" disabled title="Từ này đã có trong Sổ từ">✓ Ôn tập</button>':`<button class="btn" type="button" data-addc="${esc(h)}" title="Thêm vào Sổ từ để ôn tập">Ôn tập</button>`}<button class="btn ghost" type="button" data-gsadd="${esc(h)}">Thêm vào bộ</button><button class="btn ghost" type="button" data-editc="${esc(h)}">Tùy chỉnh</button>${c.kind==='hsk'?`<button class="btn ghost" type="button" data-o="${esc(h)}">Xem đầy đủ</button>`:''}</div>`}
+function l2Act(h){const w=S.words.find(z=>z.h===h),c=curInfo(h)||{};return `<div class="dvact"><button class="btn ghost" type="button" data-gsadd="${esc(h)}">Thêm vào bộ</button>${c.kind==='hsk'?`<button class="btn ghost" type="button" data-o="${esc(h)}">Xem đầy đủ</button>`:''}</div>`}
 /* ===== Hợp nhất hiển thị tra cứu: một renderer duy nhất (vPaint) ===== */
 /* Chế độ xem nguồn: nhãn "AI tạo · Chưa xác minh" chỉ hiện khi bật. Dữ liệu nguồn vẫn được giữ nguyên trong DOM. */
 function srcOn(){try{return localStorage.getItem('hanziai.viewsrc.v1')==='1'}catch(e){return false}}
-function vPaint(h){const on=srcOn();return `<div class="srcwrap${on?' src-on':''}"><label class="srctog"><input type="checkbox" id="vSrcTog"${on?' checked':''}> Xem nguồn</label>${l2GBar(h)+lkgHTML(h)+(l2HasDict(h)?l2v2Detail(h):l2v2Plain(h))}</div>`}
+function vPaint(h){const on=srcOn();const uvs=Object.values(((CW&&CW.uv)||{})[h]||{}).filter(u=>u&&u.v);
+const kept=(l2HasDict(h)&&uvs.length)?`<section class="dsec"><h3 class="dh3">Nghĩa bạn đã sửa <small>(giữ nguyên, không bị thay bởi bản nhập TSV)</small></h3>${uvs.map(u=>`<div class="dsn"><div class="dsv">• ${esc(u.v)}</div></div>`).join('')}</section>`:'';
+return `<div class="srcwrap${on?' src-on':''}"><label class="srctog"><input type="checkbox" id="vSrcTog"${on?' checked':''}> Xem nguồn</label>${lkgHTML(h)+(l2HasDict(h)?l2v2Detail(h):l2v2Plain(h))}${kept}</div>`}
 document.addEventListener('change',e=>{const t=e.target;if(!t||t.id!=='vSrcTog')return;const on=t.checked,w=t.closest('.srcwrap');if(w)w.classList.toggle('src-on',on);try{localStorage.setItem('hanziai.viewsrc.v1',on?'1':'0')}catch(er){}});
 /* Ánh xạ nguồn vào layout mới: nghĩa theo nhóm từ loại (synUnion); chỉ hiện nghĩa tiếng Việt khi có nguồn hoặc người dùng nhập; không tự tạo nghĩa */
 function synPlainHTML(h){
@@ -7920,6 +7930,7 @@ function synPlainHTML(h){
  U.G.forEach(g=>g.s.forEach(s=>{const r=readingOf(s);if(!B[r]){B[r]={};rOrder.push(r)}const pk=g.key;(B[r][pk]=B[r][pk]||{g,list:[]}).list.push(s)}));
  rOrder.sort((a,b)=>(a===RK)-(b===RK));
  const multi=rOrder.filter(r=>r!==RK).length>1;
+ window.SYN_SEL=window.SYN_SEL||{};
  const AI='<span class="srcb t-unk ai-src">AI tạo · Chưa xác minh</span>';
  const viOf=s=>{
   if(s.uv&&s.uv.v)return {t:s.uv.v,c:'<span class="srcb t-int">Người dùng sửa</span>'};
@@ -7929,9 +7940,15 @@ function synPlainHTML(h){
   return null};
  const exHTML=(s)=>(s.ex||[]).filter((e,i,a)=>e&&e.zh&&a.findIndex(x=>x&&x.zh===e.zh&&(x.py||'')===(e.py||''))===i).map(e=>e&&e.zh?`<div class="vex"><div class="zh">${esc(e.zh)}</div>${e.py?`<div class="p">${esc(e.py)}</div>`:''}${e.vi?`<div>${esc(e.vi)}</div>`:''}</div>`:'').join('');
  let o='';
- if(!U.G.length)o+='<div class="dvg"><span class="c">Chưa có dữ liệu nghĩa từ các nguồn đã nhập. Bấm "Tùy chỉnh" để thêm.</span></div>';
+ if(!U.G.length)o+='<div class="dvg"><span class="c">Chưa có dữ liệu nghĩa từ các nguồn đã nhập.</span></div>';
+ /* Tab âm đọc: chỉ hiện nghĩa của âm đọc đang chọn; không trộn nghĩa giữa các âm đọc */
+ const rCnt=r=>Object.keys(B[r]).reduce((a,k)=>a+B[r][k].list.length,0);
+ const selR=multi?((window.SYN_TAB&&SYN_TAB[h]&&rOrder.includes(SYN_TAB[h]))?SYN_TAB[h]:rOrder.find(r=>r!==RK)||RK):null;
+ SYN_SEL[h]=multi&&selR!==RK?selR:null;
+ if(multi)o+=`<div class="rdwrap" role="tablist" aria-label="Âm đọc" data-h="${esc(h)}">${rOrder.map(r=>`<button type="button" role="tab" class="rdt${r===selR?' on':''}" aria-selected="${r===selR}" data-rd="${esc(r)}" data-h="${esc(h)}"><span class="zh">${r===RK?'Chưa xác định':esc(r)}</span> <small>${rCnt(r)} nghĩa</small></button>`).join('')}</div>`;
  rOrder.forEach(r=>{
   const keys=Object.keys(B[r]);const cnt=keys.reduce((a,k)=>a+B[r][k].list.length,0);
+  if(multi)o+=`<div class="rdpane" data-rd="${esc(r)}"${r===selR?'':' hidden'}>`;
   if(multi||r===RK){o+=`<section class="dsec rdsec"><h3 class="dh3">${r===RK?'Âm đọc chưa xác định':'Âm đọc: '+esc(r)} <span class="dcnt">${cnt} nghĩa</span></h3>${r===RK?'<div class="dvg"><span class="c">Các nghĩa dưới đây không gắn được với một âm đọc cụ thể theo dữ liệu nguồn; không suy đoán.</span></div>':''}`}
   U.G.forEach(g=>{const grp=B[r][g.key];if(!grp)return;
    o+=`<section class="dsec"><h3 class="dh3">${esc(g.unk?'Chưa rõ từ loại':(g.label||g.key))} <span class="dcnt">${grp.list.length} nghĩa</span></h3>`;
@@ -7944,6 +7961,7 @@ function synPlainHTML(h){
     o+=`<div class="dsn"><div class="dsv"><b>${j+1}.</b> ${head} ${v?v.c:''} ${synChip(s.src||'gl')}${posTag}${rdTag}</div>${crHTML(s)}${exHTML(s)}</div>`});
    o+='</section>'});
   if(multi||r===RK)o+='</section>';
+  if(multi)o+='</div>';
  });
  const cnt={};((U.rec&&U.rec.s)||[]).forEach(x=>{cnt[x.src]=(cnt[x.src]||0)+1});const kset=Object.keys(cnt);
  o+=`<details class="dvsrc"><summary>Nguồn dữ liệu của từ này</summary><ul>${kset.length?kset.map(k=>`<li><b>${esc(SYN_N[k]||k)}</b>: ${cnt[k]} nghĩa</li>`).join(''):'<li>Chưa có nguồn nào được ghi nhận.</li>'}</ul></details>`;
@@ -7958,10 +7976,10 @@ function synPlainHTML(h){
  return o}
 /* Nghĩa Wiktionary/COW không có nhóm từ loại đã ghi nhận: dữ liệu vẫn được giữ, chỉ báo số lượng, không hiển thị nghĩa */
 function unmappedNote(h){const n=cowSenses(h).main.length+kkEntries(h).main.reduce((a,e)=>a+e.s.length,0);return n?`<div class="dvg"><span class="c">Có ${n} nghĩa từ nguồn mở (COW, Wiktionary) chưa ghép được vào từ loại của từ này. Dữ liệu được giữ nguyên trong kho nguồn; không hiển thị để tránh suy diễn.</span></div>`:''}
-function l2v2Plain(h){const c=curInfo(h)||{};const row=(k,v)=>v?`<div class="dvsl"><span class="dvk">${k}</span> <span>${esc(String(v))}</span></div>`:'';
+function l2v2Plain(h){const c=curInfo(h)||{};const spBody=(synWants(h)&&synRec(h))?synPlainHTML(h):null;const row=(k,v)=>v?`<div class="dvsl"><span class="dvk">${k}</span> <span>${esc(String(v))}</span></div>`:'';
  const ex=(c.ex||[])[0];const src=c.inKho?'Dữ liệu có sẵn trong app · chưa xác minh':'Chưa có dữ liệu chi tiết';
- return `<div class="dict l2v2"><div class="dfh"><span class="tier t-int">${src}</span></div><div class="dvp"><b class="zh">${esc(c.p||h)}</b>${c.han_viet?` <span class="l2hv">${esc(c.han_viet)}</span>`:''}</div>${l2Act(h)}${row('Cấp HSK 3.0:',c.hsk)}${row('Cấp HSK 2.0:',(c.dict||{}).hsk20)}${(synWants(h)&&synRec(h))?synPlainHTML(h)+(ex&&ex.zh?`<section class="dsec"><h3 class="dh3">Ví dụ cấp từ <small>(chưa gắn với nghĩa cụ thể)</small></h3><div class="vex"><div class="zh">${esc(ex.zh)}</div>${ex.py?`<div class="p">${esc(ex.py)}</div>`:''}${ex.vi?`<div>${esc(ex.vi)}</div>`:''}</div></section>`:''):unmappedNote(h)+(synWants(h)?`<div class="dvg"><span class="c">${SYN_ST.fail?'Không tải được dữ liệu tra cứu.':'Đang tải dữ liệu tra cứu…'}</span></div>`:(row('Từ loại:',c.pos)+row('Nghĩa tiếng Việt:',c.vi)+(ex&&ex.zh?`<div class="vex"><div class="zh">${esc(ex.zh)}</div>${ex.py?`<div class="p">${esc(ex.py)}</div>`:''}${ex.vi?`<div>${esc(ex.vi)}</div>`:''}</div>`:'')))}</div>`}
-document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-rd]');if(!t)return;e.preventDefault();L2RD[t.dataset.h]=t.dataset.rd;if(t.dataset.h.startsWith('pv:')){const box=document.getElementById('gptlk');if(box&&box.dataset.new!==undefined)lkgNewRender(box.dataset.new);return}vDetail(t.dataset.h)});
+ return `<div class="dict l2v2"><div class="dfh"><span class="tier t-int">${src}</span></div><div class="dvp"><b class="zh">${esc((window.SYN_SEL||{})[h]||c.p||h)}</b>${c.han_viet?` <span class="l2hv">${esc(c.han_viet)}</span>`:''} <button class="ic" data-s="${esc(h)}" aria-label="Nghe ${esc(h)}" title="Nghe">🔊</button></div>${l2Act(h)}${row('Cấp HSK 3.0:',c.hsk)}${row('Cấp HSK 2.0:',(c.dict||{}).hsk20)}${spBody!==null?spBody+(ex&&ex.zh?`<section class="dsec"><h3 class="dh3">Ví dụ cấp từ <small>(chưa gắn với nghĩa cụ thể)</small></h3><div class="vex"><div class="zh">${esc(ex.zh)}</div>${ex.py?`<div class="p">${esc(ex.py)}</div>`:''}${ex.vi?`<div>${esc(ex.vi)}</div>`:''}</div></section>`:''):unmappedNote(h)+(synWants(h)?`<div class="dvg"><span class="c">${SYN_ST.fail?'Không tải được dữ liệu tra cứu.':'Đang tải dữ liệu tra cứu…'}</span></div>`:(row('Từ loại:',c.pos)+row('Nghĩa tiếng Việt:',c.vi)+(ex&&ex.zh?`<div class="vex"><div class="zh">${esc(ex.zh)}</div>${ex.py?`<div class="p">${esc(ex.py)}</div>`:''}${ex.vi?`<div>${esc(ex.vi)}</div>`:''}</div>`:'')))}</div>`}
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-rd]');if(!t)return;e.preventDefault();if(t.classList.contains('rdt')){window.SYN_TAB=window.SYN_TAB||{};SYN_TAB[t.dataset.h]=t.dataset.rd}else L2RD[t.dataset.h]=t.dataset.rd;if(t.dataset.h.startsWith('pv:')){const box=document.getElementById('gptlk');if(box&&box.dataset.new!==undefined)lkgNewRender(box.dataset.new);return}vDetail(t.dataset.h)});
 /* --- hiển thị chi tiết từ điển --- */
 /* --- Lịch sử thêm từ vựng: tính từ chính bản ghi từ tự thêm (kind 'new') nên bền vững và nằm trong sao lưu --- */
 const HS={q:'',lv:'',from:'',to:'',n:20};
