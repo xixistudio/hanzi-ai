@@ -5991,6 +5991,7 @@ function vrefresh(){window.SYN_TAB={};const q=vqNorm();l2HideList();const mw=l2W
   if(!VS.sel||!r.some(x=>x.h===VS.sel))VS.sel=r[0].h;
   VS.hi=-1;const dr=$('#vdrop');dr.innerHTML=r.map(x=>`<button role="option" class="vri${x.h===VS.sel?' on':''}" aria-selected="${x.h===VS.sel}" data-v="${esc(x.h)}"><b class="zh">${esc(x.h)}</b><span class="p">${esc(x.p)}</span><span class="m">${esc(String(x.m).split(/\s*;\s*/)[0])}</span>${userTouched(x.h)?UTAG:''}${have.has(x.h)?'<i class="dot" title="Đã có trong sổ"></i>':''}</button>`).join('');
   dr.hidden=!VS.open;
+  {const btn=$('#vqgo'),box=dr.parentElement;if(btn&&box)dr.style.top=(btn.getBoundingClientRect().bottom-box.getBoundingClientRect().top+6)+'px'}
   const v0=$('#vdet');if(v0&&v0.parentNode===$('#vres'))v0.innerHTML=''}
 function closeVDrop(){VS.open=false;VS.hi=-1;const d=$('#vdrop');if(d){d.hidden=true;d.innerHTML=''}}
 /* Chọn một gợi ý: điền từ vào ô, đóng danh sách, tra cứu từ đó */
@@ -7091,83 +7092,144 @@ const L2_UF=[['title','Tiêu đề cách dùng hoặc điểm ngữ pháp',1],['
 const L2_WK=L2_WF.map(x=>x[0]),L2_SK=L2_SF.map(x=>x[0]),L2_CK=L2_CF.map(x=>x[0]),L2_UK=L2_UF.map(x=>x[0]);
 const L2_LEG={'L2zbn5e5':{w:['topic'],s:['expl','nuance']},'L2e1nd4f':{w:[],s:['expl','nuance']},'L25yjzsm':{w:[],s:[]}};
 function l2Version(){const s=JSON.stringify([L2_WF,L2_SF,L2_CF,L2_UF,TOPIC_AI,POS_CODES,'tsv6']);let h=5381;for(let i=0;i<s.length;i++)h=((h*33)^s.charCodeAt(i))>>>0;return 'L2'+h.toString(36)}
-function l2Prompt(words){const ver=l2Version(),T='\t';
- const rl=(a)=>a.map(([k,g,r])=>`  - ${k}${r?' [bắt buộc]':''}: ${g}`).join('\n');
- return `Bạn đang soạn dữ liệu từ vựng tiếng Trung HOÀN CHỈNH cho ứng dụng Hanzi AI (người học là người Việt).
+function l2Prompt(words){const ver=l2Version();
+ return `Bạn biên soạn dữ liệu từ vựng tiếng Trung cho ứng dụng Hanzi AI, người học là người Việt.
 Các từ cần làm mới toàn bộ dữ liệu (${words.length} từ): ${words.join(' ')}
-Với MỖI từ ở trên, tạo lại toàn bộ bộ dữ liệu từ đầu theo một schema duy nhất, kể cả khi từ đã có dữ liệu. Không giả định dữ liệu cũ, không bỏ từ nào.
+Với MỖI từ, tạo dữ liệu từ đầu theo đúng schema này, kể cả khi từ đã có dữ liệu. Không bỏ từ nào. Mỗi từ là một khối riêng, các khối nối tiếp nhau.
 
-ĐỊNH DẠNG TRẢ VỀ: TSV thuần trong MỘT khối code duy nhất (\`\`\`text). Không bảng Markdown, không JSON, không giải thích bên ngoài khối.
-Mỗi dòng có ĐÚNG 4 cột, ngăn cách bằng ký tự Tab thật: loại, mã, trường, giá trị.
-Giá trị không chứa Tab hay xuống dòng. Trường không có dữ liệu thì ghi null. Mỗi từ bắt đầu bằng dòng tiêu đề:
-#hanzi-ai-tsv${T}${ver}${T}<từ>
-Giữ nguyên schema_version "${ver}" ở dòng tiêu đề của mọi từ. Các từ nối tiếp nhau, mỗi từ một khối.
+Định dạng trả về
 
-CÁC LOẠI DÒNG (mã là định danh do bạn đặt, duy nhất trong từng từ):
-1) word${T}-${T}<trường>${T}<giá trị> — thông tin đầu từ. Trường:
-${rl(L2_WF)}
-2) reading${T}R1${T}p${T}<pinyin có dấu thanh> — mỗi âm đọc một mã R1, R2…; BẮT BUỘC ít nhất R1 cho mọi từ (kể cả từ chỉ có một âm đọc). Trường note tùy chọn.
-2b) pos${T}P1${T}t${T}<mã từ loại> — khai báo một từ loại trong một âm đọc. Mã hợp lệ: ${POS_CODES.join(' | ')}. Ngay sau đó BẮT BUỘC có dòng pos${T}P1${T}r${T}R1 (âm đọc mà mã P này thuộc về). Mỗi mã P chỉ thuộc đúng MỘT âm đọc.
-3) sense${T}S1${T}pos${T}P1 — khai báo một nghĩa thuộc mã từ loại P1. Ngay sau đó BẮT BUỘC có dòng sense${T}S1${T}r${T}R1 (âm đọc của nghĩa, phải trùng với r của P1). Sau đó mô tả nghĩa bằng sense${T}S1${T}<trường>${T}<giá trị>, trường:
-${rl(L2_SF)}
-   Tùy chọn, mã ổn định: sense${T}S1${T}id${T}<mã> và ex${T}S1.1${T}sense${T}<mã của nghĩa>. Mã chỉ gồm chữ cái không dấu, số và dấu gạch dưới, duy nhất trong từ. Khi có mã nghĩa, ví dụ gắn theo mã này, không theo S1. Không bắt buộc; không tự đặt mã nếu không cần.
-4) ex${T}S1.1${T}<zh|py|vi>${T}<giá trị> — ví dụ số 1 của nghĩa S1 (mã ví dụ = mã nghĩa + dấu chấm + số thứ tự). Mỗi ví dụ BẮT BUỘC đủ ba dòng zh, py (pinyin có dấu thanh), vi (bản dịch tiếng Việt). Chỉ MỘT ví dụ mỗi nghĩa, luôn mã .1; không tạo S1.2. Câu chứa đúng từ đang tra.
-5) cls${T}C1${T}<trường>${T}<giá trị> — lượng từ (nếu có), trường: ${L2_CF.map(x=>x[0]).join(', ')} (zh bắt buộc), scope (word | R<n> | S<n>, mặc định word); ví dụ lượng từ (một, mã .1): ex${T}C1.1${T}zh|py|vi.
-6) use${T}U1${T}<trường>${T}<giá trị> — cách dùng/ngữ pháp (nếu có), trường: ${L2_UF.map(x=>x[0]).join(', ')} (title bắt buộc), scope (word | R<n> | S<n>, mặc định word); ví dụ (một, mã .1): ex${T}U1.1${T}zh|py|vi.
+- TSV thuần trong MỘT khối code duy nhất (\`\`\`text). Không bảng Markdown, không JSON, không giải thích bên ngoài khối.
+- Mỗi dòng có đúng 4 cột, phân cách bằng ký tự Tab thật: loại, mã, trường, giá trị.
+- Giá trị không chứa Tab hoặc xuống dòng. Trường không có dữ liệu ghi \`null\`.
+- Mỗi từ bắt đầu bằng dòng tiêu đề, các phần cách nhau bằng Tab:
+  \`#hanzi-ai-tsv\` TAB \`${ver}\` TAB \`<chữ Hán của từ>\`
 
-THỨ TỰ DÒNG KHI XUẤT: từ → âm đọc → từ loại → nghĩa → ví dụ.
-- Dòng word đứng đầu.
-- Lần lượt theo từng âm đọc R1, R2…: dòng reading của âm đọc đó; rồi các mã P thuộc âm đọc đó (mỗi P kèm dòng r); rồi với mỗi P, các nghĩa thuộc P (sense pos, sense r, các trường nghĩa, và ví dụ của từng nghĩa).
-- Sau cùng: cls, use.
-Mỗi khai báo đứng trước khi được dùng: âm đọc trước từ loại, từ loại trước nghĩa, nghĩa trước ví dụ.
+Mã định danh
 
-VÍ DỤ THỨ TỰ (từ 行; chỉ minh họa cấu trúc và thứ tự, không dùng làm đáp án cho từ khác):
-#hanzi-ai-tsv${T}${ver}${T}行
-word${T}-${T}p${T}xíng
-reading${T}R1${T}p${T}xíng
-pos${T}P1${T}t${T}动词
-pos${T}P1${T}r${T}R1
-sense${T}S1${T}pos${T}P1
-sense${T}S1${T}r${T}R1
-sense${T}S1${T}vi${T}đi; hành động
-ex${T}S1.1${T}zh${T}我们一起行动吧。
-ex${T}S1.1${T}py${T}Wǒmen yīqǐ xíngdòng ba.
-ex${T}S1.1${T}vi${T}Chúng ta cùng hành động đi.
-pos${T}P2${T}t${T}形容词
-pos${T}P2${T}r${T}R1
-sense${T}S2${T}pos${T}P2
-sense${T}S2${T}r${T}R1
-sense${T}S2${T}vi${T}giỏi; được
-ex${T}S2.1${T}zh${T}他的办法很行。
-ex${T}S2.1${T}py${T}Tā de bànfǎ hěn xíng.
-ex${T}S2.1${T}vi${T}Cách của anh ấy rất được.
-reading${T}R2${T}p${T}háng
-pos${T}P3${T}t${T}名词
-pos${T}P3${T}r${T}R2
-sense${T}S3${T}pos${T}P3
-sense${T}S3${T}r${T}R2
-sense${T}S3${T}vi${T}hàng; dãy
-ex${T}S3.1${T}zh${T}第三行是我的名字。
-ex${T}S3.1${T}py${T}Dì sān háng shì wǒ de míngzi.
-ex${T}S3.1${T}vi${T}Dòng thứ ba là tên tôi.
+- Mã R (âm đọc), P (từ loại), S (nghĩa), C (lượng từ), U (cách dùng) và mã ví dụ (S1.1, C1.1, U1.1) là duy nhất trong từng từ. Không dùng cùng một mã cho hai thực thể khác nhau.
+- Một mã có thể nằm ở nhiều dòng để khai báo các trường khác nhau của cùng thực thể. Không khai báo lặp cùng một trường của cùng một mã.
+- Mỗi nghĩa chỉ có MỘT ví dụ, mã luôn là \`.1\`. Không tạo S1.2.
+- senseId là tùy chọn. Không cần khai báo nếu không dùng.
 
-QUY TẮC ÂM ĐỌC VÀ TỪ LOẠI (BẮT BUỘC):
-- Phân nhóm theo âm đọc: chỉ tạo âm đọc thông dụng và có căn cứ đáng tin (từ điển, danh sách HSK); không tạo âm đọc chỉ để minh họa. Mỗi nghĩa gắn đúng MỘT âm đọc (sense…r); không gộp nghĩa thuộc các âm đọc khác nhau vào một nghĩa. Từ đơn âm vẫn phải phân nghĩa và từ loại bình thường, chỉ có R1. Dòng word p ghi cách đọc thông dụng nhất và phải trùng một reading.
-- Phân nhóm theo từ loại: mỗi nghĩa gắn đúng MỘT từ loại (sense…pos), và mã P đó phải thuộc cùng âm đọc với nghĩa (r của P trùng r của nghĩa). Dùng đúng mã trong danh sách ở mục 2b; 其他 chỉ dùng khi không mã nào phù hợp có căn cứ. Không gộp các nghĩa khác từ loại vào cùng một nghĩa.
-- Mã từ loại theo cặp (âm đọc, từ loại): một âm đọc có thể có nhiều mã P; một từ loại có thể xuất hiện ở nhiều âm đọc, khi đó mỗi âm đọc dùng một mã P riêng (ví dụ P1 là 动词 thuộc R1, P2 là 动词 thuộc R2). Một mã P chỉ thuộc một âm đọc. Nhãn t có thể lặp lại giữa các mã P, nhưng không dùng một mã P cho hai âm đọc.
+Thứ tự khai báo bắt buộc
 
-QUY TẮC LIÊN KẾT: ví dụ chỉ thuộc nghĩa có cùng mã (S1.* thuộc S1). Quan hệ KHÔNG dựa vào thứ tự dòng; mã phải khai báo trước khi dùng. Mỗi nghĩa phải có sense…pos, sense…r và sense…vi. Mọi từ phải có p, ít nhất một reading (R1), ít nhất một từ loại và một nghĩa. Pinyin của từ phải trùng một reading. Mọi mã P phải có đúng một dòng r trỏ tới reading tồn tại.
-Mã P, R, S, S1.1, C1, U1 là ID bền vững để liên kết âm đọc → từ loại → nghĩa → ví dụ: mỗi mã chỉ dùng một lần trong từng từ, ví dụ S1.1 phải thuộc S1, không đánh lại số, không bỏ mã.
+1. Dòng \`word\` của từ.
+2. TOÀN BỘ âm đọc: \`reading, R1, p\`, rồi \`reading, R2, p\`, … Không xen từ loại hay nghĩa vào giữa.
+3. Với từng từ loại P: \`pos, P<n>, t\` trước, rồi \`pos, P<n>, r\`.
+4. Với từng nghĩa S: \`sense, S<n>, pos\` đứng đầu tiên, rồi \`sense, S<n>, r\`, \`vi\`, và các trường khác.
+5. Ví dụ của từng nghĩa, ngay sau nghĩa đó.
+6. Lượng từ (nếu có): \`cls\` rồi \`ex, C<n>.1\`.
+7. Cách dùng (nếu có): \`use\` rồi \`ex, U<n>.1\`.
 
-QUY TẮC DỮ LIỆU (BẮT BUỘC):
-- Không tự bịa dữ liệu. Chỉ điền thông tin có căn cứ đáng tin. Trường không có dữ liệu thì ghi null; riêng nghĩa tiếng Việt và ba dòng của ví dụ là bắt buộc. Không tự ý thêm nghĩa thiếu căn cứ.
-- Mỗi nghĩa BẮT BUỘC có nghĩa tiếng Việt (sense...vi). Nếu không xác định được nghĩa tiếng Việt chắc chắn, KHÔNG tạo nghĩa đó.
-- Ví dụ là câu chứa đúng từ đang tra, có đủ ba dòng zh, py (pinyin có dấu thanh) và vi (bản dịch tiếng Việt). Không có ví dụ đủ ba dòng thì bỏ ví dụ đó, không tạo ví dụ thay thế.
-- Ví dụ thuộc đúng nghĩa cùng mã. Không dùng ví dụ của nghĩa này cho nghĩa khác.
-- Trường nghĩa tiếng Việt và pinyin không chứa chữ Hán.
-- Mã S, P, R, C, U do bạn đặt theo đúng mẫu (S1, P1, R1, C1, U1). Không tạo ID dạng khác.
-- Trước khi trả kết quả, tự kiểm tra: (1) mỗi dòng có đúng 4 cột; (2) mỗi mã được khai báo trước khi dùng; (3) mỗi mã P có đúng một dòng r trỏ tới âm đọc tồn tại, và mỗi âm đọc có ít nhất một nghĩa; (4) mỗi nghĩa có đúng một pos, một r (trùng r của P được chọn) và vi; (5) mỗi ví dụ có đủ zh, py, vi; (6) k chỉ là usage hoặc grammar. Nếu một mục không đạt, sửa hoặc bỏ mục đó trước khi xuất.
-`}
+Không dùng một mã trước khi nó đã được khai báo ở dòng phía trên.
+
+Dòng word
+
+- \`word, -, p, <pinyin có dấu của cả từ>\` — BẮT BUỘC. Các âm tiết tách bằng đúng một dấu cách. Trùng pinyin của một âm đọc đã khai báo.
+- \`word, -, han_viet, <HÁN VIỆT VIẾT HOA TOÀN BỘ, có dấu>\`, hoặc \`null\`. Chỉ ghi khi có căn cứ đáng tin cậy; không chắc chắn thì \`null\`.
+- \`word, -, trad, <phồn thể>\`. Phải là chữ phồn thể thực sự. Nếu chữ phồn thể giống chữ đang tra (giản thể) thì ghi \`null\`. Tuyệt đối không sao chép chữ đang tra sang \`trad\`.
+- \`word, -, note, <ghi chú ngắn>\`, hoặc \`null\`. Bắt buộc ghi khi có từ loại dùng mã 其他.
+- \`word, -, syn | ant | col | rel\`: các giá trị cách nhau bằng "; ", hoặc \`null\`. Chỉ ghi khi có căn cứ rõ; không suy đoán.
+- Không ghi trường \`topic\`.
+
+Âm đọc (reading)
+
+- \`reading, R<n>, p, <pinyin>\` — BẮT BUỘC cho mỗi âm đọc. Các âm tiết tách bằng đúng một dấu cách. Âm tiết nhẹ không có dấu thanh, ví dụ \`pú tao\`.
+- \`reading, R<n>, note, <ghi chú>\`, hoặc \`null\`.
+- Hai âm đọc của cùng một từ không được trùng pinyin.
+- Mỗi âm đọc có ít nhất một từ loại.
+- Chỉ tạo âm đọc khi từ thực sự có âm đọc đó. Không tạo âm đọc hiếm hoặc thiếu căn cứ.
+
+Quy ước phát âm
+
+- Các âm tiết pinyin được tách bằng đúng một dấu cách. Áp dụng thống nhất cho \`word p\`, \`reading p\`, \`sense py\`, \`ex py\`, \`cls py\` và \`use\` ví dụ \`py\`.
+- Không dùng dấu nháy \`'\` để phân tách âm tiết.
+- Âm tiết nhẹ không ghi dấu thanh nhưng vẫn cách âm tiết trước bằng một dấu cách, ví dụ \`pú tao\`, \`mǎi le\`, \`yí ge\`.
+- Ngoại lệ: khi 儿 biểu thị âm hóa, viết liền với âm tiết đứng trước, ví dụ \`hǎohāor\`. Không áp dụng khi 儿 là âm tiết độc lập có nghĩa riêng.
+- Ví dụ chuẩn: 得到 \`dé dào\`; 买了 \`mǎi le\`; 不对 \`bú duì\`; 一个 \`yí ge\`; 好好儿 \`hǎohāor\`.
+- 个 đọc thanh nhẹ luôn ghi \`ge\` không dấu. Không ghi \`gè\` hay \`yígè\` trong trường hợp này.
+- Biến điệu: 一 trước thanh 4 đọc \`yí\`; 一 trước thanh nhẹ đọc \`yí\`; 不 trước thanh 4 đọc \`bú\`.
+
+Từ loại (pos)
+
+- \`pos, P<n>, t, <mã>\` — mã phải thuộc: 名词 | 动词 | 形容词 | 副词 | 代词 | 量词 | 介词 | 连词 | 助词 | 叹词 | 数词 | 拟声词 | 其他.
+- \`pos, P<n>, r, R<m>\` — P thuộc âm đọc R<m>. Mỗi P chỉ thuộc một âm đọc.
+- Mỗi cặp (âm đọc, từ loại) chỉ có MỘT P. Nếu cùng một âm đọc có hai từ loại khác nhau (ví dụ 形容词 và 动词), mỗi từ loại có P riêng.
+- Mỗi nghĩa phải gắn đúng P có từ loại đúng với nghĩa đó. Không gán nghĩa của 形容词 vào P 动词, và ngược lại.
+- Từ loại theo ngữ cảnh của chính nghĩa đó. Khi chữ là lượng từ đứng riêng (ví dụ 打 đọc dá, nghĩa "một tá"), dùng từ loại 量词 cho P đó, không dùng cls.
+- Mỗi P phải có ít nhất một nghĩa.
+- Từ loại thực tế không có trong danh sách trên (ví dụ động từ năng nguyện, cụm từ, thành ngữ): dùng \`其他\`. Không tự tạo mã mới, không thay đổi schema. Ghi từ loại thực tế và lý do dùng \`其他\` trong \`word, -, note\`.
+- Tổ hợp số từ + lượng từ (ví dụ 一个): dùng \`其他\` cho toàn bộ tổ hợp; \`word, -, note\` ghi: tổ hợp số từ X và lượng từ Y.
+
+Nghĩa (sense)
+
+- \`sense, S<n>, pos, P<n>\` — BẮT BUỘC, đứng đầu tiên trong các dòng của nghĩa.
+- \`sense, S<n>, r, R<m>\` — BẮT BUỘC. Phải trùng với R của P ở dòng \`pos…r\`.
+- \`sense, S<n>, vi, <nghĩa tiếng Việt ngắn>\` — BẮT BUỘC. Viết tự nhiên, phù hợp người học Việt. Dùng dấu câu tiếng Việt thông thường, không dùng dấu câu toàn角.
+- \`sense, S<n>, py, <pinyin>\` — chỉ ghi khi pinyin của nghĩa khác pinyin của âm đọc R; nếu không, ghi \`null\`.
+- \`sense, S<n>, zhdef\`, \`en\`, \`diff\` — ghi nội dung ngắn khi có căn cứ, nếu không ghi \`null\`. \`zhdef\` là định nghĩa tiếng Trung; \`en\` là nghĩa tiếng Anh; \`diff\` là phân biệt với từ gần nghĩa.
+- Mỗi nghĩa phải là nghĩa của chính từ đang tra. Trước khi tạo sense, phải xác minh bằng từ điển đáng tin cậy hoặc ngữ liệu rằng nghĩa đó có cách dùng độc lập trong tiếng Trung hiện đại.
+- Không tự loại bỏ một nghĩa chỉ vì ví dụ trước đó dùng từ ghép. Ví dụ là thứ cần sửa. Nghĩa chỉ bị loại khi việc xác minh cho thấy nghĩa đó không có cách dùng độc lập.
+- Không suy diễn nghĩa của từ ghép rồi gán ngược cho chữ thành phần. Nghĩa phải theo cả từ đang tra.
+- Không gộp các nghĩa khác nhau vào một S.
+- Không tự thêm nghĩa hoặc từ loại thiếu căn cứ. Nếu chưa đủ căn cứ, ghi \`null\` hoặc nêu rõ cần xác minh trong \`word note\`; không tự bịa để hoàn thiện dữ liệu.
+
+Ví dụ (ex)
+
+- \`ex, S<n>.1, zh, <câu tiếng Trung>\`
+- \`ex, S<n>.1, py, <pinyin có dấu thanh, đúng biến điệu, tách âm tiết bằng đúng một dấu cách>\`
+- \`ex, S<n>.1, vi, <bản dịch tiếng Việt tự nhiên, dùng dấu câu tiếng Việt thông thường>\`
+- Mỗi ví dụ BẮT BUỘC đủ ba trường zh, py, vi.
+- Ưu tiên chứa nguyên từ đang tra trong ví dụ của S, C và U. Không cố tạo câu gượng ép chỉ để chứa từ đang tra.
+- Ví dụ phải minh họa chính xác nghĩa của sense. Chỉ chứa headword không đồng nghĩa với việc ví dụ đạt yêu cầu.
+- Không dùng từ ghép có nghĩa khác với sense đang minh họa để làm ví dụ cho nghĩa đó, và không dùng từ ghép để chứng minh nghĩa độc lập của chữ đang tra.
+- Ví dụ của U phải minh họa đúng cách dùng được mô tả trong \`title\` và \`expl\`.
+
+Lượng từ (cls, tùy chọn)
+
+- Chỉ dùng cho lượng từ đi kèm một danh từ, khi lượng từ đó không phải chính từ đang tra.
+- Không bắt buộc có \`cls\` chỉ vì từ đang tra chứa một chữ lượng từ. \`cls\` là trường tùy chọn.
+- \`cls, C<n>, zh\` — BẮT BUỘC khi có cls. \`py\`, \`vi\`, \`nouns\` (danh từ thường đi kèm, cách nhau "; "), \`scope\` (\`word\` mặc định, hoặc \`R<n>\`, \`S<n>\`) là tùy chọn.
+- \`ex, C<n>.1, zh|py|vi\` — ví dụ của lượng từ, không có dòng \`sense\`. Ưu tiên câu zh chứa cả lượng từ và từ đang tra; không gượng ép.
+
+Cách dùng (use, tùy chọn)
+
+- \`use, U<n>, title\` — BẮT BUỘC, tiêu đề cách dùng.
+- \`use, U<n>, expl\` — giải thích, tùy chọn.
+- \`use, U<n>, k\` — CHỈ \`usage\` hoặc \`grammar\`.
+- \`use, U<n>, scope\` — \`word\` (mặc định), hoặc \`R<n>\`, \`S<n>\`.
+- \`ex, U<n>.1, zh|py|vi\` — ví dụ của cách dùng, không có dòng \`sense\`. Ưu tiên câu zh chứa từ đang tra, không gượng ép, và minh họa đúng cách dùng đã mô tả.
+
+Phạm vi nghĩa
+
+- Ưu tiên các nghĩa phổ biến và hữu ích cho người học HSK.
+- Không cần liệt kê mọi nghĩa hiếm, chuyên ngành hoặc ít dùng.
+- Không được bỏ qua nghĩa phổ biến chỉ vì nó thuộc một âm đọc hoặc từ loại khác.
+- Với từ đa âm, xem các âm đọc phổ biến trước khi quyết định phạm vi dữ liệu.
+
+Tự kiểm tra trước khi xuất (bắt buộc)
+
+- Mỗi dòng đúng 4 cột, phân cách bằng Tab.
+- Pinyin của từ trùng một âm đọc đã khai báo.
+- Không có hai âm đọc trùng pinyin.
+- Mỗi âm đọc có ít nhất một P; mỗi P có ít nhất một nghĩa.
+- Không có hai P cùng cặp (âm đọc, từ loại).
+- Mỗi nghĩa có đủ \`pos\`, \`r\`, \`vi\`; \`r\` của nghĩa trùng với \`r\` của P; từ loại của nghĩa đúng với P.
+- Mỗi ví dụ có đủ zh, py, vi và thuộc một thực thể đã khai báo.
+- Không có trường nào khai báo hai lần cho cùng một mã.
+- Không có trường \`topic\`.
+- Pinyin ở mọi trường (word, reading, sense, ex, cls, use): tách âm tiết bằng đúng một dấu cách; không có dấu nháy \`'\`; thanh nhẹ không dấu; 个 nhẹ ghi \`ge\`; 儿 hóa viết liền.
+- Trường \`vi\` không dùng dấu câu toàn角.
+- \`trad\` là chữ phồn thể thực sự hoặc \`null\`; không sao chép chữ đang tra.
+- \`han_viet\` có căn cứ hoặc \`null\`.
+- Mỗi nghĩa đã được xác minh cách dùng độc lập bằng từ điển đáng tin cậy hoặc ngữ liệu; nghĩa chưa xác minh được thì ghi cần xác minh, không tự tạo sense.
+- Ví dụ của S không dùng từ ghép có nghĩa khác để minh họa.
+- Ví dụ S, C, U đúng nghĩa/cách dùng đã mô tả.
+- Các nghĩa phổ biến của từ không bị bỏ sót.
+- Nếu có lỗi, tự sửa trước khi xuất.
+
+Phiên bản schema hiện hành: ${ver}`}
 /* --- parser TSV: không đoán quan hệ, không bỏ qua trường lạ, báo rõ từ/dòng/trường --- */
 /* ===== Mục 3: cập nhật theo nhóm âm đọc khi nhập TSV ===== */
 function l2Cand(h,r){const rec=CW.words[h]||{},D=rec.dict||{};
