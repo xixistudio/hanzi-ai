@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hanzi AI · Xem xét Candidate (bản thử)</title>
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:light dark;--bd:#8885;--ok:#1b7f4b;--warn:#b45309;--bad:#b91c1c}
+body{font:15px/1.5 system-ui,sans-serif;margin:0;padding:12px;max-width:1100px;margin-inline:auto}
+h1{font-size:1.2rem;margin:.2rem 0}.note{border:1px solid var(--warn);border-radius:8px;padding:.5rem .7rem;margin:.6rem 0}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin:.4rem 0}
+input,select,button{font:inherit;padding:.3rem .5rem;border:1px solid var(--bd);border-radius:6px;background:Canvas;color:CanvasText}
+button{cursor:pointer}button.pri{background:#2563eb;color:#fff;border-color:#2563eb}button:disabled{opacity:.5;cursor:not-allowed}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--bd);padding:.3rem .4rem;text-align:left;vertical-align:top}
+.tag{display:inline-block;border:1px solid var(--bd);border-radius:999px;padding:0 .5rem;font-size:.8rem;margin-right:.2rem}
+.tag.ai{border-color:var(--warn);color:var(--warn)}.tag.block{border-color:var(--bad);color:var(--bad)}.tag.ready{border-color:var(--ok);color:var(--ok)}
+#msg{min-height:1.4em}#msg.err{color:var(--bad)}#msg.ok{color:var(--ok)}
+.small{font-size:.85rem;opacity:.8}
+</style>
+</head>
+<body>
+<h1>Xem xét và phê duyệt Candidate — bản thử</h1>
+<div class="note">Trang này <b>chỉ đọc</b> dữ liệu đang dùng (<code>hanziai.*</code>) để tạo bản thử và lưu vào một kho IndexedDB riêng
+(<code>hzcanon-…</code>). Nó <b>không ghi, không xóa</b> kho cũ, <b>không chạy migration</b>. Đề xuất AI chỉ là đề xuất; chỉ người có tên mới
+đặt "sẵn sàng" hoặc đưa lên Canonical.</div>
+<div class="row">
+  <label>Tên bản thử <input id="gen" value="review" size="14"></label>
+  <button id="mk">Tạo bản thử từ dữ liệu hiện tại (chỉ đọc)</button>
+  <button id="ld">Mở bản thử đã lưu</button>
+  <label>Người duyệt <input id="who" placeholder="tên của bạn" size="16"></label>
+</div>
+<div class="row">
+  <button id="np">1. Chuẩn hóa tự động (xem trước)</button>
+  <button id="na">2. Áp dụng chuẩn hóa</button>
+  <button id="bp" class="pri">3. Duyệt hàng loạt các mục đủ điều kiện</button>
+</div>
+<div class="row">
+  <button id="all" class="pri">▶ Chạy toàn bộ trên bản thử (tạo → chuẩn hóa → duyệt hàng loạt)</button>
+  <button id="act">Kích hoạt kho chính thức</button>
+  <button id="deact">Tắt kho chính thức (quay về kho cũ)</button>
+</div>
+<div id="livest" class="small" role="status"></div>
+<div id="npv" class="small" role="status"></div>
+<div id="msg" role="status"></div>
+<div id="sum" class="small"></div>
+<div class="row">
+  <label>Loại <select id="ft"><option value="">tất cả</option></select></label>
+  <label>Trạng thái <select id="fs"><option value="">tất cả</option><option>candidate</option><option>ready</option><option>rejected</option><option>promoted</option></select></label>
+  <label><input type="checkbox" id="fr"> chỉ mục cần xem xét (REVIEW mở)</label>
+  <label>Tìm chữ Hán <input id="fq" size="8"></label>
+  <button id="pm" class="pri">Đưa các mục "sẵn sàng" lên Canonical</button>
+</div>
+<table id="tb" aria-label="Danh sách Candidate"><thead><tr><th>Mã</th><th>Loại</th><th>Từ</th><th>Nội dung</th><th>Nhãn</th><th>Thao tác</th></tr></thead><tbody></tbody></table>
+<p class="small" id="more"></p>
+<script src="hz-canon.js"></script>
+<script src="hz-canon-idb.js"></script>
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s),H=window.HZCanon,I=window.HZCanonIDB;
+let ST=null,HD=null,LIMIT=200;
+const esc=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const say=(t,k)=>{const m=$('#msg');m.textContent=t||'';m.className=k||''};
+const actor=()=>{const n=$('#who').value.trim();return n?{kind:'human',by:n}:null};
+const gen=()=>($('#gen').value.trim()||'review').replace(/[^\w-]/g,'_');
+async function persist(){const r=await I.save(HD,ST);if(!r.ok){say('Không lưu được bản thử ('+r.code+'). Dữ liệu đã lưu trước đó vẫn giữ nguyên.','err');return false}return true}
+async function openGen(){if(HD)I.close(HD);HD=await I.open(gen());if(!HD.ok){say('Trình duyệt không mở được IndexedDB ('+HD.code+').','err');return false}return true}
+async function make(){
+  if(!await openGen())return;
+  const snap={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/^hanzi/.test(k)&&k!==H.STORE_KEY)snap[k]=localStorage.getItem(k)}
+  const prev=await I.load(HD);const res=H.dryRun(snap,prev.ok&&prev.store?{store:prev.store}:undefined);ST=res.store;
+  if(!await persist())return;
+  say(res.report.duplicate?'Dữ liệu không đổi so với lần tạo trước; giữ nguyên bản thử.':'Đã tạo bản thử: '+res.report.candidates+' candidate, '+res.report.quarantined+' bản ghi bị cách ly. Kho cũ không bị thay đổi.','ok');render()}
+async function load(){
+  if(!await openGen())return;const r=await I.load(HD);
+  if(!r.ok){say('Bản thử hỏng hoặc không đọc được ('+r.code+'). Không sửa tự động.','err');return}
+  if(r.empty){say('Chưa có bản thử tên này.','err');return}
+  ST=r.store;say('Đã mở bản thử.','ok');render()}
+function openRev(id){return Object.values(ST.review).filter(r=>r.target_id===id&&r.status==='open')}
+function rawOf(c){const id=c.source_record_id;if(!id)return null;const k=String(id).replace(/#\d+$/,''),n=+(String(id).split('#')[1]||0),l=ST.sourceRecords[k];if(!l||!l.length)return null;const r=l[n-1]||l[l.length-1];return {id:id,text:String(r.payload)}}
+function label(c){let t='';if(H.uiLabel(ST,c.id))t+='<span class="tag ai">Đề xuất AI</span>';t+=c.origin==='user'?'<span class="tag">dữ liệu của bạn (từ kho cũ)</span>':c.origin==='ai'?'':'<span class="tag">nguồn: '+esc(c.origin)+'</span>';
+  if(H.needsReview(ST,c.id))t+='<span class="tag block">cần xem xét</span>';if(c.promotion_state==='ready')t+='<span class="tag ready">sẵn sàng</span>';
+  if(c.promotion_state==='promoted')t+='<span class="tag ready">đã lên Canonical</span>';if(c.promotion_state==='rejected')t+='<span class="tag">đã từ chối</span>';return t}
+function render(){
+  if(!ST)return;const C=Object.values(ST.cand);
+  const types=[...new Set(C.map(c=>c.target_type))].sort();const ft=$('#ft'),cur=ft.value;ft.innerHTML='<option value="">tất cả</option>'+types.map(t=>'<option>'+t+'</option>').join('');ft.value=cur;
+  const by={};C.forEach(c=>{by[c.promotion_state]=(by[c.promotion_state]||0)+1});
+  const problems=H.validate(ST);
+  $('#sum').innerHTML='Tổng '+C.length+' candidate · '+Object.entries(by).map(([k,v])=>k+': '+v).join(' · ')+' · Canonical: '+Object.keys(ST.canon).length+' · cách ly: '+ST.quarantine.length+' · kiểm tra cấu trúc: '+(problems.length?'<b style="color:var(--bad)">'+problems.length+' lỗi</b>':'sạch');
+  const t=$('#ft').value,s=$('#fs').value,r=$('#fr').checked,q=$('#fq').value.trim();
+  const rows=C.filter(c=>(!t||c.target_type===t)&&(!s||c.promotion_state===s)&&(!r||H.needsReview(ST,c.id))&&(!q||JSON.stringify(c.data).includes(q)));
+  $('#tb tbody').innerHTML=rows.slice(0,LIMIT).map(c=>{
+    const d=c.data||{},body=Object.keys(d).filter(k=>k!=='headword').map(k=>'<small>'+esc(k)+':</small> '+esc(d[k])).join(' · ');
+    const rv=openRev(c.id).map(x=>'<div class="small">REVIEW: '+esc(x.reason)+' <button data-cr="'+x.id+'">Đã xem xét xong</button></div>').join('');
+    const raw=rawOf(c);
+    const src=raw?'<details><summary class="small">Dữ liệu gốc (Raw): '+esc(raw.id)+'</summary><pre class="small" style="white-space:pre-wrap;max-width:46ch;overflow:auto">'+esc(raw.text.length>800?raw.text.slice(0,800)+'…':raw.text)+'</pre></details>':'<div class="small">Không có bản ghi gốc (đề xuất không từ kho cũ)</div>';
+    const acts=c.promotion_state==='candidate'?'<button data-rd="'+c.id+'">Đặt sẵn sàng</button> <button data-rj="'+c.id+'">Từ chối</button>':'';
+    return '<tr><td>'+c.id+'</td><td>'+c.target_type+'</td><td lang="zh">'+esc(d.headword||'')+'</td><td>'+body+src+rv+'</td><td>'+label(c)+'</td><td>'+acts+'</td></tr>'}).join('');
+  $('#more').textContent=rows.length>LIMIT?'Đang hiện '+LIMIT+'/'+rows.length+' mục; hãy lọc để xem thêm.':rows.length+' mục.';
+}
+async function act(fn,okMsg){const a=actor();if(!a){say('Nhập tên người duyệt trước (AI và hệ thống không được đặt sẵn sàng hay phê duyệt).','err');return}
+  const backup=JSON.stringify(ST);try{fn(a)}catch(e){ST=JSON.parse(backup);say(String(e.message||e),'err');render();return}
+  if(await persist()){say(okMsg,'ok')}else{ST=JSON.parse(backup)}render()}
+$('#tb').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.rd)act(a=>H.setReady(ST,b.dataset.rd,a),'Đã đặt sẵn sàng '+b.dataset.rd);
+  else if(b.dataset.rj){const why=prompt('Lý do từ chối?');if(why)act(a=>H.reject(ST,b.dataset.rj,a,why),'Đã từ chối '+b.dataset.rj)}
+  else if(b.dataset.cr)act(a=>H.closeReview(ST,b.dataset.cr,a),'Đã đóng REVIEW')});
+$('#pm').onclick=()=>{if(!ST)return;const ready=Object.values(ST.cand).filter(c=>c.promotion_state==='ready');if(!ready.length){say('Chưa có mục sẵn sàng.','err');return}
+  const order=[],seen=new Set(),add=c=>{if(seen.has(c.id))return;const p=c.parent_candidate_id&&ST.cand[c.parent_candidate_id];if(p&&p.promotion_state==='ready')add(p);seen.add(c.id);order.push(c.id)};ready.forEach(add);
+  if(!confirm('Đưa '+order.length+' mục lên Canonical của BẢN THỬ này? (Không ảnh hưởng kho đang dùng.)'))return;
+  act(a=>H.promote(ST,order,a),'Đã đưa '+order.length+' mục lên Canonical (bản thử).')};
+
+/* B8: chuẩn hóa theo quy tắc + duyệt hàng loạt (chỉ BẢN THỬ; cần tên người duyệt; không xóa gì; POS không chắc/thiếu dữ liệu ở lại để xem xét) */
+$('#np').onclick=()=>{if(!ST){say('Mở bản thử trước.','err');return}const p=H.normalizePlan(ST),e=H.eligible(ST).length;
+  const lb=Object.entries(p.pos_left_labels||{}).sort((a,b)=>b[1]-a[1]).slice(0,8).map(x=>esc(x[0])+' ('+x[1]+')').join('; ');
+  $('#npv').innerHTML='<b>Xem trước (chưa thay đổi gì):</b> gán mã từ loại cho '+p.pos_exact+' mục khớp chính xác · tạo nghĩa từ chính bản ghi '+p.sense_from_record+' · lấy bản bạn đã sửa làm nghĩa chính '+p.ov_edit_primary+' · loại nghĩa trùng '+p.dup_sense+', ví dụ trùng '+p.dup_example+' · chuẩn hóa dạng âm đọc '+p.reading_format+'<br><b>Giữ lại để xem xét:</b> từ loại không chắc '+p.pos_left+(lb?' ['+lb+']':'')+' · mục chưa phân loại '+Object.values(p.unclassified_left||{}).reduce((a,b)=>a+b,0)+'<br><b>Sau khi chuẩn hóa, đủ điều kiện duyệt hàng loạt hiện tại:</b> '+e+' mục'};
+$('#na').onclick=()=>{if(!ST)return;const p=H.normalizePlan(ST);if(!confirm('Áp dụng chuẩn hóa cho BẢN THỬ này?\n- gán từ loại '+p.pos_exact+', tạo nghĩa '+p.sense_from_record+', nghĩa đã sửa '+p.ov_edit_primary+', loại trùng '+(p.dup_sense+p.dup_example)+'\nKhông xóa dữ liệu; mục không chắc ở lại chờ xem xét.'))return;
+  act(a=>{const r=H.normalizeApply(ST,a);say('Đã chuẩn hóa: từ loại '+r.pos_coded+', nghĩa mới '+r.sense_created+', nghĩa đã sửa '+r.ov_edited+', loại trùng '+(r.dup_sense_rejected+r.dup_example_rejected),'ok')},'Đã chuẩn hóa (bản thử).')};
+$('#bp').onclick=()=>{if(!ST)return;const n=H.eligible(ST).length;if(!n){say('Không có mục nào đủ điều kiện.','err');return}
+  if(!confirm('Đưa '+n+' mục đủ điều kiện lên Canonical của BẢN THỬ? (Mục có REVIEW mở, chưa phân loại hoặc từ loại chưa rõ sẽ KHÔNG được đưa lên.)'))return;
+  act(a=>{H.bulkPromote(ST,a)},'Đã duyệt hàng loạt '+n+' mục (bản thử).')};
+
+/* L4: quy trình chuyển có kiểm soát. Kho cũ (localStorage) KHÔNG bao giờ bị ghi. 'Kích hoạt' chỉ sao chép bản thử đã hợp lệ vào kho 'live'; 'Tắt' xóa kho live → app quay về kho cũ ngay. */
+async function liveExists(){try{const L=await indexedDB.databases();return L.some(d=>d.name===I.dbName('live'))}catch(e){return false}}
+function coverage(){H.attach(ST);try{const ws=Object.values(ST.canon).filter(e=>e.type==='WORD'&&!e.retired_at).map(e=>e.fields.headword);const ok=ws.filter(h=>H.hasWord(h)).length;
+  return {words:ws.length,complete:ok,left:ws.length-ok,pending:Object.values(ST.cand).filter(c=>c.promotion_state==='candidate').length,review:Object.values(ST.review).filter(r=>r.status==='open').length}}finally{H.detach()}}
+async function refreshLive(){const b=$('#livest');if(!(await liveExists())){b.innerHTML='<b>Kho chính thức:</b> chưa bật — app đang dùng hoàn toàn kho cũ.';return}
+  const h=await I.open('live');const m=h.ok?await I.info(h):null;if(h.ok)I.close(h);b.innerHTML='<b>Kho chính thức: ĐANG BẬT</b>'+(m&&m.counts?' ('+m.counts.canon+' mục Canonical)':'')+' — app hiển thị Canonical cho từ đã hoàn tất và chưa bị sửa sau đó; mọi từ khác vẫn hiển thị theo kho cũ.'}
+$('#all').onclick=async()=>{const a=actor();if(!a){say('Nhập tên người duyệt trước.','err');return}if(gen()==='live'){say('Không chạy tự động trực tiếp trên kho live. Dùng tên bản thử khác.','err');return}
+  await make();if(!ST)return;const p=H.normalizePlan(ST);
+  if(!confirm('Chạy toàn bộ trên BẢN THỬ (kho cũ không bị đổi):\n- chuẩn hóa: từ loại '+p.pos_exact+', nghĩa '+p.sense_from_record+', nghĩa đã sửa '+p.ov_edit_primary+', loại trùng '+(p.dup_sense+p.dup_example)+'\n- sau đó duyệt hàng loạt mục đủ điều kiện (không gồm đề xuất AI, mục chưa phân loại, từ loại chưa rõ).'))return;
+  await act(x=>{H.normalizeApply(ST,x);H.bulkPromote(ST,x)},'Đã chạy chuẩn hóa và duyệt hàng loạt trên bản thử.');
+  const c=coverage();$('#npv').innerHTML='<b>Kết quả bản thử:</b> '+c.words+' từ trong Canonical · <b>'+c.complete+'</b> từ hiển thị đầy đủ từ Canonical · '+c.left+' từ vẫn hiển thị theo kho cũ · '+c.pending+' Candidate còn chờ · '+c.review+' mục cần xem xét. Hợp lệ: '+(H.validate(ST).length===0?'có':'KHÔNG ('+H.validate(ST).length+' lỗi)')+'.'};
+$('#act').onclick=async()=>{const a=actor();if(!a){say('Nhập tên người duyệt trước.','err');return}if(!ST){say('Mở hoặc tạo bản thử trước.','err');return}
+  if(gen()==='live'){say('Bản thử không được đặt tên "live".','err');return}if(await liveExists()){say('Kho chính thức đang bật. Tắt trước nếu muốn thay.','err');return}
+  const bad=H.validate(ST);if(bad.length){say('Bản thử chưa hợp lệ ('+bad.length+' lỗi) — không kích hoạt.','err');return}const c=coverage();if(!c.complete){say('Chưa có từ nào hoàn tất để hiển thị từ Canonical — không kích hoạt.','err');return}
+  if(!confirm('KÍCH HOẠT kho chính thức?\n- '+c.complete+' từ sẽ hiển thị từ Canonical; '+c.left+' từ vẫn theo kho cũ.\n- Kho cũ KHÔNG bị sửa hay xóa; có thể tắt bất cứ lúc nào bằng nút "Tắt kho chính thức".\n- Từ bạn sửa sau này sẽ tự hiển thị theo kho cũ cho tới khi dựng lại.'))return;
+  const h=await I.open('live');if(!h.ok){say('Không mở được kho live ('+h.code+').','err');return}const r=await I.save(h,ST);I.close(h);
+  if(!r.ok){await I.destroy('live');say('Không ghi được kho live ('+r.code+'); đã hủy, app vẫn dùng kho cũ.','err');return}say('Đã kích hoạt kho chính thức. Tải lại app để áp dụng.','ok');refreshLive()};
+$('#deact').onclick=async()=>{if(!(await liveExists())){say('Kho chính thức chưa bật.','ok');return}if(!confirm('Tắt kho chính thức? App quay về hiển thị hoàn toàn theo kho cũ (dữ liệu cũ chưa hề bị đổi). Bản thử vẫn giữ nguyên.'))return;
+  await I.destroy('live');say('Đã tắt kho chính thức. Tải lại app để áp dụng.','ok');refreshLive()};
+refreshLive();
+$('#mk').onclick=make;$('#ld').onclick=load;['ft','fs','fr','fq'].forEach(i=>$('#'+i).addEventListener('input',render));
+window.hzReview={make,load,render,get state(){return ST}};
+})();
+</script>
+</body>
+</html>

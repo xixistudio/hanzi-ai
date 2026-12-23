@@ -511,7 +511,7 @@ function libHTML(){return `<div class="lib">
  <div class="lib-main"><div class="lib-roadbox">${libRoad()}</div><div class="lib-side">${pic('mascot/panda-teacher-welcome.webp','lib-panda')}<p>Học tuần tự từ giai đoạn một.</p><button type="button" class="lib-btn" data-c-detail="1">Vào giáo trình</button></div></div>
  <section class="lib-detail" id="lib-detail">${libStage()}</section>
  <div id="lib-topics">${libTopics()}</div>
- <div class="lib-foot">${pic('calligraphy/inkstone.svg','lib-deco')}${pic('calligraphy/brush.svg','lib-deco')}${pic('calligraphy/scroll.svg','lib-deco')}<div class="cls-src-note"><span class="vt u">Lưu ý nguồn</span> Mọi nội dung chỉ ở mức “Tham khảo”; chưa có mục nào ở mức “Đã xác minh”. Danh sách HSK lấy từ hsk-data.js, giấy phép chưa xác minh.</div></div></div>`}
+ </div>`}
 const LIBCSS=`
 .lib{--l-paper:#F5F0E6;--l-cream:#EAE1D1;--l-ink:#282720;--l-wood:#76543B;--l-red:#A83C32;--l-jade:#647B70;--l-gold:#B69A65;--l-line:rgba(118,84,59,.3);--l-sub:#5b5446;--l-ghost:rgba(40,39,32,.05);--l-onred:#F5F0E6;color:var(--l-ink);margin-top:14px;background:var(--l-paper);border:1px solid var(--l-line);border-radius:12px;padding:18px 22px;position:relative;overflow:hidden}
 :root[data-theme="dark"] .lib{--l-paper:#1d1b17;--l-cream:#2a2720;--l-ink:#ece4d3;--l-wood:#c9a27a;--l-red:#d8665b;--l-jade:#8fb0a0;--l-gold:#cdb27c;--l-line:rgba(201,162,122,.3);--l-sub:#b3a994;--l-ghost:rgba(236,228,211,.06);--l-onred:#1d1b17}
