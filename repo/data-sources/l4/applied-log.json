@@ -1,0 +1,2255 @@
+{
+ "applied": {
+  "l4c-0001": {
+   "type": "dup",
+   "ids": [
+    "裤子@ced:kù zi:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0002": {
+   "type": "dup",
+   "ids": [
+    "台@ced:Tái:4:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0003": {
+   "type": "dup",
+   "ids": [
+    "发布@ced:fā bù:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0004": {
+   "type": "dup",
+   "ids": [
+    "发布@ced:fā bù:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0005": {
+   "type": "dup",
+   "ids": [
+    "发布@ced:fā bù:2:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0006": {
+   "type": "dup",
+   "ids": [
+    "发布@ced:fā bù:2:#4"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0007": {
+   "type": "dup",
+   "ids": [
+    "拐@ced:guǎi:3:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0008": {
+   "type": "dup",
+   "ids": [
+    "叠@ced:dié:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0009": {
+   "type": "dup",
+   "ids": [
+    "启蒙@ced:qǐ méng:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0010": {
+   "type": "dup",
+   "ids": [
+    "向@ced:xiàng:4:#7"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0011": {
+   "type": "dup",
+   "ids": [
+    "向@ced:xiàng:4:#4"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0012": {
+   "type": "dup",
+   "ids": [
+    "向@ced:xiàng:4:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0013": {
+   "type": "dup",
+   "ids": [
+    "向@ced:xiàng:4:#8"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0014": {
+   "type": "dup",
+   "ids": [
+    "向@ced:xiàng:4:#9"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0015": {
+   "type": "dup",
+   "ids": [
+    "向@ced:xiàng:4:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0016": {
+   "type": "dup",
+   "ids": [
+    "花@ced:huā:4:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0017": {
+   "type": "dup",
+   "ids": [
+    "花@ced:huā:4:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0018": {
+   "type": "dup",
+   "ids": [
+    "汇报@ced:huì bào:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0019": {
+   "type": "dup",
+   "ids": [
+    "汇报@ced:huì bào:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0020": {
+   "type": "dup",
+   "ids": [
+    "冲@ced:chōng:2:#4"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0021": {
+   "type": "dup",
+   "ids": [
+    "痒@ced:yǎng:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0022": {
+   "type": "dup",
+   "ids": [
+    "痒@ced:yǎng:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0023": {
+   "type": "dup",
+   "ids": [
+    "凶恶@ced:xiōng è:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0024": {
+   "type": "dup",
+   "ids": [
+    "凶恶@ced:xiōng è:2:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0025": {
+   "type": "dup",
+   "ids": [
+    "凶恶@ced:xiōng è:2:#4"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0026": {
+   "type": "dup",
+   "ids": [
+    "闲@ced:xián:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0027": {
+   "type": "dup",
+   "ids": [
+    "闲@ced:xián:2:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0028": {
+   "type": "dup",
+   "ids": [
+    "蠢@ced:chǔn:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0029": {
+   "type": "dup",
+   "ids": [
+    "布@ced:bù:2:#4"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0030": {
+   "type": "dup",
+   "ids": [
+    "考@ced:kǎo:2:#5"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0031": {
+   "type": "dup",
+   "ids": [
+    "一目了然@ced:yī mù liǎo rán:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0032": {
+   "type": "dup",
+   "ids": [
+    "哪里@ced:nǎ lǐ:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0033": {
+   "type": "dup",
+   "ids": [
+    "哪里@ced:nǎ lǐ:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0034": {
+   "type": "dup",
+   "ids": [
+    "哪里@ced:nǎ lǐ:2:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0035": {
+   "type": "dup",
+   "ids": [
+    "哪里@ced:nǎ lǐ:2:#4"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0036": {
+   "type": "dup",
+   "ids": [
+    "哪里@ced:nǎ lǐ:2:#5"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0037": {
+   "type": "dup",
+   "ids": [
+    "哪里@ced:nǎ lǐ:2:#6"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0038": {
+   "type": "dup",
+   "ids": [
+    "以@ced:yǐ:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0039": {
+   "type": "dup",
+   "ids": [
+    "绕@ced:rào:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0040": {
+   "type": "dup",
+   "ids": [
+    "绕@ced:rào:2:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0041": {
+   "type": "dup",
+   "ids": [
+    "绕@ced:rào:2:#4"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0042": {
+   "type": "dup",
+   "ids": [
+    "绕@ced:rào:2:#5"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0043": {
+   "type": "dup",
+   "ids": [
+    "绕@ced:rào:2:#6"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0044": {
+   "type": "dup",
+   "ids": [
+    "法@ced:fǎ:4:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0045": {
+   "type": "dup",
+   "ids": [
+    "荡漾@ced:dàng yàng:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0046": {
+   "type": "dup",
+   "ids": [
+    "鹅@ced:é:3:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0047": {
+   "type": "dup",
+   "ids": [
+    "了@ced:liǎo:3:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0048": {
+   "type": "dup",
+   "ids": [
+    "并@ced:bìng:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0049": {
+   "type": "dup",
+   "ids": [
+    "砖@ced:zhuān:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0050": {
+   "type": "dup",
+   "ids": [
+    "碗@ced:wǎn:2:#1",
+    "碗@ced:wǎn:3:#1"
+   ],
+   "before": [
+    null,
+    null
+   ]
+  },
+  "l4c-0051": {
+   "type": "dup",
+   "ids": [
+    "假@ced:jiǎ:4:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0052": {
+   "type": "dup",
+   "ids": [
+    "卷@ced:juǎn:3:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0053": {
+   "type": "dup",
+   "ids": [
+    "升@ced:shēng:3:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0055": {
+   "type": "dup",
+   "ids": [
+    "粗@ced:cū:3:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0056": {
+   "type": "dup",
+   "ids": [
+    "凶残@ced:xiōng cán:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0057": {
+   "type": "dup",
+   "ids": [
+    "愈@ced:yù:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0058": {
+   "type": "dup",
+   "ids": [
+    "裸@ced:luǒ:3:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0059": {
+   "type": "dup",
+   "ids": [
+    "榨@ced:zhà:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0060": {
+   "type": "dup",
+   "ids": [
+    "留@ced:liú:3:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0061": {
+   "type": "dup",
+   "ids": [
+    "匹@ced:pǐ:3:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0062": {
+   "type": "dup",
+   "ids": [
+    "那里@ced:nà li:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0063": {
+   "type": "dup",
+   "ids": [
+    "痴呆@ced:chī dāi:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0064": {
+   "type": "dup",
+   "ids": [
+    "痴呆@ced:chī dāi:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0065": {
+   "type": "dup",
+   "ids": [
+    "马后炮@ced:mǎ hòu pào:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0066": {
+   "type": "dup",
+   "ids": [
+    "亩@ced:mǔ:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0067": {
+   "type": "dup",
+   "ids": [
+    "悠闲@ced:yōu xián:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0068": {
+   "type": "dup",
+   "ids": [
+    "只@ced:zhǐ:4:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0069": {
+   "type": "dup",
+   "ids": [
+    "枪@ced:qiāng:3:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0070": {
+   "type": "dup",
+   "ids": [
+    "枪@ced:qiāng:3:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0071": {
+   "type": "dup",
+   "ids": [
+    "铺@ced:pù:3:#4"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0072": {
+   "type": "dup",
+   "ids": [
+    "赞同@ced:zàn tóng:2:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0073": {
+   "type": "dup",
+   "ids": [
+    "柜台@ced:guì tái:3:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0074": {
+   "type": "dup",
+   "ids": [
+    "克@ced:kè:4:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0075": {
+   "type": "dup",
+   "ids": [
+    "克@ced:kè:4:#4"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0076": {
+   "type": "dup",
+   "ids": [
+    "系@ced:xì:4:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0077": {
+   "type": "dup",
+   "ids": [
+    "创@ced:chuàng:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0078": {
+   "type": "dup",
+   "ids": [
+    "劫@ced:jié:2:#1",
+    "劫@ced:jié:3:#1"
+   ],
+   "before": [
+    null,
+    null
+   ]
+  },
+  "l4c-0079": {
+   "type": "dup",
+   "ids": [
+    "鲜@ced:xiǎn:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0080": {
+   "type": "dup",
+   "ids": [
+    "逼@ced:bī:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0081": {
+   "type": "dup",
+   "ids": [
+    "回@ced:huí:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0082": {
+   "type": "dup",
+   "ids": [
+    "回@ced:huí:2:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0083": {
+   "type": "dup",
+   "ids": [
+    "帮@ced:bāng:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0084": {
+   "type": "dup",
+   "ids": [
+    "据@ced:jù:3:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0085": {
+   "type": "dup",
+   "ids": [
+    "赞不绝口@ced:zàn bù jué kǒu:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0086": {
+   "type": "dup",
+   "ids": [
+    "了解@ced:liǎo jiě:2:#1"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0087": {
+   "type": "dup",
+   "ids": [
+    "了解@ced:liǎo jiě:2:#2"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0088": {
+   "type": "dup",
+   "ids": [
+    "了解@ced:liǎo jiě:2:#3"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0089": {
+   "type": "dup",
+   "ids": [
+    "期@ced:qī:2:#7"
+   ],
+   "before": [
+    null
+   ]
+  },
+  "l4c-0090": {
+   "type": "surname",
+   "id": "坐@ced:Zuò:1:#1",
+   "before": {
+    "v": "họ Zuo",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tọa"
+  },
+  "l4c-0091": {
+   "type": "surname",
+   "id": "新@ced:Xīn:1:#2",
+   "before": {
+    "v": "họ Xin",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tân"
+  },
+  "l4c-0092": {
+   "type": "surname",
+   "id": "刀@ced:Dāo:1:#1",
+   "before": {
+    "v": "họ Dao",
+    "s": "gl",
+    "ck": 1
+   },
+   "after": "họ Đao"
+  },
+  "l4c-0093": {
+   "type": "surname",
+   "id": "加@ced:Jiā:1:#2",
+   "before": {
+    "v": "họ Giả",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Gia"
+  },
+  "l4c-0094": {
+   "type": "surname",
+   "id": "成@ced:Chéng:1:#1",
+   "before": {
+    "v": "họ Cheng",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Thành"
+  },
+  "l4c-0095": {
+   "type": "surname",
+   "id": "向@ced:Xiàng:1:#1",
+   "before": {
+    "v": "họ Xiang",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Hướng"
+  },
+  "l4c-0096": {
+   "type": "surname",
+   "id": "花@ced:Huā:1:#1",
+   "before": {
+    "v": "họ Hua",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Hoa"
+  },
+  "l4c-0097": {
+   "type": "surname",
+   "id": "丑@ced:Chǒu:1:#1",
+   "before": {
+    "v": "họ Chou",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Sửu"
+  },
+  "l4c-0098": {
+   "type": "surname",
+   "id": "封@ced:Fēng:1:#1",
+   "before": {
+    "v": "họ Phùng",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Phong"
+  },
+  "l4c-0099": {
+   "type": "surname",
+   "id": "管@ced:Guǎn:2:#1",
+   "before": {
+    "v": "họ Guan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Quản"
+  },
+  "l4c-0100": {
+   "type": "surname",
+   "id": "干@ced:Gān:2:#1",
+   "before": {
+    "v": "họ Gan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Can"
+  },
+  "l4c-0101": {
+   "type": "surname",
+   "id": "露@ced:Lù:1:#1",
+   "before": {
+    "v": "họ Lu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Lộ"
+  },
+  "l4c-0102": {
+   "type": "surname",
+   "id": "归@ced:Guī:1:#1",
+   "before": {
+    "v": "họ Quế",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Quy"
+  },
+  "l4c-0104": {
+   "type": "surname",
+   "id": "元@ced:Yuán:1:#1",
+   "before": {
+    "v": "họ Yuan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Nguyên"
+  },
+  "l4c-0105": {
+   "type": "surname",
+   "id": "米@ced:Mǐ:1:#1",
+   "before": {
+    "v": "họ Mi",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Mễ"
+  },
+  "l4c-0106": {
+   "type": "surname",
+   "id": "季@ced:Jì:1:#1",
+   "before": {
+    "v": "họ Kế",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Quý"
+  },
+  "l4c-0107": {
+   "type": "surname",
+   "id": "权@ced:Quán:1:#1",
+   "before": {
+    "v": "họ Toàn",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Quyền"
+  },
+  "l4c-0108": {
+   "type": "surname",
+   "id": "年@ced:Nián:1:#1",
+   "before": {
+    "v": "họ Nian",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Niên"
+  },
+  "l4c-0109": {
+   "type": "surname",
+   "id": "水@ced:Shuǐ:1:#1",
+   "before": {
+    "v": "họ Shui",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Thủy"
+  },
+  "l4c-0110": {
+   "type": "surname",
+   "id": "阴@ced:Yīn:1:#1",
+   "before": {
+    "v": "họ Yin",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Âm"
+  },
+  "l4c-0111": {
+   "type": "surname",
+   "id": "戴@ced:Dài:1:#1",
+   "before": {
+    "v": "họ Dai",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Đái"
+  },
+  "l4c-0112": {
+   "type": "surname",
+   "id": "直@ced:Zhí:1:#1",
+   "before": {
+    "v": "họ Zhi",
+    "s": "gl",
+    "ck": 1
+   },
+   "after": "họ Trực"
+  },
+  "l4c-0113": {
+   "type": "surname",
+   "id": "组@ced:Zǔ:1:#1",
+   "before": {
+    "v": "họ Zu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tổ"
+  },
+  "l4c-0114": {
+   "type": "surname",
+   "id": "室@ced:Shì:1:#1",
+   "before": {
+    "v": "họ Thạch",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Thất"
+  },
+  "l4c-0115": {
+   "type": "surname",
+   "id": "古@ced:Gǔ:1:#1",
+   "before": {
+    "v": "họ Cố",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Cổ"
+  },
+  "l4c-0116": {
+   "type": "surname",
+   "id": "段@ced:Duàn:1:#1",
+   "before": {
+    "v": "họ Duan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Đoạn"
+  },
+  "l4c-0117": {
+   "type": "surname",
+   "id": "井@ced:Jǐng:1:#2",
+   "before": {
+    "v": "họ Jing",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tỉnh"
+  },
+  "l4c-0118": {
+   "type": "surname",
+   "id": "怕@ced:Pà:1:#1",
+   "before": {
+    "v": "họ Ba",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Phạ"
+  },
+  "l4c-0119": {
+   "type": "surname",
+   "id": "录@ced:Lù:2:#1",
+   "before": {
+    "v": "họ Lu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Lục"
+  },
+  "l4c-0120": {
+   "type": "surname",
+   "id": "盖@ced:Gě:1:#1",
+   "before": {
+    "v": "họ Ge",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Cái"
+  },
+  "l4c-0121": {
+   "type": "surname",
+   "id": "密@ced:Mì:1:#1",
+   "before": {
+    "v": "họ Mi",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Mật"
+  },
+  "l4c-0122": {
+   "type": "surname",
+   "id": "延@ced:yán:1:#1",
+   "before": {
+    "v": "họ Nhan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Duyên"
+  },
+  "l4c-0123": {
+   "type": "surname",
+   "id": "南@ced:Nán:1:#1",
+   "before": {
+    "v": "họ Nan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Nam"
+  },
+  "l4c-0124": {
+   "type": "surname",
+   "id": "过@ced:Guō:1:#1",
+   "before": {
+    "v": "họ Guo",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Quá"
+  },
+  "l4c-0125": {
+   "type": "surname",
+   "id": "雷@ced:Léi:1:#1",
+   "before": {
+    "v": "họ Lei",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Lôi"
+  },
+  "l4c-0126": {
+   "type": "surname",
+   "id": "摇@ced:Yáo:1:#1",
+   "before": {
+    "v": "họ Yao",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Diêu"
+  },
+  "l4c-0127": {
+   "type": "surname",
+   "id": "仇@ced:qiú:1:#1",
+   "before": {
+    "v": "họ Qiu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Cừu"
+  },
+  "l4c-0128": {
+   "type": "surname",
+   "id": "高@ced:Gāo:1:#1",
+   "before": {
+    "v": "họ Gao",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Cao"
+  },
+  "l4c-0129": {
+   "type": "surname",
+   "id": "还@ced:Huán:1:#1",
+   "before": {
+    "v": "họ Huan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Hoàn"
+  },
+  "l4c-0130": {
+   "type": "surname",
+   "id": "门@ced:Mén:1:#1",
+   "before": {
+    "v": "họ Men",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Môn"
+  },
+  "l4c-0131": {
+   "type": "surname",
+   "id": "题@ced:Tí:1:#1",
+   "before": {
+    "v": "họ Ti",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Đề"
+  },
+  "l4c-0133": {
+   "type": "surname",
+   "id": "咸@ced:Xián:1:#1",
+   "before": {
+    "v": "họ Xian",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Hàm"
+  },
+  "l4c-0134": {
+   "type": "surname",
+   "id": "官@ced:Guān:1:#1",
+   "before": {
+    "v": "họ Guan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Quan"
+  },
+  "l4c-0135": {
+   "type": "surname",
+   "id": "游@ced:Yóu:1:#1",
+   "before": {
+    "v": "họ Vưu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Du"
+  },
+  "l4c-0136": {
+   "type": "surname",
+   "id": "常@ced:Cháng:1:#1",
+   "before": {
+    "v": "họ Trương",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Thường"
+  },
+  "l4c-0137": {
+   "type": "surname",
+   "id": "付@ced:Fù:1:#1",
+   "before": {
+    "v": "họ Fu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Phó"
+  },
+  "l4c-0138": {
+   "type": "surname",
+   "id": "墨@ced:mò:1:#1",
+   "before": {
+    "v": "họ Mạc",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Mặc"
+  },
+  "l4c-0139": {
+   "type": "surname",
+   "id": "错@ced:Cuò:1:#1",
+   "before": {
+    "v": "họ Cuo",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Thác"
+  },
+  "l4c-0140": {
+   "type": "surname",
+   "id": "教@ced:Jiào:1:#1",
+   "before": {
+    "v": "họ Jiao",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Giáo"
+  },
+  "l4c-0141": {
+   "type": "surname",
+   "id": "项@ced:Xiàng:1:#1",
+   "before": {
+    "v": "họ Xiang",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Hạng"
+  },
+  "l4c-0142": {
+   "type": "surname",
+   "id": "余@ced:yú:1:#1",
+   "before": {
+    "v": "họ Yu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Dư"
+  },
+  "l4c-0143": {
+   "type": "surname",
+   "id": "雪@ced:Xuě:1:#1",
+   "before": {
+    "v": "họ Xue",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tuyết"
+  },
+  "l4c-0144": {
+   "type": "surname",
+   "id": "党@ced:Dǎng:1:#1",
+   "before": {
+    "v": "họ Dang",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Đảng"
+  },
+  "l4c-0145": {
+   "type": "surname",
+   "id": "枚@ced:Méi:1:#1",
+   "before": {
+    "v": "họ Mei",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Mai"
+  },
+  "l4c-0146": {
+   "type": "surname",
+   "id": "强@ced:Qiáng:1:#1",
+   "before": {
+    "v": "họ Qiang",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Cường"
+  },
+  "l4c-0147": {
+   "type": "surname",
+   "id": "剪@ced:Jiǎn:1:#1",
+   "before": {
+    "v": "họ Giản",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tiễn"
+  },
+  "l4c-0148": {
+   "type": "surname",
+   "id": "闪@ced:Shǎn:1:#1",
+   "before": {
+    "v": "họ Thiện",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Thiểm"
+  },
+  "l4c-0149": {
+   "type": "surname",
+   "id": "业@ced:Yè:1:#1",
+   "before": {
+    "v": "họ Ye",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Nghiệp"
+  },
+  "l4c-0150": {
+   "type": "surname",
+   "id": "别@ced:Bié:1:#1",
+   "before": {
+    "v": "họ Bie",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Biệt"
+  },
+  "l4c-0151": {
+   "type": "surname",
+   "id": "离@ced:Lí:2:#1",
+   "before": {
+    "v": "họ Li",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Ly"
+  },
+  "l4c-0152": {
+   "type": "surname",
+   "id": "火@ced:Huǒ:1:#1",
+   "before": {
+    "v": "họ Huo",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Hỏa"
+  },
+  "l4c-0153": {
+   "type": "surname",
+   "id": "力@ced:Lì:1:#1",
+   "before": {
+    "v": "họ Li",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Lực"
+  },
+  "l4c-0154": {
+   "type": "surname",
+   "id": "立@ced:Lì:1:#1",
+   "before": {
+    "v": "họ Li",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Lập"
+  },
+  "l4c-0155": {
+   "type": "surname",
+   "id": "鱼@ced:Yú:1:#1",
+   "before": {
+    "v": "họ Yu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Ngư"
+  },
+  "l4c-0156": {
+   "type": "surname",
+   "id": "东@ced:Dōng:1:#1",
+   "before": {
+    "v": "họ Dong",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Đông"
+  },
+  "l4c-0157": {
+   "type": "surname",
+   "id": "楼@ced:Lóu:1:#1",
+   "before": {
+    "v": "họ Lou",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Lâu"
+  },
+  "l4c-0158": {
+   "type": "surname",
+   "id": "双@ced:Shuāng:1:#1",
+   "before": {
+    "v": "họ Shuang",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Song"
+  },
+  "l4c-0159": {
+   "type": "surname",
+   "id": "富@ced:Fù:1:#1",
+   "before": {
+    "v": "họ Fu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Phú"
+  },
+  "l4c-0160": {
+   "type": "surname",
+   "id": "翼@ced:Yì:1:#1",
+   "before": {
+    "v": "họ Yi",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Dực"
+  },
+  "l4c-0161": {
+   "type": "surname",
+   "id": "都@ced:Dū:1:#1",
+   "before": {
+    "v": "họ Du",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Đô"
+  },
+  "l4c-0162": {
+   "type": "surname",
+   "id": "蓝@ced:Lán:1:#1",
+   "before": {
+    "v": "họ Lan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Lam"
+  },
+  "l4c-0163": {
+   "type": "surname",
+   "id": "宽@ced:Kuān:1:#1",
+   "before": {
+    "v": "họ Kuan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Khoan"
+  },
+  "l4c-0164": {
+   "type": "surname",
+   "id": "国@ced:Guó:1:#1",
+   "before": {
+    "v": "họ Guo",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Quốc"
+  },
+  "l4c-0165": {
+   "type": "surname",
+   "id": "园@ced:Yuán:1:#1",
+   "before": {
+    "v": "họ Yuan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Viên"
+  },
+  "l4c-0166": {
+   "type": "surname",
+   "id": "揭@ced:jiē:1:#1",
+   "before": {
+    "v": "họ Kiệt",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Yết"
+  },
+  "l4c-0167": {
+   "type": "surname",
+   "id": "从@ced:Cóng:2:#1",
+   "before": {
+    "v": "họ Cong",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tòng"
+  },
+  "l4c-0168": {
+   "type": "surname",
+   "id": "连@ced:Lián:1:#1",
+   "before": {
+    "v": "họ Lian",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Liên"
+  },
+  "l4c-0169": {
+   "type": "surname",
+   "id": "修@ced:Xiū:1:#1",
+   "before": {
+    "v": "họ Xiu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tu"
+  },
+  "l4c-0170": {
+   "type": "surname",
+   "id": "后@ced:Hòu:1:#1",
+   "before": {
+    "v": "họ Hầu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Hậu"
+  },
+  "l4c-0171": {
+   "type": "surname",
+   "id": "曾@ced:Zēng:1:#1",
+   "before": {
+    "v": "họ Tăng",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tằng"
+  },
+  "l4c-0172": {
+   "type": "surname",
+   "id": "松@ced:Sōng:1:#1",
+   "before": {
+    "v": "họ Tống",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Tùng"
+  },
+  "l4c-0173": {
+   "type": "surname",
+   "id": "勾@ced:gōu:1:#1",
+   "before": {
+    "v": "họ Cẩu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Câu"
+  },
+  "l4c-0174": {
+   "type": "surname",
+   "id": "驾@ced:jià:1:#1",
+   "before": {
+    "v": "họ Giả",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Giá"
+  },
+  "l4c-0175": {
+   "type": "surname",
+   "id": "路@ced:Lù:1:#1",
+   "before": {
+    "v": "họ Lu",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Lộ"
+  },
+  "l4c-0176": {
+   "type": "surname",
+   "id": "也@ced:Yě:1:#1",
+   "before": {
+    "v": "họ Ye",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Dã"
+  },
+  "l4c-0177": {
+   "type": "surname",
+   "id": "支@ced:Zhī:1:#1",
+   "before": {
+    "v": "họ Zhi",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Chi"
+  },
+  "l4c-0178": {
+   "type": "surname",
+   "id": "钟@ced:Zhōng:1:#1",
+   "before": {
+    "v": "họ Zhong",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Chung"
+  },
+  "l4c-0179": {
+   "type": "surname",
+   "id": "环@ced:Huán:1:#1",
+   "before": {
+    "v": "họ Huan",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Hoàn"
+  },
+  "l4c-0180": {
+   "type": "surname",
+   "id": "经@ced:jīng:1:#1",
+   "before": {
+    "v": "họ Jing",
+    "s": "gl",
+    "ck": 0
+   },
+   "after": "họ Kinh"
+  },
+  "l4c-0181": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:臺:unknown:1#s12"
+   ]
+  },
+  "l4c-0182": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:田:unknown:1#s4"
+   ]
+  },
+  "l4c-0183": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:云:unknown:1#s2",
+    "kaikki-zh:云:unknown:1#s3",
+    "kaikki-zh:云:unknown:1#s4",
+    "kaikki-zh:云:unknown:1#s5",
+    "kaikki-zh:云:unknown:1#s6"
+   ]
+  },
+  "l4c-0184": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:丁:unknown:1#s6"
+   ]
+  },
+  "l4c-0185": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:計:unknown:1#s10"
+   ]
+  },
+  "l4c-0186": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:鐵:unknown:1#s7"
+   ]
+  },
+  "l4c-0187": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:黃:unknown:1#s12"
+   ]
+  },
+  "l4c-0188": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:古:unknown:1#s5"
+   ]
+  },
+  "l4c-0189": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:單:unknown:3#s1"
+   ]
+  },
+  "l4c-0190": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:全:unknown:1#s9"
+   ]
+  },
+  "l4c-0191": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:龍:unknown:1#s15"
+   ]
+  },
+  "l4c-0192": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:費:unknown:1#s7",
+    "kaikki-zh:費:unknown:2#s1"
+   ]
+  },
+  "l4c-0193": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:安:unknown:1#s7"
+   ]
+  },
+  "l4c-0194": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:彊:unknown:1#s2"
+   ]
+  },
+  "l4c-0195": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:麻:unknown:1#s17"
+   ]
+  },
+  "l4c-0196": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:姜:unknown:1#s0"
+   ]
+  },
+  "l4c-0197": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:顧:unknown:1#s11"
+   ]
+  },
+  "l4c-0198": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:于:unknown:1#s0"
+   ]
+  },
+  "l4c-0199": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:福:unknown:1#s7"
+   ]
+  },
+  "l4c-0200": {
+   "type": "pos_name",
+   "ids": [
+    "kaikki-zh:港:unknown:1#s7"
+   ]
+  },
+  "l4c-0201": {
+   "type": "hsk-vi",
+   "before": "thông qua; dùng; thuê; dùng",
+   "after": "thông qua; dùng; thuê"
+  },
+  "l4c-0202": {
+   "type": "hsk-vi",
+   "before": "bên ngoài; (làm định ngữ) bên ngoài; bên ngoài; bề mặt",
+   "after": "bên ngoài; (làm định ngữ) bên ngoài; bề mặt"
+  },
+  "l4c-0203": {
+   "type": "hsk-vi",
+   "before": "Đại Học, một trong Tứ Thư 四书 của Nho giáo; đại học; cao đẳng; đại học",
+   "after": "Đại Học, một trong Tứ Thư 四书 của Nho giáo; đại học; cao đẳng"
+  },
+  "l4c-0204": {
+   "type": "hsk-vi",
+   "before": "phát ra; tỏa ra; gửi đi; phát ra",
+   "after": "phát ra; tỏa ra; gửi đi"
+  },
+  "l4c-0205": {
+   "type": "hsk-vi",
+   "before": "hơi; một chút; hơi; phần nào",
+   "after": "hơi; một chút; phần nào"
+  },
+  "l4c-0206": {
+   "type": "hsk-vi",
+   "before": "không khỏe; không khỏe; khó chịu",
+   "after": "không khỏe; khó chịu"
+  },
+  "l4c-0207": {
+   "type": "hsk-vi",
+   "before": "chia; chia tay; tan rã; tách; chia",
+   "after": "chia; chia tay; tan rã; tách"
+  },
+  "l4c-0208": {
+   "type": "hsk-vi",
+   "before": "thế nào?; thế nào?; còn ... thì sao?; như thế nào?",
+   "after": "thế nào?; còn ... thì sao?; như thế nào?"
+  },
+  "l4c-0209": {
+   "type": "hsk-vi",
+   "before": "phía sau; đằng sau; phần cuối; phía sau; gần cuối; ở phía sau; sau đó; về sau",
+   "after": "phía sau; đằng sau; phần cuối; gần cuối; ở phía sau; sau đó; về sau"
+  },
+  "l4c-0210": {
+   "type": "hsk-vi",
+   "before": "khác; khác; nữa; riêng biệt",
+   "after": "khác; nữa; riêng biệt"
+  },
+  "l4c-0211": {
+   "type": "hsk-vi",
+   "before": "loại; chi; loại; kiểu",
+   "after": "loại; chi; kiểu"
+  },
+  "l4c-0212": {
+   "type": "hsk-vi",
+   "before": "vô ích; vô ích; không công; trắng",
+   "after": "vô ích; không công; trắng"
+  },
+  "l4c-0213": {
+   "type": "hsk-vi",
+   "before": "(đại từ) này; những ... này; (gốc từ ràng buộc) này; cái (theo sau là danh từ); (gốc từ ràng buộc) này; những ... này (theo sau là lượng từ) (nghĩa này thường đọc [zhèi], nhất là ở Bắc Kinh)",
+   "after": "(đại từ) này; những ... này; (gốc từ ràng buộc) này; cái (theo sau là danh từ); những ... này (theo sau là lượng từ) (nghĩa này thường đọc [zhèi], nhất là ở Bắc Kinh)"
+  },
+  "l4c-0214": {
+   "type": "hsk-vi",
+   "before": "thử thách; thử thách",
+   "after": "thử thách"
+  },
+  "l4c-0215": {
+   "type": "hsk-vi",
+   "before": "làm; chế tạo; viết; sáng tác; làm; tham gia; tổ chức (tiệc, v.v.)",
+   "after": "làm; chế tạo; viết; sáng tác; tham gia; tổ chức (tiệc, v.v.)"
+  },
+  "l4c-0216": {
+   "type": "hsk-vi",
+   "before": "đầu bếp; nấu ăn; đầu bếp",
+   "after": "đầu bếp; nấu ăn"
+  },
+  "l4c-0217": {
+   "type": "hsk-vi",
+   "before": "thay đổi; dao động; tiền lẻ; thay đổi",
+   "after": "thay đổi; dao động; tiền lẻ"
+  },
+  "l4c-0218": {
+   "type": "hsk-vi",
+   "before": "chưa; đã không; không có; chưa",
+   "after": "chưa; đã không; không có"
+  },
+  "l4c-0219": {
+   "type": "hsk-vi",
+   "before": "trưởng thành; trưởng thành; người lớn; cả năm",
+   "after": "trưởng thành; người lớn; cả năm"
+  },
+  "l4c-0220": {
+   "type": "hsk-vi",
+   "before": "liên tục; liên tiếp; nối tiếp; liên tục",
+   "after": "liên tục; liên tiếp; nối tiếp"
+  },
+  "l4c-0221": {
+   "type": "hsk-vi",
+   "before": "ném; tung; ném; ném mạnh",
+   "after": "ném; tung; ném mạnh"
+  },
+  "l4c-0222": {
+   "type": "hsk-vi",
+   "before": "chứng minh thư; chứng minh thư; mã nhận dạng",
+   "after": "chứng minh thư; mã nhận dạng"
+  },
+  "l4c-0223": {
+   "type": "hsk-vi",
+   "before": "(ưu đãi) một lần; một lần; dùng một lần; dùng một lần",
+   "after": "(ưu đãi) một lần; một lần; dùng một lần"
+  },
+  "l4c-0224": {
+   "type": "hsk-vi",
+   "before": "khoa học; khoa học",
+   "after": "khoa học"
+  },
+  "l4c-0225": {
+   "type": "hsk-vi",
+   "before": "ra; xuất hiện; xuất hiện; nảy sinh",
+   "after": "ra; xuất hiện; nảy sinh"
+  },
+  "l4c-0226": {
+   "type": "hsk-vi",
+   "before": "đội trưởng; cơ trưởng; đội trưởng; tổ trưởng",
+   "after": "đội trưởng; cơ trưởng; tổ trưởng"
+  },
+  "l4c-0227": {
+   "type": "hsk-vi",
+   "before": "gậy; thanh; gậy; dùi cui",
+   "after": "gậy; thanh; dùi cui"
+  },
+  "l4c-0228": {
+   "type": "hsk-vi",
+   "before": "nổi; hời hợt; nổi; trôi",
+   "after": "nổi; hời hợt; trôi"
+  },
+  "l4c-0229": {
+   "type": "hsk-vi",
+   "before": "bàn bạc; trò chuyện; trò chuyện; thảo luận",
+   "after": "bàn bạc; trò chuyện; thảo luận"
+  },
+  "l4c-0230": {
+   "type": "hsk-vi",
+   "before": "thích; yêu; thích; mê",
+   "after": "thích; yêu; mê"
+  },
+  "l4c-0231": {
+   "type": "hsk-vi",
+   "before": "chiếc nhẫn; vòng; vòng; vòng lặp",
+   "after": "chiếc nhẫn; vòng; vòng lặp"
+  },
+  "l4c-0232": {
+   "type": "rv",
+   "id": "cow-01885580-v-w4375",
+   "before": {
+    "ru": 1
+   }
+  },
+  "l4c-0233": {
+   "type": "rv",
+   "id": "cow-01393714-v-w13030",
+   "before": {
+    "ru": 1
+   }
+  },
+  "l4c-0234": {
+   "type": "rv",
+   "id": "cow-00077698-v-w33193",
+   "before": {
+    "ru": 1
+   }
+  },
+  "l4c-0235": {
+   "type": "rv",
+   "id": "cow-14855724-n-w9492",
+   "before": {
+    "ru": 1
+   }
+  },
+  "l4c-0236": {
+   "type": "vi-loan",
+   "id": "标致@ced:Biāo zhì:1:#1"
+  },
+  "l4c-0237": {
+   "type": "vi-loan",
+   "id": "功夫@ced:gōng fu:1:#3"
+  },
+  "l4c-0238": {
+   "type": "vi-loan",
+   "id": "商标@ced:shāng biāo:1:#2"
+  },
+  "l4c-0239": {
+   "type": "vi-loan",
+   "id": "邮件@ced:yóu jiàn:1:#3"
+  },
+  "l4c-0240": {
+   "type": "vi-loan",
+   "id": "专辑@ced:zhuān jí:1:#1"
+  },
+  "l4c-0241": {
+   "type": "vi-loan",
+   "id": "蛋白质@ced:dàn bái zhì:1:#1"
+  },
+  "l4c-0242": {
+   "type": "vi-loan",
+   "id": "激素@ced:jī sù:1:#1"
+  },
+  "l4c-0243": {
+   "type": "vi-loan",
+   "id": "传真@ced:chuán zhēn:1:#1"
+  },
+  "l4c-0244": {
+   "type": "vi-loan",
+   "id": "丙@ced:bǐng:1:#5"
+  },
+  "l4c-0245": {
+   "type": "vi-loan",
+   "id": "乙@ced:yǐ:1:#5"
+  },
+  "l4c-0246": {
+   "type": "vi-loan",
+   "id": "维生素@ced:wéi shēng sù:1:#1"
+  },
+  "l4c-0247": {
+   "type": "vi-loan",
+   "id": "塞@ced:Sāi:1:#1"
+  }
+ },
+ "skipped": {
+  "l4c-0054": "khong-giong-hoan-toan:",
+  "l4c-0103": "nguon-cvdict-nguyen-van",
+  "l4c-0132": "nguon-cvdict-nguyen-van"
+ },
+ "b13": {
+  "hv_review": {
+   "counts": {
+    "upgraded_hv2": 44,
+    "kept_hv1": 43,
+    "special_kept": 2,
+    "new_fixed": 35,
+    "skipped_not_wrong": 38,
+    "skipped_no_agree": 27,
+    "skipped_special": 4,
+    "skipped_other_src": 2
+   },
+   "newCandidates": [
+    "l4c-b13-台-Ti1",
+    "l4c-b13-仰-Yng1",
+    "l4c-b13-印-Yn1",
+    "l4c-b13-章-Zhng1",
+    "l4c-b13-云-Yn2",
+    "l4c-b13-丁-Dng1",
+    "l4c-b13-扁-Pin1",
+    "l4c-b13-山-Shn1",
+    "l4c-b13-冒-Mo2",
+    "l4c-b13-平-Png1",
+    "l4c-b13-解-Xi1",
+    "l4c-b13-黄-Hung1",
+    "l4c-b13-孔-Kng1",
+    "l4c-b13-左-Zu1",
+    "l4c-b13-万-Wn2",
+    "l4c-b13-文-wn1",
+    "l4c-b13-乘-Chng1",
+    "l4c-b13-三-Sn1",
+    "l4c-b13-方-Fng1",
+    "l4c-b13-蒙-Mng4",
+    "l4c-b13-秋-Qi1",
+    "l4c-b13-盛-Shng1",
+    "l4c-b13-和-H2",
+    "l4c-b13-冬-Dng2",
+    "l4c-b13-能-Nng1",
+    "l4c-b13-白-Bi1",
+    "l4c-b13-祝-Zh1",
+    "l4c-b13-中-Zhng1",
+    "l4c-b13-于-Y1",
+    "l4c-b13-累-Li3",
+    "l4c-b13-江-Jing1",
+    "l4c-b13-土-T1",
+    "l4c-b13-福-F1",
+    "l4c-b13-原-Yun1",
+    "l4c-b13-港-gng1"
+   ]
+  },
+  "dup_review": {
+   "newCandidates": [
+    "l4c-b13-dup-布@ced:bù:2:#3",
+    "l4c-b13-dup-考@ced:kǎo:2:#3",
+    "l4c-b13-dup-瑰宝@ced:guī bǎo:1:#3",
+    "l4c-b13-dup-底@ced:dǐ:2:#7",
+    "l4c-b13-dup-照@ced:zhào:2:#3",
+    "l4c-b13-dup-照@ced:zhào:2:#4",
+    "l4c-b13-dup-绷@ced:bēng:1:#2",
+    "l4c-b13-dup-盘@ced:pán:1:#13",
+    "l4c-b13-dup-火辣辣@ced:huǒ là là:1:#3",
+    "l4c-b13-dup-赞同@ced:zàn tóng:2:#1",
+    "l4c-b13-dup-赞同@ced:zàn tóng:2:#2",
+    "l4c-b13-dup-糟蹋@ced:zāo tà:1:#5"
+   ]
+  }
+ },
+ "b14": {
+  "hv_review2": {
+   "counts": {
+    "checked": 193,
+    "no_csv": 0,
+    "upgraded": 42,
+    "fixed": 26,
+    "conflict_keep": 1,
+    "already_ok": 109,
+    "no_single_agree": 10,
+    "other_src": 5
+   },
+   "newCandidates": [
+    "l4c-b14-hv-张-Zhng1",
+    "l4c-b14-hv-齐-Q1",
+    "l4c-b14-hv-钱-Qin1",
+    "l4c-b14-hv-滑-Hu1",
+    "l4c-b14-hv-红-Hng1",
+    "l4c-b14-hv-角-Ju1",
+    "l4c-b14-hv-那-Nu2",
+    "l4c-b14-hv-关-Gun1",
+    "l4c-b14-hv-汤-Tng1",
+    "l4c-b14-hv-薄-B1",
+    "l4c-b14-hv-春-Chn2",
+    "l4c-b14-hv-严-Yn1",
+    "l4c-b14-hv-时-Sh2",
+    "l4c-b14-hv-焦-jio1",
+    "l4c-b14-hv-颇-P1",
+    "l4c-b14-hv-许-x1",
+    "l4c-b14-hv-枪-Qing1",
+    "l4c-b14-hv-番-Pn1",
+    "l4c-b14-hv-闻-Wn1",
+    "l4c-b14-hv-马-M1",
+    "l4c-b14-hv-姜-jing1",
+    "l4c-b14-hv-耍-Shu1",
+    "l4c-b14-hv-祭-zhi1",
+    "l4c-b14-hv-百-Bi1",
+    "l4c-b14-hv-夏-Xi1",
+    "l4c-b14-hv-束-Sh1"
+   ],
+   "upgraded": 42,
+   "tags": [
+    "l4c-b14-hv-up-业",
+    "l4c-b14-hv-up-东",
+    "l4c-b14-hv-up-仇",
+    "l4c-b14-hv-up-从",
+    "l4c-b14-hv-up-党",
+    "l4c-b14-hv-up-别",
+    "l4c-b14-hv-up-剪",
+    "l4c-b14-hv-up-勾",
+    "l4c-b14-hv-up-咸",
+    "l4c-b14-hv-up-园",
+    "l4c-b14-hv-up-国",
+    "l4c-b14-hv-up-坐",
+    "l4c-b14-hv-up-墨",
+    "l4c-b14-hv-up-宽",
+    "l4c-b14-hv-up-年",
+    "l4c-b14-hv-up-强",
+    "l4c-b14-hv-up-归",
+    "l4c-b14-hv-up-录",
+    "l4c-b14-hv-up-怕",
+    "l4c-b14-hv-up-权",
+    "l4c-b14-hv-up-楼",
+    "l4c-b14-hv-up-游",
+    "l4c-b14-hv-up-环",
+    "l4c-b14-hv-up-盖",
+    "l4c-b14-hv-up-直",
+    "l4c-b14-hv-up-离",
+    "l4c-b14-hv-up-米",
+    "l4c-b14-hv-up-组",
+    "l4c-b14-hv-up-经",
+    "l4c-b14-hv-up-蓝",
+    "l4c-b14-hv-up-还",
+    "l4c-b14-hv-up-连",
+    "l4c-b14-hv-up-钟",
+    "l4c-b14-hv-up-错",
+    "l4c-b14-hv-up-门",
+    "l4c-b14-hv-up-闪",
+    "l4c-b14-hv-up-阴",
+    "l4c-b14-hv-up-雪",
+    "l4c-b14-hv-up-项",
+    "l4c-b14-hv-up-题",
+    "l4c-b14-hv-up-驾",
+    "l4c-b14-hv-up-鱼",
+    "l4c-b14-hv-严-Yn1",
+    "l4c-b14-hv-关-Gun1",
+    "l4c-b14-hv-夏-Xi1",
+    "l4c-b14-hv-姜-jing1",
+    "l4c-b14-hv-张-Zhng1",
+    "l4c-b14-hv-时-Sh2",
+    "l4c-b14-hv-春-Chn2",
+    "l4c-b14-hv-束-Sh1",
+    "l4c-b14-hv-枪-Qing1",
+    "l4c-b14-hv-汤-Tng1",
+    "l4c-b14-hv-滑-Hu1",
+    "l4c-b14-hv-焦-jio1",
+    "l4c-b14-hv-番-Pn1",
+    "l4c-b14-hv-百-Bi1",
+    "l4c-b14-hv-祭-zhi1",
+    "l4c-b14-hv-红-Hng1",
+    "l4c-b14-hv-耍-Shu1",
+    "l4c-b14-hv-薄-B1",
+    "l4c-b14-hv-角-Ju1",
+    "l4c-b14-hv-许-x1",
+    "l4c-b14-hv-那-Nu2",
+    "l4c-b14-hv-钱-Qin1",
+    "l4c-b14-hv-闻-Wn1",
+    "l4c-b14-hv-颇-P1",
+    "l4c-b14-hv-马-M1",
+    "l4c-b14-hv-齐-Q1",
+    "l4c-b14-po-note",
+    "l4c-b14-rd-还",
+    "l4c-b14-rd-落"
+   ]
+  },
+  "po_note": {
+   "id": "颇@ced:Pō:1:#2",
+   "p_before": "adv",
+   "p_after": "name",
+   "merged": false,
+   "evidence": "CVDICT dòng 頗 颇 [Po1]"
+  },
+  "cow_reading_fix": [
+   [
+    "还",
+    "fix",
+    "hái→Huán",
+    "2 bang chung"
+   ],
+   [
+    "落",
+    "fix",
+    "là→luò",
+    "3 bang chung"
+   ]
+  ]
+ }
+}

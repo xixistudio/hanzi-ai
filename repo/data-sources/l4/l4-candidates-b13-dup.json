@@ -1,0 +1,182 @@
+[
+ {
+  "cand_id": "l4c-b13-dup-布@ced:bù:2:#3",
+  "kind": "dedupe_display",
+  "headword": "布",
+  "keep_sense_id": "布@ced:bù:1:#2",
+  "duplicate_sense_ids": [
+   "布@ced:bù:2:#3"
+  ],
+  "shared": {
+   "rd": "bù",
+   "p": "verb",
+   "en": "to announce"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; hai mục CC-CEDICT khác nhau"
+ },
+ {
+  "cand_id": "l4c-b13-dup-考@ced:kǎo:2:#3",
+  "kind": "dedupe_display",
+  "headword": "考",
+  "keep_sense_id": "考@ced:kǎo:1:#5",
+  "duplicate_sense_ids": [
+   "考@ced:kǎo:2:#3"
+  ],
+  "shared": {
+   "rd": "kǎo",
+   "p": "verb",
+   "en": "to test"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; hai mục CC-CEDICT khác nhau"
+ },
+ {
+  "cand_id": "l4c-b13-dup-瑰宝@ced:guī bǎo:1:#3",
+  "kind": "dedupe_display",
+  "headword": "瑰宝",
+  "keep_sense_id": "瑰宝@ced:guī bǎo:1:#1",
+  "duplicate_sense_ids": [
+   "瑰宝@ced:guī bǎo:1:#3"
+  ],
+  "shared": {
+   "rd": "guī bǎo",
+   "p": "noun",
+   "en": "gem"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; cùng mục CC-CEDICT ghi lặp hệt"
+ },
+ {
+  "cand_id": "l4c-b13-dup-底@ced:dǐ:2:#7",
+  "kind": "dedupe_display",
+  "headword": "底",
+  "keep_sense_id": "底@ced:dǐ:2:#3",
+  "duplicate_sense_ids": [
+   "底@ced:dǐ:2:#7"
+  ],
+  "shared": {
+   "rd": "dǐ",
+   "p": "unk",
+   "en": "base"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; cùng mục CC-CEDICT ghi lặp hệt"
+ },
+ {
+  "cand_id": "l4c-b13-dup-照@ced:zhào:2:#3",
+  "kind": "dedupe_display",
+  "headword": "照",
+  "keep_sense_id": "照@ced:zhào:1:#2",
+  "duplicate_sense_ids": [
+   "照@ced:zhào:2:#3"
+  ],
+  "shared": {
+   "rd": "zhào",
+   "p": "verb",
+   "en": "to shine"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; hai mục CC-CEDICT khác nhau"
+ },
+ {
+  "cand_id": "l4c-b13-dup-照@ced:zhào:2:#4",
+  "kind": "dedupe_display",
+  "headword": "照",
+  "keep_sense_id": "照@ced:zhào:1:#3",
+  "duplicate_sense_ids": [
+   "照@ced:zhào:2:#4"
+  ],
+  "shared": {
+   "rd": "zhào",
+   "p": "verb",
+   "en": "to illuminate"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; hai mục CC-CEDICT khác nhau"
+ },
+ {
+  "cand_id": "l4c-b13-dup-绷@ced:bēng:1:#2",
+  "kind": "dedupe_display",
+  "headword": "绷",
+  "keep_sense_id": "绷@ced:bēng:1:#1",
+  "duplicate_sense_ids": [
+   "绷@ced:bēng:1:#2"
+  ],
+  "shared": {
+   "rd": "bēng",
+   "p": "unk",
+   "en": "variant of 绷"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; cùng mục CC-CEDICT ghi lặp hệt"
+ },
+ {
+  "cand_id": "l4c-b13-dup-盘@ced:pán:1:#13",
+  "kind": "dedupe_display",
+  "headword": "盘",
+  "keep_sense_id": "盘@ced:pán:1:#7",
+  "duplicate_sense_ids": [
+   "盘@ced:pán:1:#13"
+  ],
+  "shared": {
+   "rd": "pán",
+   "p": "verb",
+   "en": "to coil"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; cùng mục CC-CEDICT ghi lặp hệt"
+ },
+ {
+  "cand_id": "l4c-b13-dup-火辣辣@ced:huǒ là là:1:#3",
+  "kind": "dedupe_display",
+  "headword": "火辣辣",
+  "keep_sense_id": "火辣辣@ced:huǒ là là:1:#1",
+  "duplicate_sense_ids": [
+   "火辣辣@ced:huǒ là là:1:#3"
+  ],
+  "shared": {
+   "rd": "huǒ là là",
+   "p": "adj",
+   "en": "painful heat"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; cùng mục CC-CEDICT ghi lặp hệt"
+ },
+ {
+  "cand_id": "l4c-b13-dup-赞同@ced:zàn tóng:2:#1",
+  "kind": "dedupe_display",
+  "headword": "赞同",
+  "keep_sense_id": "赞同@ced:zàn tóng:1:#1",
+  "duplicate_sense_ids": [
+   "赞同@ced:zàn tóng:2:#1"
+  ],
+  "shared": {
+   "rd": "zàn tóng",
+   "p": "verb",
+   "en": "to approve of"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; hai mục CC-CEDICT khác nhau"
+ },
+ {
+  "cand_id": "l4c-b13-dup-赞同@ced:zàn tóng:2:#2",
+  "kind": "dedupe_display",
+  "headword": "赞同",
+  "keep_sense_id": "赞同@ced:zàn tóng:1:#2",
+  "duplicate_sense_ids": [
+   "赞同@ced:zàn tóng:2:#2"
+  ],
+  "shared": {
+   "rd": "zàn tóng",
+   "p": "verb",
+   "en": "to endorse"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; hai mục CC-CEDICT khác nhau"
+ },
+ {
+  "cand_id": "l4c-b13-dup-糟蹋@ced:zāo tà:1:#5",
+  "kind": "dedupe_display",
+  "headword": "糟蹋",
+  "keep_sense_id": "糟蹋@ced:zāo tà:1:#2",
+  "duplicate_sense_ids": [
+   "糟蹋@ced:zāo tà:1:#5"
+  ],
+  "shared": {
+   "rd": "zāo tà",
+   "p": "verb",
+   "en": "to defile"
+  },
+  "basis": "cùng cách đọc, từ loại, tiếng Anh, tiếng Việt; cùng mục CC-CEDICT ghi lặp hệt"
+ }
+]

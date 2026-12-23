@@ -1,0 +1,833 @@
+[
+ {
+  "cand_id": "l4c-b13-台-Ti1",
+  "kind": "surname_vi",
+  "headword": "台",
+  "sense_id": "台@ced:Tái:1:#2",
+  "old": {
+   "v": "họ Tai",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Thai",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Tai\" cùng cách đọc Tái",
+   "hv_thieu_chuu": [
+    "thai",
+    "đài",
+    "di"
+   ],
+   "hv_unihan": [
+    "thai"
+   ],
+   "agreed": "thai",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-仰-Yng1",
+  "kind": "surname_vi",
+  "headword": "仰",
+  "sense_id": "仰@ced:Yǎng:1:#1",
+  "old": {
+   "v": "họ Dương",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Ngưỡng",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Yang\" cùng cách đọc Yǎng",
+   "hv_thieu_chuu": [
+    "ngưỡng",
+    "nhạng"
+   ],
+   "hv_unihan": [
+    "ngưỡng"
+   ],
+   "agreed": "ngưỡng",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-印-Yn1",
+  "kind": "surname_vi",
+  "headword": "印",
+  "sense_id": "印@ced:Yìn:1:#1",
+  "old": {
+   "v": "họ Yin",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Ấn",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Yin\" cùng cách đọc Yìn",
+   "hv_thieu_chuu": [
+    "ấn"
+   ],
+   "hv_unihan": [
+    "ấn"
+   ],
+   "agreed": "ấn",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-章-Zhng1",
+  "kind": "surname_vi",
+  "headword": "章",
+  "sense_id": "章@ced:Zhāng:1:#1",
+  "old": {
+   "v": "họ Zhang",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Chương",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Zhang\" cùng cách đọc Zhāng",
+   "hv_thieu_chuu": [
+    "chương"
+   ],
+   "hv_unihan": [
+    "chương"
+   ],
+   "agreed": "chương",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-云-Yn2",
+  "kind": "surname_vi",
+  "headword": "云",
+  "sense_id": "云@ced:Yún:2:#1",
+  "old": {
+   "v": "họ Yun",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Vân",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Yun\" cùng cách đọc Yún",
+   "hv_thieu_chuu": [
+    "vân"
+   ],
+   "hv_unihan": [
+    "vân"
+   ],
+   "agreed": "vân",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-丁-Dng1",
+  "kind": "surname_vi",
+  "headword": "丁",
+  "sense_id": "丁@ced:Dīng:1:#1",
+  "old": {
+   "v": "họ Ding",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Đinh",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Ding\" cùng cách đọc Dīng",
+   "hv_thieu_chuu": [
+    "đinh",
+    "chênh"
+   ],
+   "hv_unihan": [
+    "đinh"
+   ],
+   "agreed": "đinh",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-扁-Pin1",
+  "kind": "surname_vi",
+  "headword": "扁",
+  "sense_id": "扁@ced:Piān:1:#1",
+  "old": {
+   "v": "họ Pian",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Biển",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Pian\" cùng cách đọc Piān",
+   "hv_thieu_chuu": [
+    "biển",
+    "thiên"
+   ],
+   "hv_unihan": [
+    "biển"
+   ],
+   "agreed": "biển",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-山-Shn1",
+  "kind": "surname_vi",
+  "headword": "山",
+  "sense_id": "山@ced:Shān:1:#1",
+  "old": {
+   "v": "họ Thiện",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Sơn",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Shan\" cùng cách đọc Shān",
+   "hv_thieu_chuu": [
+    "san",
+    "sơn"
+   ],
+   "hv_unihan": [
+    "sơn"
+   ],
+   "agreed": "sơn",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-冒-Mo2",
+  "kind": "surname_vi",
+  "headword": "冒",
+  "sense_id": "冒@ced:Mào:2:#1",
+  "old": {
+   "v": "họ Mao",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Mạo",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Mao\" cùng cách đọc Mào",
+   "hv_thieu_chuu": [
+    "mạo",
+    "mặc"
+   ],
+   "hv_unihan": [
+    "mạo"
+   ],
+   "agreed": "mạo",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-平-Png1",
+  "kind": "surname_vi",
+  "headword": "平",
+  "sense_id": "平@ced:Píng:1:#1",
+  "old": {
+   "v": "họ Ping",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Bình",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Ping\" cùng cách đọc Píng",
+   "hv_thieu_chuu": [
+    "bình",
+    "biền"
+   ],
+   "hv_unihan": [
+    "bình"
+   ],
+   "agreed": "bình",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-解-Xi1",
+  "kind": "surname_vi",
+  "headword": "解",
+  "sense_id": "解@ced:Xiè:1:#1",
+  "old": {
+   "v": "họ Tạ",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Giải",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Xie\" cùng cách đọc Xiè",
+   "hv_thieu_chuu": [
+    "giải",
+    "giới",
+    "giái"
+   ],
+   "hv_unihan": [
+    "giải"
+   ],
+   "agreed": "giải",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-黄-Hung1",
+  "kind": "surname_vi",
+  "headword": "黄",
+  "sense_id": "黄@ced:Huáng:1:#1",
+  "old": {
+   "v": "họ Huang or Hwang",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Hoàng",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Huang or Hwang\" cùng cách đọc Huáng",
+   "hv_thieu_chuu": [
+    "hoàng"
+   ],
+   "hv_unihan": [
+    "hoàng"
+   ],
+   "agreed": "hoàng",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-孔-Kng1",
+  "kind": "surname_vi",
+  "headword": "孔",
+  "sense_id": "孔@ced:Kǒng:1:#1",
+  "old": {
+   "v": "họ Kong",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Khổng",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Kong\" cùng cách đọc Kǒng",
+   "hv_thieu_chuu": [
+    "khổng"
+   ],
+   "hv_unihan": [
+    "khổng"
+   ],
+   "agreed": "khổng",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-左-Zu1",
+  "kind": "surname_vi",
+  "headword": "左",
+  "sense_id": "左@ced:Zuǒ:1:#1",
+  "old": {
+   "v": "họ Zuo",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Tả",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Zuo\" cùng cách đọc Zuǒ",
+   "hv_thieu_chuu": [
+    "tả",
+    "tá"
+   ],
+   "hv_unihan": [
+    "tả"
+   ],
+   "agreed": "tả",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-万-Wn2",
+  "kind": "surname_vi",
+  "headword": "万",
+  "sense_id": "万@ced:Wàn:2:#1",
+  "old": {
+   "v": "họ Wan",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Vạn",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Wan\" cùng cách đọc Wàn",
+   "hv_thieu_chuu": [
+    "vạn",
+    "mặc"
+   ],
+   "hv_unihan": [
+    "vạn"
+   ],
+   "agreed": "vạn",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-文-wn1",
+  "kind": "surname_vi",
+  "headword": "文",
+  "sense_id": "文@ced:wén:1:#1",
+  "old": {
+   "v": "họ Wen",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Văn",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Wen\" cùng cách đọc wén",
+   "hv_thieu_chuu": [
+    "văn",
+    "vấn"
+   ],
+   "hv_unihan": [
+    "văn"
+   ],
+   "agreed": "văn",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-乘-Chng1",
+  "kind": "surname_vi",
+  "headword": "乘",
+  "sense_id": "乘@ced:Chéng:1:#1",
+  "old": {
+   "v": "họ Cheng",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Thặng",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Cheng\" cùng cách đọc Chéng",
+   "hv_thieu_chuu": [
+    "thừa",
+    "thặng"
+   ],
+   "hv_unihan": [
+    "thặng"
+   ],
+   "agreed": "thặng",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-三-Sn1",
+  "kind": "surname_vi",
+  "headword": "三",
+  "sense_id": "三@ced:Sān:1:#1",
+  "old": {
+   "v": "họ San",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Tam",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname San\" cùng cách đọc Sān",
+   "hv_thieu_chuu": [
+    "tam",
+    "tám"
+   ],
+   "hv_unihan": [
+    "tam"
+   ],
+   "agreed": "tam",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-方-Fng1",
+  "kind": "surname_vi",
+  "headword": "方",
+  "sense_id": "方@ced:Fāng:1:#1",
+  "old": {
+   "v": "họ Fang",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Phương",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Fang\" cùng cách đọc Fāng",
+   "hv_thieu_chuu": [
+    "phương"
+   ],
+   "hv_unihan": [
+    "phương"
+   ],
+   "agreed": "phương",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-蒙-Mng4",
+  "kind": "surname_vi",
+  "headword": "蒙",
+  "sense_id": "蒙@ced:Méng:4:#1",
+  "old": {
+   "v": "họ Meng",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Mông",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Meng\" cùng cách đọc Méng",
+   "hv_thieu_chuu": [
+    "mông"
+   ],
+   "hv_unihan": [
+    "mông"
+   ],
+   "agreed": "mông",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-秋-Qi1",
+  "kind": "surname_vi",
+  "headword": "秋",
+  "sense_id": "秋@ced:Qiū:1:#1",
+  "old": {
+   "v": "họ Qiu",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Thu",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Qiu\" cùng cách đọc Qiū",
+   "hv_thieu_chuu": [
+    "thu"
+   ],
+   "hv_unihan": [
+    "thu"
+   ],
+   "agreed": "thu",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-盛-Shng1",
+  "kind": "surname_vi",
+  "headword": "盛",
+  "sense_id": "盛@ced:Shèng:1:#1",
+  "old": {
+   "v": "họ Sheng",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Thịnh",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Sheng\" cùng cách đọc Shèng",
+   "hv_thieu_chuu": [
+    "thịnh",
+    "thình"
+   ],
+   "hv_unihan": [
+    "thịnh"
+   ],
+   "agreed": "thịnh",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-和-H2",
+  "kind": "surname_vi",
+  "headword": "和",
+  "sense_id": "和@ced:Hé:2:#1",
+  "old": {
+   "v": "họ He",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Hòa",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname He\" cùng cách đọc Hé",
+   "hv_thieu_chuu": [
+    "hòa",
+    "họa"
+   ],
+   "hv_unihan": [
+    "hoà"
+   ],
+   "agreed": "hòa",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-冬-Dng2",
+  "kind": "surname_vi",
+  "headword": "冬",
+  "sense_id": "冬@ced:Dōng:2:#1",
+  "old": {
+   "v": "họ Dong",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Đông",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Dong\" cùng cách đọc Dōng",
+   "hv_thieu_chuu": [
+    "đông"
+   ],
+   "hv_unihan": [
+    "đông"
+   ],
+   "agreed": "đông",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-能-Nng1",
+  "kind": "surname_vi",
+  "headword": "能",
+  "sense_id": "能@ced:Néng:1:#1",
+  "old": {
+   "v": "họ Neng",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Năng",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Neng\" cùng cách đọc Néng",
+   "hv_thieu_chuu": [
+    "năng",
+    "nai",
+    "nại"
+   ],
+   "hv_unihan": [
+    "năng"
+   ],
+   "agreed": "năng",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-白-Bi1",
+  "kind": "surname_vi",
+  "headword": "白",
+  "sense_id": "白@ced:Bái:1:#1",
+  "old": {
+   "v": "họ Bai",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Bạch",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Bai\" cùng cách đọc Bái",
+   "hv_thieu_chuu": [
+    "bạch"
+   ],
+   "hv_unihan": [
+    "bạch"
+   ],
+   "agreed": "bạch",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-祝-Zh1",
+  "kind": "surname_vi",
+  "headword": "祝",
+  "sense_id": "祝@ced:Zhù:1:#1",
+  "old": {
+   "v": "họ Zhu",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Chúc",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Zhu\" cùng cách đọc Zhù",
+   "hv_thieu_chuu": [
+    "chúc",
+    "chú"
+   ],
+   "hv_unihan": [
+    "chúc"
+   ],
+   "agreed": "chúc",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-中-Zhng1",
+  "kind": "surname_vi",
+  "headword": "中",
+  "sense_id": "中@ced:Zhōng:1:#3",
+  "old": {
+   "v": "họ Zhong",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Trung",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Zhong\" cùng cách đọc Zhōng",
+   "hv_thieu_chuu": [
+    "trung",
+    "trúng"
+   ],
+   "hv_unihan": [
+    "trung"
+   ],
+   "agreed": "trung",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-于-Y1",
+  "kind": "surname_vi",
+  "headword": "于",
+  "sense_id": "于@ced:Yú:1:#1",
+  "old": {
+   "v": "họ Yu",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Vu",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Yu\" cùng cách đọc Yú",
+   "hv_thieu_chuu": [
+    "vu",
+    "hu"
+   ],
+   "hv_unihan": [
+    "vu"
+   ],
+   "agreed": "vu",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-累-Li3",
+  "kind": "surname_vi",
+  "headword": "累",
+  "sense_id": "累@ced:Léi:3:#1",
+  "old": {
+   "v": "họ Lei",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Lụy",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Lei\" cùng cách đọc Léi",
+   "hv_thieu_chuu": [
+    "luy",
+    "lũy",
+    "lụy"
+   ],
+   "hv_unihan": [
+    "luỵ"
+   ],
+   "agreed": "lụy",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-江-Jing1",
+  "kind": "surname_vi",
+  "headword": "江",
+  "sense_id": "江@ced:Jiāng:1:#1",
+  "old": {
+   "v": "họ Tưởng",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Giang",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Jiang\" cùng cách đọc Jiāng",
+   "hv_thieu_chuu": [
+    "giang"
+   ],
+   "hv_unihan": [
+    "giang"
+   ],
+   "agreed": "giang",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-土-T1",
+  "kind": "surname_vi",
+  "headword": "土",
+  "sense_id": "土@ced:Tǔ:1:#2",
+  "old": {
+   "v": "họ Đồ",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Thổ",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Tu\" cùng cách đọc Tǔ",
+   "hv_thieu_chuu": [
+    "thổ",
+    "độ",
+    "đỗ"
+   ],
+   "hv_unihan": [
+    "thổ"
+   ],
+   "agreed": "thổ",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-福-F1",
+  "kind": "surname_vi",
+  "headword": "福",
+  "sense_id": "福@ced:Fú:1:#1",
+  "old": {
+   "v": "họ Fu",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Phúc",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Fu\" cùng cách đọc Fú",
+   "hv_thieu_chuu": [
+    "phúc"
+   ],
+   "hv_unihan": [
+    "phúc"
+   ],
+   "agreed": "phúc",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-原-Yun1",
+  "kind": "surname_vi",
+  "headword": "原",
+  "sense_id": "原@ced:Yuán:1:#1",
+  "old": {
+   "v": "họ Yuan",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Nguyên",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Yuan\" cùng cách đọc Yuán",
+   "hv_thieu_chuu": [
+    "nguyên"
+   ],
+   "hv_unihan": [
+    "nguyên"
+   ],
+   "agreed": "nguyên",
+   "old_not_hv": true
+  }
+ },
+ {
+  "cand_id": "l4c-b13-港-gng1",
+  "kind": "surname_vi",
+  "headword": "港",
+  "sense_id": "港@ced:gǎng:1:#2",
+  "old": {
+   "v": "họ Cương",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Cảng",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Gang\" cùng cách đọc gǎng",
+   "hv_thieu_chuu": [
+    "cảng"
+   ],
+   "hv_unihan": [
+    "cảng"
+   ],
+   "agreed": "cảng",
+   "old_not_hv": true
+  }
+ }
+]

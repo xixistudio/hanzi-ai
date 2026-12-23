@@ -1,0 +1,629 @@
+[
+ {
+  "cand_id": "l4c-b14-hv-张-Zhng1",
+  "kind": "surname_vi",
+  "headword": "张",
+  "sense_id": "张@ced:Zhāng:1:#1",
+  "old": {
+   "v": "họ Zhang",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Trương",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Zhang\" cách đọc Zhāng",
+   "hv_by_pinyin": [
+    "trương"
+   ],
+   "hv_thieu_chuu": [
+    "trương",
+    "trướng"
+   ],
+   "agreed": "trương"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-齐-Q1",
+  "kind": "surname_vi",
+  "headword": "齐",
+  "sense_id": "齐@ced:Qí:1:#2",
+  "old": {
+   "v": "họ Kỳ",
+   "s": "gl",
+   "ck": 1
+  },
+  "new": "họ Tề",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Qi\" cách đọc Qí",
+   "hv_by_pinyin": [
+    "tề"
+   ],
+   "hv_thieu_chuu": [
+    "tề",
+    "tư",
+    "trai"
+   ],
+   "agreed": "tề"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-钱-Qin1",
+  "kind": "surname_vi",
+  "headword": "钱",
+  "sense_id": "钱@ced:Qián:1:#1",
+  "old": {
+   "v": "họ Qian",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Tiền",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Qian\" cách đọc Qián",
+   "hv_by_pinyin": [
+    "tiền"
+   ],
+   "hv_thieu_chuu": [
+    "tiễn",
+    "tiền"
+   ],
+   "agreed": "tiền"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-滑-Hu1",
+  "kind": "surname_vi",
+  "headword": "滑",
+  "sense_id": "滑@ced:Huá:1:#1",
+  "old": {
+   "v": "họ Hua",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Hoạt",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Hua\" cách đọc Huá",
+   "hv_by_pinyin": [
+    "hoạt"
+   ],
+   "hv_thieu_chuu": [
+    "hoạt",
+    "cốt"
+   ],
+   "hv_unihan": [
+    "gột"
+   ],
+   "agreed": "hoạt"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-红-Hng1",
+  "kind": "surname_vi",
+  "headword": "红",
+  "sense_id": "红@ced:Hóng:1:#1",
+  "old": {
+   "v": "họ Hong",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Hồng",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Hong\" cách đọc Hóng",
+   "hv_by_pinyin": [
+    "hồng"
+   ],
+   "hv_thieu_chuu": [
+    "hồng"
+   ],
+   "agreed": "hồng"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-角-Ju1",
+  "kind": "surname_vi",
+  "headword": "角",
+  "sense_id": "角@ced:Jué:1:#1",
+  "old": {
+   "v": "họ Jue",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Giác",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Jue\" cách đọc Jué",
+   "hv_by_pinyin": [
+    "giác"
+   ],
+   "hv_thieu_chuu": [
+    "giác",
+    "giốc"
+   ],
+   "hv_unihan": [
+    "góc"
+   ],
+   "agreed": "giác"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-那-Nu2",
+  "kind": "surname_vi",
+  "headword": "那",
+  "sense_id": "那@ced:Nuó:2:#1",
+  "old": {
+   "v": "họ Nuo",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Na",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Nuo\" cách đọc Nuó",
+   "hv_by_pinyin": [
+    "na"
+   ],
+   "hv_thieu_chuu": [
+    "na",
+    "nả"
+   ],
+   "hv_unihan": [
+    "na"
+   ],
+   "agreed": "na"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-关-Gun1",
+  "kind": "surname_vi",
+  "headword": "关",
+  "sense_id": "关@ced:Guān:1:#1",
+  "old": {
+   "v": "họ Guan",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Quan",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Guan\" cách đọc Guān",
+   "hv_by_pinyin": [
+    "quan"
+   ],
+   "hv_thieu_chuu": [
+    "quan",
+    "loan"
+   ],
+   "agreed": "quan"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-汤-Tng1",
+  "kind": "surname_vi",
+  "headword": "汤",
+  "sense_id": "汤@ced:Tāng:1:#1",
+  "old": {
+   "v": "họ Tang",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Thang",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Tang\" cách đọc Tāng",
+   "hv_by_pinyin": [
+    "thang"
+   ],
+   "hv_thieu_chuu": [
+    "thang",
+    "sương",
+    "thãng"
+   ],
+   "agreed": "thang"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-薄-B1",
+  "kind": "surname_vi",
+  "headword": "薄",
+  "sense_id": "薄@ced:Bó:1:#1",
+  "old": {
+   "v": "họ Bo",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Bạc",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Bo\" cách đọc Bó",
+   "hv_by_pinyin": [
+    "bạc"
+   ],
+   "hv_thieu_chuu": [
+    "bạc",
+    "bác"
+   ],
+   "agreed": "bạc"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-春-Chn2",
+  "kind": "surname_vi",
+  "headword": "春",
+  "sense_id": "春@ced:Chūn:2:#1",
+  "old": {
+   "v": "họ Chun",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Xuân",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Chun\" cách đọc Chūn",
+   "hv_by_pinyin": [
+    "xuân"
+   ],
+   "hv_thieu_chuu": [
+    "xuân"
+   ],
+   "agreed": "xuân"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-严-Yn1",
+  "kind": "surname_vi",
+  "headword": "严",
+  "sense_id": "严@ced:Yán:1:#1",
+  "old": {
+   "v": "họ Nhan",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Nghiêm",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Yan\" cách đọc Yán",
+   "hv_by_pinyin": [
+    "nghiêm"
+   ],
+   "hv_thieu_chuu": [
+    "nghiêm"
+   ],
+   "agreed": "nghiêm"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-时-Sh2",
+  "kind": "surname_vi",
+  "headword": "时",
+  "sense_id": "时@ced:Shí:2:#1",
+  "old": {
+   "v": "họ Thạch",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Thời",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Shi\" cách đọc Shí",
+   "hv_by_pinyin": [
+    "thời"
+   ],
+   "hv_thieu_chuu": [
+    "thì",
+    "thời"
+   ],
+   "agreed": "thời"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-焦-jio1",
+  "kind": "surname_vi",
+  "headword": "焦",
+  "sense_id": "焦@ced:jiāo:1:#1",
+  "old": {
+   "v": "họ Jiao",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Tiêu",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Jiao\" cách đọc jiāo",
+   "hv_by_pinyin": [
+    "tiêu"
+   ],
+   "hv_thieu_chuu": [
+    "tiêu",
+    "tiều"
+   ],
+   "agreed": "tiêu"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-颇-P1",
+  "kind": "surname_vi",
+  "headword": "颇",
+  "sense_id": "颇@ced:Pō:1:#1",
+  "old": {
+   "v": "họ Po",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Pha",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Po\" cách đọc Pō",
+   "hv_by_pinyin": [
+    "pha"
+   ],
+   "hv_thieu_chuu": [
+    "pha",
+    "phả"
+   ],
+   "agreed": "pha"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-许-x1",
+  "kind": "surname_vi",
+  "headword": "许",
+  "sense_id": "许@ced:xǔ:1:#1",
+  "old": {
+   "v": "họ Từ",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Hứa",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Xu\" cách đọc xǔ",
+   "hv_by_pinyin": [
+    "hứa"
+   ],
+   "hv_thieu_chuu": [
+    "hứa",
+    "hử",
+    "hổ"
+   ],
+   "agreed": "hứa"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-枪-Qing1",
+  "kind": "surname_vi",
+  "headword": "枪",
+  "sense_id": "枪@ced:Qiāng:1:#1",
+  "old": {
+   "v": "họ Qiang",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Thương",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Qiang\" cách đọc Qiāng",
+   "hv_by_pinyin": [
+    "thương"
+   ],
+   "hv_thieu_chuu": [
+    "thương",
+    "sanh"
+   ],
+   "agreed": "thương"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-番-Pn1",
+  "kind": "surname_vi",
+  "headword": "番",
+  "sense_id": "番@ced:Pān:1:#1",
+  "old": {
+   "v": "họ Pan",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Phan",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Pan\" cách đọc Pān",
+   "hv_by_pinyin": [
+    "phan"
+   ],
+   "hv_thieu_chuu": [
+    "phiên",
+    "phan",
+    "ba",
+    "bà"
+   ],
+   "hv_unihan": [
+    "phan",
+    "phen",
+    "phiên",
+    "phiện"
+   ],
+   "agreed": "phan"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-闻-Wn1",
+  "kind": "surname_vi",
+  "headword": "闻",
+  "sense_id": "闻@ced:Wén:1:#1",
+  "old": {
+   "v": "họ Wen",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Văn",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Wen\" cách đọc Wén",
+   "hv_by_pinyin": [
+    "văn"
+   ],
+   "hv_thieu_chuu": [
+    "văn",
+    "vấn",
+    "vặn"
+   ],
+   "agreed": "văn"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-马-M1",
+  "kind": "surname_vi",
+  "headword": "马",
+  "sense_id": "马@ced:Mǎ:1:#1",
+  "old": {
+   "v": "họ Ma",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Mã",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Ma\" cách đọc Mǎ",
+   "hv_by_pinyin": [
+    "mã"
+   ],
+   "hv_thieu_chuu": [
+    "mã"
+   ],
+   "agreed": "mã"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-姜-jing1",
+  "kind": "surname_vi",
+  "headword": "姜",
+  "sense_id": "姜@ced:jiāng:1:#1",
+  "old": {
+   "v": "họ Tưởng",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Khương",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Jiang\" cách đọc jiāng",
+   "hv_by_pinyin": [
+    "khương"
+   ],
+   "hv_thieu_chuu": [
+    "khương"
+   ],
+   "agreed": "khương"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-耍-Shu1",
+  "kind": "surname_vi",
+  "headword": "耍",
+  "sense_id": "耍@ced:Shuǎ:1:#1",
+  "old": {
+   "v": "họ Shua",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Soạ",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Shua\" cách đọc Shuǎ",
+   "hv_by_pinyin": [
+    "soạ"
+   ],
+   "hv_thieu_chuu": [
+    "sái",
+    "sọa"
+   ],
+   "agreed": "soạ"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-祭-zhi1",
+  "kind": "surname_vi",
+  "headword": "祭",
+  "sense_id": "祭@ced:zhài:1:#1",
+  "old": {
+   "v": "họ Trạch",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Sái",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Zhai\" cách đọc zhài",
+   "hv_by_pinyin": [
+    "sái"
+   ],
+   "hv_thieu_chuu": [
+    "tế",
+    "sái"
+   ],
+   "hv_unihan": [
+    "tế"
+   ],
+   "agreed": "sái"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-百-Bi1",
+  "kind": "surname_vi",
+  "headword": "百",
+  "sense_id": "百@ced:Bǎi:1:#1",
+  "old": {
+   "v": "họ Bai",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Bách",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Bai\" cách đọc Bǎi",
+   "hv_by_pinyin": [
+    "bách"
+   ],
+   "hv_thieu_chuu": [
+    "bách",
+    "bá",
+    "mạch"
+   ],
+   "hv_unihan": [
+    "bá",
+    "bách",
+    "trăm"
+   ],
+   "agreed": "bách"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-夏-Xi1",
+  "kind": "surname_vi",
+  "headword": "夏",
+  "sense_id": "夏@ced:Xià:1:#3",
+  "old": {
+   "v": "họ Xia",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Hạ",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Xia\" cách đọc Xià",
+   "hv_by_pinyin": [
+    "hạ"
+   ],
+   "hv_thieu_chuu": [
+    "hạ",
+    "giạ",
+    "giá"
+   ],
+   "agreed": "hạ"
+  }
+ },
+ {
+  "cand_id": "l4c-b14-hv-束-Sh1",
+  "kind": "surname_vi",
+  "headword": "束",
+  "sense_id": "束@ced:Shù:1:#1",
+  "old": {
+   "v": "họ Shu",
+   "s": "gl",
+   "ck": 0
+  },
+  "new": "họ Thúc",
+  "evidence": {
+   "surname_basis": "CC-CEDICT \"surname Shu\" cách đọc Shù",
+   "hv_by_pinyin": [
+    "thúc"
+   ],
+   "hv_thieu_chuu": [
+    "thúc",
+    "thú"
+   ],
+   "hv_unihan": [
+    "thút"
+   ],
+   "agreed": "thúc"
+  }
+ }
+]
