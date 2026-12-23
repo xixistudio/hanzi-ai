@@ -4555,6 +4555,11 @@ body>.topbar::after{order:5!important;min-height:170px}}
       <summary>💾 Sao lưu dữ liệu</summary>
       <p class="fine">Dữ liệu học lưu ngay trong trình duyệt. Đổi máy hoặc xóa dữ liệu duyệt web sẽ mất, nên hãy xuất file định kỳ.</p>
       <div class="bkb"><button class="btn" id="exp">Xuất file sao lưu</button><label class="btn ghost" for="imp">Nhập file sao lưu</label><input id="imp" type="file" accept=".json" hidden></div>
+      <details class="bkw" id="cnv"><summary>Kho từ vựng mới (Canonical)</summary>
+        <p class="fine">Tạo ngay trên máy bạn từ dữ liệu hiện có; không gửi đi đâu và không sửa hay xóa dữ liệu cũ. Từ nào chưa đủ căn cứ (nhiều cách đọc chưa rõ liên kết, dữ liệu do AI tạo, từ bạn vừa sửa) vẫn hiển thị theo kho cũ.</p>
+        <div class="bkb"><button class="btn" id="cnvChk" type="button">Kiểm tra dữ liệu của tôi</button><button class="btn" id="cnvOn" type="button" hidden>Bật kho mới</button><button class="btn ghost" id="cnvOff" type="button" hidden>Tắt kho mới</button></div>
+        <p class="fine" id="cnvSt" role="status"></p>
+      </details>
       <details class="bkw"><summary>Xóa toàn bộ</summary><button class="btn bad" id="wipe">Xóa tất cả từ vựng</button></details>
     </details>
     <div class="sbc deco" aria-hidden="true"><img src="hz-pagoda.jpg" alt="" width="200" height="125" loading="lazy"></div>
@@ -4990,7 +4995,7 @@ body>.topbar::after{order:5!important;min-height:170px}}
  <div id="spkview" hidden></div>
 </section>
 </main>
-<p class="fine" id="licfoot" style="text-align:center;margin:18px 12px 24px">Nguồn dữ liệu, giấy phép và ghi công: <a href="NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a> · Dữ liệu CC-CEDICT, UD Chinese-GSDSimp, FLORES-200: CC BY-SA 4.0 · Luyện nghe (EverFlow): CC BY-NC-SA 4.0, chỉ phi thương mại.</p>
+<p class="fine" id="licfoot" style="text-align:center;margin:18px 12px 24px">Nguồn dữ liệu, giấy phép và ghi công: Dữ liệu CC-CEDICT, UD Chinese-GSDSimp, FLORES-200: CC BY-SA 4.0 · Luyện nghe (EverFlow): CC BY-NC-SA 4.0, chỉ phi thương mại.</p>
 </div>
 </div>
 <div id="modal" class="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-label="Chi tiết từ"><div class="bar" style="margin:0 0 6px;justify-content:flex-end"><button class="btn ghost" id="mclose" type="button" aria-label="Đóng" title="Đóng">✕</button></div><div id="mbody"></div></div></div>
@@ -5010,15 +5015,95 @@ body>.topbar::after{order:5!important;min-height:170px}}
 <script src="hsk-grammar-auth.js"></script>
 <script src="grammar-compare.js"></script>
 <script src="grammar-own.js?v=20261210"></script>
+<script src="hz-canon.js"></script>
+<script src="hz-canon-idb.js"></script>
+<script>
+/* B8: nếu đã có kho Canonical chính thức ('live') trên máy này thì gắn CHỈ ĐỌC để hiển thị; không tạo, không ghi, không migration */
+(async()=>{try{if(!window.indexedDB||!indexedDB.databases||!window.HZCanonIDB||!window.HZCanon)return;const L=await indexedDB.databases();if(!L.some(d=>d.name===HZCanonIDB.dbName('live')))return;const h=await HZCanonIDB.open('live');if(!h.ok)return;const r=await HZCanonIDB.load(h);HZCanonIDB.close(h);if(r&&r.ok&&!r.empty&&r.store){HZCanon.setFreshness(h=>HZCanon.fpOf(h,{words:(CW&&CW.words)||{},ov:(CW&&CW.ov)||{}},(S&&S.words)||[]));HZCanon.attach(r.store)}}catch(e){}})();
+
+/* L4: quy trình chuyển kho ngay trong app. Không ghi kho cũ; 'Bật' chỉ lưu bản Canonical vào IndexedDB hzcanon-live; lỗi ở bất kỳ bước nào → giữ kho cũ. */
+(()=>{const $=s=>document.querySelector(s),say=t=>{const e=$('#cnvSt');if(e)e.innerHTML=t},H=()=>window.HZCanon,I=()=>window.HZCanonIDB;
+ const snap=()=>{const o={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/^hanzi/.test(k)&&k!==H().STORE_KEY)o[k]=localStorage.getItem(k)}return o};
+ const live=async()=>{try{return (await indexedDB.databases()).some(d=>d.name===I().dbName('live'))}catch(e){return false}};
+ const fresh=()=>H().setFreshness(h=>H().fpOf(h,{words:(CW&&CW.words)||{},ov:(CW&&CW.ov)||{}},(S&&S.words)||[]));
+ const repaint=()=>{try{if(window.vrefresh&&!$('#vres').hidden)vrefresh()}catch(e){}};
+ const sum=c=>'<b>'+c.complete+'</b> từ đủ điều kiện hiển thị từ kho mới · <b>'+c.left+'</b> từ còn ở kho cũ · <b>'+c.review+'</b> mục cần xem xét (chưa tự duyệt) · '+c.pending+' mục chờ.';
+ async function refresh(txt){if(!$('#cnvOff'))return;const on=await live();$('#cnvOff').hidden=!on;$('#cnvOn').textContent=on?'Cập nhật kho mới':'Bật kho mới';if(txt)say(on?'Kho mới: <b>ĐANG BẬT</b>. Từ đã hoàn tất và chưa bị sửa sau đó hiển thị từ kho mới; mọi từ khác theo kho cũ.':'Kho mới: chưa bật — app đang dùng hoàn toàn kho cũ.')}
+ const act={kind:'human',by:'Người dùng (xác nhận trong app)'};
+ const idle=()=>new Promise(r=>setTimeout(r,30));
+ document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('#cnvChk,#cnvOn,#cnvOff');if(!b||!H()||!I())return;const st=$('#cnvSt');
+  if(b.id==='cnvChk'){st.dataset.busy=1;say('Đang kiểm tra dữ liệu…');await idle();try{const r=H().prepare(snap(),act);$('#cnvOn').hidden=!(r.cov.complete>0&&!r.invalid);say('<b>Kết quả xem trước</b> (chưa thay đổi gì): '+sum(r.cov)+(r.invalid?' <b>Dữ liệu dựng ra chưa hợp lệ ('+r.invalid+' lỗi) — không thể bật.</b>':''))}catch(x){$('#cnvOn').hidden=true;say('Không kiểm tra được ('+String(x&&x.message||x)+'). App vẫn dùng kho cũ.')}delete st.dataset.busy;refresh()}
+  if(b.id==='cnvOn'){st.dataset.busy=1;say('Đang dựng kho mới…');await idle();let created=false;try{const r=H().prepare(snap(),act);if(r.invalid||!r.cov.complete)throw new Error('dữ liệu chưa đủ điều kiện hoặc chưa hợp lệ');
+    if(!confirm('Bật kho mới?\n- '+r.cov.complete+' từ hiển thị từ kho mới; '+r.cov.left+' từ vẫn theo kho cũ; '+r.cov.review+' mục chờ xem xét.\n- Dữ liệu cũ không bị sửa hay xóa; có thể tắt bất cứ lúc nào.')){delete st.dataset.busy;refresh();return}
+    const was=await live(),h=await I().open('live');if(!h.ok)throw new Error('không mở được IndexedDB');created=!was;const sv=await I().save(h,r.store);I().close(h);if(!sv.ok)throw new Error('không lưu được ('+sv.code+')');
+    fresh();H().attach(r.store);say('Đã bật kho mới. '+sum(r.cov));repaint()}catch(x){try{if(created)await I().destroy('live')}catch(y){}say('Chưa bật được kho mới ('+String(x&&x.message||x)+'). App tiếp tục dùng kho cũ, dữ liệu không bị ảnh hưởng.')}delete st.dataset.busy;refresh()}
+  if(b.id==='cnvOff'){if(!confirm('Tắt kho mới? App quay về hiển thị hoàn toàn theo kho cũ (dữ liệu cũ chưa hề bị đổi).'))return;try{await I().destroy('live');H().detach();say('Đã tắt kho mới. App dùng kho cũ.');repaint()}catch(x){say('Không tắt được: '+String(x&&x.message||x))}refresh()}});
+ window.addEventListener('load',()=>setTimeout(()=>refresh(1),800))})();
+</script>
 <script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5.0/dist/hanzi-writer.min.js"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* B5 / ISS-08, ISS-18: ghi có kiểm (compare-and-set). CAS[khóa] = nội dung đã đọc/ghi lần cuối của tab này (revision theo nội dung).
+   Nếu khóa đã bị tab khác đổi, hợp nhất phần thiếu vào bản trong bộ nhớ (không ghi đè, không xóa), rồi mới ghi. Lỗi ghi: setItem không đổi giá trị cũ. */
+const CAS={},CONFL={n:0,keep:[]};let CAS_WARN=false;
+const CASP={};let LIN=0;const linId=()=>Date.now().toString(36)+'.'+(++LIN)+'.'+Math.random().toString(36).slice(2,8);
+/* dòng dõi phiên bản: mỗi lần ghi gắn _v (mã phiên bản) và _p (phiên bản cha). Chọn bản gốc chung để hợp nhất 3 bên:
+   - tab kia dựa trên bản vừa ghi của mình (op===_v của mình) → gốc = bản mình đã ghi (CAS)
+   - hai bản cùng cha (anh em, ghi gần như đồng thời) → gốc = bản trước khi mình ghi (CASP)
+   - không rõ dòng dõi → không có gốc (chỉ cộng thêm, không áp dụng xóa; thà giữ dư còn hơn mất) */
+function pickBase(mine,theirs,key){const parse=r=>{try{return r?JSON.parse(r):null}catch(e){return null}};
+ if(!isObj(mine)||mine._v===undefined)return parse(CAS[key]);
+ if(isObj(theirs)&&theirs._p!==undefined&&theirs._p===mine._v)return parse(CAS[key]);
+ if(isObj(theirs)&&theirs._p!==undefined&&theirs._p===mine._p)return parse(CASP[key]);
+ return null}
+function casWrite(key,obj,mergeFn){let cur=null;try{cur=localStorage.getItem(key)}catch(e){}
+ if(cur!==null&&cur!==CAS[key]){let theirs=null;try{theirs=JSON.parse(cur)}catch(e){}const base=pickBase(obj,theirs,key);
+  CONFL.n=0;CONFL.keep=[];try{mergeFn(theirs,base)}catch(e){}
+  if(isObj(theirs)&&isObj(obj)&&theirs._v!==undefined)obj._v=theirs._v;
+  cfAttach(obj)}
+ if(isObj(obj)){obj._p=obj._v===undefined?null:obj._v;obj._v=linId()}
+ let raw;try{raw=JSON.stringify(obj)}catch(e){return false}
+ if(raw.length>4000000&&!CAS_WARN){CAS_WARN=true;try{toast('Bộ nhớ trình duyệt sắp đầy. Hãy tạo file sao lưu và dọn bớt dữ liệu.')}catch(e){}}
+ try{localStorage.setItem(key,raw)}catch(e){if(isObj(obj)){obj._v=obj._p;}return false}
+ CASP[key]=CAS[key];CAS[key]=raw;return true}
+const isObj=x=>x&&typeof x==='object'&&!Array.isArray(x);
+/* hợp nhất 3 bên: mục có ở tab kia (src) mà bản này không có: nếu bản gốc lúc đọc (base) có mục đó thì đây là mục bản này đã XÓA nên không đưa lại; nếu base không có thì là mục mới của tab kia nên thêm. */
+function deepAdd(loc,src,base,path){path=path||'';if(!isObj(loc)||!isObj(src))return;const J=JSON.stringify;for(const k of Object.keys(src)){if(k==='_v'||k==='_p'||(path===''&&k==='conflicts'))continue;if(!(k in loc)){if(isObj(base)&&k in base){if(J(src[k])!==J(base[k])){loc[k]=src[k];CONFL.n++}/* bản này xóa, tab kia sửa: giữ bản đã sửa */continue}loc[k]=src[k]}else if(isObj(loc[k])&&isObj(src[k]))deepAdd(loc[k],src[k],isObj(base)?base[k]:null,path+'/'+k);else if(isObj(base)&&k in base&&J(src[k])!==J(base[k])){if(J(loc[k])===J(base[k]))loc[k]=src[k];else if(J(loc[k])!==J(src[k])){CONFL.keep.push({path:path+'/'+k,theirs:src[k]});CONFL.n++}/* cả hai cùng sửa khác nhau: giữ bản này, lưu bản kia vào conflicts */}else if(!(isObj(base)&&k in base)&&J(loc[k])!==J(src[k])){CONFL.keep.push({path:path+'/'+k,theirs:src[k]});CONFL.n++}/* tab kia đã sửa, bản này chưa sửa: nhận bản sửa */}
+ if(isObj(base))for(const k of Object.keys(base)){if(!(k in src)&&k in loc){if(J(loc[k])===J(base[k]))delete loc[k];else CONFL.n++}}/* tab kia đã xóa mục này và bản này chưa sửa nó: áp dụng xóa; nếu bản này đã sửa thì giữ bản sửa */}
+function mergeS(o,base){if(!o||!Array.isArray(o.words))return;const ids=new Set(S.words.map(w=>w&&w.id)),was=new Set(((base&&base.words)||[]).map(w=>w&&w.id));for(const w of o.words)if(w&&!ids.has(w.id)){if(!was.has(w.id)){S.words.push(w);ids.add(w.id)}else{const bw=base.words.find(x=>x&&x.id===w.id);if(JSON.stringify(bw)!==JSON.stringify(w)){S.words.push(w);ids.add(w.id);CONFL.n++}}}
+/* không có bản gốc chung: mục trùng id mà khác nội dung → giữ bản này, lưu bản kia vào conflicts */
+ {const tm0=new Map(o.words.map(w=>[w&&w.id,w])),bm0=new Set(((base&&base.words)||[]).map(w=>w&&w.id));S.words.forEach(w=>{const t=w&&tm0.get(w.id);if(t&&!bm0.has(w.id)&&JSON.stringify(t)!==JSON.stringify(w)){CONFL.keep.push({path:'words/'+w.id,theirs:t});CONFL.n++}})}
+ if(base&&Array.isArray(base.words)){const tm=new Map(o.words.map(w=>[w&&w.id,w])),bm=new Map(base.words.map(w=>[w&&w.id,JSON.stringify(w)]));S.words.forEach(w=>{if(w&&bm.has(w.id)&&!tm.has(w.id)&&JSON.stringify(w)!==bm.get(w.id))CONFL.n++});S.words=S.words.filter(w=>!(w&&bm.has(w.id)&&!tm.has(w.id)&&JSON.stringify(w)===bm.get(w.id))).map(w=>{const t=w&&tm.get(w.id);if(t&&bm.has(w.id)&&JSON.stringify(t)!==bm.get(w.id)){if(JSON.stringify(w)===bm.get(w.id))return t;if(JSON.stringify(w)!==JSON.stringify(t)){CONFL.keep.push({path:'words/'+w.id,theirs:t});CONFL.n++}}return w})}{const sub=x=>{const r={};if(x&&typeof x==='object')for(const k of Object.keys(x))if(k!=='words'&&k!=='conflicts')r[k]=x[k];return r},L=sub(S);deepAdd(L,sub(o),base?sub(base):null);for(const k of Object.keys(L))S[k]=L[k];for(const k of Object.keys(S))if(k!=='words'&&k!=='conflicts'&&!(k in L))delete S[k]}}
+/* ===== Xung đột chỉnh sửa giữa các tab (conflicts[]): hiển thị, người dùng chọn bản; không bản nào bị bỏ âm thầm ===== */
+const cfEsc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function cfItems(){const a=[];try{(S.conflicts||[]).forEach((c,i)=>a.push({src:'S',i,c}));(CW.conflicts||[]).forEach((c,i)=>a.push({src:'CW',i,c}))}catch(e){}return a}
+function cfPathGet(root,path){let o=root;const ks=String(path).split('/').filter(Boolean);for(const k of ks){if(!o||typeof o!=='object')return undefined;o=o[k]}return o}
+function cfCurrent(x){const p=x.c.path;if(x.src==='S'){const m=/^words\/(.+)$/.exec(p);return m?(S.words||[]).find(w=>w&&w.id===m[1]):undefined}return cfPathGet(CW,p)}
+function cfShow(v){if(v===undefined)return '(không còn)';if(v&&typeof v==='object'){const t=['h','p','m'].filter(k=>v[k]!==undefined).map(k=>k+': '+v[k]).join(' · ');return t||JSON.stringify(v)}return String(v)}
+function cfResolve(src,i,useTheirs){const arr=(src==='S'?S:CW).conflicts;if(!Array.isArray(arr)||!arr[i])return;const c=arr[i];
+ if(useTheirs){if(src==='S'){const m=/^words\/(.+)$/.exec(c.path);if(m){const j=S.words.findIndex(w=>w&&w.id===m[1]);if(j>=0)S.words[j]=c.theirs;else S.words.push(c.theirs)}}else{const ks=c.path.split('/').filter(Boolean),last=ks.pop();let o=CW;for(const k of ks){if(!o[k]||typeof o[k]!=='object')o[k]={};o=o[k]}o[last]=c.theirs}}
+ arr.splice(i,1);if(!arr.length)delete (src==='S'?S:CW).conflicts;
+ if(src==='S')save();else cwSave();cfRender();try{if(typeof vlist==='function')vlist()}catch(e){}}
+function cfRender(){let box=document.getElementById('cfBox');if(!box){if(!document.body)return;box=document.createElement('div');box.id='cfBox';box.setAttribute('role','alertdialog');box.setAttribute('aria-label','Xung đột chỉnh sửa');box.hidden=true;box.style.cssText='position:fixed;left:8px;right:8px;bottom:8px;max-height:55vh;overflow:auto;z-index:2147483000;padding:.7rem;background:Canvas;color:CanvasText;border:2px solid #b45309;border-radius:10px;box-shadow:0 4px 24px rgba(0,0,0,.35)';document.body.appendChild(box)}const a=cfItems();if(!a.length){box.hidden=true;box.innerHTML='';return}
+ let h='<p><b>Có '+a.length+' chỉnh sửa xung đột giữa hai tab.</b> Cả hai bản đều đang được giữ; hãy chọn bản muốn dùng.</p><ul style="list-style:none;padding:0;margin:0">';
+ a.forEach((x,n)=>{h+='<li style="margin:.4rem 0;padding:.4rem;border:1px solid currentColor;border-radius:6px"><div><small>'+cfEsc(x.c.path)+'</small></div><div>Bản đang dùng: <b>'+cfEsc(cfShow(cfCurrent(x)))+'</b></div><div>Bản từ tab kia: <b>'+cfEsc(cfShow(x.c.theirs))+'</b></div><div style="margin-top:.3rem"><button class="btn ghost" data-cf="mine" data-s="'+x.src+'" data-i="'+x.i+'">Giữ bản đang dùng</button> <button class="btn" data-cf="theirs" data-s="'+x.src+'" data-i="'+x.i+'">Dùng bản từ tab kia</button></div></li>'});
+ box.innerHTML=h+'</ul>';box.hidden=false;
+ box.querySelectorAll('button[data-cf]').forEach(b=>b.onclick=()=>cfResolve(b.dataset.s,+b.dataset.i,b.dataset.cf==='theirs'))}
+try{document.addEventListener('DOMContentLoaded',()=>setTimeout(cfRender,0));if(document.readyState!=='loading')setTimeout(cfRender,0)}catch(e){}
+/* Nhận thay đổi từ tab khác: KHÔNG thay nguyên S/CW bằng bản của tab kia (làm mất thay đổi của bản này nếu hai tab ghi gần như cùng lúc). Hợp nhất 3 bên rồi ghi lại bản hợp nhất nếu khác. */
+function cfAttach(obj){if(CONFL.keep.length&&isObj(obj)){obj.conflicts=(Array.isArray(obj.conflicts)?obj.conflicts:[]).concat(CONFL.keep.map(x=>({path:x.path,theirs:x.theirs,at:Date.now()}))).slice(-50)}CONFL.keep=[];try{setTimeout(cfRender,0)}catch(e){}if(CONFL.n>0){try{toast('Hai tab cùng sửa/xóa một mục ('+CONFL.n+'): đã giữ bản có chỉnh sửa, không mất dữ liệu.')}catch(e){}CONFL.n=0}}
+function adoptS(newValue){let o;try{o=JSON.parse(newValue)}catch(e){return}if(!o||!Array.isArray(o.words))return;const mine=S;if(isObj(mine)&&mine._v!==undefined&&o._v===mine._v){CAS[KEY]=newValue;return}
+ const base=pickBase(mine,o,KEY);S=o;CONFL.n=0;CONFL.keep=[];try{mergeS(mine,base)}catch(e){}cfAttach(S);CASP[KEY]=CAS[KEY];CAS[KEY]=newValue;
+ if(JSON.stringify(S)!==newValue)save()}
+function adoptCW(){let raw=null;try{raw=localStorage.getItem(CK)}catch(e){}const mine=CW;if(isObj(mine)&&mine._v!==undefined&&raw!==null){try{if(JSON.parse(raw)._v===mine._v){CAS[CK]=raw;return}}catch(e){}}
+ const prevCAS=CAS[CK];CW=cwFresh();const newCAS=CAS[CK];CAS[CK]=prevCAS;const base=pickBase(mine,CW,CK);CAS[CK]=newCAS;CASP[CK]=prevCAS;CONFL.n=0;CONFL.keep=[];try{deepAdd(CW,mine,base)}catch(e){}cfAttach(CW);
+ if(JSON.stringify(CW)!==raw)cwSave()}
 const KEY='hanziai.v1',INT=[0,1,3,7,14,30,60];
 let S={words:[]};
-try{const r=localStorage.getItem(KEY);if(r)S=JSON.parse(r);if(!Array.isArray(S.words))S={words:[]}}catch(e){}
+try{const r=localStorage.getItem(KEY);CAS[KEY]=r;if(r)S=JSON.parse(r);if(!Array.isArray(S.words))S={words:[]}}catch(e){}
 /* Chuyển tiến độ ngữ pháp khi mục đổi cấp/vị trí (một lần) */
-try{if(S.gmig!==1&&window.HSK_G_MIG){if(S.g&&typeof S.g==='object'){const ng={};for(const k in S.g){ng[window.HSK_G_MIG[k]||k]=S.g[k]}S.g=ng}S.gmig=1;localStorage.setItem(KEY,JSON.stringify(S))}}catch(e){}
+try{if(S.gmig!==1&&window.HSK_G_MIG){if(S.g&&typeof S.g==='object'){const ng={};for(const k in S.g){ng[window.HSK_G_MIG[k]||k]=S.g[k]}S.g=ng}S.gmig=1;casWrite(KEY,S,mergeS)}}catch(e){}
 const today=()=>Math.floor(Date.now()/864e5);
 /* Điểm danh mỗi ngày – dùng chung toàn website. Lưu riêng ở hanziai.streak.v1 (không đụng hanziai.v1).
    Một ngày được tính khi có hoạt động học được lưu (sổ từ, ôn tập, ngữ pháp, luyện dịch, luyện chép…) ngay sau thao tác của người học. */
@@ -5054,7 +5139,7 @@ function pgRender(){const el=document.getElementById('pg');if(!el)return;
   el.innerHTML=`<h3>Tiến độ học</h3><svg viewBox="0 0 104 104" role="img" aria-label="Đã có ${pct}% số chữ"><circle class="ring-bg" cx="52" cy="52" r="42" fill="none" stroke-width="9"/><circle class="ring" cx="52" cy="52" r="42" fill="none" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}" transform="rotate(-90 52 52)"/><text class="pc" x="52" y="53" text-anchor="middle" dominant-baseline="middle">${pct}%</text></svg><p><b>${n.toLocaleString('vi-VN')}</b> / ${tot.toLocaleString('vi-VN')} chữ</p><small>Chữ Hán có trong sổ từ của bạn, trên tổng số chữ trong kho từ HSK.</small><small id="stat"></small>`}
 
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Không lưu được. Hãy xuất file sao lưu.')}stat()}
+function save(){if(!casWrite(KEY,S,mergeS))toast('Không lưu được (bộ nhớ trình duyệt đầy). Dữ liệu đã lưu trước đó vẫn còn nguyên. Hãy xuất file sao lưu.');stat()}
 let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)}
 function stat(){pgRender();ckRender();const d=S.words.filter(w=>w.due<=today()).length;$('#stat').textContent=S.words.length+' từ · '+d+' từ cần ôn hôm nay'}
 function speak(t){
@@ -5480,8 +5565,10 @@ function grade(w,q){
    - Đáp án chỉ giải mã trong bộ nhớ, không đưa vào HTML trước khi hoàn thành.
    - Tiến độ: localStorage 'hanziai.listen.v1' = {lessons:{id:{st:'doing'|'done',tries,best,last,draft,errs}}}. */
 const LNK='hanziai.listen.v1';
-let LN=(()=>{try{const r=JSON.parse(localStorage.getItem(LNK));if(r&&r.lessons)return r}catch(e){}return {lessons:{},rate:1}})();
-const lnSave=()=>{try{localStorage.setItem(LNK,JSON.stringify(LN))}catch(e){}};
+let LN=(()=>{try{const raw=localStorage.getItem(LNK);CAS[LNK]=raw;const r=JSON.parse(raw);if(r&&r.lessons)return r}catch(e){}return {lessons:{},rate:1}})();
+/* hợp nhất tiến độ Nghe từ tab khác: thêm bài thiếu; bài trùng lấy bản có 'last' mới hơn */
+function mergeLN(o){if(!o||!isObj(o.lessons))return;for(const id in o.lessons){const a=LN.lessons[id],b=o.lessons[id];if(!a||((b&&b.last)||0)>((a&&a.last)||0))LN.lessons[id]=b}}
+const lnSave=()=>{if(!casWrite(LNK,LN,mergeLN))toast('Không lưu được tiến độ Luyện nghe (bộ nhớ trình duyệt đầy). Dữ liệu đã lưu trước đó vẫn còn nguyên.')};
 let D={cur:null};/* giữ tên cho bộ chuyển tab cũ */
 const HANC=/\p{Script=Han}/u;
 const LNZH={daily:'日常生活',family:'家庭与人际关系',edu:'学习与教育',career:'工作与职业',office:'职场与面试',travel:'旅游与交通',health:'健康',scitech:'科学与技术',society:'社会',nature:'自然与环境',culture:'文化与文学',economy:'经济',web3:'Web3、区块链与加密货币'};
@@ -5865,7 +5952,40 @@ function dnext(){dictTab()}
 document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.t!=='dict'){if(LNP)LNP.stop();if(LNV.sp)LNV.sp.stop()}}));
 
 /* Data */
-$('#exp').onclick=()=>{const b=new Blob([JSON.stringify(Object.assign({},S,{custom:cwLoad()},backupTransCau(),window.gsExportPart?window.gsExportPart():{},window.g2Export?window.g2Export():{}),null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='hanzi-ai-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href)};
+/* WP-3 (B4 6.2): sao lưu được mã hóa AES-256-GCM bằng khóa PBKDF2-HMAC-SHA-256 từ mật khẩu người dùng. Toàn bộ nội dung, kể cả metadata #exp, nằm trong vùng mã hóa; phần văn bản rõ chỉ có định danh, tham số KDF, salt và IV. */
+const BK_MAGIC='hanziai-enc',BK_ITER=600000;
+const bkB64e=u=>{let t='';for(let i=0;i<u.length;i++)t+=String.fromCharCode(u[i]);return btoa(t)};
+const bkB64d=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
+async function bkKey(pw,salt,iter){const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+async function encryptBackup(plain,pw){const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));const key=await bkKey(pw,salt,BK_ITER);const ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(plain)));return JSON.stringify({format:BK_MAGIC,v:1,kdf:'PBKDF2-HMAC-SHA-256',iter:BK_ITER,salt:bkB64e(salt),iv:bkB64e(iv)})+'\n'+bkB64e(ct)}
+async function decryptBackup(t,pw){const i=t.indexOf('\n');const h=JSON.parse(t.slice(0,i));if(h.format!==BK_MAGIC||h.v!==1||!(h.iter>=100000&&h.iter<=10000000))throw new Error('BAD');const key=await bkKey(pw,bkB64d(h.salt),h.iter);let pt;try{pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:bkB64d(h.iv)},key,bkB64d(t.slice(i+1).trim()))}catch(e){throw new Error('PW')}return new TextDecoder().decode(pt)}
+function isEncBackup(t){return t.startsWith('{"format":"'+BK_MAGIC+'"')}
+/* Hộp thoại mật khẩu (thay prompt): trả về chuỗi mật khẩu hoặc null nếu hủy */
+function bkAsk(o){return new Promise(res=>{const old=document.getElementById('bkDlg');if(old)old.remove();
+ const w=document.createElement('div');w.id='bkDlg';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-labelledby','bkT');
+ w.style.cssText='position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px';
+ const box=document.createElement('div');box.style.cssText='background:var(--card,#fff);color:var(--ink,#222);max-width:420px;width:100%;border-radius:14px;padding:18px 18px 14px;box-shadow:0 10px 40px rgba(0,0,0,.3);font-size:14px;line-height:1.5';
+ const t=document.createElement('b');t.id='bkT';t.textContent=o.title;t.style.cssText='display:block;font-size:16px;margin-bottom:6px';
+ const h=document.createElement('p');h.textContent=o.hint||'';h.style.cssText='margin:0 0 10px;opacity:.8';
+ const mk=(id,lbl)=>{const l=document.createElement('label');l.style.cssText='display:block;margin:6px 0 2px';l.textContent=lbl;l.htmlFor=id;const i=document.createElement('input');i.type='password';i.id=id;i.autocomplete=o.confirm?'new-password':'current-password';i.style.cssText='width:100%;box-sizing:border-box;padding:8px;border:1px solid #bbb;border-radius:8px;font-size:15px';return [l,i]};
+ const [l1,i1]=mk('bkPw1',o.confirm?'Mật khẩu (ít nhất 12 ký tự)':'Mật khẩu');const [l2,i2]=o.confirm?mk('bkPw2','Nhập lại mật khẩu'):[null,null];
+ const er=document.createElement('div');er.id='bkErr';er.setAttribute('role','alert');er.style.cssText='color:#b3261e;min-height:20px;margin-top:6px';er.textContent=o.error||'';
+ const bar=document.createElement('div');bar.style.cssText='display:flex;gap:8px;justify-content:flex-end;margin-top:8px';
+ const no=document.createElement('button');no.type='button';no.id='bkCancel';no.className='btn ghost sm';no.textContent='Hủy';
+ const ok=document.createElement('button');ok.type='button';ok.id='bkOk';ok.className='btn sm';ok.textContent=o.ok||'Tiếp tục';
+ bar.append(no,ok);box.append(t,h,l1,i1);if(o.confirm)box.append(l2,i2);box.append(er,bar);w.append(box);document.body.append(w);i1.focus();
+ const done=v=>{w.remove();res(v)};
+ const go=()=>{if(o.confirm){if(i1.value.length<12){er.textContent='Mật khẩu cần ít nhất 12 ký tự.';return}if(i1.value!==i2.value){er.textContent='Mật khẩu nhập lại không khớp.';return}}else if(!i1.value){er.textContent='Hãy nhập mật khẩu.';return}done(i1.value)};
+ ok.onclick=go;no.onclick=()=>done(null);w.addEventListener('keydown',e=>{if(e.key==='Escape')done(null);else if(e.key==='Enter')go()})})}
+const BKC={t:null,p:null};
+/* Giải mã (dùng chung cho mọi bộ nhập; cùng một file chỉ hỏi mật khẩu một lần) */
+function unwrapBackupText(t){if(!isEncBackup(t))return Promise.resolve(t);if(BKC.t===t&&BKC.p)return BKC.p;BKC.t=t;
+ BKC.p=(async()=>{let err='';for(let n=0;n<5;n++){const pw=await bkAsk({title:'File sao lưu đã mã hóa',hint:'Nhập mật khẩu đã đặt khi sao lưu. Mật khẩu không được gửi đi đâu.',error:err,ok:'Mở khóa'});if(pw===null)throw new Error('CANCEL');try{return await decryptBackup(t,pw)}catch(e){if(e&&e.message==='PW'){err='Sai mật khẩu hoặc file đã bị hỏng.';continue}throw e}}throw new Error('PW')})();
+ BKC.p.catch(()=>{setTimeout(()=>{if(BKC.t===t){BKC.t=null;BKC.p=null}},0)});return BKC.p}
+/* Mọi đường sao lưu đều đi qua đây: hỏi mật khẩu, mã hóa, tải xuống. Trả về true nếu đã tạo file. */
+async function bkSaveEncrypted(filename,txt){const pw=await bkAsk({title:'Đặt mật khẩu cho file sao lưu',hint:'Nếu quên mật khẩu, file này không thể khôi phục và không có cách lấy lại. Mật khẩu không được lưu và không được gửi đi đâu.',confirm:true,ok:'Mã hóa và tải về'});if(!pw)return false;let out;try{out=await encryptBackup(txt,pw)}catch(x){toast('Không mã hóa được sao lưu.');return false}const b=new Blob([out],{type:'text/plain'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return true}
+const bkMsg=x=>x&&x.message==='PW'?'Sai mật khẩu hoặc file đã bị hỏng.':x&&x.message==='CANCEL'?'Đã hủy nhập.':'File không hợp lệ.'
+$('#exp').onclick=async()=>{const txt=JSON.stringify(Object.assign({},S,{custom:cwLoad()},backupAux(),backupTransCau(),(window.HZCanon?{manifest:HZCanon.manifest()}:{}),window.gsExportPart?window.gsExportPart():{},window.g2Export?window.g2Export():{}),null,1);const ok=await bkSaveEncrypted('hanzi-ai-'+new Date().toISOString().slice(0,10)+'.enc.json',txt);if(ok)toast('Đã tạo file sao lưu mã hóa.')};
 /* Sao lưu Luyện dịch (hanziai.translation.v1) và Phân tích câu (hanziai.cau.*): chỉ đọc, không đổi khóa. */
 function backupTransCau(){const o={};
   try{const r=JSON.parse(localStorage.getItem('hanziai.translation.v1')||'null');if(r&&r.v===1)o.trans=r}catch(e){}
@@ -5918,7 +6038,7 @@ function mergeBackupProgress(d){
 }
 let IMPK=new Set();
 function mergeOv(d){let n=0;if(!d.custom)return 0;
- CW=cwLoad();IMPK=new Set();
+ CW=cwFresh();IMPK=new Set();
  const OVS=d.custom.ov&&typeof d.custom.ov==='object'&&!Array.isArray(d.custom.ov)?d.custom.ov:{};
  for(const h in OVS){const src=OVS[h];if(typeof h!=='string'||!src||typeof src!=='object'||Array.isArray(src))continue;
   for(const k of OV_KEYS){const v=src[k];if(typeof v!=='string'||!v.trim())continue;CW.ov=CW.ov||{};CW.ov[h]=CW.ov[h]||{};if(CW.ov[h][k]===undefined){CW.ov[h][k]=v;IMPK.add(h+'|'+k);n++}}
@@ -5926,6 +6046,13 @@ function mergeOv(d){let n=0;if(!d.custom)return 0;
  if(d.custom.sv&&typeof d.custom.sv==='object'&&!Array.isArray(d.custom.sv)){CW.sv=CW.sv||{};for(const h in d.custom.sv){const s=d.custom.sv[h];if(!s||typeof s!=='object'||Array.isArray(s))continue;CW.sv[h]=CW.sv[h]||{};for(const id in s){if(CW.sv[h][id]===undefined&&s[id]&&typeof s[id].vi==='string'){CW.sv[h][id]=s[id];n++}}}}
  if(d.custom.xv&&typeof d.custom.xv==='object'&&!Array.isArray(d.custom.xv)){CW.xv=CW.xv||{};for(const z in d.custom.xv){const v=d.custom.xv[z];if(CW.xv[z]===undefined&&v&&typeof v.vi==='string'){CW.xv[z]=v;n++}}}
  n+=mergeX(d);if(n)cwSave();return n}
+/* ISS-02: lịch sử tra từ (hanziai.lookup.v1) và tiến độ Nghe (hanziai.listen.v1) đưa vào file sao lưu */
+function backupAux(){const o={};try{const lk=JSON.parse(localStorage.getItem('hanziai.lookup.v1')||'null');if(lk&&Array.isArray(lk.l))o.lookup=lk}catch(e){}try{const ls=JSON.parse(localStorage.getItem('hanziai.listen.v1')||'null');if(ls&&ls.lessons&&typeof ls.lessons==='object')o.listen=ls}catch(e){}return o}
+/* Nhập: chỉ bổ sung mục còn thiếu, không ghi đè dữ liệu trên máy */
+function mergeAux(d){let n=0;
+ if(d.lookup&&Array.isArray(d.lookup.l)){const cur=JSON.parse(localStorage.getItem('hanziai.lookup.v1')||'null')||{v:1,l:[]};const have=new Set((cur.l||[]).map(x=>x&&x.h));const add=d.lookup.l.filter(x=>x&&typeof x.h==='string'&&!have.has(x.h));if(add.length){cur.l=(cur.l||[]).concat(add).sort((a,b)=>(b.t||0)-(a.t||0)).slice(0,30);cur.v=1;localStorage.setItem('hanziai.lookup.v1',JSON.stringify(cur));n+=add.length}}
+ if(d.listen&&d.listen.lessons&&typeof d.listen.lessons==='object'){const cur=JSON.parse(localStorage.getItem('hanziai.listen.v1')||'null')||{lessons:{}};cur.lessons=cur.lessons||{};for(const id in d.listen.lessons){if(!cur.lessons[id]){cur.lessons[id]=d.listen.lessons[id];n++}}localStorage.setItem('hanziai.listen.v1',JSON.stringify(cur))}
+ return n}
 /* Gộp lớp mở rộng từ file sao lưu: không bao giờ ghi đè dữ liệu trên máy; bản ghi chưa có thì thêm, đã có thì chỉ hợp nhất lịch sử và mục còn trống */
 function mergeX(d){let n=0;const c=d.custom;if(!c)return 0;
  if(c.xw&&typeof c.xw==='object'&&!Array.isArray(c.xw)){CW.xw=CW.xw||{};for(const h in c.xw){const b=c.xw[h];if(!b||!b.rec||!Array.isArray(b.rec.s))continue;const l=CW.xw[h];
@@ -5938,15 +6065,16 @@ function mergeX(d){let n=0;const c=d.custom;if(!c)return 0;
  if(c.exo&&typeof c.exo==='object'&&!Array.isArray(c.exo)){CW.exo=CW.exo||{};for(const h in c.exo){const so=c.exo[h];if(!so||typeof so!=='object')continue;CW.exo[h]=CW.exo[h]||{};for(const id in so){const b=so[id];if(!b||typeof b!=='object')continue;const l=CW.exo[h][id];if(!l){CW.exo[h][id]={ed:b.ed&&typeof b.ed==='object'?b.ed:{},del:Array.isArray(b.del)?b.del:[]};n++;continue}
    l.ed=l.ed||{};l.del=l.del||[];for(const z in (b.ed||{})){if(l.ed[z]===undefined&&!l.del.includes(z)){l.ed[z]=b.ed[z];n++}}for(const z of (b.del||[])){if(!l.del.includes(z)&&l.ed[z]===undefined){l.del.push(z);n++}}}}}
  if(c.gsrc&&typeof c.gsrc==='object'&&!Array.isArray(c.gsrc)){for(const h in c.gsrc){const so=c.gsrc[h];if(!so||typeof so!=='object')continue;for(const key in so){const g=so[key];if(!g||typeof g.s!=='string'||!IMPK.has(h+'|'+key))continue;CW.gsrc=CW.gsrc||{};CW.gsrc[h]=CW.gsrc[h]||{};if(CW.gsrc[h][key]===undefined)CW.gsrc[h][key]=g}}}
+ if(c.l2bk&&typeof c.l2bk==='object'&&!Array.isArray(c.l2bk)){CW.l2bk=CW.l2bk||{};for(const h in c.l2bk){const b=c.l2bk[h];if(!Array.isArray(b))continue;const l=CW.l2bk[h]||[];const have=new Set(l.map(e=>e&&e.t));const add=b.filter(e=>e&&!have.has(e.t));if(add.length){CW.l2bk[h]=l.concat(add).sort((x,y)=>(x.t||0)-(y.t||0)).slice(-5);n++}else if(!CW.l2bk[h]&&b.length){CW.l2bk[h]=b.slice(-5);n++}}}
  if(Array.isArray(c.aib)){CW.aib=CW.aib||[];const hb=new Set(CW.aib.map(x=>x.b));c.aib.forEach(x=>{if(x&&x.b&&!hb.has(x.b)){CW.aib.push(x);n++}})}
  return n}
 $('#imp').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();
-  r.onload=()=>{try{const d=JSON.parse(r.result);if(!Array.isArray(d.words))throw 0;let n=0;
+  r.onload=async()=>{try{const d=JSON.parse(await unwrapBackupText(r.result));if(!Array.isArray(d.words))throw 0;let n=0;
     d.words.forEach(w=>{if(w&&w.h&&w.m&&!S.words.some(x=>x.h===w.h)){S.words.push({id:uid(),h:String(w.h),p:String(w.p||''),m:String(w.m),l:String(w.l||''),box:+w.box||0,due:+w.due||today(),...(w.lapse?{lapse:+w.lapse}:{}),...(w.rv?{rv:1}:{}),...(w.mai?{mai:1}:{})});n++}});
-    let nc=0,nk=0;if(d.custom&&d.custom.words&&typeof d.custom.words==='object'){CW=cwLoad();for(const k in d.custom.words){const c=d.custom.words[k];if(!c||c.h!==k)continue;const r=cwMerge(CW.words[k],c);if(r.act==='add'||r.act==='take'||r.act==='fill'){CW.words[k]=r.rec;nc++}else if(r.act==='conflict')nk++}cwSave()}
-    const nov=mergeOv(d);const pg=mergeBackupProgress(d);const tc=mergeTransCau(d);
+    let nc=0,nk=0;if(d.custom&&d.custom.words&&typeof d.custom.words==='object'){CW=cwFresh();for(const k in d.custom.words){const c=d.custom.words[k];if(!c||c.h!==k)continue;const r=cwMerge(CW.words[k],c);if(r.act==='add'||r.act==='take'||r.act==='fill'){CW.words[k]=r.rec;nc++}else if(r.act==='conflict')nk++}cwSave()}
+    const nov=mergeOv(d);const aux=mergeAux(d);const pg=mergeBackupProgress(d);const tc=mergeTransCau(d);
     if(tc&&window.trResync)window.trResync();
-    save();vlist();toast('Đã nhập '+n+' từ mới'+(nc?' và '+nc+' từ tự thêm':'')+(nk?'; giữ bản trên máy cho '+nk+' từ tự thêm có xung đột':'')+(pg.ng||pg.nr?'; bổ sung '+pg.ng+' mục ngữ pháp và cập nhật thống kê ôn tập':'')+(nov?'; nhập '+nov+' chỉnh sửa cá nhân':'')+(tc?'; nhập '+tc+' mục Luyện dịch/Phân tích câu (đã áp dụng ngay vào Luyện dịch)':'')+'.')}catch(x){toast('File không hợp lệ.')}e.target.value=''};r.readAsText(f)};
+    save();vlist();toast('Đã nhập '+n+' từ mới'+(nc?' và '+nc+' từ tự thêm':'')+(nk?'; giữ bản trên máy cho '+nk+' từ tự thêm có xung đột':'')+(pg.ng||pg.nr?'; bổ sung '+pg.ng+' mục ngữ pháp và cập nhật thống kê ôn tập':'')+(nov?'; nhập '+nov+' chỉnh sửa cá nhân':'')+(tc?'; nhập '+tc+' mục Luyện dịch/Phân tích câu (đã áp dụng ngay vào Luyện dịch)':'')+'.')}catch(x){toast(bkMsg(x))}e.target.value=''};r.readAsText(f)};
 $('#wipe').onclick=()=>{if(confirm('Xóa toàn bộ từ vựng? Hãy xuất file sao lưu trước nếu cần.')){S.words=[];save();vlist()}};
 
 /* Kho HSK + Tra cứu (dữ liệu: window.HSK, HSK_VI, HSK_EX; từ loại từ hsk-detail.js khi cần) */
@@ -5961,8 +6089,10 @@ const haveSet=()=>new Set(S.words.map(w=>w.h));
 const viShort=(h,n)=>{const v=HV()[h];return v?String(v).split(/\s*;\s*/).slice(0,n||2).join('; '):''};
 /* chỉ mục tra cứu: mọi từ HSK + từ tự thêm ngoài HSK */
 let VIX=null;
+/* ISS-09: nghĩa hiệu lực = chỉnh sửa cá nhân (CW.ov[h].vi) nếu có, không thì kho HSK_VI gốc */
+const effVi=h=>{const o=(CW.ov||{})[h];return (o&&o.vi&&String(o.vi).trim())||HV()[h]||''};
 function vIndex(){if(VIX)return VIX;VIX=[];const L=window.HSK||{};
-  for(const lv of LVS)for(const r of (L[lv]||[]))VIX.push({h:r[0],p:r[1],lv,m:HV()[r[0]]||'',k:NS(r[0]+' '+r[1]+' '+(HV()[r[0]]||'')),mr:' '+String(HV()[r[0]]||'').toLowerCase(),pk:NS(r[1]).replace(/[\s\/]+/g,'')});
+  for(const lv of LVS)for(const r of (L[lv]||[]))VIX.push({h:r[0],p:r[1],lv,m:effVi(r[0]),k:NS(r[0]+' '+r[1]+' '+effVi(r[0])),mr:' '+String(effVi(r[0])).toLowerCase(),pk:NS(r[1]).replace(/[\s\/]+/g,'')});
   Object.keys(window.SYN_X||{}).forEach(h=>{const x=SYN_X[h];if(VIX.some(z=>z.h===h))return;VIX.push({h,p:x[0],lv:'',m:'',k:NS(h+' '+x[0]),mr:' ',pk:NS(x[0]).replace(/[\s\/]+/g,'')})});
   return VIX}
 /* Chữ của chi tiết từ điển (chỉ đọc, dùng để tìm kiếm): mọi nghĩa phụ, ví dụ, đồng/trái nghĩa, kết hợp, lượng từ, cách dùng */
@@ -6144,10 +6274,16 @@ $('#tpv').addEventListener('input',ev=>{if(ev.target.id==='tpq'){TPV.q=ev.target
    - kind 'new': từ chưa có trong kho HSK; kind 'supp': phần BỔ SUNG cho từ đã có (HSK hoặc Sổ từ), chỉ chứa trường còn thiếu, không sửa dữ liệu gốc.
    Nguồn: CC-CEDICT (cedict-zh.js, tải khi cần), kho HSK của Hanzi AI, AI chạy trên máy (Ollama) cho phần tiếng Việt/ví dụ. Không dùng dịch vụ trả phí, không có khóa API. */
 const CK='hanziai.custom.v1';
-function cwLoad(){try{const r=JSON.parse(localStorage.getItem(CK));if(r&&r.words&&typeof r.words==='object')return r}catch(e){}return {v:1,words:{}}}
-let CW=cwLoad();
-function cwSave(){localStorage.setItem(CK,JSON.stringify(CW));if(window.HZ)hzSync()}
-window.addEventListener('storage',e=>{if(e.key===CK){CW=cwLoad();if(!$('#vres').hidden)vrefresh()}});
+function cwParse(raw){try{const r=JSON.parse(raw);if(r&&r.words&&typeof r.words==='object')return r}catch(e){}return {v:1,words:{}}}
+function cwLoad(){let raw=null;try{raw=localStorage.getItem(CK)}catch(e){}return cwParse(raw)}
+/* đọc mới và ghi nhận revision: dùng cho mọi chỗ 'CW=…' để cwSave biết bản trong bộ nhớ đã khớp */
+function cwFresh(){let raw=null;try{raw=localStorage.getItem(CK)}catch(e){}CAS[CK]=raw;return cwParse(raw)}
+let CW=cwFresh();
+function cwSave(){const ok=casWrite(CK,CW,(o,b)=>deepAdd(CW,o,b));if(!ok)toast('Không lưu được chỉnh sửa (bộ nhớ trình duyệt đầy). Dữ liệu đã lưu trước đó vẫn còn nguyên. Hãy tạo file sao lưu.');if(window.HZ)hzSync();return ok}
+window.addEventListener('storage',e=>{if(e.storageArea!==localStorage)return;if(e.key===CK||e.key===KEY)setTimeout(()=>{try{cfRender()}catch(x){}},50);if(e.key===CK){adoptCW();VIX=null;if(!$('#vres').hidden)vrefresh()}
+ if(e.key===KEY&&e.newValue){try{const o=JSON.parse(e.newValue);if(o&&Array.isArray(o.words)){adoptS(e.newValue);stat();vlist()}}catch(x){}}
+ if(e.key===LK){try{lkRender()}catch(x){}}
+ if(e.key===LNK&&e.newValue){try{mergeLN(JSON.parse(e.newValue));CAS[LNK]=e.newValue}catch(x){}}});
 const cwNew=()=>Object.values(CW.words).filter(w=>w.kind==='new');
 /* Gộp một từ tự thêm từ file sao lưu. Không ghi đè dữ liệu trên máy khi không chắc chắn:
    - chưa có trên máy: thêm; giống hệt: giữ nguyên;
@@ -6229,9 +6365,9 @@ const NEEDN={p:'pinyin',pos:'từ loại',vi:'nghĩa tiếng Việt',ex:'câu v�
 const OV_KEYS=['han_viet','p','pos','vi','more','topic','note','ex0zh','ex0py','ex0vi'];
 const OV_LBL={han_viet:'Hán Việt',p:'Pinyin',pos:'Từ loại',vi:'Nghĩa tiếng Việt',more:'Nghĩa khác, cách dùng',topic:'Chủ đề',note:'Ghi chú',ex0zh:'Câu ví dụ',ex0py:'Pinyin câu ví dụ',ex0vi:'Dịch câu ví dụ'};
 function ovHas(h,k){return !!(CW.ov&&CW.ov[h]&&CW.ov[h][k]!==undefined)}
-function setOv(h,k,v){CW.ov=CW.ov||{};CW.ov[h]=CW.ov[h]||{};CW.ov[h][k]=String(v)}
-function clearOv(h,k){if(CW.gsrc&&CW.gsrc[h]){delete CW.gsrc[h][k];if(!Object.keys(CW.gsrc[h]).length)delete CW.gsrc[h]}if(CW.ov&&CW.ov[h]){delete CW.ov[h][k];if(!Object.keys(CW.ov[h]).length)delete CW.ov[h]}}
-function restoreOv(h,k){CW=cwLoad();clearOv(h,k);cwSave()}
+function setOv(h,k,v){CW.ov=CW.ov||{};CW.ov[h]=CW.ov[h]||{};CW.ov[h][k]=String(v);VIX=null}
+function clearOv(h,k){VIX=null;if(CW.gsrc&&CW.gsrc[h]){delete CW.gsrc[h][k];if(!Object.keys(CW.gsrc[h]).length)delete CW.gsrc[h]}if(CW.ov&&CW.ov[h]){delete CW.ov[h][k];if(!Object.keys(CW.ov[h]).length)delete CW.ov[h]}}
+function restoreOv(h,k){CW=cwFresh();clearOv(h,k);cwSave()}
 function applyOv(o,h){const ov=(CW.ov||{})[h];if(!ov)return;
  for(const k of ['han_viet','p','pos','vi','more','topic','note']){if(ov[k]!==undefined&&String(ov[k]).trim()){o[k]=ov[k];o.src[k]='Người học sửa'}}
  const ek={ex0zh:'zh',ex0py:'py',ex0vi:'vi'},sub=Object.keys(ek).filter(k=>ov[k]!==undefined&&String(ov[k]).trim());
@@ -6265,7 +6401,18 @@ function curInfo(h,noOv){/* gộp: HSK + Sổ từ + phần đã tự thêm/bổ
  o.missing=NEED.filter(k=>!(o[k]&&(Array.isArray(o[k])?o[k].length:String(o[k]).trim())));
  return o}
 /* --- AI (Ollama trên máy người học, cấu hình chung với tab Luyện dịch) --- */
-function aiCfg(){let c={};try{c=JSON.parse(localStorage.getItem('hanziai.translation.ai.v1'))||{}}catch(e){}return {url:String(c.url||'http://localhost:11434').replace(/\/+$/,''),model:c.model||'qwen3:4b'}}
+/* Bộ lọc URL AI (WP-6): chỉ nhận http/https, không user:pass@, không query/hash, không tham số giống khóa/token. URL vi phạm bị bỏ, dùng mặc định và xóa khỏi vùng lưu (không bao giờ gửi đi, hiển thị hay xuất). */
+function aiUrlCheck(u){let x;try{x=new URL(String(u))}catch(e){return {ok:false,why:'không đọc được'}}
+ if(x.protocol!=='http:'&&x.protocol!=='https:')return {ok:false,why:'giao thức không hợp lệ'};
+ if(x.username||x.password)return {ok:false,why:'chứa tên người dùng/mật khẩu'};
+ if(x.search||x.hash)return {ok:false,why:'chứa tham số/đoạn sau dấu ? hoặc #'};
+ if(/(^|[\/.])(?:key|token|secret|passw|auth|bearer|sig)/i.test(x.pathname))return {ok:false,why:'đường dẫn giống khóa/token'};
+ return {ok:true,clean:x.origin+x.pathname.replace(/\/+$/,'')}}
+let AI_WARNED=false;
+function aiCfg(){let c={};try{c=JSON.parse(localStorage.getItem('hanziai.translation.ai.v1'))||{}}catch(e){}
+ let url='http://localhost:11434';
+ if(c.url){const k=aiUrlCheck(c.url);if(k.ok)url=k.clean;else{try{delete c.url;localStorage.setItem('hanziai.translation.ai.v1',JSON.stringify(c))}catch(e){}if(!AI_WARNED){AI_WARNED=true;try{toast('Địa chỉ AI đã nhập bị bỏ vì '+k.why+'. Dùng địa chỉ mặc định; không lưu thông tin xác thực.')}catch(e){}}}}
+ return {url,model:c.model||'qwen3:4b'}}
 const CRYPTO_RE=/币|链|仓|杠杆|合约|交易所|钱包|挖矿|空投|代币|质押|做多|做空|爆仓|止损|止盈|行情|K线|DeFi|NFT|Web3|token|crypto|blockchain|futures|leverage|wallet|exchange|airdrop|staking|liquidat|margin/i;
 /* Chủ đề AI chọn cho từ mới chưa có chủ đề: chỉ được chọn trong danh sách này, không tự đặt tên mới */
 const TOPIC_AI=['Đời sống hằng ngày','Ăn uống','Đi lại và du lịch','Gia đình và con người','Công việc và học tập','Sức khỏe','Mua sắm và tiền bạc','Thời tiết và thiên nhiên','Thời gian','Giao tiếp và cảm xúc','Khác'];
@@ -6482,7 +6629,7 @@ function xStatLine(st,cand){if(!st)return '';const sr=Object.entries(st.src).map
 function xHistLog(h,a,n){if(!(CW.xw&&CW.xw[h]))return;const x=CW.xw[h];x.hist=x.hist||[];x.hist.push({t:Date.now(),a,n:n||''})}
 const xViOf=h=>{if(!synRec(h))return null;const U=synUnion(h);const cut=v=>String(v).split(/\s*;\s*/).slice(0,2).join('; ');let ai=null;for(const g of U.G)for(const s of g.s){const v=(s.vi&&s.vi[0]&&s.vi[0].v)||(s.gv&&s.gv.v)||(s.uv&&s.uv.v);if(v)return {v:cut(v),ai:0};const a=(s.av&&s.av.v)||(s.aiVi&&s.aiVi.vi);if(a&&!ai)ai={v:cut(a),ai:1}}return ai};
 /* Sổ từ: thêm khi đã có nghĩa Việt; chưa có thì đánh dấu chờ (CW.words[h].nb) và tự thêm khi nghĩa Việt xuất hiện */
-function xSyncNb(h,want){CW=cwLoad();const w=CW.words[h];if(!w)return;if(want)w.nb=1;if(!w.nb)return;
+function xSyncNb(h,want){CW=cwFresh();const w=CW.words[h];if(!w)return;if(want)w.nb=1;if(!w.nb)return;
  if(S.words.some(x=>x.h===h)){delete w.nb;cwSave();return}
  const v=xViOf(h);if(!v){cwSave();return}
  addWord(h,String(w.p||'').split(/\s*\/\s*/)[0],v.v,'Tự thêm');if(v.ai&&S.words[0]&&S.words[0].h===h)S.words[0].mai=1;delete w.nb;cwSave();save();return 1}
@@ -6501,7 +6648,7 @@ function xAttachLegacy(h,rec,w){const S=xLegacySense(h,w);if(!S||rec.s.some(z=>z
 function xEnsure(h){if(!(CW.words&&CW.words[h]&&CW.words[h].kind==='new')||xRec(h)||(CW.xw&&CW.xw[h])||xInStore(h))return;
  const w=CW.words[h],rec={t:[],r:String(w.p||'').trim()?[String(w.p).trim()]:[],pos:[],s:[],xb:{v:XVER,at:new Date().toISOString(),src:[],grp:'manual'}};
  xAttachLegacy(h,rec,w);CW.xw=CW.xw||{};const now=Date.now();CW.xw[h]={v:XVER,rec,added:+w.added||now,updated:now,hist:[{t:now,a:'chuyển sang cấu trúc nghĩa chuẩn',n:'từ nhập bằng biểu mẫu cũ; dữ liệu cũ vẫn giữ nguyên trong bản ghi từ'}]};cwSave()}
-function xSave(it){CW=cwLoad();const h=it.h,now=Date.now();
+function xSave(it){CW=cwFresh();const h=it.h,now=Date.now();
  if(xInStore(h)){toast(h+': đã có trong kho nền, không tạo bản ghi trùng.');return false}
  if(CW.xw&&CW.xw[h]&&!CW.xw[h].sup){toast(h+': đã được thêm trước đó, không tạo bản ghi trùng.');return false}
  const rec=JSON.parse(JSON.stringify(it.x.rec)),old=CW.words[h];
@@ -6519,7 +6666,7 @@ function xSave(it){CW=cwLoad();const h=it.h,now=Date.now();
  if($('#awai')&&$('#awai').checked)setTimeout(()=>{aiAuto(h,true).then(()=>{xSyncNb(h);if(AIA.err[h]&&$('#awst'))$('#awst').textContent=h+': đã lưu. AI cục bộ chưa chạy được ('+AIA.err[h]+'). Có thể dùng "Hàng đợi AI ngoài" bên dưới.'}).catch(()=>{})},0)
  return true}
 /* Cập nhật bản ghi từ nguồn: dựng lại, giữ nguyên dữ liệu người học (uv/sv/sx gắn theo id + băm đầu vào; bản lệch được giữ nhưng không hiển thị) */
-async function xRefresh(h){await xLoad();CW=cwLoad();const x=CW.xw&&CW.xw[h];if(!x)return {err:'Từ chưa có bản ghi mở rộng.'};
+async function xRefresh(h){await xLoad();CW=cwFresh();const x=CW.xw&&CW.xw[h];if(!x)return {err:'Từ chưa có bản ghi mở rộng.'};
  if(xInStore(h)){x.sup=1;xHistLog(h,'chuyển sang kho nền','kho nền đã có từ này; bản ghi mở rộng được giữ lại, không còn hiển thị');cwSave();return {sup:1}}
  const b=SYNX.build(h,CED.get(h),window.HSK_GL);if(!b)return x.rec.s.length?{same:1}:{err:'Không có nguồn để dựng.'};
  const ids=z=>new Set(z.s.filter(s=>s.src!=='usr').map(s=>s.id+'|'+s.en+'|'+(s.gv?s.gv.v:'')+'|'+s.p)),a=ids(x.rec),n=ids(b.rec);
@@ -6546,13 +6693,13 @@ function xAiJobs(extraWords){const words=new Set([...Object.keys(CW.xw||{}).filt
   U.G.forEach(g=>g.s.forEach(s=>{const noVi=!((s.vi&&s.vi.length)||s.gv||s.av||s.aiVi||s.uv)&&!(s.src==='ced'&&XREF2.test(s.en||''));const need=[];if(noVi)need.push('vi');if(g.unk&&U.rec.xb)need.push('pos');if(U.rec.xb&&!(s.ex&&s.ex.length)&&!XREF2.test(s.en||''))need.push('ex');
    if(!need.length)return;out.push({task:'sense',need,id:s.id,word:h,reading:s.rd||'',en:s.en||'',zh:s.zhdef||'',other_senses:all.filter(x=>x.id!==s.id).map(x=>x.en||x.zh).slice(0,8),inp:synInp(s)})}))}
  return out}
-function xAiExport(){CW=cwLoad();const ex=(AW.items||[]).filter(it=>it.xs&&it.xs.noVi>0).map(it=>it.h);const J=xAiJobs(ex);
+function xAiExport(){CW=cwFresh();const ex=(AW.items||[]).filter(it=>it.xs&&it.xs.noVi>0).map(it=>it.h);const J=xAiJobs(ex);
  if(!J.length){$('#xqst').textContent='Không có nghĩa nào đang thiếu.';return}
  const txt=[JSON.stringify({_readme:XAI_README,version:1,exported:new Date().toISOString(),count:J.length})].concat(J.map(j=>JSON.stringify(j))).join('\n')+'\n';
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/x-ndjson'}));a.download='hanzi-ai-viec-cho-AI-'+new Date().toISOString().slice(0,10)+'.jsonl';a.click();URL.revokeObjectURL(a.href);
  $('#xqst').textContent='Đã xuất '+J.length+' nghĩa. Đưa file cho trợ lý AI bạn chọn, rồi nhập lại file kết quả.'}
 const XBADM=/^\s*(ai|assistant|unknown|n\/a|none|model|llm|chatgpt|claude|gpt)?\s*$/i;
-function xAiImport(text){CW=cwLoad();const rep={ok:0,exOk:0,skip:{},lines:0};const sk=(k)=>{rep.skip[k]=(rep.skip[k]||0)+1};
+function xAiImport(text){CW=cwFresh();const rep={ok:0,exOk:0,skip:{},lines:0};const sk=(k)=>{rep.skip[k]=(rep.skip[k]||0)+1};
  let L=[];const t=String(text).trim();
  if(t[0]==='['){try{L=JSON.parse(t)}catch(e){return {err:'File JSON không đọc được.'}}}else L=t.split(/\r?\n/).map(l=>l.trim()).filter(Boolean).map(l=>{try{return JSON.parse(l)}catch(e){return {_bad:1}}});
  const b='xb'+Date.now().toString(36),now=Date.now(),iso=new Date().toISOString();const models=new Set();
@@ -6786,7 +6933,7 @@ $('#awres').addEventListener('click',e=>{const b=e.target.closest('[data-da]');i
 
 function awSave(it){if(it.x){const ok=xSave(it);if(ok&&it.gpt&&it.d)gptPersistWord(it);return ok}const d=it.d;if(!d)return false;
  if(/\?/.test(d.p||'')){toast(it.h+': pinyin đang có dấu "?", hãy sửa trước khi lưu.');return false}
- CW=cwLoad();/* đọc lại để tránh ghi đè khi mở nhiều tab */
+ CW=cwFresh();/* đọc lại để tránh ghi đè khi mở nhiều tab */
  const now=Date.now(),old=CW.words[it.h],hr=hskRow(it.h),w=S.words.find(x=>x.h===it.h);
  const isSupp=!!(hr||(w&&!(old&&old.kind==='new')));
  const dcl=dictClean(d.dict);if(dcl.err){toast(it.h+': '+dcl.err);return false}
@@ -6892,7 +7039,7 @@ function gptOverlay(it,w,ver){const d=it.d,fill=[],conf=[],unk=[];
   d.src=d.src||{};d.src[f.path]=GPT_SRC(ver);fill.push(f.id)}
  it.gpt={fill,conf,unk}}
 /* Sau khi lưu từ mới theo luồng mở rộng (xSave), ghi các trường ChatGPT đã bổ sung vào bản ghi từ; chỉ điền ô trống, có nguồn */
-function gptPersistWord(it){CW=cwLoad();const w=CW.words[it.h];if(!w||!it.gpt)return;const d=it.d;let n=0;
+function gptPersistWord(it){CW=cwFresh();const w=CW.words[it.h];if(!w||!it.gpt)return;const d=it.d;let n=0;
  const dc=it.gpt.fill.includes('dict')?dictClean(d.dict):null;
  for(const id of it.gpt.fill){const f=GPT_FIELDS.find(x=>x.id===id);if(!f)continue;
   if(f.type==='dict'){if(!dc||dc.err)continue;if(!dmE(w.dict)||!dc.out)continue;w.dict=dc.out}
@@ -6968,7 +7115,7 @@ function lkEditHTML(h,S){let o='<div class="awsenw"><b>Sửa thông tin</b><p cl
  return o+'</div>'}
 function lkExEd(key,x){return `<div class="ovi" style="flex-wrap:wrap"><label class="awf"><span>Câu tiếng Trung</span><input data-lkin="zh" class="zh" value="${esc(x.zh||'')}"></label><label class="awf"><span>Pinyin</span><input data-lkin="py" value="${esc(x.py||'')}"></label><label class="awf"><span>Dịch tiếng Việt</span><input data-lkin="vi" value="${esc(x.vi||'')}"></label><button class="btn sm" type="button" data-lk="save">Lưu thay đổi</button><button class="btn ghost sm" type="button" data-lk="cancel">Hủy</button></div>`}
 function lkSaveEdit(h){const S=lkgS(h),k=S.edit;if(!k)return;const q=n=>{const e=document.querySelector('#gptlk [data-lkin="'+n+'"]');return e?e.value.trim():''};
- CW=cwLoad();const now=Date.now();
+ CW=cwFresh();const now=Date.now();
  if(LK_OVK.includes(k)){const v=q('v');if(v)setOv(h,k,v);else clearOv(h,k);lkUnmark(h,k)}
  else if(k.startsWith('sv:')){const id=k.slice(3),raw=lkRaw(h,id);if(!raw){toast('Không tìm thấy nghĩa này.');return}const v=q('v');CW.uv=CW.uv||{};CW.uv[h]=CW.uv[h]||{};
   if(v){CW.uv[h][id]=Object.assign({},CW.uv[h][id]||{},{v,t:now,inp:synInp(raw)})}else if(CW.uv[h][id]){delete CW.uv[h][id].v;if(!CW.uv[h][id].pos)delete CW.uv[h][id]}lkUnmark(h,k)}
@@ -6983,10 +7130,10 @@ function lkSaveEdit(h){const S=lkgS(h),k=S.edit;if(!k)return;const q=n=>{const e
  cwSave();S.edit='';S.msg='Đã lưu thay đổi.';vDetail(h)}
 const lkUnmarkSx=(h,id)=>{lkUnmark(h,'sx:'+id)};
 function lkExoClean(h,id){const o=(CW.exo||{})[h]&&CW.exo[h][id];if(o&&!Object.keys(o.ed||{}).length&&!(o.del||[]).length)delete CW.exo[h][id];if(CW.exo&&CW.exo[h]&&!Object.keys(CW.exo[h]).length)delete CW.exo[h];if(CW.exo&&!Object.keys(CW.exo).length)delete CW.exo}
-function lkDelEx(h,k){const i=k.lastIndexOf(':'),id=k.slice(3,i),ix=+k.slice(i+1);CW=cwLoad();
+function lkDelEx(h,k){const i=k.lastIndexOf(':'),id=k.slice(3,i),ix=+k.slice(i+1);CW=cwFresh();
  if(k.startsWith('ex:')){const raw=lkRaw(h,id),og=raw&&raw.ex&&raw.ex[ix];if(!og)return;CW.exo=CW.exo||{};CW.exo[h]=CW.exo[h]||{};const o=CW.exo[h][id]=CW.exo[h][id]||{ed:{},del:[]};o.ed=o.ed||{};o.del=o.del||[];delete o.ed[og.zh];if(!o.del.includes(og.zh))o.del.push(og.zh);cwSave();lkgS(h).msg='Đã ẩn ví dụ gốc (dữ liệu gốc vẫn còn, có thể khôi phục).';vDetail(h);return}
  const L=((CW.sx||{})[h]||{})[id];if(!L||!L[ix])return;L.splice(ix,1);if(!L.length){delete CW.sx[h][id];lkUnmark(h,'sx:'+id)}cwSave();lkgS(h).msg='Đã xóa ví dụ.';vDetail(h)}
-function lkRestEx(h,k){const i=k.lastIndexOf(':'),id=k.slice(3,i),ix=k.slice(i+1);CW=cwLoad();const o=((CW.exo||{})[h]||{})[id];if(!o)return;
+function lkRestEx(h,k){const i=k.lastIndexOf(':'),id=k.slice(3,i),ix=k.slice(i+1);CW=cwFresh();const o=((CW.exo||{})[h]||{})[id];if(!o)return;
  if(ix==='*'){delete CW.exo[h][id]}else{const raw=lkRaw(h,id),og=raw&&raw.ex&&raw.ex[+ix];if(!og)return;delete (o.ed||{})[og.zh];o.del=(o.del||[]).filter(z=>z!==og.zh)}
  lkExoClean(h,id);cwSave();lkgS(h).msg='Đã khôi phục ví dụ gốc.';vDetail(h)}
 /* --- tra lại bằng ChatGPT --- */
@@ -7020,7 +7167,7 @@ function lkAnalyze(h){const S=lkgS(h);const r=gptNorm(S.json);if(r.err){S.msg=r.
  const w=r.words.find(x=>x&&String(x.h||'').trim()===h);if(!w){S.msg='Không thấy từ '+h+' trong JSON (trường "h").';lkgRender(h);return}
  const cur=gptVersion();S.note=!r.ver?'JSON không có schema_version: chỉ nhận trường quen thuộc.':r.ver!==cur?'JSON theo schema "'+r.ver+'", hiện tại là "'+cur+'": chỉ nhận trường còn trong schema hiện hành.':'';
  S.cmp=lkBuildCmp(h,w,lkSelIds(h),r.ver);S.msg='';lkgRender(h)}
-function lkApply(h){const S=lkgS(h),C=S.cmp;if(!C)return;CW=cwLoad();let n=0;const now=Date.now();
+function lkApply(h){const S=lkgS(h),C=S.cmp;if(!C)return;CW=cwFresh();let n=0;const now=Date.now();
  C.rows.filter(r=>r.on).forEach(r=>{const a=r.ap;
   if(a.ov){for(const k in a.ov)setOv(h,k,a.ov[k]);lkMark(h,r.key==='ex'?'ex0zh':r.key,C.ver);n++}
   if(a.sv){const raw=lkRaw(h,a.sv.id);if(!raw)return;CW.uv=CW.uv||{};CW.uv[h]=CW.uv[h]||{};CW.uv[h][a.sv.id]=Object.assign({},CW.uv[h][a.sv.id]||{},{v:a.sv.v,t:now,inp:synInp(raw)});lkMark(h,'sv:'+a.sv.id,C.ver);n++}
@@ -7370,7 +7517,7 @@ function l2Build(b){const h=b.h,E=(line,msg,field)=>b.errs.push({line,field:fiel
 /* --- áp dụng: thay thế toàn bộ, có ảnh chụp để khôi phục --- */
 const L2_LAY=['words','ov','uv','sx','exo','gsrc','sv'];
 const l2J=x=>x===undefined?null:JSON.parse(JSON.stringify(x));
-function l2Apply(h,r){CW=cwLoad();const now=Date.now(),ver=l2Version(),c0=curInfo(h),wasKho=!!c0.inKho;
+function l2Apply(h,r){CW=cwFresh();const now=Date.now(),ver=l2Version(),c0=curInfo(h),wasKho=!!c0.inKho;
  const snap={};L2_LAY.forEach(k=>{snap[k]=l2J((CW[k]||{})[h])});
  CW.l2bk=CW.l2bk||{};(CW.l2bk[h]=CW.l2bk[h]||[]).push({t:now,snap,isNew:!wasKho,ver});CW.l2bk[h]=CW.l2bk[h].slice(-5);
  ['sv'].forEach(k=>{if(CW[k]&&CW[k][h]){delete CW[k][h];if(!Object.keys(CW[k]).length)delete CW[k]}});
@@ -7461,7 +7608,7 @@ function l1Plan(h,r){const C=l1Compute(h,r);return {add:C.rows.filter(x=>x.t==='
 function l1Apply(h,r){
  if(!curInfo(h).inKho)return l2Apply(h,r);
  const C=l1Compute(h,r);if(!C.rows.some(x=>x.t==='add'))return true;
- CW=cwLoad();const now=Date.now(),ver=l2Version();
+ CW=cwFresh();const now=Date.now(),ver=l2Version();
  const snap={};L2_LAY.forEach(k=>{snap[k]=l2J((CW[k]||{})[h])});
  CW.l2bk=CW.l2bk||{};(CW.l2bk[h]=CW.l2bk[h]||[]).push({t:now,snap,isNew:false,ver});CW.l2bk[h]=CW.l2bk[h].slice(-5);
  const rec=Object.assign({},CW.words[h]);rec.src=Object.assign({},rec.src||{});
@@ -7480,7 +7627,7 @@ function l1PrevAll(){const P=L2P;
   const det=r.data?`<details class="l2dt l1dt" data-dh="${esc(h)}"${P.open[h]?' open':''}><summary>Xem chi tiết và sửa thông tin ChatGPT</summary>${l2Tree(h,r.data)}</details>`:'';
   return `<div class="l1pv"><div class="l1h"><input type="checkbox" data-l2w="${esc(h)}" ${on?'checked':''} ${hasAdd||C.isNew?'':'disabled'} aria-label="Chọn ${esc(h)}"><b class="zh">${esc(h)}</b>${hasAdd||C.isNew?'':'<small class="l1nc">không có thay đổi, chỉ liên kết</small>'}${on?'':'<small class="l1nc">chưa chọn: sẽ vẫn ở trong bộ với nhãn chưa có thông tin</small>'}</div><ul>${body}</ul>${det}</div>`}).join('');
  return `<div class="l1prev"><b>Xem trước (chế độ L1: chỉ bổ sung trường trống, đồng bộ phẳng ↔ cấu trúc, không ghi đè)</b>${rows}</div>`}
-function l2Undo(h){CW=cwLoad();const L=(CW.l2bk||{})[h];if(!L||!L.length)return false;const b=L.pop();
+function l2Undo(h){CW=cwFresh();const L=(CW.l2bk||{})[h];if(!L||!L.length)return false;const b=L.pop();
  L2_LAY.forEach(k=>{if(b.snap[k]==null){if(CW[k]){delete CW[k][h]}}else{CW[k]=CW[k]||{};CW[k][h]=b.snap[k]}});
  if(!L.length){delete CW.l2bk[h];if(!Object.keys(CW.l2bk).length)delete CW.l2bk}
  VIX=null;cwSave();try{histCount()}catch(e){}return true}
@@ -7490,14 +7637,14 @@ const L2G={reading:'Âm đọc',meta:'Phiên âm và ghi chú',pos:'Từ loại,
 const L2G_META=['p','han_viet','note'],L2G_REL=['trad','syn','ant','col','rel'],L2G_MAPS=['uv','sx','exo','sv'];
 const l2gClone=x=>x===undefined?undefined:JSON.parse(JSON.stringify(x));
 function l2gPosIds(h){const o=new Set(),d=(CW.words[h]||{}).dict||{};(d.pos||[]).forEach(p=>{o.add(p.id);p.s.forEach(s=>{o.add(s.id);(s.ex||[]).forEach(e=>o.add(e.id))})});return o}
-function l2gSnap(h,g){CW=cwLoad();const rec=CW.words[h]||null,d=(rec&&rec.dict)||{};
+function l2gSnap(h,g){CW=cwFresh();const rec=CW.words[h]||null,d=(rec&&rec.dict)||{};
  if(g==='reading'){const RL=l2RList(d);return {val:RL.map(r=>Object.assign({},r)),aux:{pos:l2gClone(d.pos)||[],cls:l2gClone(d.cls)||[],use:l2gClone(d.use)||[]}}}
  if(g==='meta'){const v={};L2G_META.forEach(k=>{v[k]=rec&&rec.kind==='new'?(rec[k]||''):(((CW.ov||{})[h]||{})[k]||'')});return {val:v}}
  if(g==='rel'){const v={};L2G_REL.forEach(k=>{if(d[k])v[k]=l2gClone(d[k])});return {val:v}}
  if(g==='pos'){const ids=l2gPosIds(h),aux={map:{},flat:{}};L2G_MAPS.forEach(m=>{const src=(CW[m]||{})[h]||{};Object.keys(src).forEach(k=>{if(ids.has(k)){(aux.map[m]=aux.map[m]||{})[k]=l2gClone(src[k])}})});
   ['pos','vi'].forEach(k=>{const v=rec&&rec.kind==='new'?rec[k]:((CW.ov||{})[h]||{})[k];if(v!==undefined)aux.flat[k]=v});return {val:l2gClone(d.pos)||[],aux}}
  return {val:l2gClone(d[g])||[]}}
-function l2gPut(h,g,snap){CW=cwLoad();let rec=CW.words[h];
+function l2gPut(h,g,snap){CW=cwFresh();let rec=CW.words[h];
  if(!rec){const hr=hskRow(h),sw=S.words.find(x=>x.h===h);rec={h,kind:(hr||sw)?'supp':'new',id:cwUid(),added:Date.now(),src:{}};CW.words[h]=rec}
  rec.src=rec.src||{};const isNew=rec.kind==='new',setF=(k,v)=>{if(v===undefined||v===''){if(isNew)delete rec[k];else if(CW.ov&&CW.ov[h]){delete CW.ov[h][k];if(!Object.keys(CW.ov[h]).length){delete CW.ov[h];if(!Object.keys(CW.ov).length)delete CW.ov}}}else if(isNew){rec[k]=v}else setOv(h,k,v)};
  if(g==='reading'){
@@ -7532,11 +7679,11 @@ function l2gPut(h,g,snap){CW=cwLoad();let rec=CW.words[h];
   if(dc.out){rec.dict=dc.out;rec.src.dict=rec.src.dict||'Người dùng sửa'}else delete rec.dict}
  rec.updated=Date.now();VIX=null;cwSave();try{histCount()}catch(e){}}
 function l2gHist(h,g){return (((CW.gh||{})[h]||{})[g])||[]}
-function l2gPush(h,g,snap,why){CW=cwLoad();CW.gh=CW.gh||{};const a=(CW.gh[h]=CW.gh[h]||{})[g]=CW.gh[h][g]||[];a.push({t:Date.now(),why,snap:l2gClone(snap)});CW.gh[h][g]=a.slice(-20);cwSave()}
-function l2gSave(h,g,val,why){const before=l2gSnap(h,g);l2gPush(h,g,before,why||'trước khi sửa');try{l2gPut(h,g,{val})}catch(e){CW=cwLoad();const a=CW.gh[h][g];a.pop();if(!a.length){delete CW.gh[h][g];if(!Object.keys(CW.gh[h]).length)delete CW.gh[h];if(!Object.keys(CW.gh).length)delete CW.gh}cwSave();throw e}}
-function l2gRestore(h,g,i){CW=cwLoad();const e=l2gHist(h,g)[i];if(!e)return false;const cur=l2gSnap(h,g);l2gPush(h,g,cur,'trước khi khôi phục');l2gPut(h,g,e.snap);return true}
+function l2gPush(h,g,snap,why){CW=cwFresh();CW.gh=CW.gh||{};const a=(CW.gh[h]=CW.gh[h]||{})[g]=CW.gh[h][g]||[];a.push({t:Date.now(),why,snap:l2gClone(snap)});CW.gh[h][g]=a.slice(-20);cwSave()}
+function l2gSave(h,g,val,why){const before=l2gSnap(h,g);l2gPush(h,g,before,why||'trước khi sửa');try{l2gPut(h,g,{val})}catch(e){CW=cwFresh();const a=CW.gh[h][g];a.pop();if(!a.length){delete CW.gh[h][g];if(!Object.keys(CW.gh[h]).length)delete CW.gh[h];if(!Object.keys(CW.gh).length)delete CW.gh}cwSave();throw e}}
+function l2gRestore(h,g,i){CW=cwFresh();const e=l2gHist(h,g)[i];if(!e)return false;const cur=l2gSnap(h,g);l2gPush(h,g,cur,'trước khi khôi phục');l2gPut(h,g,e.snap);return true}
 function l2gCount(h,g){const s=l2gSnap(h,g).val;return g==='meta'||g==='rel'?Object.values(s).filter(v=>v&&v.length).length:(s||[]).length}
-function l2GBar(h){CW=cwLoad();return `<div class="l2gb" role="group" aria-label="Chỉnh sửa theo nhóm">${Object.keys(L2G).map(g=>{const n=l2gCount(h,g),hn=l2gHist(h,g).length;return `<button type="button" class="l2gchip" data-l2g="${g}" data-h="${esc(h)}" title="Sửa nhóm: ${esc(L2G[g])}"><span class="l2gpen">✎</span> ${esc(L2G[g])} <small>${n}${hn?' · '+hn+' bản cũ':''}</small></button>`}).join('')}</div>`}
+function l2GBar(h){CW=cwFresh();return `<div class="l2gb" role="group" aria-label="Chỉnh sửa theo nhóm">${Object.keys(L2G).map(g=>{const n=l2gCount(h,g),hn=l2gHist(h,g).length;return `<button type="button" class="l2gchip" data-l2g="${g}" data-h="${esc(h)}" title="Sửa nhóm: ${esc(L2G[g])}"><span class="l2gpen">✎</span> ${esc(L2G[g])} <small>${n}${hn?' · '+hn+' bản cũ':''}</small></button>`}).join('')}</div>`}
 /* popup */
 const L2SCH={
  pos:{label:'Từ loại',sel:['t',POSL.map(x=>[x[0],x[1]])],kids:{key:'s',label:'Nghĩa',fields:[['vi','Nghĩa tiếng Việt *'],['py','Pinyin'],['zhdef','Định nghĩa tiếng Trung'],['en','Tiếng Anh'],['expl','Giải thích'],['nuance','Sắc thái'],['diff','Khác biệt']],kids:{key:'ex',label:'Ví dụ',fields:[['zh','Câu tiếng Trung *'],['py','Pinyin'],['vi','Nghĩa Việt']]}}},
@@ -7560,7 +7707,7 @@ function l2geSet(path,v){const ks=path.split('.'),last=ks.pop();let o=L2GE.M;ks.
 function l2geHistHTML(){const L=l2gHist(L2GE.h,L2GE.g);if(!L.length)return '<div class="c">Chưa có phiên bản cũ.</div>';return '<ol class="l2gh">'+L.map((e,i)=>({e,i})).reverse().map(({e,i})=>{const v=e.snap.val,n=Array.isArray(v)?v.length+' mục':Object.values(v||{}).filter(x=>x&&x.length).length+' trường';return `<li>${esc(new Date(e.t).toLocaleString('vi-VN'))} · ${esc(e.why)} · ${n} <button type="button" class="btn sm" data-restore="${i}">Khôi phục</button></li>`}).join('')+'</ol>'}
 function l2geRender(msg){let m=$('#l2gm');if(!m){m=document.createElement('div');m.id='l2gm';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');document.body.appendChild(m)}
  m.innerHTML=`<div class="l2gc"><div class="l2gt"><b>${esc(L2G[L2GE.g])}</b> · <span class="zh">${esc(L2GE.h)}</span></div>${msg?`<div class="l2gm-msg">${esc(msg)}</div>`:''}<div class="l2gbody">${l2geBody()}</div><details class="l2ghd"${L2GE.hist?' open':''}><summary>Lịch sử của nhóm này</summary>${l2geHistHTML()}</details><div class="l2gf"><button type="button" class="btn" data-cancel="1">Hủy</button><button type="button" class="btn pri" data-save="1">Lưu</button></div></div>`;m.hidden=false}
-function l2geOpen(h,g){CW=cwLoad();const sn=l2gSnap(h,g);L2GE.h=h;L2GE.g=g;L2GE.M=g==='meta'||g==='rel'?l2gClone(sn.val):l2gClone(sn.val)||[];L2GE.open=JSON.stringify(sn.val);L2GE.hist=false;l2geRender()}
+function l2geOpen(h,g){CW=cwFresh();const sn=l2gSnap(h,g);L2GE.h=h;L2GE.g=g;L2GE.M=g==='meta'||g==='rel'?l2gClone(sn.val):l2gClone(sn.val)||[];L2GE.open=JSON.stringify(sn.val);L2GE.hist=false;l2geRender()}
 function l2geClose(){const m=$('#l2gm');if(m){m.hidden=true;m.innerHTML=''}}
 function l2geCollect(){const {g,M}=L2GE;if(g==='meta')return Object.fromEntries(L2G_META.map(k=>[k,String(M[k]||'').trim()]));
  if(g==='rel'){const o={};L2G_REL.forEach(k=>{const v=M[k];if(k==='trad'){const t=String(Array.isArray(v)?v[0]||'':v||'').trim();if(t)o.trad=t}else{const a=(Array.isArray(v)?v:String(v||'').split(/\s*;\s*/)).map(x=>String(x).trim()).filter(Boolean);if(a.length)o[k]=a}});return o}
@@ -7573,7 +7720,7 @@ document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest
  if(t.dataset.add!==undefined){keep();const sch=t.dataset.add===''?null:null,path=t.dataset.add;const arr=l2geGet(path);arr.push(path===''?(L2GE.g==='pos'?{t:'名',s:[{vi:'',ex:[]}]}:L2GE.g==='use'?{k:'usage',title:'',ex:[]}:{zh:'',ex:[]}):(path.endsWith('.s')?{vi:'',ex:[]}:{zh:''}));l2geRender();return}
  if(t.dataset.rm!==undefined){if(L2GE.g==='reading'){const idx=+t.dataset.rm,r=L2GE.M[idx];if(L2GE.M.length<=1){l2geRender('Từ phải có ít nhất một âm đọc, không thể xóa âm đọc cuối cùng.');return}const d=l2rDeps(L2GE.h,(r&&r.id)||'_');if(!window.confirm('Xóa âm đọc "'+((r&&r.p)||'')+'"? Sẽ mất '+d.pos+' từ loại, '+d.sen+' nghĩa và '+d.dep+' lượng từ/cách dùng gắn với âm đọc này. Chỉ có hiệu lực khi bạn bấm Lưu.'))return}keep();const ks=t.dataset.rm.split('.'),i=+ks.pop();const arr=ks.length?l2geGet(ks.join('.')):L2GE.M;arr.splice(i,1);l2geRender();return}
  if(t.dataset.restore!==undefined){const i=+t.dataset.restore;try{if(l2gRestore(L2GE.h,L2GE.g,i)){const h=L2GE.h,g=L2GE.g;l2geOpen(h,g);L2GE.hist=true;l2geRender('Đã khôi phục phiên bản. Bản trước đó được lưu vào lịch sử.');l2gAfter()}}catch(er){l2geRender('Không khôi phục được: '+er.message)}return}
- if(t.dataset.save!==undefined){const h=L2GE.h,g=L2GE.g,val=l2geCollect();CW=cwLoad();const changed=JSON.stringify(l2gSnap(h,g).val)!==L2GE.open;
+ if(t.dataset.save!==undefined){const h=L2GE.h,g=L2GE.g,val=l2geCollect();CW=cwFresh();const changed=JSON.stringify(l2gSnap(h,g).val)!==L2GE.open;
   try{l2gSave(h,g,val,changed?'ghi đè khi dữ liệu đã đổi lúc đang mở':'sửa tay')}catch(er){keep();l2geRender('Không lưu được: '+er.message);return}
   l2geClose();toast(changed?'Đã lưu, ghi đè dữ liệu mới hơn. Bản trước nằm trong lịch sử.':'Đã lưu nhóm "'+L2G[g]+'".');l2gAfter()}});
 document.addEventListener('input',e=>{const t=e.target;if(!t.dataset||t.dataset.path===undefined||!t.closest('#l2gm'))return;l2geSet(t.dataset.path,t.value)});
@@ -7760,12 +7907,12 @@ $('#xqexp').onclick=()=>{xAiExport()};
 $('#xqimp').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=async()=>{await xLoad();const o=xAiImport(r.result);if(o.err){$('#xqst').textContent=o.err;return}
  const sk=Object.entries(o.skip).map(([k,v])=>v+' × '+k).join('; ');$('#xqst').textContent='Đã nhập '+o.ok+' nghĩa Việt/từ loại và '+o.exOk+' ví dụ từ '+o.lines+' dòng.'+(sk?' Bỏ qua: '+sk+'.':'');
  if(VS.sel)try{aiRepaint(VS.sel)}catch(er){}};r.readAsText(f);e.target.value=''};
-$('#xqbk').onclick=()=>{const b=new Blob([JSON.stringify({words:[],custom:cwLoad()},null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='hanzi-ai-tu-da-them-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href);$('#xqst').textContent='Đã tạo file sao lưu (gồm từ thêm, nghĩa mở rộng, nội dung AI và chỉnh sửa cá nhân; không gồm Sổ từ).'};
+$('#xqbk').onclick=async()=>{const ok=await bkSaveEncrypted('hanzi-ai-tu-da-them-'+new Date().toISOString().slice(0,10)+'.enc.json',JSON.stringify({words:[],custom:cwLoad()},null,1));if(ok)$('#xqst').textContent='Đã tạo file sao lưu mã hóa (gồm từ thêm, nghĩa mở rộng, nội dung AI và chỉnh sửa cá nhân; không gồm Sổ từ).'};
 $('#xqrs').onclick=()=>$('#imp').click();
 /* nhập tay theo từng nghĩa: bản xem trước (it.uv) và trang chi tiết từ */
 document.addEventListener('input',e=>{const i=e.target.closest('[data-xuv],[data-xpos]');if(!i)return;const c=i.closest('.awc');if(!c)return;const it=AW.items[+c.dataset.i];if(!it||!it.x)return;
  const id=i.dataset.xuv||i.dataset.xpos;it.uv=it.uv||{};it.uv[id]=it.uv[id]||{};if(i.dataset.xuv)it.uv[id].v=i.value;else it.uv[id].pos=i.value});
-document.addEventListener('click',e=>{const b=e.target.closest('[data-xuvsave]');if(b){const h=b.dataset.xuvsave,box=b.closest('[data-xdet]');const rec=xRec(h);if(!rec||!box)return;CW=cwLoad();let n=0;const now=Date.now();
+document.addEventListener('click',e=>{const b=e.target.closest('[data-xuvsave]');if(b){const h=b.dataset.xuvsave,box=b.closest('[data-xdet]');const rec=xRec(h);if(!rec||!box)return;CW=cwFresh();let n=0;const now=Date.now();
   box.querySelectorAll('[data-xuv]').forEach(inp=>{const id=inp.dataset.xuv,s=rec.s.find(z=>z.id===id);if(!s)return;const sel=box.querySelector('[data-xpos="'+CSS.escape(id)+'"]');const v=inp.value.replace(/\s+/g,' ').trim(),pos=sel&&!sel.disabled?sel.value:'';
    const cur=(CW.uv&&CW.uv[h]&&CW.uv[h][id])||null;if(!v&&!pos){if(cur){delete CW.uv[h][id];n++}return}
    if(v.length>300||/[\u3400-\u9fff]/.test(v)&&!/[\u3400-\u9fff]/.test(s.en||'')){toast('Nghĩa Việt không hợp lệ ở một dòng, bỏ qua.');return}
@@ -8209,7 +8356,7 @@ function l2DictView(h,D,o){
  const def=RL.slice().sort((a,b)=>cnt(b)-cnt(a))[0];
  let cur=L2RD[o.tabKey];if(!RL.some(r=>r.id===cur))cur=def.id;
  const R=RL.find(r=>r.id===cur)||RL[0];
- const tag=/ChatGPT/.test(src)?'Đã cập nhật bằng ChatGPT':/AI/.test(src)?'AI tạo · Chưa xác minh':'Người dùng nhập · Chưa xác minh';
+ const tag=o.tag||(/ChatGPT/.test(src)?'Đã cập nhật bằng ChatGPT':/AI/.test(src)?'AI tạo · Chưa xác minh':'Người dùng nhập · Chưa xác minh');
  const tabs=RL.length>1?`<div class="l2rt" role="tablist" aria-label="Âm đọc">${RL.map(r=>`<button type="button" role="tab" class="l2rtb${r.id===cur?' on':''}" aria-selected="${r.id===cur}" data-rd="${esc(r.id)}" data-h="${esc(o.tabKey)}"><span class="zh">${esc(r.p)}</span> <small>${cnt(r)} nghĩa</small></button>`).join('')}</div>`:'';
  const P=(D.pos||[]).filter(p=>l2Rid(p,RL)===R.id);
  const exHTML=e=>e&&e.zh?`<div class="vex"><div class="zh">${esc(e.zh)}</div>${e.py?`<div class="p">${esc(e.py)}</div>`:''}${e.vi?`<div>${esc(e.vi)}</div>`:''}</div>`:'';
@@ -8236,7 +8383,11 @@ function l2Act(h){const w=S.words.find(z=>z.h===h),c=curInfo(h)||{};if(window.LK
 function srcOn(){try{return localStorage.getItem('hanziai.viewsrc.v1')==='1'}catch(e){return false}}
 function vPaint(h){const on=srcOn();const uvs=Object.values(((CW&&CW.uv)||{})[h]||{}).filter(u=>u&&u.v);
 const kept=(l2HasDict(h)&&uvs.length)?`<section class="dsec"><h3 class="dh3">Nghĩa bạn đã sửa <small>(giữ nguyên, không bị thay bởi bản nhập TSV)</small></h3>${uvs.map(u=>`<div class="dsn"><div class="dsv">• ${esc(u.v)}</div></div>`).join('')}</section>`:'';
-return `<div class="srcwrap${on?' src-on':''}">${(l2HasDict(h)?l2v2Detail(h):l2v2Plain(h))}${kept}${lkgHTML(h)}</div>`}
+/* B8: nếu kho Canonical (đã gắn, chỉ đọc) có từ này ở trạng thái hoàn tất thì hiển thị theo Canonical; ngược lại dùng đường cũ không đổi */
+function vCanon(h){try{if(!window.HZCanon||!HZCanon.hasWord||!HZCanon.hasWord(h))return '';const D=HZCanon.toDict(h);if(!D||!D.pos.length)return '';return l2DictView(h,D,{src:'',tag:(D.quality==='verified'?'Kho mới · Đã xác minh':'Kho mới · Đã duyệt, chưa xác minh')+(((CW.words[h]||{}).src||{}).dict?' · Nguồn gốc: '+String(CW.words[h].src.dict).replace(/[<>&"]/g,''):''),p:l2Fld(h,'p'),hv:l2Fld(h,'han_viet'),note:D.note||'',act:l2Act(h),tabKey:h})}catch(e){return ''}}
+/* Kho mới: phần 'Nghĩa bạn đã sửa' chỉ hiện những nghĩa CHƯA có trong màn Canonical (tránh trùng); kho cũ giữ nguyên */
+const cv=vCanon(h);let kp=kept;if(cv&&uvs.length){const T=document.createElement('div');T.innerHTML=cv;const tx=T.textContent;const rest=uvs.filter(u=>!tx.includes(String(u.v)));kp=(l2HasDict(h)&&rest.length)?`<section class="dsec"><h3 class="dh3">Nghĩa bạn đã sửa <small>(giữ nguyên, không bị thay bởi bản nhập TSV)</small></h3>${rest.map(u=>`<div class="dsn"><div class="dsv">• ${esc(u.v)}</div></div>`).join('')}</section>`:''}
+return `<div class="srcwrap${on?' src-on':''}">${(cv||(l2HasDict(h)?l2v2Detail(h):l2v2Plain(h)))}${kp}${lkgHTML(h)}</div>`}
 document.addEventListener('change',e=>{const t=e.target;if(!t||t.id!=='vSrcTog')return;const on=t.checked,w=t.closest('.srcwrap');if(w)w.classList.toggle('src-on',on);try{localStorage.setItem('hanziai.viewsrc.v1',on?'1':'0')}catch(er){}});
 /* Ánh xạ nguồn vào layout mới: nghĩa theo nhóm từ loại (synUnion); chỉ hiện nghĩa tiếng Việt khi có nguồn hoặc người dùng nhập; không tự tạo nghĩa */
 function synPlainHTML(h){
@@ -9954,7 +10105,7 @@ document.querySelectorAll('#tabs button').forEach(b=>{if(b.dataset.t==='trans')b
 <script>
 /* ===== G1 · Bộ sổ từ (Giai đoạn 1) — lõi dữ liệu ===== */
 (function(){
-const GS_K='hanziai.sets.v1', GS_V=1, GS_LOCK='hanziai-sets-v1';
+const GS_K='hanziai.sets.v1', GS_V=1, GS_LOCK='hanziai-sets-v1', GS_SETTLE=120;
 const GSST={view:'list',sel:null,q:'',sort:'name',pick:null,ed:false,mq:'',more:false,st:{},imp:null,undo:null,msg:'',msgErr:false,newName:'',newDesc:'',mk:false,flt:'all',mf:'all'};
 
 /* ---- tên: trim khoảng trắng Unicode, NFC; khóa so tên có chữ thường tiếng Việt ---- */
@@ -10037,6 +10188,7 @@ function gsLockRun(fn){
     try{localStorage.setItem(GS_K,JSON.stringify(next))}catch(e){return {ok:false,code:'quota'}}
     const back=gsRead();
     if(!back.ok||back.rec.revision!==next.revision)return {ok:false,code:'verify'};
+    await new Promise(r=>setTimeout(r,GS_SETTLE)); /* localStorage giữa các tab lan truyền bất đồng bộ: giữ khóa thêm một lúc để tab kế tiếp đọc được bản vừa ghi */
     return Object.assign({},out,{ok:true,rev:next.revision});
   });
 }
@@ -10432,7 +10584,7 @@ document.addEventListener('click',async e=>{
 });
 document.addEventListener('change',e=>{
   const t=e.target;
-  if(t.id==='gsImpFile'){const f=t.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{gsStartImp(String(r.result),f.name);t.value=''};r.readAsText(f);return}
+  if(t.id==='gsImpFile'){const f=t.files[0];if(!f)return;const r=new FileReader();r.onload=async()=>{let tx=String(r.result);try{tx=await unwrapBackupText(tx)}catch(x){toast(bkMsg(x));t.value='';return}gsStartImp(tx,f.name);t.value=''};r.readAsText(f);return}
   if(t.id==='gsImpMode'){if(GSST.imp){GSST.imp.mode=t.value;GSST.imp.ack=false;gsRender()}else{gsRender()}return}
   if(t.id==='gsSort'){GSST.sort=t.value;return gsRender()}
   if(t.dataset.gsdec!==undefined){const I=GSST.imp;if(!I)return;I.dec[t.dataset.gsdec]=Object.assign({},I.dec[t.dataset.gsdec],{act:t.value});if(t.value!=='rename'){}return gsRender()}
@@ -10460,7 +10612,7 @@ window.gsCanStudy=h=>GSST.st[h]==='ok'||(!GSST.st[h]&&gsLocal(h));
 /* ---- nhập file sao lưu thường: chỉ báo, không nạp Bộ sổ từ ---- */
 const impEl=document.getElementById('imp');
 if(impEl)impEl.addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();
-  r.onload=()=>{try{const d=JSON.parse(r.result);if(d&&Object.prototype.hasOwnProperty.call(d,'vocabSets'))toast('File có Bộ sổ từ. Ô phục hồi Bộ sổ từ đã được gỡ khỏi trang này, nên chưa nạp phần Bộ sổ từ.')}catch(x){}};r.readAsText(f)});
+  r.onload=async()=>{try{const d=JSON.parse(await unwrapBackupText(r.result));if(d&&Object.prototype.hasOwnProperty.call(d,'vocabSets'))toast('File có Bộ sổ từ. Ô phục hồi Bộ sổ từ đã được gỡ khỏi trang này, nên chưa nạp phần Bộ sổ từ.')}catch(x){}};r.readAsText(f)});
 /* ---- khởi động ---- */
 /* ===== Tạo bộ sổ từ mới: nhập từ → popup kiểm tra trạng thái → TSV của L2 cho từ thiếu/mới → lưu liên kết ===== */
 const GSP_ST={ok:'Đã có trong kho',miss:'Thiếu thông tin',new:'Từ mới',bad:'Không hợp lệ'};
@@ -10588,23 +10740,29 @@ const g2Find=(rec,id)=>rec.sessions.find(s=>s.id===id)||null;
 /* ---------- trạng thái từ: đã học / chưa học / thiếu dữ liệu ---------- */
 function g2Learned(rec){
   const L=new Set();
-  rec.sessions.forEach(s=>Object.keys(s.results||{}).forEach(k=>{const r=s.results[k];if(r&&r.ok&&s.items[+k])L.add(s.items[+k].h)}));
+  rec.sessions.forEach(s=>Object.keys(s.results||{}).forEach(k=>{const r=s.results[k];if(r&&r.ok&&s.items[+k])L.add(s.items[+k].word_ref||s.items[+k].h)}));
   return L;
 }
 /* Điều kiện đưa vào phiên: nguồn đã phân giải (G1) và có pinyin + nghĩa để chấm; không suy đoán */
-async function g2Judge(h){
+async function g2Judge(h,pp){
   const st=await gsTest.gsResolve(h);
   if(st!=='ok')return {h,state:st==='loading'?'loading':st==='err'?'err':'missing'};
   const i=curInfo(h)||{};
-  if(!i.p||!i.vi)return {h,state:'nodata'};
-  return {h,state:'ok',p:String(i.p),vi:String(i.vi),ex:(i.ex&&i.ex[0])?{zh:String(i.ex[0].zh||''),py:String(i.ex[0].py||''),vi:String(i.ex[0].vi||'')}:null};
+  /* G2-9: cách đọc lấy từ dòng nguồn của danh sách đang dùng (pp), không lấy dòng HSK đầu tiên; cách đọc do người học sửa vẫn được ưu tiên */
+  const userP=i.src&&i.src.p==='Người học sửa',p=(pp&&!userP)?String(pp):(i.p?String(i.p):'');
+  if(!p||!i.vi)return {h,state:'nodata'};
+  const src={};['p','vi','ex'].forEach(k=>{if(i.src&&i.src[k])src[k]=String(i.src[k])});if(pp&&!userP)src.p='Danh sách HSK 3.0 (dòng đang chọn)';
+  return {h,state:'ok',p,vi:String(i.vi),src,ex:(i.ex&&i.ex[0])?{zh:String(i.ex[0].zh||''),py:String(i.ex[0].py||''),vi:String(i.ex[0].vi||'')}:null};
 }
 /* danh sách ứng viên theo nguồn, theo thứ tự nguồn */
+/* G2-9: ứng viên là cặp {h,p}; loại trùng theo (h,p), không theo h. Nguồn chủ đề và Bộ sổ từ không có cách đọc riêng nên p để trống. */
+const g2Uniq=a=>{const m=new Map();a.forEach(e=>{const k=e.h+'|'+(e.p||'');if(!m.has(k))m.set(k,e)});return [...m.values()]};
+const g2Row=r=>({h:r[0],p:String(r[1]||'')});
 async function g2Pool(src){
-  if(src==='hsk'){const rows=(window.HSK&&window.HSK[G2ST.lv])||[];return [...new Set(rows.map(r=>r[0]))]}
-  if(src==='topic'){if(!G2ST.pack)return [];const ok=await new Promise(r=>tpLoad(G2ST.pack,r));if(!ok)return [];const D=(window.TOPIC_DATA||{})[G2ST.pack];return D?[...new Set(D.entries.map(e=>e.word))]:[]}
-  if(src==='set'){const rd=gsCore.gsRead();if(!rd.ok)return [];return [...new Set(rd.rec.vocabSets.memberships.filter(m=>m.setId===G2ST.set).map(m=>m.wordKey))]}
-  if(src==='random'){const all=[];for(const lv of ['1','2','3','4','5','6'])(window.HSK&&window.HSK[lv]||[]).forEach(r=>all.push(r[0]));return [...new Set(all)]}
+  if(src==='hsk'){const rows=(window.HSK&&window.HSK[G2ST.lv])||[];return g2Uniq(rows.map(g2Row))}
+  if(src==='topic'){if(!G2ST.pack)return [];const ok=await new Promise(r=>tpLoad(G2ST.pack,r));if(!ok)return [];const D=(window.TOPIC_DATA||{})[G2ST.pack];return D?g2Uniq(D.entries.map(e=>({h:e.word,p:''}))):[]}
+  if(src==='set'){const rd=gsCore.gsRead();if(!rd.ok)return [];return g2Uniq(rd.rec.vocabSets.memberships.filter(m=>m.setId===G2ST.set).map(m=>({h:m.wordKey,p:''})))}
+  if(src==='random'){const all=[];for(const lv of ['1','2','3','4','5','6'])(window.HSK&&window.HSK[lv]||[]).forEach(r=>all.push(g2Row(r)));return g2Uniq(all)}
   return [];
 }
 const g2Shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -10625,7 +10783,7 @@ function g2Plan(idx,j){
 }
 function g2MakeItem(idx,j){
   const fmt=g2Plan(idx,j);
-  const it={h:j.h,p:j.p,vi:j.vi,ex:j.ex,fmt};
+  const it={h:j.h,p:j.p,vi:j.vi,ex:j.ex,fmt,word_ref:j.h,reading_ref:j.h+'|'+j.p,example_ref:j.ex?j.h+'#ex0':null,src:j.src||{}};
   if(fmt==='fill'){const d=g2Distractors(j.h);it.opts=g2Shuffle([j.h,...d])}
   if(fmt==='reorder'){it.toks=g2Tok(j.ex.zh)}
   return it;
@@ -10636,11 +10794,11 @@ async function g2Build(){
   const n=G2ST.count==='all'?Infinity:+G2ST.count;
   let pool=await g2Pool(G2ST.src);
   if(G2ST.src==='random')pool=g2Shuffle(pool);
-  if(G2ST.mode==='smart'){const rk=new Map(S.words.map(w=>[w.h,wst(w)]));const r=h=>({learning:0,new:1,known:2})[rk.get(h)||'new'];pool=pool.slice().sort((a,b)=>r(a)-r(b))}
+  if(G2ST.mode==='smart'){const rk=new Map(S.words.map(w=>[w.h,wst(w)]));const r=e=>({learning:0,new:1,known:2})[rk.get(e.h)||'new'];pool=pool.slice().sort((a,b)=>r(a)-r(b))}
   const picked=[];const missing=[];
-  for(const h of pool){
+  for(const e of pool){
     if(picked.length>=n)break;
-    const j=await g2Judge(h);
+    const j=await g2Judge(e.h,e.p);
     if(j.state==='ok')picked.push(j);else missing.push(j);
   }
   return {picked,missing};
@@ -10653,7 +10811,7 @@ async function g2Start(){
   if(!picked.length){G2ST.pending=false;return g2Say('Không có từ đủ điều kiện trong nguồn này.',true)}
   const items=picked.map((j,i)=>g2MakeItem(i,j));
   const label={hsk:'HSK '+G2ST.lv,topic:'Chủ đề: '+((tpPacks().find(p=>p.id===G2ST.pack)||{}).name_vi||G2ST.pack),set:'Bộ: '+((gsCore.gsRead().rec?.vocabSets.sets.find(s=>s.id===G2ST.set)||{}).name||''),random:'Ngẫu nhiên'}[G2ST.src];
-  const sess={id:'g'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),title:label,source:{kind:G2ST.src,lv:G2ST.lv,pack:G2ST.pack,set:G2ST.set},count:G2ST.count,createdAt:Date.now(),updatedAt:Date.now(),status:'active',items,results:{}};
+  const sess={id:'g'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),title:label,source:{kind:G2ST.src,lv:G2ST.lv,pack:G2ST.pack,set:G2ST.set},count:G2ST.count,createdAt:Date.now(),updatedAt:Date.now(),status:'active',snapshot_revision:(window.HZCanon&&HZCanon.liveRevision&&HZCanon.liveRevision())||null,items,results:{}};
   const res=await g2Lock(rec=>{if(g2Active(rec))return {ok:false,code:'busy'};rec.sessions.push(sess);return {ok:true,changed:true,rec}});
   G2ST.pending=false;
   if(!res.ok)return g2Say(G2MSG[res.code]||res.code,true);
@@ -10691,7 +10849,7 @@ function g2SourceSel(){
 async function g2Preview(){
   const pool=await g2Pool(G2ST.src);
   const rd=g2Read();const learned=rd.ok?g2Learned(rd.rec):new Set();
-  const judged=[];for(const h of pool)judged.push(await g2Judge(h));
+  const judged=[];for(const e of pool)judged.push(await g2Judge(e.h,e.p));
   const ok=judged.filter(j=>j.state==='ok');
   const miss=judged.filter(j=>j.state!=='ok');
   G2ST.prev={total:pool.length,ok:ok.length,learned:ok.filter(j=>learned.has(j.h)).length,miss:miss};
@@ -10760,7 +10918,17 @@ async function g2Rate(level){
 /* ---------- màn chơi ---------- */
 function g2Current(rec,sid){const s=g2Find(rec,sid);if(!s)return null;const idx=s.items.findIndex((_,i)=>!s.results[i]);return {s,idx:idx<0?s.items.length:idx}}
 const FMT_LBL={flash:'Flashcard',fill:'Điền từ',reorder:'Sắp câu',flip:'Thẻ lật'};
-function g2RenderPlay(){
+function g2RenderPlay(){g2RenderPlay0();try{g2LinkNote()}catch(e){}}
+/* G2-8/G2-T4: khi kho Canonical (được gắn tường minh) cho biết Cách đọc/Word đích của một mục đã retire hoặc gộp, đánh dấu link_state trên phiên (không đổi items/results) và báo trong màn học. Không có Canonical thì không làm gì. */
+async function g2LinkNote(){
+  if(!window.HZCanon||!HZCanon.linkState||!G2ST.sid)return;
+  const rd=g2Read();if(!rd.ok)return;const s=g2Find(rd.rec,G2ST.sid);if(!s)return;
+  const st=s.items.map(it=>{const h=it.word_ref||it.h,p=it.reading_ref?String(it.reading_ref).split('|').slice(1).join('|'):'';return HZCanon.linkState(h,p)||null});
+  const n=st.filter(Boolean).length,prev=s.link_state||{},same=JSON.stringify(st.map((x,i)=>x||null))===JSON.stringify(s.items.map((_,i)=>prev[i]||null));
+  if(n&&!same){const m={};st.forEach((x,i)=>{if(x)m[i]=x});await g2Lock(rec=>{const t=g2Find(rec,s.id);if(!t)return {ok:false,code:'gone'};t.link_state=m;return {ok:true,changed:true,rec}})}
+  if(n){const box=document.getElementById('g2Body');if(box&&!box.querySelector('.g2link'))box.insertAdjacentHTML('afterbegin','<p class="g2msg g2link">'+n+' mục trong buổi học này tham chiếu một cách đọc đã bị loại bỏ hoặc gộp trong kho từ vựng mới. Buổi học vẫn dùng đúng dữ liệu lúc bắt đầu; không có gì bị xóa.</p>')}
+}
+function g2RenderPlay0(){
   const box=document.getElementById('g2Body');if(!box)return;
   const rd=g2Read();if(!rd.ok){box.innerHTML=`<p class="g2msg err">${g2Esc(G2MSG[rd.code])}</p>`;return}
   const sid=G2ST.sid;const cur=sid?g2Current(rd.rec,sid):null;
@@ -10880,36 +11048,81 @@ document.addEventListener('change',e=>{const t=e.target;
   if(t.id==='g2Count'){G2ST.count=t.value;return g2RenderSetup()}
 });
 /* nhập tiến độ G2 từ file sao lưu: không ghi đè phiên đã có; chỉ một phiên dở tại một thời điểm */
+const G2_ID=/^g[a-z0-9]{4,40}$/;
+const g2RefOk=i=>(i.word_ref===undefined||(typeof i.word_ref==='string'&&i.word_ref===i.h))
+  &&(i.reading_ref===undefined||(typeof i.reading_ref==='string'&&i.reading_ref.startsWith(i.h+'|')))
+  &&(i.example_ref===undefined||i.example_ref===null||(typeof i.example_ref==='string'&&i.example_ref.startsWith(i.h+'#')))
+  &&(i.src===undefined||(i.src&&typeof i.src==='object'&&!Array.isArray(i.src)&&Object.values(i.src).every(v=>typeof v==='string')));
 function g2SaneSession(s){
-  if(!s||typeof s.id!=='string'||!Array.isArray(s.items)||!s.results||typeof s.results!=='object')return null;
+  if(!s||typeof s.id!=='string'||!G2_ID.test(s.id)||!Array.isArray(s.items)||!s.results||typeof s.results!=='object'||Array.isArray(s.results))return null;
   if(!['active','done','quit'].includes(s.status))return null;
-  if(!s.items.every(i=>i&&typeof i.h==='string'&&typeof i.p==='string'&&typeof i.vi==='string'&&['flash','fill','reorder','flip'].includes(i.fmt)))return null;
+  if(!s.items.every(i=>i&&typeof i.h==='string'&&typeof i.p==='string'&&typeof i.vi==='string'&&['flash','fill','reorder','flip'].includes(i.fmt)&&g2RefOk(i)))return null;
+  for(const k of Object.keys(s.results)){const r=s.results[k];if(!/^\d+$/.test(k)||+k>=s.items.length||!r||typeof r!=='object')return null}
+  /* G2-12: phiên cũ thiếu tham chiếu mới: đánh dấu, không tạo ID, vẫn học được bằng items */
+  if(s.items.some(i=>i.word_ref===undefined||i.reading_ref===undefined))s.ref_missing=true;
   return s;
 }
 async function g2Import(d){
-  const sessions=(d&&d.study&&Array.isArray(d.study.sessions))?d.study.sessions.map(g2SaneSession).filter(Boolean):null;
+  const rawS=(d&&d.study&&Array.isArray(d.study.sessions))?d.study.sessions:null;
+  const sessions=rawS?rawS.map(g2SaneSession).filter(Boolean):null;
   if(sessions===null)return {ok:true,changed:false,added:0,kept:0,quit:0,none:true};
+  const rejected=rawS.length-sessions.length;
   return g2Lock(rec=>{
-    let added=0,kept=0,quit=0;
+    let added=0,kept=0,quit=0,dup=0;const seenIds=new Set();
     for(const s of sessions){
+      if(seenIds.has(s.id)){dup++;continue}seenIds.add(s.id);
       if(g2Find(rec,s.id)){kept++;continue}
       const c=gsCore.gsClone(s);
       if(c.status==='active'&&g2Active(rec)){c.status='quit';quit++}
       rec.sessions.push(c);added++;
     }
-    return {ok:true,changed:added>0,rec,added,kept,quit};
+    return {ok:true,changed:added>0,rec,added,kept,quit,rejected,dup};
   });
 }
 window.g2Import=g2Import;
+/* ISS-13: đổi chữ Hán của một từ do người dùng sở hữu mà không làm đứt liên kết. Chỉ đổi chuỗi tham chiếu; không xóa, không gộp.
+   Thứ tự: nhật ký 'pending' → Bộ sổ từ → phiên học (word_ref, snapshot items giữ nguyên) → lịch sử tra → khóa chính (S, CW) → nhật ký 'done'.
+   Dừng giữa chừng thì nhật ký còn 'pending'; gọi lại cùng cặp (cũ, mới) để hoàn tất. Từ thuộc danh sách HSK bị từ chối (dữ liệu tĩnh không đổi tên được). */
+const HZ_REN_K='hanziai.rename.v1',HZ_REN_MAPS=['words','ov','uv','sx','exo','gsrc','sv','xw','l2bk'];
+const hzRenJ=()=>{try{return JSON.parse(localStorage.getItem(HZ_REN_K)||'null')}catch(e){return null}};
+async function hzRenameHeadword(oldH,newH,opt){
+  opt=opt||{};oldH=String(oldH||'').trim();newH=String(newH||'').trim();
+  if(!oldH||!newH||oldH===newH)return {ok:false,code:'args'};
+  if(hskRow(oldH))return {ok:false,code:'static',msg:'Từ thuộc danh sách HSK, không đổi chữ Hán.'};
+  CW=cwFresh();
+  const jr=hzRenJ(),resuming=!!(jr&&jr.state==='pending'&&jr.old===oldH&&jr.new===newH);
+  const has=(o,k)=>!!o&&Object.prototype.hasOwnProperty.call(o,k);
+  const rdg=gsCore.gsRead();if(!rdg.ok)return {ok:false,code:'gs_'+rdg.code};
+  const inMain=S.words.some(w=>w.h===newH)||HZ_REN_MAPS.some(m=>has(CW[m],newH)),inSets=rdg.rec.vocabSets.memberships.some(m=>m.wordKey===newH);
+  if(!resuming&&(inMain||inSets))return {ok:false,code:'exists',msg:'Chữ đích đã có dữ liệu; không tự gộp.'};
+  const plan={words:S.words.filter(w=>w.h===oldH).length,custom:HZ_REN_MAPS.filter(m=>has(CW[m],oldH)),memberships:rdg.rec.vocabSets.memberships.filter(m=>m.wordKey===oldH).length};
+  if(opt.dryRun)return {ok:true,dry:true,plan};
+  try{localStorage.setItem(HZ_REN_K,JSON.stringify({state:'pending',old:oldH,new:newH,at:Date.now()}))}catch(e){return {ok:false,code:'journal'}}
+  const r1=await gsCore.gsLockRun(rec=>{const vs=gsCore.gsClone(rec.vocabSets);let n=0;const seen=new Set();
+    vs.memberships=vs.memberships.filter(m=>{if(m.wordKey===oldH){m.wordKey=newH;n++}const k=m.setId+'\u0001'+m.wordKey;if(seen.has(k))return false;seen.add(k);return true});
+    if(!n)return {ok:true,changed:false};const t=Date.now();vs.sets.forEach(x=>{if(vs.memberships.some(m=>m.setId===x.id&&m.wordKey===newH))x.updatedAt=t});return {ok:true,changed:true,vocabSets:vs,n}});
+  if(!r1.ok)return {ok:false,code:'sets_'+r1.code,msg:'Chưa đổi xong (Bộ sổ từ). Gọi lại với cùng cặp chữ để hoàn tất.'};
+  const r2=await g2Lock(rec=>{let n=0;rec.sessions.forEach(x=>x.items.forEach(it=>{if((it.word_ref||it.h)===oldH){it.word_ref=newH;if(it.reading_ref&&it.reading_ref.startsWith(oldH+'|'))it.reading_ref=newH+it.reading_ref.slice(oldH.length);n++}}));return {ok:true,changed:n>0,rec,n}});
+  if(!r2.ok)return {ok:false,code:'g2_'+r2.code,msg:'Chưa đổi xong (phiên học). Gọi lại với cùng cặp chữ để hoàn tất.'};
+  try{const lk=JSON.parse(localStorage.getItem('hanziai.lookup.v1')||'null');if(lk&&Array.isArray(lk.l)&&lk.l.some(x=>x&&x.h===oldH)){lk.l.forEach(x=>{if(x&&x.h===oldH)x.h=newH});localStorage.setItem('hanziai.lookup.v1',JSON.stringify(lk))}}catch(e){}
+  S.words.forEach(w=>{if(w.h===oldH)w.h=newH});
+  for(const m of HZ_REN_MAPS){if(has(CW[m],oldH)){CW[m][newH]=CW[m][oldH];delete CW[m][oldH];if(m==='words'&&CW.words[newH]&&CW.words[newH].h===oldH)CW.words[newH].h=newH}}
+  VIX=null;const okC=cwSave();save();
+  if(!okC)return {ok:false,code:'quota',msg:'Không ghi được dữ liệu chính (bộ nhớ đầy). Nhật ký còn pending.'};
+  try{localStorage.setItem(HZ_REN_K,JSON.stringify({state:'done',old:oldH,new:newH,at:Date.now()}))}catch(e){}
+  return {ok:true,plan,sets:r1.n||0,sessions:r2.n||0};
+}
+window.hzRenameHeadword=hzRenameHeadword;
 window.g2StartFromSet=function(id){G2ST.src='set';G2ST.set=id;G2ST.msg='';G2ST.view='setup';G2ST.sid=null;G2ST.fb=null;g2RenderSetup()};
+window.addEventListener('storage',e=>{if(e.key===G2K&&G2ST.view==='setup'){try{g2RenderSetup()}catch(x){}}});
 {const imp2=document.getElementById('imp');
 if(imp2)imp2.addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();
-  r.onload=async()=>{let d;try{d=JSON.parse(r.result)}catch(x){return}
+  r.onload=async()=>{let d;try{d=JSON.parse(await unwrapBackupText(r.result))}catch(x){return}
     if(!d||!d.study)return;
     const res=await g2Import(d);
     if(!res.ok){toast('Không nhập được học từ: '+(G2MSG[res.code]||res.code));return}
     if(res.none)return;
-    toast('Học từ: thêm '+res.added+' phiên, giữ '+res.kept+' phiên đã có'+(res.quit?'; '+res.quit+' phiên dở được chuyển thành đã thoát':''));
+    toast('Học từ: thêm '+res.added+' phiên, giữ '+res.kept+' phiên đã có'+(res.quit?'; '+res.quit+' phiên dở được chuyển thành đã thoát':'')+(res.rejected?'; bỏ '+res.rejected+' phiên không hợp lệ':'')+(res.dup?'; bỏ '+res.dup+' phiên trùng trong file':''));
     if(G2ST.view==='setup')g2RenderSetup();
   };r.readAsText(f)});}
 window.g2Export=function(){const rd=g2Read();if(!rd.ok||!rd.rec.sessions.length)return {};return {study:{schemaVersion:G2V,sessions:gsCore.gsClone(rd.rec.sessions)}}};
@@ -11095,7 +11308,7 @@ function gmOpenForm(id){
   const r=gmRead();
   if(!r.ok){gmMsg(GM_BROKEN,true);return}
   const it=id?r.items.find(x=>x.id===id):null;
-  GMS.P={editId:it?it.id:null,created:it?it.created:null,raw:it?(it.raw||''):'',warnings:[],dupOf:null,
+  GMS.P={editId:it?it.id:null,baseUpd:it?(it.updated||null):null,created:it?it.created:null,raw:it?(it.raw||''):'',warnings:[],dupOf:null,
     data:it?{name:it.name,meaning:it.meaning||'',structure:it.structure||'',usage:it.usage||'',note:it.note||'',contrast:it.contrast||'',examples:(it.examples||[]).map(x=>({zh:x.zh||'',py:x.py||'',vi:x.vi||''}))}:null};
   GMS.step=it?2:1;
   gmFormMsg('');
@@ -11120,7 +11333,7 @@ function gmDoParse(){
   const warn=pr.warnings.slice();
   if(ten&&f.name&&gmNorm(ten)!==gmNorm(f.name))warn.push('Tên đã nhập "'+ten+'" khác tên trong [GRAMMAR] "'+f.name+'". Đang dùng tên bạn đã nhập.');
   const prev=GMS.P&&GMS.P.editId?GMS.P:null;
-  GMS.P={editId:prev?prev.editId:null,created:prev?prev.created:null,raw,warnings:warn,dupOf:null,
+  GMS.P={editId:prev?prev.editId:null,baseUpd:prev?prev.baseUpd:null,created:prev?prev.created:null,raw,warnings:warn,dupOf:null,
     data:{name:ten||f.name,meaning:f.meaning,structure:f.structure,usage:f.usage,note:f.note,contrast:f.contrast,examples:f.examples}};
   GMS.step=2;
   gmFormMsg('');
@@ -11155,9 +11368,14 @@ function gmSave(){
     note:String(d.note||'').trim(),contrast:String(d.contrast||'').trim(),
     examples:d.examples.map(x=>({zh:x.zh.trim(),py:x.py.trim(),vi:x.vi.trim()})).filter(x=>x.zh||x.py||x.vi),
     raw:P.raw||'',created:P.created||now,updated:now};
-  const items=P.editId?r.items.map(x=>x.id===P.editId?it:x):r.items.concat([it]);
+  let items,note='';
+  if(!P.editId)items=r.items.concat([it]);
+  else{const cur=r.items.find(x=>x.id===P.editId);
+    if(!cur){items=r.items.concat([it]);note=' Bài này đã bị xóa ở tab khác; bản bạn vừa sửa đã được khôi phục.'}
+    else if((cur.updated||null)!==(P.baseUpd||null)){const cp=Object.assign({},cur,{id:gmId(),name:cur.name+' (bản từ tab khác)',updated:now});items=r.items.map(x=>x.id===P.editId?it:x).concat([cp]);note=' Tab khác cũng đã sửa bài này; bản của tab kia được giữ thành bài riêng "'+cp.name+'".'}
+    else items=r.items.map(x=>x.id===P.editId?it:x)}
   if(!gmWrite(items))return;
-  toast('Đã lưu điểm ngữ pháp.');
+  toast('Đã lưu điểm ngữ pháp.'+note);
   GMS.P=null;
   gmShow('detail',it.id);
 }
@@ -11189,16 +11407,12 @@ function gmDelete(id){
 }
 
 /* ---------- sao lưu / khôi phục ---------- */
-function gmExport(){
+async function gmExport(){
   const r=gmRead();
   if(!r.ok){gmMsg(GM_BROKEN,true);return}
   const doc={app:GM_BACKUP_APP,v:1,exported:new Date().toISOString(),items:r.items};
-  const blob=new Blob([JSON.stringify(doc,null,2)],{type:'application/json'});
-  const url=URL.createObjectURL(blob);
-  const a=document.createElement('a');a.href=url;a.download='hanzi-ngu-phap-ca-nhan.json';
-  document.body.appendChild(a);a.click();a.remove();
-  setTimeout(()=>URL.revokeObjectURL(url),1000);
-  gmMsg('Đã tạo file sao lưu gồm '+r.items.length+' bài.');
+  const ok=await bkSaveEncrypted('hanzi-ngu-phap-ca-nhan.enc.json',JSON.stringify(doc,null,2));
+  if(ok)gmMsg('Đã tạo file sao lưu mã hóa gồm '+r.items.length+' bài.');
 }
 function gmValidateBackup(o){
   if(!o||typeof o!=='object'||Array.isArray(o))return 'File không đúng định dạng.';
@@ -11213,9 +11427,9 @@ function gmValidateBackup(o){
 }
 function gmImportFile(file){
   const fr=new FileReader();
-  fr.onload=()=>{
+  fr.onload=async()=>{
     let o;
-    try{o=JSON.parse(String(fr.result))}catch(e){gmMsg('File không phải JSON hợp lệ. Dữ liệu hiện tại không thay đổi.',true);return}
+    try{o=JSON.parse(await unwrapBackupText(String(fr.result)))}catch(e){gmMsg((e&&(e.message==='PW'||e.message==='CANCEL')?bkMsg(e):'File không phải JSON hợp lệ.')+' Dữ liệu hiện tại không thay đổi.',true);return}
     const err=gmValidateBackup(o);
     if(err){gmMsg(err+' Dữ liệu hiện tại không thay đổi.',true);return}
     const r=gmRead();
@@ -11284,6 +11498,7 @@ document.head.appendChild(css);
 gEl('gmAdd').onclick=()=>gmOpenForm(null);
 gEl('gmq').oninput=e=>{GMS.q=e.target.value;gmRenderList()};
 gEl('gmExport').onclick=gmExport;
+window.addEventListener('storage',e=>{if(e.key===GM_K){try{gmRenderList()}catch(x){}}});
 gEl('gmImport').onchange=e=>{const f=e.target.files&&e.target.files[0];e.target.value='';if(f)gmImportFile(f)};
 gEl('gmList').onclick=e=>{const b=e.target.closest('[data-open]');if(b)gmShow('detail',b.dataset.open)};
 gEl('gmTen').oninput=gmTplUpdate;
