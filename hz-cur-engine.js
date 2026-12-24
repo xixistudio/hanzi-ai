@@ -602,7 +602,7 @@ function onClick(e){const t=e.target;let b;
     EL.querySelector('#hzcur-res').innerHTML=resultHTML();return}
 }
 window.HZ_CUR_OPEN=function(){
-  EL=document.getElementById('curbody');if(!EL)return;load();
+  EL=document.getElementById('cu-j')||document.getElementById('curbody');if(!EL)return;load();
   const go=()=>{loadData();EL.onclick=onClick;EL.oninput=onInput;V={view:'home',id:null,items:[],ans:{},stage:(V&&V.stage)||1,hideDone:false,mood:moodNow(),q:'',hsk:'all'};render()};
   const hl=()=>(typeof window.hzLoadJs==='function'?window.hzLoadJs('hz-liushu.js',1):Promise.resolve());
   EL.innerHTML='<div class="hzcur cls"><p class="fine">Đang tải dữ liệu chữ…</p></div>';
