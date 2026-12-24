@@ -5,9 +5,12 @@
 (function(){
 'use strict';
 let SEC='journey';
-const CSS=`.cusw{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px;padding:4px;background:var(--lav-s);border:1px solid var(--lav-m);border-radius:14px}
-.cusw button{flex:1 1 105px;font-size:.88rem;background:transparent;border:0;border-radius:10px;padding:9px 12px;cursor:pointer;color:var(--mute);font-weight:600}
-.cusw button[aria-selected=true]{background:var(--card);color:var(--brand);box-shadow:var(--sh)}.cusw button:focus-visible{outline:2px solid var(--lav);outline-offset:1px}
+const CSS=`.cusw{--l-cream:#EAE1D1;--l-paper:#F5F0E6;--l-ink:#282720;--l-wood:#76543B;--l-red:#A83C32;--l-line:rgba(118,84,59,.3);--l-sub:#5b5446;--l-onred:#F5F0E6;display:flex;gap:6px;flex-wrap:wrap;margin:14px 0;padding:5px;background:var(--l-cream);border:1px solid var(--l-line);border-radius:12px}
+:root[data-theme="dark"] .cusw{--l-cream:#2a2720;--l-paper:#1d1b17;--l-ink:#ece4d3;--l-wood:#c9a27a;--l-red:#d8665b;--l-line:rgba(201,162,122,.3);--l-sub:#b3a994;--l-onred:#1d1b17}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cusw{--l-cream:#2a2720;--l-paper:#1d1b17;--l-ink:#ece4d3;--l-wood:#c9a27a;--l-red:#d8665b;--l-line:rgba(201,162,122,.3);--l-sub:#b3a994;--l-onred:#1d1b17}}
+.cusw button{flex:1 1 105px;font-size:.92rem;background:transparent;border:0;border-radius:8px;padding:10px 12px;cursor:pointer;color:var(--l-sub);font-weight:700;min-height:42px}
+.cusw button:hover{background:rgba(118,84,59,.1)}
+.cusw button[aria-selected=true]{background:var(--l-red);color:var(--l-onred);box-shadow:0 1px 3px rgba(40,20,8,.25)}.cusw button:focus-visible{outline:2px solid var(--l-red);outline-offset:2px}
 .cuh{padding:4px 2px 18px;text-align:left}.cuh *{min-width:0;overflow-wrap:anywhere}.cuh h2{margin:.2em 0;font-size:1.25rem;color:var(--brand)}.cuh>p{margin:.2em 0 .8em;color:var(--mute);font-size:.92rem}
 .cuh ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .cuh-card{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--sh);cursor:pointer;color:var(--ink)}
@@ -19,16 +22,26 @@ function loadJs(src){return typeof window.hzLoadJs==='function'?window.hzLoadJs(
 function radicalHTML(){return `<div class="cuh"><h2>Bài học bộ thủ</h2><p>Các bài về bộ thủ đã có sẵn trong Học chữ Hán; mở trực tiếp tại đây.</p><ol>
  <li><button type="button" class="cuh-card" data-cu-rad="stage"><span class="cuh-no">3</span><span class="cuh-tx"><b>Giai đoạn 3. Bộ thủ</b><small>Các bài bộ thủ trong Hành trình chữ Hán, dùng chung tiến độ hiện có</small></span><span class="cuh-go" aria-hidden="true">›</span></button></li>
  <li><button type="button" class="cuh-card" data-cu-rad="trial"><span class="cuh-no">試</span><span class="cuh-tx"><b>Bài thử: bộ thủ và thành phần cấu tạo chữ Hán</b><small>Bài thử có sẵn (10 chữ HSK5)</small></span><span class="cuh-go" aria-hidden="true">›</span></button></li></ol></div>`}
+/* Thanh 3 tab con nằm ngay dưới banner của mục đang mở (nếu mục đó có banner), nếu không thì ở đầu mục. */
+const HERO={journey:'.cls-hd',idiom:'.idc-hd'};
+function place(){const b=document.getElementById('curbody');if(!b||!NAV)return;const box=document.getElementById({journey:'cu-j',idiom:'cu-i',radical:'cu-r'}[SEC]);if(!box)return;
+  const hero=HERO[SEC]&&box.querySelector(HERO[SEC]);
+  if(hero){if(hero.nextElementSibling!==NAV)hero.after(NAV)}else if(box.firstElementChild!==NAV)box.prepend(NAV)}
+let NAV=null,OBS=null;
+function watch(){if(OBS)OBS.disconnect();OBS=new MutationObserver(()=>{if(NAV)place()});
+  ['cu-j','cu-i','cu-r'].forEach(id=>{const e=document.getElementById(id);if(e)OBS.observe(e,{childList:true,subtree:true})})}
 function showSec(s){SEC=s;const b=document.getElementById('curbody');if(!b)return;
   b.querySelectorAll('.cusw button').forEach(x=>x.setAttribute('aria-selected',x.dataset.cuSec===s));
   [['journey','cu-j'],['idiom','cu-i'],['radical','cu-r']].forEach(([k,id])=>{const e=document.getElementById(id);if(e)e.hidden=k!==s});
   if(s==='idiom'){const box=document.getElementById('cu-i');
     const go=()=>{if(SEC==='idiom'&&window.HZ_IDIOM_OPEN)window.HZ_IDIOM_OPEN(box);else if(SEC==='idiom'&&!window.HZ_IDIOM_OPEN)box.innerHTML='<div class="cuh"><p>Chưa tải được Bài học thành ngữ (hz-idiom-course.js).</p></div>'};
     if(window.HZ_IDIOM_OPEN)go();else{box.innerHTML='<div class="cuh"><p>Đang tải giáo trình…</p></div>';loadJs('hz-idiom-course.js').then(go)}}
-  if(s==='radical'){const r=document.getElementById('cu-r');if(r&&!r.firstChild)r.innerHTML=radicalHTML()}}
+  if(s==='radical'){const r=document.getElementById('cu-r');if(r&&!r.querySelector('.cuh'))r.insertAdjacentHTML('beforeend',radicalHTML())}
+  place()}
 window.HZ_CUR_SHELL=function(){css();const b=document.getElementById('curbody');if(!b)return;
   if(!b.querySelector('#cu-j')){b.innerHTML='<nav class="cusw" role="tablist" aria-label="Các mục của Bài học"><button type="button" role="tab" data-cu-sec="journey">Hành trình chữ Hán</button><button type="button" role="tab" data-cu-sec="idiom">Thành ngữ</button><button type="button" role="tab" data-cu-sec="radical">Bộ thủ</button></nav><div id="cu-j"></div><div id="cu-i" hidden></div><div id="cu-r" hidden></div>';
-    b.querySelector('.cusw').addEventListener('click',e=>{const x=e.target.closest('[data-cu-sec]');if(x)showSec(x.dataset.cuSec)});
+    NAV=b.querySelector('.cusw');watch();
+    NAV.addEventListener('click',e=>{const x=e.target.closest('[data-cu-sec]');if(x)showSec(x.dataset.cuSec)});
     b.querySelector('#cu-r').addEventListener('click',e=>{const x=e.target.closest('[data-cu-rad]');if(!x)return;
       if(x.dataset.cuRad==='stage'){showSec('journey');const g=document.querySelector('#cu-j [data-c-stage="3"]');if(g)g.click()}
       else{const h=document.querySelector('#tabs [data-t="hz"]');if(h)h.click();if(typeof window.hzCourseOpen==='function')window.hzCourseOpen()}})}
