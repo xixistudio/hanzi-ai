@@ -41,7 +41,7 @@ function css(){if(!document.getElementById('cuh-css')){const s=document.createEl
 function loadJs(src){return typeof window.hzLoadJs==='function'?window.hzLoadJs(src,1):Promise.resolve(false)}
 function radicalHTML(){return `<div id="cu-rc"></div><div class="cuh"><h2>Bài học bộ thủ</h2><p>Các bài về bộ thủ đã có sẵn trong Học chữ Hán; mở trực tiếp tại đây.</p><ol>
  <li><button type="button" class="cuh-card" data-cu-rad="stage"><span class="cuh-no">3</span><span class="cuh-tx"><b>Giai đoạn 3. Bộ thủ</b><small>Các bài bộ thủ trong Hành trình chữ Hán, dùng chung tiến độ hiện có</small></span><span class="cuh-go" aria-hidden="true">›</span></button></li>
- <li><button type="button" class="cuh-card" data-cu-rad="trial"><span class="cuh-no">試</span><span class="cuh-tx"><b>Bài thử: bộ thủ và thành phần cấu tạo chữ Hán</b><small>Bài thử có sẵn (10 chữ HSK5)</small></span><span class="cuh-go" aria-hidden="true">›</span></button></li></ol></div>`}
+ </ol></div>`}
 /* Banner cố định (dùng chung 3 tab) + 3 dấu triện tiến độ. Tiến độ lấy từ API của từng mục; chưa nạp được thì hiện "–". */
 const AS='assets-course/';
 function fonts(){if(document.getElementById('lsb-fonts'))return;
