@@ -1,7 +1,7 @@
 /* Tab Bài học: thanh chuyển 3 tab con (Hành trình chữ Hán · Thành ngữ · Bộ thủ). File này chỉ lo khung và điều hướng, không chứa dữ liệu.
    - Hành trình chữ Hán: vẫn do hz-cur-engine.js vẽ vào #cu-j (không đổi).
    - Bài học thành ngữ: nạp hz-idiom-course.js khi người dùng mở mục này (dữ liệu: hz-idiom-data.js).
-   - Bài học bộ thủ: mở lại các bài bộ thủ đã có sẵn (Giai đoạn 3 của Hành trình; bài thử bộ thủ ở tab Chữ Hán). */
+   - Bài học bộ thủ: các bài 艹, 辶 do hz-radical-course.js vẽ (dữ liệu: hz-radical-data.js); ngoài ra mở lại các bài bộ thủ đã có sẵn (Giai đoạn 3 của Hành trình; bài thử bộ thủ ở tab Chữ Hán). */
 (function(){
 'use strict';
 let SEC='journey';
@@ -19,11 +19,11 @@ const CSS=`.cusw{--l-cream:#EAE1D1;--l-paper:#F5F0E6;--l-ink:#282720;--l-wood:#7
 .cuh-tx{flex:1;display:grid;gap:3px}.cuh-tx small{color:var(--mute)}.cuh-go{color:var(--lav);font-size:1.4rem}`;
 function css(){if(!document.getElementById('cuh-css')){const s=document.createElement('style');s.id='cuh-css';s.textContent=CSS;document.head.appendChild(s)}}
 function loadJs(src){return typeof window.hzLoadJs==='function'?window.hzLoadJs(src,1):Promise.resolve(false)}
-function radicalHTML(){return `<div class="cuh"><h2>Bài học bộ thủ</h2><p>Các bài về bộ thủ đã có sẵn trong Học chữ Hán; mở trực tiếp tại đây.</p><ol>
+function radicalHTML(){return `<div id="cu-rc"></div><div class="cuh"><h2>Bài học bộ thủ</h2><p>Các bài về bộ thủ đã có sẵn trong Học chữ Hán; mở trực tiếp tại đây.</p><ol>
  <li><button type="button" class="cuh-card" data-cu-rad="stage"><span class="cuh-no">3</span><span class="cuh-tx"><b>Giai đoạn 3. Bộ thủ</b><small>Các bài bộ thủ trong Hành trình chữ Hán, dùng chung tiến độ hiện có</small></span><span class="cuh-go" aria-hidden="true">›</span></button></li>
  <li><button type="button" class="cuh-card" data-cu-rad="trial"><span class="cuh-no">試</span><span class="cuh-tx"><b>Bài thử: bộ thủ và thành phần cấu tạo chữ Hán</b><small>Bài thử có sẵn (10 chữ HSK5)</small></span><span class="cuh-go" aria-hidden="true">›</span></button></li></ol></div>`}
 /* Thanh 3 tab con nằm ngay dưới banner của mục đang mở (nếu mục đó có banner), nếu không thì ở đầu mục. */
-const HERO={journey:'.cls-hd',idiom:'.idc-hd'};
+const HERO={journey:'.cls-hd',idiom:'.idc-hd',radical:'.rdc-hd'};
 function place(){const b=document.getElementById('curbody');if(!b||!NAV)return;const box=document.getElementById({journey:'cu-j',idiom:'cu-i',radical:'cu-r'}[SEC]);if(!box)return;
   const hero=HERO[SEC]&&box.querySelector(HERO[SEC]);
   if(hero){if(hero.nextElementSibling!==NAV)hero.after(NAV)}else if(box.firstElementChild!==NAV)box.prepend(NAV)}
@@ -36,7 +36,8 @@ function showSec(s){SEC=s;const b=document.getElementById('curbody');if(!b)retur
   if(s==='idiom'){const box=document.getElementById('cu-i');
     const go=()=>{if(SEC==='idiom'&&window.HZ_IDIOM_OPEN)window.HZ_IDIOM_OPEN(box);else if(SEC==='idiom'&&!window.HZ_IDIOM_OPEN)box.innerHTML='<div class="cuh"><p>Chưa tải được Bài học thành ngữ (hz-idiom-course.js).</p></div>'};
     if(window.HZ_IDIOM_OPEN)go();else{box.innerHTML='<div class="cuh"><p>Đang tải giáo trình…</p></div>';loadJs('hz-idiom-course.js').then(go)}}
-  if(s==='radical'){const r=document.getElementById('cu-r');if(r&&!r.querySelector('.cuh'))r.insertAdjacentHTML('beforeend',radicalHTML())}
+  if(s==='radical'){const r=document.getElementById('cu-r');if(r&&!r.querySelector('.cuh'))r.insertAdjacentHTML('beforeend',radicalHTML());
+    const rc=document.getElementById('cu-rc');if(rc){const go=()=>{if(SEC==='radical'&&window.HZ_RADICAL_OPEN&&!rc.firstChild)window.HZ_RADICAL_OPEN(rc)};if(window.HZ_RADICAL_OPEN)go();else loadJs('hz-radical-course.js').then(go)}}
   place()}
 window.HZ_CUR_SHELL=function(){css();const b=document.getElementById('curbody');if(!b)return;
   if(!b.querySelector('#cu-j')){b.innerHTML='<nav class="cusw" role="tablist" aria-label="Các mục của Bài học"><button type="button" role="tab" data-cu-sec="journey">Hành trình chữ Hán</button><button type="button" role="tab" data-cu-sec="idiom">Thành ngữ</button><button type="button" role="tab" data-cu-sec="radical">Bộ thủ</button></nav><div id="cu-j"></div><div id="cu-i" hidden></div><div id="cu-r" hidden></div>';
