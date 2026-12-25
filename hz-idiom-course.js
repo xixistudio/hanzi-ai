@@ -173,9 +173,14 @@ function tagLoad(){return new Promise(ok=>{const s=document.createElement('scrip
 function loadData(){
   const run=t=>{const u=URL.createObjectURL(new Blob([t],{type:'text/javascript'}));return new Promise(ok=>{const s=document.createElement('script');s.src=u;s.onload=()=>{URL.revokeObjectURL(u);s.remove();ok(true)};s.onerror=()=>{URL.revokeObjectURL(u);s.remove();ok(false)};document.head.appendChild(s)})};
   const good=()=>!!(window.HZ_IDIOM_CUR&&Array.isArray(window.HZ_IDIOM_ITEMS));
-  return (typeof fetch==='function'?fetch(DATA_SRC,{cache:'no-cache'}).then(r=>r.ok?r.text():Promise.reject(0)).then(run):Promise.reject(0)).catch(()=>false).then(ok=>ok&&good()?true:tagLoad()).then(()=>good())}
+  /* Thành ngữ người dùng thêm từ mục Tra cứu (localStorage "hanziai.idiom.user.v1") được ghép vào SAU khi nạp file dữ liệu; không ghi đè: trùng id hoặc trùng chữ Hán thì bỏ qua. */
+  const norm=s=>String(s==null?'':s).replace(/\s+/g,'');
+  const mergeUser=()=>{try{const u=JSON.parse(localStorage.getItem('hanziai.idiom.user.v1')||'null');if(!good()||!u||!Array.isArray(u.items))return;const its=window.HZ_IDIOM_ITEMS,cur=window.HZ_IDIOM_CUR,ids=new Set(),hs=new Set();its.forEach(i=>{if(i){ids.add(i.id);hs.add(norm(i.han));if(i.trad)hs.add(norm(i.trad))}});let n=0;
+    u.items.forEach(it=>{if(!it||!it.id||!it.han||ids.has(it.id)||hs.has(norm(it.han))||(it.trad&&hs.has(norm(it.trad))))return;its.push(it);ids.add(it.id);hs.add(norm(it.han));n++});
+    if(n&&!cur.chapters.some(c=>c.id==='cu'))cur.chapters.push({id:'cu',title:'Thành ngữ tự thêm',lessons:[{id:'u01',title:'Thành ngữ thêm từ mục Tra cứu'}]})}catch(e){}};
+  return (typeof fetch==='function'?fetch(DATA_SRC,{cache:'no-cache'}).then(r=>r.ok?r.text():Promise.reject(0)).then(run):Promise.reject(0)).catch(()=>false).then(ok=>ok&&good()?true:tagLoad()).then(()=>{mergeUser();return good()})}
 window.HZ_IDIOM_OPEN=function(box){css();EL=box;load();EL.onclick=onClick;
   EL.innerHTML='<div class="idc"><p class="idc-note">Đang tải giáo trình…</p></div>';
   loadData().then(ok=>{if(EL!==box)return;if(!ok){box.innerHTML='<div class="idc"><p class="idc-note">Chưa tải được dữ liệu giáo trình thành ngữ (hz-idiom-data.js).</p></div>';return}render()})};
-window.HZ_IDIOM_API={model:()=>build(),state:()=>ST,key:KEY,nav:()=>NAV,reload:loadData};
+window.HZ_IDIOM_API={model:()=>build(),state:()=>ST,key:KEY,nav:()=>NAV,reload:loadData,refresh:()=>{if(EL)render(true)}};
 })();
