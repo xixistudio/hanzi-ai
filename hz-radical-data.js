@@ -12,6 +12,7 @@ window.HZ_RADICAL_COURSE={v:1,lessons:[
  goals:['Nhận ra 艹 (dạng viết gọn đặt ở trên của 艸, bộ 140) trong chữ Hán.','Biết 艹 thường báo hiệu lĩnh vực cây cỏ ở những chữ như 菜 và 药, nghĩa là "gợi nghĩa".','Hiểu vì sao có chữ chứa 艹 nhưng nghĩa gốc khác hẳn nghĩa hiện đại (草, 荤), nên không suy đoán nghĩa chữ chỉ từ bộ.'],
  explain:[
   {h:'Bộ 艹 là gì?',p:['艹 là dạng viết gọn của 艸 (cỏ, bộ 140 trong 214 bộ Khang Hy), thường đứng ở phía trên chữ.','Thuyết văn giải 艸 là "百芔也" (các loại cỏ).']},
+  {h:'Vị trí trong 214 bộ Khang Hy',p:['Bộ số 140 trong bảng Khang Hy là 艸 (bộ thảo), 6 nét. Dạng 艹 chỉ là cách viết gọn ở phía trên chữ (3 nét). Khi tra từ điển, chữ có 艹 xếp vào bộ 艸.','Nguồn: bảng 214 bộ Khang Hy; Unicode Unihan (kRSKangXi) cho việc xếp chữ vào bộ; Thiều Chửu cho tên Hán Việt «thảo».']},
   {h:'Gợi nghĩa nghĩa là gì?',p:['Nhiều chữ gồm một phần gợi nghĩa và một phần gợi âm. Ở 菜 (cài), Thuyết văn ghi: "艸之可食者。从艸。采聲": 艹 báo hiệu cây cỏ ăn được, 采 gợi âm.','Chỉ nói 艹 "gợi nghĩa" khi có nguồn xác nhận cho đúng chữ đó. Ở bài này, chỉ 菜 và 药 đạt mức đó và thuộc HSK 1–6.']},
   {h:'Ba điều cần nhớ',p:['1) 艹 hay gặp ở chữ về cây cỏ, nhưng không phải mọi chữ có 艹 đều nói về thực vật.','2) Nghĩa hiện đại có thể khác nghĩa gốc (xem 草, 荤).','3) Khi gặp chữ mới, hãy đoán nghĩa theo cả từ ghép chứ không chỉ theo bộ.']}],
  sections:[
@@ -40,7 +41,8 @@ window.HZ_RADICAL_COURSE={v:1,lessons:[
   {id:'q5',q:'Trong Thuyết văn, chữ 草 có nghĩa là gì?',opts:['Cỏ','Quả/đấu của cây sồi','Rau ăn được','Cây thuốc'],ans:1,why:'Thuyết văn: "草𣁬、櫟實也". Để chỉ "cỏ", Thuyết văn dùng 艸. Nghĩa "cỏ" của 草 hiện đại không được mục này xác nhận.'},
   {id:'q6',q:'Chữ nào theo Thuyết văn vốn chỉ cây dùng để nhuộm xanh ("染靑艸")?',opts:['蓝 (藍)','菜','药','茶'],ans:0,why:'Thuyết văn 藍: "染靑艸也". Nghĩa "màu lam" là nghĩa hiện đại.'},
   {id:'q7',q:'Thuyết văn không có chữ 茶 mà có chữ nào được bảng dị thể xếp là dị thể của 茶?',opts:['荼','菜','藥','蓝'],ans:0,why:'Thuyết văn: "荼，苦荼也。从艸。余聲". Nghĩa "trà" xuất hiện về sau.'},
-  {id:'q8',q:'Khi gặp một chữ mới có 艹, cách làm đúng là gì?',opts:['Chắc chắn nghĩa là một loại cây','Xem 艹 là gợi ý, rồi kiểm tra nghĩa qua từ ghép/từ điển','Bỏ qua 艹','Đoán theo âm đọc'],ans:1,why:'Bộ chỉ là gợi ý, không phải quy tắc tuyệt đối.'}],
+  {id:'q8',q:'Khi gặp một chữ mới có 艹, cách làm đúng là gì?',opts:['Chắc chắn nghĩa là một loại cây','Xem 艹 là gợi ý, rồi kiểm tra nghĩa qua từ ghép/từ điển','Bỏ qua 艹','Đoán theo âm đọc'],ans:1,why:'Bộ chỉ là gợi ý, không phải quy tắc tuyệt đối.'},
+  {id:'q9',q:'Trong bảng 214 bộ Khang Hy, bộ số 140 (艸, viết gọn 艹) có mấy nét?',opts:['6 nét','3 nét','5 nét','8 nét'],ans:0,why:'Bộ 艸 có 6 nét trong bảng Khang Hy; dạng gọn 艹 khi viết chỉ có 3 nét.'}],
  summary:['艹 (dạng gọn của 艸, bộ 140) thường đứng trên cùng chữ.','Ví dụ chính: 菜 (rau) và 药 (thuốc), 艹 gợi nghĩa có nguồn xác nhận.','茶 và 蓝 cần ghi nhớ giới hạn nghĩa gốc ↔ hiện đại.','草 và 荤 nhắc rằng nghĩa hiện đại có thể khác nghĩa gốc; không suy đoán nghĩa chỉ từ bộ.'],
  sources:['Thuyết văn giải tự (Hứa Thận) và Thuyết văn giải tự chú (Đoạn Ngọc Tài): bản điện tử swjz.xml, github.com/cjkvi/cjkvi-dict (GPLv2).','cjkvi-variants (bảng giản–phồn, dị thể); quan hệ dị thể 漢語大字典 và 異體字字典 chỉ ở mức quan hệ.','Báo cáo kiểm định nội bộ B3.8.2 (b382-xac-minh-ngu-nguyen-nhom-A.md).']},
 
@@ -48,6 +50,7 @@ window.HZ_RADICAL_COURSE={v:1,lessons:[
  goals:['Nhận ra 辶 (dạng viết gọn của 辵, bộ 162) trong chữ Hán.','Biết 辶 thường báo hiệu lĩnh vực đi, đường, di chuyển ở 道, 过, 运, 进, 追, 逃.','Hiểu giới hạn: một số chữ có 辶 nhưng nghĩa gốc đổi (达, 递, 避) hoặc 辶 không có trong cấu tạo cổ (退).'],
  explain:[
   {h:'Bộ 辶 là gì?',p:['辶 là dạng viết gọn của 辵 (bộ 162). Thuyết văn giải 辵 là "乍行乍止也" (lúc đi lúc dừng).','Khi viết, 辶 thường nằm ở phía trái và dưới của chữ.']},
+  {h:'Vị trí trong 214 bộ Khang Hy',p:['Bộ số 162 trong bảng Khang Hy là 辵 (bộ sước), 7 nét. Dạng 辶 là cách viết gọn (3 nét) ở bên trái và dưới chữ. Khi tra từ điển, chữ có 辶 xếp vào bộ 辵.','Nguồn: bảng 214 bộ Khang Hy; Unicode Unihan (kRSKangXi) cho việc xếp chữ vào bộ; Thiều Chửu cho tên Hán Việt «sước».']},
   {h:'Gợi nghĩa ở các chữ có 辶',p:['Thuyết văn ghi nhiều chữ "从辵 … 聲": 辵 gợi nghĩa (đi, di chuyển), phần còn lại gợi âm. Ví dụ 追: "逐也。从辵。𠂤聲".','Giản thể thường thay phần âm (进 dùng 井, 运 dùng 云, 过 dùng 寸) nhưng vẫn giữ 辶.']},
   {h:'Ba điều cần nhớ',p:['1) 辶 hay gặp ở chữ về đi lại, nhưng không phải mọi chữ có 辶 chỉ chuyển động.','2) Có chữ nghĩa gốc khác nghĩa hiện đại (达, 递, 避).','3) Có chữ chỉ có 辶 ở dạng hiện đại, như 退.']}],
  sections:[
@@ -76,7 +79,8 @@ window.HZ_RADICAL_COURSE={v:1,lessons:[
   {id:'q5',q:'Theo Thuyết văn, chữ 追 được giải nghĩa thế nào?',opts:['逐也 (đuổi theo)','亡也 (trốn mất)','登也 (lên)','度也 (qua)'],ans:0,why:'Thuyết văn: "追，逐也。从辵。𠂤聲".'},
   {id:'q6',q:'Chữ nào được Thuyết văn giải là "亡也" (trốn, mất)?',opts:['逃','追','道','运'],ans:0,why:'Thuyết văn: "逃，亡也。从辵。兆聲".'},
   {id:'q7',q:'Vì sao 退 chỉ ở mục Cảnh báo, không phải ví dụ chính?',opts:['Thuyết văn ghi dạng cổ 𢓴 gồm 彳 日 夊, không từ 辵','Vì 退 không có nghĩa','Vì 退 rất hiếm','Vì 退 là bộ khác hoàn toàn'],ans:0,why:'Chưa có nguồn chứng minh 辶 trong 退 gợi nghĩa.'},
-  {id:'q8',q:'Nghĩa gốc của 達 (达) trong Thuyết văn khác nghĩa hiện đại "đạt tới" ra sao?',opts:['Không khác','Gốc là "đi mà không gặp nhau"; "đạt tới" phát sinh về sau','Gốc là "uống"','Gốc là "ngủ"'],ans:1,why:'Thuyết văn: "行不相遇也"; Đoạn chú: nghĩa "通達" là "今言".'}],
+  {id:'q8',q:'Nghĩa gốc của 達 (达) trong Thuyết văn khác nghĩa hiện đại "đạt tới" ra sao?',opts:['Không khác','Gốc là "đi mà không gặp nhau"; "đạt tới" phát sinh về sau','Gốc là "uống"','Gốc là "ngủ"'],ans:1,why:'Thuyết văn: "行不相遇也"; Đoạn chú: nghĩa "通達" là "今言".'},
+  {id:'q9',q:'Trong bảng 214 bộ Khang Hy, bộ số 162 (辵, viết gọn 辶) có mấy nét?',opts:['7 nét','3 nét','5 nét','9 nét'],ans:0,why:'Bộ 辵 có 7 nét trong bảng Khang Hy; dạng gọn 辶 khi viết chỉ có 3 nét.'}],
  summary:['辶 là dạng gọn của 辵 (bộ 162), hay báo hiệu đi, đường, di chuyển.','Sáu ví dụ chính: 道, 过, 运, 进, 追, 逃. Giản thể thường đổi phần âm, giữ 辶.','达, 递, 避 có nghĩa gốc khác nghĩa hiện đại, chỉ học khi đã nắm sáu chữ chính.','退 và 途 chưa có nguồn chứng minh 辶 gợi nghĩa; không dùng làm bằng chứng.'],
  sources:['Thuyết văn giải tự (Hứa Thận) và Thuyết văn giải tự chú (Đoạn Ngọc Tài): bản điện tử swjz.xml, github.com/cjkvi/cjkvi-dict (GPLv2).','xszd.txt (cjkvi-dict) cho ghi chú về 途; bảng dị thể cho 退.','Báo cáo kiểm định nội bộ B3.8.2 (b382-xac-minh-ngu-nguyen-nhom-A.md).']}
 ]};
