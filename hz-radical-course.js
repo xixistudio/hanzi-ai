@@ -4,12 +4,17 @@
    Khoá theo id bài/câu nên thêm bài hoặc đổi thứ tự không làm mất tiến độ. Giao diện dùng cùng bảng màu giấy/mực/đỏ son/ngọc bích của Bài học thành ngữ. */
 (function(){
 'use strict';
-const KEY='hanziai.radical.v1',DATA='hz-radical-data.js';
+const KEY='hanziai.radical.v1',DATA='hz-radical-data.js',DATA2='hz-radical-214.js';
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let EL=null,ST={v:1,p:{}},VIEW=null;
 function load(){try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&v.p&&typeof v.p==='object')ST={v:1,p:v.p}}catch(e){}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}}
-const lessons=()=>((window.HZ_RADICAL_COURSE||{}).lessons||[]).filter(l=>l&&l.id);
+let MERGED=null,MSRC=null;
+const IDX=()=>window.HZ_RADICAL_INDEX||[];
+/* Gộp bài viết tay (hz-radical-data.js) + bài sinh từ kho 214 bộ (hz-radical-214.js), xếp theo số thứ tự bộ Khang Hy. Thêm bộ mới = thêm vào kho dữ liệu, không sửa mã. */
+const lessons=()=>{const hand=((window.HZ_RADICAL_COURSE||{}).lessons||[]).filter(l=>l&&l.id),gen=window.HZ_RADICAL_GEN||[];if(MERGED&&MSRC===hand.length+':'+gen.length)return MERGED;
+  const no=new Map(IDX().map(i=>[i.id,i.n]));const all=hand.map(l=>(l.no||no.get(l.id))?Object.assign({},l,{no:l.no||no.get(l.id)}):l).concat(gen.filter(g=>!hand.some(h=>h.id===g.id)));
+  all.sort((a,b)=>(a.no||999)-(b.no||999));MERGED=all;MSRC=hand.length+':'+gen.length;return all};
 const getL=id=>lessons().find(l=>l.id===id);
 const pl=id=>ST.p[id]||(ST.p[id]={q:{}});
 function stat(l){const q=(ST.p[l.id]||{}).q||{},tot=(l.quiz||[]).length;let done=0,ok=0;(l.quiz||[]).forEach(x=>{const a=q[x.id];if(a&&typeof a.a==='number'){done++;if(a.ok)ok++}});return{tot,done,ok}}
@@ -79,20 +84,27 @@ const CSS=`.rdc{--l-paper:#F5F0E6;--l-cream:#EAE1D1;--l-ink:#282720;--l-wood:#76
 .rdc-btn.alt{background:transparent;color:var(--l-wood);border:1px solid var(--l-line)}
 .rdc{--l-ok:#3f6a52;--l-bad:#A83C32}:root[data-theme="dark"] .rdc{--l-ok:#8fb0a0;--l-bad:#d8665b}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rdc{--l-ok:#8fb0a0;--l-bad:#d8665b}}
-@media (max-width:760px){.rdc-zh{font-size:2.2rem}}`;
+@media (max-width:760px){.rdc-zh{font-size:2.2rem}}
+.rdc-q-in{width:100%;margin:10px 0 6px;padding:10px 12px;border:1px solid var(--l-line);border-radius:8px;background:var(--l-paper);color:var(--l-ink);font:inherit;min-height:44px}
+.rdc-ch{border-top:1px solid var(--l-line);margin-top:6px}.rdc-ch summary{display:flex;justify-content:space-between;gap:8px;cursor:pointer;padding:12px 4px;font-size:15px;list-style:none}.rdc-ch summary::-webkit-details-marker{display:none}.rdc-ch summary b{font-family:'Noto Serif SC','Songti SC',serif;color:var(--l-red)}.rdc-ch summary span{color:var(--l-sub);font-size:12px}
+.rdc-gen{margin:8px 0;padding:8px 12px;border-left:3px solid var(--l-gold);background:var(--l-cream);border-radius:6px;font-size:.88rem;color:var(--l-sub)}
+.rdc-pn2{display:flex;gap:8px;justify-content:space-between;margin:16px 0 0;flex-wrap:wrap}`;
 function css(){if(!document.getElementById('rdc-css')){const s=document.createElement('style');s.id='rdc-css';s.textContent=CSS;document.head.appendChild(s)}}
 const AS='assets-course/';
 const tot=()=>lessons().reduce((o,l)=>{const s=stat(l);o.d+=s.done;o.t+=s.tot;return o},{d:0,t:0});
 const pct=(d,t)=>t?Math.round(100*d/t):0;
 function heroHTML(){const o=tot(),p=pct(o.d,o.t);
-  const stamps=lessons().map(l=>{const s=stat(l),ok=s.tot&&s.done===s.tot,now=!ok&&s.done>0;return`<span class="rdc-st${ok?' is-ok':now?' is-now':''}" title="${esc(l.title)}">${esc(l.radical)}</span>`}).join('');
+  const stamps='';
   return`<header class="rdc-hd"><img class="rdc-hd-mas" src="${AS}mascot/panda-teacher-reading.webp" alt="" loading="lazy"><div class="rdc-scroll"><i class="rdc-roll rdc-roll-l"></i><i class="rdc-roll rdc-roll-r"></i><div class="rdc-kick">LỚP HỌC BỘ THỦ</div><h2 class="rdc-h2">Hành trình bộ thủ</h2>
   <div class="rdc-pg"><div class="rdc-pg-row"><span>Bài tập đã làm · ${o.d} / ${o.t} câu</span><b>${p}%</b></div><div class="rdc-trk"><i class="rdc-trk-fill" style="width:max(10px,${p}%)"></i></div><div class="rdc-sts">${stamps}</div></div><span class="rdc-seal" aria-hidden="true">部<br>首</span></div></header>`}
-function listView(){const L=lessons(),o=tot();
-  return heroHTML()+`<section class="rdc-body"><div class="rdc-sec"><span class="rdc-ghost" aria-hidden="true">部</span><span class="rdc-sealn" aria-hidden="true">部</span><h3 class="rdc-h3">Giáo trình bộ thủ</h3><span class="rdc-meta">${L.length} bài · ${o.t} câu bài tập</span></div>
-  <p class="rdc-sub">Mỗi bài có mục tiêu, giải thích, ví dụ chính, hộp nghĩa gốc ↔ hiện đại, bài tập có chấm điểm và phần cần nhớ. Bộ chỉ là gợi ý, không phải quy tắc tuyệt đối.</p>
-  ${L.length?`<ol class="rdc-rows">${L.map(l=>{const s=stat(l);
-    return`<li><button type="button" class="rdc-row" data-rdc-open="${esc(l.id)}"><span class="rdc-n" aria-hidden="true">${esc(l.radical)}</span><span class="rdc-rt"><b>${esc(l.title)}</b><span class="rdc-d">${esc(l.sub)}</span><span class="rdc-bar" role="img" aria-label="${s.done} trên ${s.tot} câu đã làm"><i style="width:${pct(s.done,s.tot)}%"></i></span></span><span class="rdc-rc"><em>${pct(s.done,s.tot)}%</em><small>${s.done===0?'Chưa làm':s.done<s.tot?`${s.done}/${s.tot} câu`:`Đúng ${s.ok}/${s.tot}`}</small></span></button></li>`}).join('')}</ol>`:'<p class="rdc-note">Chưa có bài.</p>'}</section>`}
+function rowHTML(l){const s=stat(l);return`<li class="rdc-li" data-no="${l.no||''}" data-k="${esc(l.radical+' '+((IDX().find(i=>i.n===l.no)||{}).v||[]).join(' ')+' '+(l.title||'')+' '+(l.sub||'')+' '+(l.no||''))}"><button type="button" class="rdc-row" data-rdc-open="${esc(l.id)}"><span class="rdc-n" aria-hidden="true">${esc(l.radical)}</span><span class="rdc-rt"><b>${esc(l.title)}</b><span class="rdc-d">${esc(l.sub)}</span><span class="rdc-bar" role="img" aria-label="${s.done} trên ${s.tot} câu đã làm"><i style="width:${pct(s.done,s.tot)}%"></i></span></span><span class="rdc-rc"><em>${pct(s.done,s.tot)}%</em><small>${s.done===0?'Chưa làm':s.done<s.tot?`${s.done}/${s.tot} câu`:`Đúng ${s.ok}/${s.tot}`}</small></span></button></li>`}
+function listView(){const L=lessons(),o=tot();const hasNo=L.some(l=>l.no);
+  const groups=[];if(hasNo){const m=new Map();for(const l of L){const st=(IDX().find(i=>i.n===l.no)||{}).st||0;if(!m.has(st))m.set(st,[]);m.get(st).push(l)}[...m.keys()].sort((a,b)=>a-b).forEach(k=>groups.push([k,m.get(k)]))}
+  const body=hasNo?groups.map(([st,ls],gi)=>{let d=0,tt=0;ls.forEach(l=>{const s=stat(l);d+=s.done;tt+=s.tot});return`<details class="rdc-ch"${gi===0?' open':''}><summary><b>${st?st+' nét':'Chưa rõ số nét'}</b><span>${ls.length} bộ · ${pct(d,tt)}%</span></summary><ol class="rdc-rows">${ls.map(rowHTML).join('')}</ol></details>`}).join(''):`<ol class="rdc-rows">${L.map(rowHTML).join('')}</ol>`;
+  return heroHTML()+`<section class="rdc-body"><div class="rdc-sec"><span class="rdc-ghost" aria-hidden="true">部</span><span class="rdc-sealn" aria-hidden="true">部</span><h3 class="rdc-h3">Giáo trình ${L.length>=100?'214 bộ thủ Khang Hy':'bộ thủ'}</h3><span class="rdc-meta">${L.length} bài · ${o.t} câu bài tập</span></div>
+  <p class="rdc-sub">Xếp theo số nét như từ điển Khang Hy. Mỗi bài có thứ tự bộ, tên, pinyin, số nét, dạng biến thể, vị trí trong chữ, chữ ví dụ kèm từ ghép, bài tập có chấm điểm và nguồn. Bộ thủ chỉ là công cụ phân loại; chỉ khi có bằng chứng mới kết luận bộ gợi nghĩa hay gợi âm.</p>
+  ${L.length>20?'<input type="search" class="rdc-q-in" id="rdc-find" placeholder="Tìm bộ: chữ Hán, tên Hán Việt, pinyin hoặc số (ví dụ 水, thủy, shui, 85)" aria-label="Tìm bộ thủ">':''}
+  ${L.length?body:'<p class="rdc-note">Chưa có bài.</p>'}</section>`}
 function itemHTML(it){
   return `<article class="rdc-it"><div class="rdc-ih"><span class="rdc-zh" lang="zh-Hans">${esc(it.han)}</span><div class="rdc-m"><b>${esc(it.py)} · ${esc(it.vi)}</b>${it.trad&&it.trad!==it.han?`<span>Dạng trong Thuyết văn / phồn thể: <span lang="zh-Hant">${esc(it.trad)}</span></span>`:''}</div></div>
   ${it.role?`<p class="rdc-role"><b>Thành phần và chức năng:</b> ${esc(it.role)}</p>`:''}
@@ -103,15 +115,17 @@ function quizHTML(l){const q=(ST.p[l.id]||{}).q||{};
     return `<div class="rdc-q" data-q="${esc(x.id)}"><p>Câu ${n+1}. ${esc(x.q)}</p>${x.opts.map((o,i)=>`<button type="button" class="rdc-opt${did&&i===x.ans?' is-ok':did&&i===a.a?' is-bad':''}" data-rdc-ans="${esc(x.id)}" data-i="${i}"${did?' disabled':''}>${esc(o)}</button>`).join('')}
     ${did?`<div class="rdc-fb" role="status"><b class="${a.ok?'ok':'bad'}">${a.ok?'Đúng.':'Chưa đúng.'}</b> ${a.ok?'':`Đáp án: ${esc(x.opts[x.ans])}. `}${esc(x.why)}</div>`:''}</div>`}).join('')}
 function lessonView(l){const s=stat(l);
-  return `<section class="rdc-body"><nav class="rdc-bc" aria-label="Điều hướng"><button type="button" class="rdc-back" data-rdc-home>‹ Mục lục</button></nav><div class="rdc-sec"><span class="rdc-sealn" aria-hidden="true">${esc(l.radical)}</span><h3 class="rdc-h3">${esc(l.title)}</h3><span class="rdc-meta">${s.done}/${s.tot} câu · ${pct(s.done,s.tot)}%</span></div><p class="rdc-sub">${esc(l.sub)}</p>
+  return `<section class="rdc-body"><nav class="rdc-bc" aria-label="Điều hướng"><button type="button" class="rdc-back" data-rdc-home>‹ Mục lục</button></nav><div class="rdc-sec"><span class="rdc-sealn" aria-hidden="true">${esc(l.radical)}</span><h3 class="rdc-h3">${esc(l.title)}</h3><span class="rdc-meta">${s.done}/${s.tot} câu · ${pct(s.done,s.tot)}%</span></div><p class="rdc-sub">${esc(l.sub)}</p>${l.gen?'<p class="rdc-gen">Bài này được sinh tự động từ dữ liệu có nguồn (Unihan, Thiều Chửu, Thuyết văn, HSK) và chưa biên tập tay. Chỗ nào chưa đủ bằng chứng đều ghi rõ là chưa xác minh.</p>':''}
   <h4>1. Mục tiêu bài học</h4><div class="rdc-box"><ul>${(l.goals||[]).map(g=>`<li>${esc(g)}</li>`).join('')}</ul></div>
   <h4>2. Giải thích bộ và chức năng gợi nghĩa</h4>${(l.explain||[]).map(e=>`<div class="rdc-box"><b>${esc(e.h)}</b>${(e.p||[]).map(p=>`<p>${esc(p)}</p>`).join('')}</div>`).join('')}
   <h4>3. Chữ, phiên âm, nghĩa, từ ghép và nghĩa gốc ↔ hiện đại</h4>
   ${(l.sections||[]).map(sc=>`<div class="rdc-sc k-${esc(sc.kind)}"><b>${esc(sc.title)}</b><span class="rdc-tag">${esc(KIND[sc.kind]||'')}</span>${sc.intro?`<p class="rdc-sub">${esc(sc.intro)}</p>`:''}</div>${(sc.items||[]).map(itemHTML).join('')}`).join('')}
+  ${(l.sections||[]).length?'':'<div class="rdc-box">Chưa đủ chữ ví dụ có dữ liệu đáng tin cậy cho bộ này nên bài chưa có mục ví dụ.</div>'}
   <h4>4. Bài tập</h4><div id="rdc-quiz">${quizHTML(l)}</div>
   <div class="rdc-act" id="rdc-score">${scoreHTML(l)}</div>
   <h4>5. Cần nhớ</h4><div class="rdc-box"><ul>${(l.summary||[]).map(g=>`<li>${esc(g)}</li>`).join('')}</ul></div>
-  ${(l.sources||[]).length?`<p class="rdc-src"><b>Nguồn:</b> ${(l.sources||[]).map(esc).join(' · ')}</p>`:''}</section>`}
+  ${(l.sources||[]).length?`<p class="rdc-src"><b>Nguồn:</b> ${(l.sources||[]).map(esc).join(' · ')}</p>`:''}${navHTML(l)}</section>`}
+function navHTML(l){const L=lessons(),i=L.findIndex(x=>x.id===l.id);if(i<0||L.length<3)return '';const a=L[i-1],b=L[i+1];return`<div class="rdc-pn2">${a?`<button type="button" class="rdc-back" data-rdc-open="${esc(a.id)}">‹ ${esc(a.radical)} (bộ ${a.no||''})</button>`:'<span></span>'}${b?`<button type="button" class="rdc-back" data-rdc-open="${esc(b.id)}">${esc(b.radical)} (bộ ${b.no||''}) ›</button>`:''}</div>`}
 function scoreHTML(l){const s=stat(l);return `<b>Kết quả: ${s.ok}/${s.tot} đúng${s.done<s.tot?` (đã làm ${s.done}/${s.tot})`:''}</b>${s.done?`<button type="button" class="rdc-btn alt" data-rdc-reset="${esc(l.id)}">Làm lại bài tập</button>`:''}`}
 function render(){if(!EL)return;const l=VIEW&&getL(VIEW);EL.innerHTML=`<div class="rdc">${l?lessonView(l):listView()}</div>`}
 function onClick(e){const t=e.target;let b;
@@ -122,8 +136,11 @@ function onClick(e){const t=e.target;let b;
     const box=b.closest('.rdc-q'),tmp=document.createElement('div');tmp.innerHTML=quizHTML(l);const nq=[...tmp.children].find(c=>c.dataset.q===x.id);box.replaceWith(nq);
     document.getElementById('rdc-score').innerHTML=scoreHTML(l);return}
   if((b=t.closest('[data-rdc-reset]'))){const l=getL(b.dataset.rdcReset);if(!l)return;pl(l.id).q={};save();document.getElementById('rdc-quiz').innerHTML=quizHTML(l);document.getElementById('rdc-score').innerHTML=scoreHTML(l);return}}
-function loadData(){return window.HZ_RADICAL_COURSE?Promise.resolve(true):(typeof window.hzLoadJs==='function'?window.hzLoadJs(DATA,1):Promise.resolve(false)).then(()=>!!window.HZ_RADICAL_COURSE)}
-window.HZ_RADICAL_OPEN=function(box){css();EL=box;load();EL.onclick=onClick;EL.innerHTML='<div class="rdc"><p class="rdc-sub">Đang tải bài học…</p></div>';
+function onInput(e){const t=e.target;if(!t||t.id!=='rdc-find')return;const q=t.value.trim().toLowerCase();const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').toLowerCase();const nq=norm(q);
+  EL.querySelectorAll('.rdc-li').forEach(li=>{const k=li.dataset.k||'';li.hidden=!!q&&!(/^\d+$/.test(q)?li.dataset.no===q:(k.toLowerCase().includes(q)||norm(k).includes(nq)))});
+  EL.querySelectorAll('.rdc-ch').forEach(d=>{const any=[...d.querySelectorAll('.rdc-li')].some(li=>!li.hidden);d.hidden=!any;if(q&&any)d.open=true})}
+function loadData(){const ld=(g,f)=>window[g]?Promise.resolve(true):(typeof window.hzLoadJs==='function'?window.hzLoadJs(f,1):Promise.resolve(false)).then(()=>!!window[g]);return ld('HZ_RADICAL_COURSE',DATA).then(ok=>ok?ld('HZ_RADICAL_GEN',DATA2).then(()=>true):false)}
+window.HZ_RADICAL_OPEN=function(box){css();EL=box;load();EL.onclick=onClick;EL.oninput=onInput;EL.innerHTML='<div class="rdc"><p class="rdc-sub">Đang tải bài học…</p></div>';
   loadData().then(ok=>{if(EL!==box)return;if(!ok){box.innerHTML='<div class="rdc"><p class="rdc-sub">Chưa tải được dữ liệu bài học bộ thủ (hz-radical-data.js).</p></div>';return}render()})};
 window.HZ_RADICAL_API={progress:()=>{try{load();const o=tot();return o.t?o:null}catch(e){return null}},key:KEY,state:()=>ST,lessons};
 })();
