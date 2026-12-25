@@ -182,5 +182,5 @@ function loadData(){
 window.HZ_IDIOM_OPEN=function(box){css();EL=box;load();EL.onclick=onClick;
   EL.innerHTML='<div class="idc"><p class="idc-note">Đang tải giáo trình…</p></div>';
   loadData().then(ok=>{if(EL!==box)return;if(!ok){box.innerHTML='<div class="idc"><p class="idc-note">Chưa tải được dữ liệu giáo trình thành ngữ (hz-idiom-data.js).</p></div>';return}render()})};
-window.HZ_IDIOM_API={model:()=>build(),state:()=>ST,key:KEY,nav:()=>NAV,reload:loadData,refresh:()=>{if(EL)render(true)}};
+window.HZ_IDIOM_API={progress:()=>{try{if(!(window.HZ_IDIOM_CUR&&Array.isArray(window.HZ_IDIOM_ITEMS)))return null;const m=build();return m.total?{d:m.done,t:m.total}:null}catch(e){return null}},model:()=>build(),state:()=>ST,key:KEY,nav:()=>NAV,reload:loadData,refresh:()=>{if(EL)render(true)}};
 })();

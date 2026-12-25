@@ -125,5 +125,5 @@ function onClick(e){const t=e.target;let b;
 function loadData(){return window.HZ_RADICAL_COURSE?Promise.resolve(true):(typeof window.hzLoadJs==='function'?window.hzLoadJs(DATA,1):Promise.resolve(false)).then(()=>!!window.HZ_RADICAL_COURSE)}
 window.HZ_RADICAL_OPEN=function(box){css();EL=box;load();EL.onclick=onClick;EL.innerHTML='<div class="rdc"><p class="rdc-sub">Đang tải bài học…</p></div>';
   loadData().then(ok=>{if(EL!==box)return;if(!ok){box.innerHTML='<div class="rdc"><p class="rdc-sub">Chưa tải được dữ liệu bài học bộ thủ (hz-radical-data.js).</p></div>';return}render()})};
-window.HZ_RADICAL_API={key:KEY,state:()=>ST,lessons};
+window.HZ_RADICAL_API={progress:()=>{try{load();const o=tot();return o.t?o:null}catch(e){return null}},key:KEY,state:()=>ST,lessons};
 })();

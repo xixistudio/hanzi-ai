@@ -607,5 +607,6 @@ window.HZ_CUR_OPEN=function(){
   const hl=()=>(typeof window.hzLoadJs==='function'?window.hzLoadJs('hz-liushu.js',1):Promise.resolve());
   EL.innerHTML='<div class="hzcur cls"><p class="fine">Đang tải dữ liệu chữ…</p></div>';
   if(typeof window.loadHz==='function')window.loadHz(()=>{hl().then(go)});else hl().then(go)};
+window.HZ_CUR_PROGRESS=function(){try{load();return C&&C.lessons&&C.lessons.length?{d:doneN(),t:C.lessons.length}:null}catch(e){return null}};
 window.HZ_CUR_TEST={GEN,ALLGEN,buildQuiz,buildTest,loadData,pool,radOK,radpos,phA,parse,kang,viewHTML,state:()=>V};
 })();
