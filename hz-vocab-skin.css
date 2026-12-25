@@ -238,3 +238,33 @@
 :root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc{padding:56px 4px 8px!important}
 :root:root:root:root #vocab #vsearch .vcol .vh2{font-size:1.15rem}
 }
+/* Lượng từ trong layout đầy đủ */
+:root:root:root #vocab .dvcl{display:flex!important;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 4px}
+:root:root:root #vocab .dvcl .dvk{margin:0}
+:root:root:root #vocab .dvcl .zh{font-size:1.1rem;font-weight:600}
+:root:root:root #vocab .dvcl .srcb{display:inline-block!important;width:auto!important;margin:0}
+/* ===== Layout đầy đủ: cột trái = thông tin chung của từ, cột phải = phần còn lại ===== */
+:root:root:root #vocab #lkfull .srcwrap{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;align-items:start}
+:root:root:root #vocab #lkfull .srcwrap>.dict.l2v2{display:contents}
+:root:root:root #vocab #lkfull .lkside{grid-column:1;grid-row:1/span 4;position:sticky;top:12px;align-self:start;display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 16px 20px;text-align:center;border:1px solid #e6def7;border-radius:26px;background:linear-gradient(165deg,#f1ebfd 0%,#fbf9ff 55%,#fffdf6 100%);box-shadow:0 6px 18px rgba(110,80,190,.10)}
+:root:root:root #vocab #lkfull .lkside .dfh{justify-content:center;font-size:12px}
+:root:root:root #vocab #lkfull .lkside .hzhead{justify-items:center;text-align:center;gap:10px;margin:6px 0 0;width:100%}
+:root:root:root #vocab #lkfull .lkside .hzl1{display:flex;flex-direction:column;align-items:center;gap:12px;justify-content:center}
+:root:root:root #vocab #lkfull .lkside .hzbig{font-size:84px;line-height:1.05;overflow-wrap:anywhere}
+:root:root:root #vocab #lkfull .lkside .hzspk{width:auto;height:38px;padding:0 16px;border-radius:999px;font-size:15px;line-height:1;display:inline-flex;align-items:center;gap:6px}
+:root:root:root #vocab #lkfull .lkside .hzspk::after{content:"Phát âm";font-size:13.5px;font-weight:600}
+:root:root:root #vocab #lkfull .lkside .hzpy{font-size:1.5rem;font-weight:800;text-align:center}
+:root:root:root #vocab #lkfull .lkside .hzl3{flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%}
+:root:root:root #vocab #lkfull .lkside .hzsep{display:none}
+:root:root:root #vocab #lkfull .lkside .hzi{display:inline-block;max-width:100%}
+:root:root:root #vocab #lkfull .lkside .hzi:has(.hzv){order:-1;font-size:13.5px;color:#6a5d85}
+:root:root:root #vocab #lkfull .lkside .hzi:not(.hzlv):not(:has(.hzv)){padding:3px 12px;border-radius:999px;background:#ece5fb;color:#4a2f9c;font-weight:600;font-size:13px}
+:root:root:root #vocab #lkfull .lkmain,:root:root:root #vocab #lkfull .srcwrap>section.dsec,:root:root:root #vocab #lkfull .srcwrap>#gptlk{grid-column:2;min-width:0;border:1px solid #e6def7;border-radius:26px;background:#fff;padding:18px 22px;box-shadow:0 6px 18px rgba(110,80,190,.07)}
+:root:root:root #vocab #lkfull .srcwrap>section.dsec,:root:root:root #vocab #lkfull .srcwrap>#gptlk{margin:0}
+:root:root:root[data-theme=dark] #vocab #lkfull .lkside{background:linear-gradient(165deg,#322b40,#2a2437);border-color:#483f5c}
+:root:root:root[data-theme=dark] #vocab #lkfull .lkmain,:root:root:root[data-theme=dark] #vocab #lkfull .srcwrap>section.dsec,:root:root:root[data-theme=dark] #vocab #lkfull .srcwrap>#gptlk{background:#2a2437;border-color:#483f5c}
+@media(max-width:900px){
+:root:root:root #vocab #lkfull .srcwrap{grid-template-columns:minmax(0,1fr)}
+:root:root:root #vocab #lkfull .lkside{grid-column:1;grid-row:auto;position:static}
+:root:root:root #vocab #lkfull .lkmain,:root:root:root #vocab #lkfull .srcwrap>section.dsec,:root:root:root #vocab #lkfull .srcwrap>#gptlk{grid-column:1;padding:14px 14px}
+}
