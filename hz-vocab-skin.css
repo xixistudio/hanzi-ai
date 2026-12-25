@@ -14,8 +14,8 @@
 #vocab .vsub{color:var(--b-sub);opacity:1}
 
 /* Banner: tiêu đề thư pháp, gấu viết bảng; ô tra từ viền tre. (Ghi đè khối "banner gỗ" cũ nên cần độ ưu tiên cao.) */
-:root:root:root #vocab #vsearch{background:linear-gradient(var(--b-ban1),var(--b-ban2))!important;border:1.5px solid var(--b-line)!important;border-radius:20px;box-shadow:0 6px 16px rgba(80,60,140,.1);overflow:hidden;padding:18px 24px 18px!important}
-:root:root:root #vocab #vsearch::before,:root:root:root #vocab #vsearch::after{display:none!important}
+:root:root:root #vocab #vsearch .vban{background:linear-gradient(var(--b-ban1),var(--b-ban2))!important;border:1.5px solid var(--b-line)!important;border-radius:20px;box-shadow:0 6px 16px rgba(80,60,140,.1);overflow:visible;position:relative;padding:18px 24px 18px!important}
+:root:root:root #vocab #vsearch .vban::before,:root:root:root #vocab #vsearch .vban::after{display:none!important}
 :root:root:root #vocab #vsearch .nbh{padding-right:0;flex-wrap:wrap}
 :root:root:root #vocab #vsearch .mgt img{display:none}
 :root:root:root #vocab #vsearch .mgt h2{font:700 3.3rem/1.05 'Dancing Script','Brush Script MT',cursive;color:var(--b-ink)}
@@ -55,7 +55,7 @@
 #vocab .g2prev{border:1.5px dashed var(--b-line);border-radius:14px;background:var(--b-paper);color:var(--b-sub)}
 
 @media(max-width:760px){
- :root:root:root #vocab #vsearch{padding:14px 14px 14px!important}
+ :root:root:root #vocab #vsearch .vban{padding:14px 14px 14px!important}
  :root:root:root #vocab #vsearch .nbh{flex-direction:column;align-items:flex-start;gap:8px}
  :root:root:root #vocab #vsearch .mgt{width:100%;padding-right:110px}
  :root:root:root #vocab #vsearch .mgt h2{font-size:2.3rem}
@@ -66,13 +66,13 @@
 
 /* ===== Banner Từ vựng kiểu "Vòm tre" + ống tre đựng bút (desktop) ===== */
 @media(min-width:761px){
-:root:root:root #vocab #vsearch{padding:0 84px 18px!important}
+:root:root:root #vocab #vsearch .vban{padding:0 84px 18px!important}
 :root:root:root #vocab #vsearch .nbh{min-height:250px;align-items:center;position:relative;z-index:2}
 :root:root:root #vocab #vsearch .mgt{display:block}
 :root:root:root #vocab #vsearch .mgt::before{content:"TỪ VỰNG TIẾNG TRUNG";display:block;font:700 11px system-ui;letter-spacing:.34em;color:var(--b-pur);margin-bottom:4px}
 :root:root:root #vocab #vsearch .vpd{top:44px!important;right:14px!important;width:210px!important;z-index:3}
 :root:root:root #vocab #vsearch .vcnt{margin:0;position:relative;z-index:3}
-:root:root:root #vocab #vsearch::before{display:block!important;content:"";position:absolute;left:0!important;right:0;top:0!important;bottom:0!important;width:auto;height:auto;pointer-events:none;z-index:1;border:0!important;box-shadow:none!important;border-radius:0!important;transform:none!important;opacity:1!important;
+:root:root:root #vocab #vsearch .vban::before{display:block!important;content:"";position:absolute;left:0!important;right:0;top:0!important;bottom:0!important;width:auto;height:auto;pointer-events:none;z-index:1;border:0!important;box-shadow:none!important;border-radius:0!important;transform:none!important;opacity:1!important;
  background:
  url(assets-course/mascot/vb-arch.svg) 0 0/100% 250px no-repeat,
  radial-gradient(circle at 56% 120px,rgba(255,255,255,.55) 0 105px,transparent 106px) 0 0/100% 250px no-repeat,
@@ -84,9 +84,26 @@
  repeating-linear-gradient(180deg,transparent 0 30px,#6c8a4e 30px 35px,transparent 35px 56px) right 8px top 0/26px 100% repeat-y,
  linear-gradient(90deg,#8aab68,#c9dc9f 40%,#789a58) right 52px top 0/14px 100% repeat-y,
  repeating-linear-gradient(180deg,transparent 0 30px,#6c8a4e 30px 35px,transparent 35px 56px) right 50px top 0/18px 100% repeat-y}
-:root:root:root #vocab #vsearch::after{display:block!important;content:"";position:absolute;left:auto!important;right:236px;top:0!important;bottom:auto!important;width:240px;height:250px;pointer-events:none;z-index:2;border:0!important;box-shadow:none!important;border-radius:0!important;transform:none!important;opacity:1!important;background:
+:root:root:root #vocab #vsearch .vban::after{display:block!important;content:"";position:absolute;left:auto!important;right:236px;top:0!important;bottom:auto!important;width:240px;height:250px;pointer-events:none;z-index:2;border:0!important;box-shadow:none!important;border-radius:0!important;transform:none!important;opacity:1!important;background:
  url(assets-course/mascot/vb-plant.webp) left 150px bottom 37px/70px auto no-repeat,
  url(assets-course/mascot/vb-holder2.webp) left 90px bottom 37px/52px auto no-repeat,
  url(assets-course/mascot/vb-holder1.webp) left 0px bottom 37px/88px auto no-repeat}
 }
 @media(min-width:761px) and (max-width:900px){:root:root:root #vocab #vsearch .mgt{max-width:220px}:root:root:root #vocab #vsearch .mgt::before{letter-spacing:.16em;font-size:10px}:root:root:root #vocab #vsearch .mgt p.slg{font-size:.84rem}}
+
+/* Banner chỉ gồm phần hero; ô tra cứu là thẻ riêng bên dưới */
+@media(min-width:761px){
+:root:root:root #vocab #vsearch .vban{height:224px;overflow:hidden;padding:0 84px!important}
+:root:root:root #vocab #vsearch .vban .nbh{min-height:224px}
+}
+@media(max-width:760px){:root:root:root #vocab #vsearch .vban{padding:14px!important;overflow:hidden}}
+:root:root:root #vocab #vsearch .vcnt{margin:14px 0 0!important;background:var(--b-paper)!important;border:1.5px solid var(--b-line);border-radius:18px!important;padding:16px 18px!important;box-shadow:0 6px 16px rgba(80,60,140,.08)!important}
+/* Thẻ #vsearch chỉ còn là khung chứa: banner nằm trong .vban, phần "Vừa tra"/kết quả nằm ngoài banner */
+:root:root:root #vocab #vsearch{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;overflow:visible!important;border-radius:0!important}
+:root:root:root #vocab #vsearch::before,:root:root:root #vocab #vsearch::after{display:none!important}
+:root:root:root #vocab #vsearch .vrecent,:root:root:root #vocab #vsearch .vres,:root:root:root #vocab #vsearch .l2list{margin-top:14px;background:var(--b-paper);border:1.5px solid var(--b-line);border-radius:18px;padding:16px 18px}
+:root:root:root #vocab #vsearch .vrecent[hidden],:root:root:root #vocab #vsearch .vres[hidden],:root:root:root #vocab #vsearch .l2list[hidden]{display:none}
+:root:root:root #vocab #vsearch .vres:has(.vdet:empty){display:none}
+/* Thẻ tra từ tách hẳn khỏi banner: có nền, viền và dải tre như các thẻ khác */
+:root:root:root #vocab #vsearch .vcnt{margin:22px 0 0!important;padding:28px 20px 18px!important;border:1.5px solid var(--b-line)!important;box-shadow:0 8px 20px rgba(80,60,140,.12)!important;background:var(--b-paper)!important}
+:root:root:root #vocab #vsearch .vcnt::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;border-radius:17px 17px 0 0;background:repeating-linear-gradient(90deg,#8aab68 0 106px,#6c8a4e 106px 110px);display:block}
