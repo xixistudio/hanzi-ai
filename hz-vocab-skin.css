@@ -107,3 +107,134 @@
 /* Thẻ tra từ tách hẳn khỏi banner: có nền, viền và dải tre như các thẻ khác */
 :root:root:root #vocab #vsearch .vcnt{margin:22px 0 0!important;padding:28px 20px 18px!important;border:1.5px solid var(--b-line)!important;box-shadow:0 8px 20px rgba(80,60,140,.12)!important;background:var(--b-paper)!important}
 :root:root:root #vocab #vsearch .vcnt::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;border-radius:17px 17px 0 0;background:repeating-linear-gradient(90deg,#8aab68 0 106px,#6c8a4e 106px 110px);display:block}
+
+/* ===== Bố cục mới tab Từ vựng (bản "sổ tay kawaii"): khung nội dung lớn + hai cột. Banner .vban giữ nguyên. ===== */
+:root:root:root:root #vocab{--v-line:#d9ccf2;--v-pur:#6c3fc2;--v-purd:#3d1f86}
+:root:root:root:root #vocab #vsearch .vsheet{position:relative;margin-top:18px;padding:26px 40px 34px;border:1.5px solid var(--v-line);border-radius:30px;overflow:hidden;color:var(--b-ink);
+ box-shadow:0 10px 30px rgba(108,63,194,.12);
+ background:radial-gradient(circle at 8% 0,#e9defb 0 56px,transparent 57px),radial-gradient(circle at 15% -8px,#efe6fc 0 70px,transparent 71px),radial-gradient(circle at 36% 0,#ebe1fb 0 52px,transparent 53px),radial-gradient(circle at 62% -6px,#ece3fc 0 66px,transparent 67px),radial-gradient(circle at 88% 0,#e9defb 0 58px,transparent 59px),linear-gradient(165deg,#fff 0%,#f7f1ff 45%,#efe9fc 80%,#eaf3ee 100%)}
+:root:root:root:root #vocab #vsearch .vsheet::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(90deg,transparent 0 118px,rgba(60,90,40,.45) 118px 122px),linear-gradient(#b9d392,#86a35f);z-index:3}
+:root:root:root:root #vocab #vsearch .vbot{position:absolute;left:30px;right:30px;bottom:0;height:12px;border-radius:6px 6px 0 0;background:repeating-linear-gradient(90deg,transparent 0 118px,rgba(60,90,40,.4) 118px 122px),linear-gradient(#b9d392,#86a35f)}
+:root:root:root:root #vocab #vsearch .vstalk{position:absolute;top:14px;bottom:12px;width:16px;border-radius:8px;z-index:1;background:repeating-linear-gradient(180deg,transparent 0 86px,rgba(60,90,40,.45) 86px 90px),linear-gradient(90deg,#9dbb74,#c6dba5 45%,#86a35f)}
+:root:root:root:root #vocab #vsearch .vstalk.l{left:8px}:root:root:root:root #vocab #vsearch .vstalk.r{right:8px}
+:root:root:root:root #vocab #vsearch .vlf{position:absolute;width:84px;height:42px;z-index:2;pointer-events:none;top:14px}
+:root:root:root:root #vocab #vsearch .vlf.l{left:30px;transform:scaleX(-1) rotate(6deg)}:root:root:root:root #vocab #vsearch .vlf.r{right:30px;top:42px;transform:rotate(6deg)}
+/* đầu khung */
+:root:root:root:root #vocab #vsearch .vhead{position:relative;display:flex;align-items:center;gap:20px;min-height:104px;margin-bottom:6px}
+:root:root:root:root #vocab #vsearch .vhbk{width:96px;height:96px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(108,63,194,.25))}
+:root:root:root:root #vocab #vsearch .vhq{margin:0;font-size:2.2rem;line-height:1.15;font-weight:800;color:var(--v-purd);letter-spacing:-.01em}
+:root:root:root:root #vocab #vsearch .vhfl{position:absolute;left:58%;top:6px;width:42px;height:auto}
+:root:root:root:root #vocab #vsearch .vhcl{position:absolute;right:6px;top:10px;width:96px;height:auto}
+/* tra cứu */
+:root:root:root:root #vocab #vsearch .vsheet .vcnt{display:flex;flex-wrap:wrap;align-items:center;gap:14px 12px;margin:10px 0 0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;border-radius:0!important}
+:root:root:root:root #vocab #vsearch .vsheet .vcnt::before{display:none!important}
+:root:root:root:root #vocab #vsearch .vsheet .vq{flex:1 1 360px;min-width:0;margin:0}
+:root:root:root:root #vocab #vsearch .vsheet .vq textarea{border:2px solid #c9b7ee!important;border-radius:28px!important;background:linear-gradient(90deg,#fff,#faf6ff)!important;box-shadow:0 4px 12px rgba(108,63,194,.1)!important;padding:14px 20px 14px 52px;min-height:58px;font-size:1rem}
+:root:root:root:root #vocab #vsearch .vsheet .vq svg{stroke:var(--v-pur);width:24px;height:24px;left:18px}
+:root:root:root:root #vocab #vsearch .vsheet #vqgo{flex:none;padding:15px 30px;border-radius:999px;font-size:1.05rem;font-weight:800;background:linear-gradient(135deg,#9a72e6,#6232b8)!important;border:0!important;box-shadow:0 4px 0 #4b2493!important;color:#fff}
+:root:root:root:root #vocab #vsearch .vsheet #vflt{display:flex;flex-wrap:wrap;gap:10px;margin:0!important;flex:none}
+:root:root:root:root #vocab #vsearch .vsheet #vflt button{flex:none;padding:10px 18px;border-radius:999px;border:1.5px solid var(--v-line);background:linear-gradient(#fff,#f4edfe);color:var(--v-purd);font-weight:700;font-size:.92rem;letter-spacing:0;text-transform:none;box-shadow:0 2px 6px rgba(108,63,194,.08)}
+:root:root:root:root #vocab #vsearch .vsheet #vflt button::after{display:none}
+:root:root:root:root #vocab #vsearch .vsheet #vflt button[aria-selected=true]{background:linear-gradient(135deg,#9a72e6,#6232b8);border-color:#6232b8;color:#fff;box-shadow:0 4px 10px rgba(108,63,194,.28)}
+:root:root:root:root #vocab #vsearch .vsheet .vrecent{flex:1 1 280px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0!important;padding:0!important;border:0!important;background:none!important;border-left:2px solid var(--v-line)!important;border-radius:0!important;padding-left:14px!important}
+:root:root:root:root #vocab #vsearch .vsheet .vrecent[hidden]{display:none!important}
+:root:root:root:root #vocab #vsearch .vsheet .vrh{display:contents}
+:root:root:root:root #vocab #vsearch .vsheet .vrh b{order:0;font-weight:800;color:var(--v-purd);white-space:nowrap}
+:root:root:root:root #vocab #vsearch .vsheet .vrh button{order:2;padding:6px 12px;font-size:.8rem}
+:root:root:root:root #vocab #vsearch .vsheet #vrchips{order:1;display:flex;flex-wrap:wrap;gap:8px;max-height:92px;overflow:auto}
+:root:root:root:root #vocab #vsearch .vsheet #vrchips button{padding:7px 16px;border-radius:999px;border:0;background:linear-gradient(135deg,#f0e8fd,#e0d2f9);color:var(--v-purd);font-size:1rem;font-weight:600}
+:root:root:root:root #vocab #vsearch .vsheet #vrchips button::after{display:none}
+:root:root:root:root #vocab #vsearch .vsheet>.vres,:root:root:root:root #vocab #vsearch .vsheet>.l2list{margin-top:16px}
+/* hai cột */
+:root:root:root:root #vocab #vsearch .vcols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:20px;align-items:start}
+:root:root:root:root #vocab #vsearch .vcol{display:flex;flex-direction:column;gap:16px;min-width:0}
+:root:root:root:root #vocab #vsearch .vcol>.vsec{margin:0;border-radius:24px;border:1.5px solid #e1d6f5;background:linear-gradient(160deg,#fff 0%,#fbf8ff 55%,#f3ecfd 100%);box-shadow:0 6px 18px rgba(108,63,194,.1);padding:30px 18px 20px}
+:root:root:root:root #vocab #vsearch .vcol>.vsec::before{height:8px;border-radius:22px 22px 0 0;opacity:.85}
+:root:root:root:root #vocab #vsearch .vcol .vh2{font-size:1.35rem;font-weight:800;color:var(--v-purd);display:flex;align-items:center;gap:10px;margin:0 0 4px}
+:root:root:root:root #vocab #vsearch .vcol .vh2::before{width:36px;height:36px;margin:0;flex:none;vertical-align:0;background-size:contain;background-repeat:no-repeat;background-position:center}
+:root:root:root:root #vocab #vsearch .vcol .vsub{margin:0 0 12px;font-size:.9rem}
+/* thẻ HSK */
+:root:root:root:root #vocab #vsearch .vcol #lvgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc{display:flex;flex-direction:column;align-items:center;text-align:center;padding:62px 6px 10px;border-radius:18px;min-height:0;border:1.5px solid #fff;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06),0 3px 8px rgba(108,63,194,.08);background-repeat:no-repeat;background-position:center 8px;background-size:46px 46px,auto}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc::before,:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc::after{display:none}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvn{font-size:1.05rem;font-weight:800;color:var(--v-purd)}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvt{font-size:.78rem;color:var(--b-sub);font-weight:600}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvp{font-size:.7rem;color:var(--b-sub)}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .pbar{width:88%;height:7px;margin:4px 0}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc[data-lv="1"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%239cc47a%22/%3E%3Cstop offset=%221%22 stop-color=%22%235f9a4a%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d=%22M8 40C6 20 18 8 40 8c2 22-8 32-28 32z%22 fill=%22url(%23a)%22/%3E%3Cpath d=%22M10 38C18 28 26 20 36 12%22 stroke=%22%23e8f5d8%22 stroke-width=%222.4%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E"),linear-gradient(160deg,#fff1f3,#fcd9df)}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc[data-lv="2"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Cpath d=%22M24 42V24%22 stroke=%22%234aa35a%22 stroke-width=%224%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M24 26C12 28 6 20 6 12c10-1 18 4 18 14z%22 fill=%22%2362b96a%22/%3E%3Cpath d=%22M24 22c0-10 8-15 18-14 0 9-6 15-18 14z%22 fill=%22%234aa35a%22/%3E%3C/svg%3E"),linear-gradient(160deg,#f1faf0,#d6ecd4)}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc[data-lv="3"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%238fb8ff%22/%3E%3Cstop offset=%221%22 stop-color=%22%234f7fe0%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d=%22M24 5l5.6 12.2 13.2 1.5-9.8 9 2.7 13L24 33.6 12.3 40.7l2.7-13-9.8-9 13.2-1.5z%22 fill=%22url(%23a)%22 stroke=%22%233f68c4%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E"),linear-gradient(160deg,#eef4fe,#d2e1f8)}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc[data-lv="4"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffd86b%22/%3E%3Cstop offset=%221%22 stop-color=%22%23f1a93a%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d=%22M6 36L4 14l11 9 9-15 9 15 11-9-2 22z%22 fill=%22url(%23a)%22 stroke=%22%23d58a1c%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3Crect x=%227%22 y=%2237%22 width=%2234%22 height=%225%22 rx=%222%22 fill=%22%23f1a93a%22 stroke=%22%23d58a1c%22 stroke-width=%221.5%22/%3E%3C/svg%3E"),linear-gradient(160deg,#fff4e9,#fbdcc0)}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc[data-lv="5"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23b79af0%22/%3E%3Cstop offset=%221%22 stop-color=%22%236c3fc2%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d=%22M14 8h20l9 11-19 22L5 19z%22 fill=%22url(%23a)%22 stroke=%22%235a32a8%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M5 19h38M17 19l7 22 7-22M14 8l3 11M34 8l-3 11%22 stroke=%22%23e3d6fb%22 stroke-width=%221.6%22 fill=%22none%22/%3E%3C/svg%3E"),linear-gradient(160deg,#f3ecff,#dccdf7)}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc[data-lv="6"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23a98af0%22/%3E%3Cstop offset=%221%22 stop-color=%22%236c3fc2%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d=%22M14 6h20v14c0 7-4 12-10 12s-10-5-10-12z%22 fill=%22url(%23a)%22 stroke=%22%235a32a8%22 stroke-width=%222%22/%3E%3Cpath d=%22M14 10H6c0 8 3 12 9 13M34 10h8c0 8-3 12-9 13%22 stroke=%22%236c3fc2%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Crect x=%2220%22 y=%2232%22 width=%228%22 height=%226%22 fill=%22%236c3fc2%22/%3E%3Crect x=%2214%22 y=%2238%22 width=%2220%22 height=%225%22 rx=%222%22 fill=%22%238b64d8%22 stroke=%22%235a32a8%22 stroke-width=%221.5%22/%3E%3C/svg%3E"),linear-gradient(160deg,#f3ecff,#dccdf7)}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc[data-lv="7"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Cdefs%3E%3ClinearGradient id=%22a%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffb3c6%22/%3E%3Cstop offset=%221%22 stop-color=%22%23e0568a%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx=%2224%22 cy=%2220%22 r=%2214%22 fill=%22url(%23a)%22 stroke=%22%23c23d70%22 stroke-width=%222%22/%3E%3Cpath d=%22M16 32l-4 12 12-5 12 5-4-12%22 fill=%22%23f4799f%22 stroke=%22%23c23d70%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M24 12l2.6 5.4 5.9.8-4.3 4.1 1 5.9L24 25.4 18.8 28.2l1-5.9-4.3-4.1 5.9-.8z%22 fill=%22%23fff%22/%3E%3C/svg%3E"),linear-gradient(160deg,#fff0f5,#fbd5e3)}
+:root:root:root:root #vocab #vsearch .vcol>.vsec:has(#lvgrid) .vh2::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Crect x=%226%22 y=%2226%22 width=%229%22 height=%2216%22 rx=%223%22 fill=%22%23b79af0%22/%3E%3Crect x=%2219%22 y=%2214%22 width=%229%22 height=%2228%22 rx=%223%22 fill=%22%238b64d8%22/%3E%3Crect x=%2232%22 y=%226%22 width=%229%22 height=%2236%22 rx=%223%22 fill=%22%236c3fc2%22/%3E%3C/svg%3E")}
+:root:root:root:root #vocab #vsearch .vcol>.vsec:has(#tpgrid) .vh2::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Cpath d=%22M6 8h18l18 18-16 16L8 24z%22 fill=%22%238b64d8%22 stroke=%22%235a32a8%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%223.4%22 fill=%22%23fff%22/%3E%3C/svg%3E")}
+:root:root:root:root #vocab #vsearch .vcol #gsCard .vh2::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Crect x=%229%22 y=%225%22 width=%2232%22 height=%2238%22 rx=%226%22 fill=%22%238b64d8%22 stroke=%22%235a32a8%22 stroke-width=%222%22/%3E%3Cpath d=%22M17 17h16M17 25h16M17 33h10%22 stroke=%22%23fff%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M6 12h6M6 22h6M6 32h6%22 stroke=%22%235a32a8%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3C/svg%3E")}
+:root:root:root:root #vocab #vsearch .vcol #g2Card .vh2::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Crect x=%225%22 y=%229%22 width=%2238%22 height=%2234%22 rx=%227%22 fill=%22%23fff%22 stroke=%22%236c3fc2%22 stroke-width=%222.4%22/%3E%3Cpath d=%22M5 20h38%22 stroke=%22%236c3fc2%22 stroke-width=%222.4%22/%3E%3Crect x=%225%22 y=%229%22 width=%2238%22 height=%2211%22 rx=%227%22 fill=%22%238b64d8%22/%3E%3Cpath d=%22M15 5v8M33 5v8%22 stroke=%22%235a32a8%22 stroke-width=%223.5%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2216%22 cy=%2229%22 r=%222.6%22 fill=%22%238b64d8%22/%3E%3Ccircle cx=%2224%22 cy=%2229%22 r=%222.6%22 fill=%22%238b64d8%22/%3E%3Ccircle cx=%2232%22 cy=%2229%22 r=%222.6%22 fill=%22%238b64d8%22/%3E%3Ccircle cx=%2216%22 cy=%2237%22 r=%222.6%22 fill=%22%238b64d8%22/%3E%3Ccircle cx=%2224%22 cy=%2237%22 r=%222.6%22 fill=%22%23b79af0%22/%3E%3C/svg%3E")}
+/* chủ đề: giữ 2 thẻ hiện tại */
+:root:root:root:root #vocab #vsearch .vcol #tpgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+:root:root:root:root #vocab #vsearch .vcol #tpgrid .lvn{font-size:1.1rem}
+/* Sổ từ + Học từ hôm nay */
+:root:root:root:root #vocab #vsearch .vcol #gsCard .gsTop{position:relative;align-items:center}
+:root:root:root:root #vocab #vsearch .vcol #gsCard .gsTopPd{width:72px;height:72px}
+:root:root:root:root #vocab #vsearch .vcol #gsCard .gsCloud{display:none}
+:root:root:root:root #vocab #vsearch .vcol #g2Card .g2pd{width:70px;height:70px}
+:root:root:root:root #vocab #vsearch .vcol #g2Card .g2flower{width:34px;height:auto}
+@media(max-width:900px){:root:root:root:root #vocab #vsearch .vcols{grid-template-columns:1fr}:root:root:root:root #vocab #vsearch .vsheet{padding:22px 22px 30px}:root:root:root:root #vocab #vsearch .vhq{font-size:1.6rem}:root:root:root:root #vocab #vsearch .vhfl,:root:root:root:root #vocab #vsearch .vhcl{display:none}:root:root:root:root #vocab #vsearch .vsheet .vrecent{border-left:0!important;padding-left:0!important}}
+@media(max-width:560px){:root:root:root:root #vocab #vsearch .vsheet{padding:20px 16px 28px;border-radius:24px}:root:root:root:root #vocab #vsearch .vstalk{display:none}:root:root:root:root #vocab #vsearch .vhbk{width:64px;height:64px}:root:root:root:root #vocab #vsearch .vcol #lvgrid{grid-template-columns:repeat(2,minmax(0,1fr))}:root:root:root:root #vocab #vsearch .vcol #tpgrid{grid-template-columns:1fr}:root:root:root:root #vocab #vsearch .vlf{display:none}}
+#vmain.lkf-on #vsearch .vsheet>*:not(.vres):not(.vcnt){display:none!important}
+
+/* Header thẻ Sổ từ / Học từ hôm nay trong cột phải */
+:root:root:root:root #vocab #vsearch .vcol #gsCard .gsTop{display:flex;align-items:center;gap:12px;margin:0 0 8px;min-height:0}
+:root:root:root:root #vocab #vsearch .vcol #gsCard .gsTop>div{flex:1;min-width:0}
+:root:root:root:root #vocab #vsearch .vcol #gsCard .nbh{display:flex;align-items:center;gap:8px;padding:0;margin:0}
+:root:root:root:root #vocab #vsearch .vcol #gsCard #gsStat{display:none}
+:root:root:root:root #vocab #vsearch .vcol #g2Card>.g2pd{display:none}
+:root:root:root:root #vocab #vsearch .vcol #g2Card>.g2flower{display:none}
+:root:root:root:root #vocab #vsearch .vcol #g2Card>.nbh{display:flex;align-items:center;min-height:0;padding:0;margin:0 0 6px}
+:root:root:root:root #vocab #vsearch .vcol #g2Card .g2opts,:root:root:root:root #vocab #vsearch .vcol #g2Card .g2modes{grid-template-columns:repeat(auto-fit,minmax(96px,1fr))}
+/* Tóm tắt + thu gọn */
+:root:root:root:root #vocab #vsearch .vstats{display:flex;align-items:center;margin:4px 0 6px;position:relative}
+:root:root:root:root #vocab #vsearch .vstats>div{flex:1;text-align:center}
+:root:root:root:root #vocab #vsearch .vstats b{display:block;font-size:2.4rem;line-height:1;color:var(--v-purd);font-weight:800}
+:root:root:root:root #vocab #vsearch .vstats span{color:var(--b-sub);font-weight:600;font-size:.95rem}
+:root:root:root:root #vocab #vsearch .vstats i{width:2px;height:56px;background:var(--v-line)}
+:root:root:root:root #vocab #vsearch .vfold{margin:0}
+:root:root:root:root #vocab #vsearch .vfoldbtn{margin-left:auto;border:0;background:none;color:var(--v-pur);font-weight:800;font-size:.85rem;cursor:pointer;padding:4px 2px;white-space:nowrap}
+:root:root:root:root #vocab #vsearch .vfoldbtn:hover{text-decoration:underline}
+:root:root:root:root #vocab #vsearch .vfoldbtn:focus-visible{outline:2px solid var(--v-pur);outline-offset:2px;border-radius:6px}
+:root:root:root:root #vocab #vsearch .vcol .vsec .vfoldbody{display:none}
+:root:root:root:root #vocab #vsearch .vcol .vsec.open .vfoldbody,:root:root:root:root #vocab #vsearch .vcol #g2Card:has(.g2play,.g2banner) .vfoldbody{display:block}
+:root:root:root:root #vocab #vsearch .vcol .vsec.open .vstats,:root:root:root:root #vocab #vsearch .vcol .vsec.open .vquick{display:none}
+:root:root:root:root #vocab #vsearch .vquick{display:flex;align-items:center;gap:14px}
+:root:root:root:root #vocab #vsearch .vquick p{margin:0;flex:1;color:var(--b-sub);font-size:.92rem}
+:root:root:root:root #vocab #vsearch .vcol #g2Card:has(.g2play,.g2banner) .vquick{display:none}
+:root:root:root:root #vocab #vsearch .vcol .nbh{min-height:0!important;align-items:center;flex-wrap:nowrap;gap:10px}
+:root:root:root:root #vocab #vsearch .vcol #g2Card>.nbh{padding:0!important}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc{padding:62px 6px 10px!important;min-height:0!important}
+:root:root:root:root #vocab #vsearch .vsheet .vq{flex:1 1 68%}
+:root:root:root:root #vocab #vsearch .vcols{align-items:stretch}
+:root:root:root:root #vocab #vsearch .vcol>.vsec:last-child{flex:1}
+:root:root:root:root #vocab #vsearch .vcol:last-child>.vsec:last-child{flex:none}
+:root:root:root:root #vocab #vsearch .vcol>.vsec:last-child,:root:root:root:root #vocab #vsearch .vcol:last-child>.vsec:last-child{flex:none}
+:root:root:root:root #vocab #vsearch .vcols{align-items:start}
+/* tối */
+:root[data-theme=dark] #vocab #vsearch .vsheet{background:linear-gradient(165deg,#2d2738,#262033 60%,#232a2c);border-color:#483f5c;color:#ede8f5}
+:root[data-theme=dark] #vocab #vsearch .vhq,:root[data-theme=dark] #vocab #vsearch .vcol .vh2,:root[data-theme=dark] #vocab #vsearch .vstats b,:root[data-theme=dark] #vocab #vsearch .vcol #lvgrid .lvn{color:#ede8f5}
+:root[data-theme=dark] #vocab #vsearch .vcol>.vsec{background:linear-gradient(160deg,#322b40,#2a2437);border-color:#483f5c}
+:root[data-theme=dark] #vocab #vsearch .vsheet .vq textarea{background:#2d2738!important;border-color:#5a4d78!important;color:#ede8f5}
+:root[data-theme=dark] #vocab #vsearch .vsheet #vflt button{background:#352d4a;color:#ede8f5;border-color:#483f5c}
+:root[data-theme=dark] #vocab #vsearch .vcol #lvgrid .lvc{background-blend-mode:normal;filter:brightness(.82)}
+:root:root:root:root #vocab #vsearch .vsheet .vrecent{flex:1 1 100%;flex-wrap:nowrap;border-left:0!important;padding-left:0!important;margin-top:0!important}
+:root:root:root:root #vocab #vsearch .vsheet #vrchips{flex:1;flex-wrap:nowrap;max-height:none;overflow-x:auto;overflow-y:hidden;padding:2px 2px 6px;scrollbar-width:thin}
+:root:root:root:root #vocab #vsearch .vsheet #vrchips button{flex:none}
+:root:root:root:root #vocab #vsearch .vsheet .vrh button{flex:none;order:2}
+:root:root:root:root #vocab #vsearch .vsheet #vflt{max-width:100%}
+@media(max-width:560px){
+:root:root:root:root #vocab #vsearch .vsheet .vq{flex:1 1 100%}
+:root:root:root:root #vocab #vsearch .vsheet #vqgo{flex:1 1 100%}
+:root:root:root:root #vocab #vsearch .vquick{flex-direction:column;align-items:stretch}
+:root:root:root:root #vocab #vsearch .vcol #lvgrid .lvc{padding:56px 4px 8px!important}
+:root:root:root:root #vocab #vsearch .vcol .vh2{font-size:1.15rem}
+}
