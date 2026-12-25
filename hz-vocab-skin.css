@@ -1,0 +1,92 @@
+/* Tab Từ vựng: giao diện "tre và giấy lavender" (đồng bộ banner mới).
+   File này chỉ ghi đè kiểu dáng cho #vocab; nạp SAU các <style> trong index.html. Xóa thẻ <link> là trở về giao diện cũ. */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+#vocab{--b-paper:#fbf9ff;--b-line:#d9cff2;--b-green:#8aab68;--b-greend:#5f8a4f;--b-pur:#7a5cc4;--b-lav:#e6dcfa;--b-ink:#2b2250;--b-sub:#5b4f86;--b-ban1:#efe9fb;--b-ban2:#e8e0f7}
+:root[data-theme=dark] #vocab{--b-paper:#2d2738;--b-line:#483f5c;--b-green:#6f9a5a;--b-greend:#8fbf78;--b-pur:#b9a6e6;--b-lav:#383049;--b-ink:#ede8f5;--b-sub:#c9bfe6;--b-ban1:#352d4a;--b-ban2:#2d2738}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #vocab{--b-paper:#2d2738;--b-line:#483f5c;--b-green:#6f9a5a;--b-greend:#8fbf78;--b-pur:#b9a6e6;--b-lav:#383049;--b-ink:#ede8f5;--b-sub:#c9bfe6;--b-ban1:#352d4a;--b-ban2:#2d2738}}
+
+/* Khối nội dung: giấy lavender + dải tre có đốt ở trên */
+#vocab .vsec{background:var(--b-paper);border:1.5px solid var(--b-line);border-radius:20px;box-shadow:0 6px 16px rgba(80,60,140,.1);color:var(--b-ink)}
+#vocab .vsec:not(#vsearch){padding-top:28px}
+#vocab .vsec:not(#vsearch)::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;border-radius:18px 18px 0 0;background:repeating-linear-gradient(90deg,transparent 0 110px,rgba(60,90,40,.5) 110px 114px),linear-gradient(#a9c585,#7d9d5c);pointer-events:none}
+#vocab .vh2{color:var(--b-ink)}
+#vocab .vh2::before{content:"";display:inline-block;width:20px;height:20px;margin-right:8px;vertical-align:-3px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 20C3 9 11 3 21 3c0 10-6 18-18 17z' fill='%238aab68'/%3E%3Cpath d='M3 20C9 14 13 10 18 6' stroke='%234f7a45' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") no-repeat center/contain}
+#vocab .vsub{color:var(--b-sub);opacity:1}
+
+/* Banner: tiêu đề thư pháp, gấu viết bảng; ô tra từ viền tre. (Ghi đè khối "banner gỗ" cũ nên cần độ ưu tiên cao.) */
+:root:root:root #vocab #vsearch{background:linear-gradient(var(--b-ban1),var(--b-ban2))!important;border:1.5px solid var(--b-line)!important;border-radius:20px;box-shadow:0 6px 16px rgba(80,60,140,.1);overflow:hidden;padding:18px 24px 18px!important}
+:root:root:root #vocab #vsearch::before,:root:root:root #vocab #vsearch::after{display:none!important}
+:root:root:root #vocab #vsearch .nbh{padding-right:0;flex-wrap:wrap}
+:root:root:root #vocab #vsearch .mgt img{display:none}
+:root:root:root #vocab #vsearch .mgt h2{font:700 3.3rem/1.05 'Dancing Script','Brush Script MT',cursive;color:var(--b-ink)}
+:root:root:root #vocab #vsearch .mgt p.slg{font-weight:800;color:var(--b-sub)!important;opacity:1}
+:root:root:root #vocab #vsearch .vpd{top:0!important;bottom:auto!important;right:14px!important;width:210px!important;height:auto!important}
+:root:root:root #vocab #vsearch .vcnt{margin:10px 230px 0 0;background:none;box-shadow:none;border-radius:0;padding:0}
+:root:root:root #vocab #vsearch .vq{margin:0}
+:root:root:root #vocab #vsearch .vq textarea,:root:root:root #vocab #vsearch .vq input{border:2px solid var(--b-green);border-radius:16px;background:var(--b-paper);box-shadow:none;color:var(--b-ink)}
+:root:root:root #vocab #vsearch .vq textarea:focus,:root:root:root #vocab #vsearch .vq input:focus{border-color:var(--b-pur);outline:0;box-shadow:0 0 0 3px color-mix(in srgb,var(--b-pur) 22%,transparent)}
+:root:root:root #vocab #vsearch #vflt{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0}
+:root:root:root #vocab #vsearch #vflt button{flex:1 1 110px;padding:10px 8px 16px;border-radius:12px;border:1.5px solid var(--b-line);background:var(--b-paper);color:var(--b-ink);font-weight:800;font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;box-shadow:none}
+:root:root:root #vocab #vsearch #vflt button::after{content:"";position:absolute;left:30%;right:30%;bottom:7px;width:auto;height:3px;margin:0;border-radius:2px;background:var(--b-green)}
+:root:root:root #vocab #vsearch #vflt button[aria-selected=true]{background:var(--b-lav);border-color:var(--b-pur);color:var(--b-ink);box-shadow:none}
+#vocab .vq svg{stroke:var(--b-pur)}
+#vocab .btn:not(.ghost):not(.soft){background:var(--b-pur);border-color:var(--b-pur);box-shadow:0 4px 0 var(--b-greend)}
+#vocab .btn.ghost,#vocab .btn.soft{background:var(--b-lav);border:1.5px solid var(--b-line);color:var(--b-pur)}
+#vocab .chips button{position:relative;background:var(--b-paper);border:1.5px solid var(--b-line);border-radius:12px;color:var(--b-ink);box-shadow:none}
+#vocab .chips button[aria-selected=true]{background:var(--b-lav);border-color:var(--b-pur);color:var(--b-ink);box-shadow:none}
+#vocab .chips button[aria-selected=true]::after{content:"";position:absolute;left:30%;right:30%;bottom:4px;height:3px;border-radius:2px;background:var(--b-green)}
+
+/* Thẻ HSK và chủ đề: cột tre bên trái, thanh tiến độ chia đốt */
+#vocab .lvc{border:1.5px solid color-mix(in srgb,var(--bk,var(--b-lav)) 60%,var(--b-line));border-radius:14px;background:linear-gradient(135deg,color-mix(in srgb,var(--bk,var(--b-lav)) 70%,var(--b-paper)),var(--b-paper) 92%);box-shadow:0 3px 8px rgba(80,60,140,.08);color:var(--b-ink)}
+#vocab .lvc:hover{transform:translateY(-2px);box-shadow:0 8px 16px rgba(80,60,140,.16);border-color:var(--b-green)}
+#vocab .lvc:not(.tpc2)::before{left:0;top:0;bottom:0;width:12px;border-radius:12px 0 0 12px;background:linear-gradient(90deg,#8aab68,#c9dc9f 50%,#789a58);box-shadow:none}
+#vocab .lvc:not(.tpc2)::after{content:"";position:absolute;left:0;top:0;bottom:0;right:auto;width:12px;height:auto;clip-path:none;background:repeating-linear-gradient(180deg,transparent 0 38px,rgba(60,90,40,.55) 38px 41px)}
+#vocab .lvc.tpc2::before{border-color:color-mix(in srgb,var(--b-green) 55%,transparent)}
+#vocab .lvn{color:var(--b-ink)}#vocab .lvt{color:var(--b-pur)}#vocab .lvp{color:var(--b-sub);opacity:1}
+#vocab .pbar{height:10px;border-radius:6px;background:repeating-linear-gradient(90deg,color-mix(in srgb,var(--b-green) 22%,var(--b-paper)) 0 26px,transparent 26px 29px)}
+#vocab .pbar i{border-radius:6px;background:repeating-linear-gradient(90deg,var(--b-green) 0 26px,transparent 26px 29px)}
+
+/* Học từ hôm nay và Sổ từ */
+#vocab #g2Card .g2chips button,#vocab .gsflt button{border:1.5px solid var(--b-green);background:var(--b-paper);color:var(--b-ink);border-radius:999px}
+#vocab #g2Card .g2chips button[aria-selected=true],#vocab .gsflt button[aria-pressed=true]{background:var(--b-pur);border-color:var(--b-pur);color:#fff}
+#vocab #g2Card select,#vocab #gsCard select,#vocab #gsCard input,#vocab #gsCard textarea{border:1.5px solid var(--b-line);border-radius:12px;background:var(--b-paper);color:var(--b-ink)}
+#vocab .g2mode{border:1.5px solid var(--b-line);border-radius:14px;background:var(--b-paper);box-shadow:none;color:var(--b-ink)}
+#vocab .g2mode[aria-pressed=true]{border-color:var(--b-pur);background:var(--b-lav)}
+#vocab .g2prev{border:1.5px dashed var(--b-line);border-radius:14px;background:var(--b-paper);color:var(--b-sub)}
+
+@media(max-width:760px){
+ :root:root:root #vocab #vsearch{padding:14px 14px 14px!important}
+ :root:root:root #vocab #vsearch .nbh{flex-direction:column;align-items:flex-start;gap:8px}
+ :root:root:root #vocab #vsearch .mgt{width:100%;padding-right:110px}
+ :root:root:root #vocab #vsearch .mgt h2{font-size:2.3rem}
+ :root:root:root #vocab #vsearch .vpd{top:4px!important;right:4px!important;width:104px!important}
+ :root:root:root #vocab #vsearch .vcnt{margin-right:0}
+}
+
+
+/* ===== Banner Từ vựng kiểu "Vòm tre" + ống tre đựng bút (desktop) ===== */
+@media(min-width:761px){
+:root:root:root #vocab #vsearch{padding:0 84px 18px!important}
+:root:root:root #vocab #vsearch .nbh{min-height:250px;align-items:center;position:relative;z-index:2}
+:root:root:root #vocab #vsearch .mgt{display:block}
+:root:root:root #vocab #vsearch .mgt::before{content:"TỪ VỰNG TIẾNG TRUNG";display:block;font:700 11px system-ui;letter-spacing:.34em;color:var(--b-pur);margin-bottom:4px}
+:root:root:root #vocab #vsearch .vpd{top:44px!important;right:14px!important;width:210px!important;z-index:3}
+:root:root:root #vocab #vsearch .vcnt{margin:0;position:relative;z-index:3}
+:root:root:root #vocab #vsearch::before{display:block!important;content:"";position:absolute;left:0!important;right:0;top:0!important;bottom:0!important;width:auto;height:auto;pointer-events:none;z-index:1;border:0!important;box-shadow:none!important;border-radius:0!important;transform:none!important;opacity:1!important;
+ background:
+ url(assets-course/mascot/vb-arch.svg) 0 0/100% 250px no-repeat,
+ radial-gradient(circle at 56% 120px,rgba(255,255,255,.55) 0 105px,transparent 106px) 0 0/100% 250px no-repeat,
+ linear-gradient(90deg,#8aab68,#c9dc9f 40%,#789a58) 10px 0/22px 100% repeat-y,
+ repeating-linear-gradient(180deg,transparent 0 30px,#6c8a4e 30px 35px,transparent 35px 56px) 8px 0/26px 100% repeat-y,
+ linear-gradient(90deg,#8aab68,#c9dc9f 40%,#789a58) 52px 0/14px 100% repeat-y,
+ repeating-linear-gradient(180deg,transparent 0 30px,#6c8a4e 30px 35px,transparent 35px 56px) 50px 0/18px 100% repeat-y,
+ linear-gradient(90deg,#8aab68,#c9dc9f 40%,#789a58) right 10px top 0/22px 100% repeat-y,
+ repeating-linear-gradient(180deg,transparent 0 30px,#6c8a4e 30px 35px,transparent 35px 56px) right 8px top 0/26px 100% repeat-y,
+ linear-gradient(90deg,#8aab68,#c9dc9f 40%,#789a58) right 52px top 0/14px 100% repeat-y,
+ repeating-linear-gradient(180deg,transparent 0 30px,#6c8a4e 30px 35px,transparent 35px 56px) right 50px top 0/18px 100% repeat-y}
+:root:root:root #vocab #vsearch::after{display:block!important;content:"";position:absolute;left:auto!important;right:236px;top:0!important;bottom:auto!important;width:240px;height:250px;pointer-events:none;z-index:2;border:0!important;box-shadow:none!important;border-radius:0!important;transform:none!important;opacity:1!important;background:
+ url(assets-course/mascot/vb-plant.webp) left 150px bottom 37px/70px auto no-repeat,
+ url(assets-course/mascot/vb-holder2.webp) left 90px bottom 37px/52px auto no-repeat,
+ url(assets-course/mascot/vb-holder1.webp) left 0px bottom 37px/88px auto no-repeat}
+}
+@media(min-width:761px) and (max-width:900px){:root:root:root #vocab #vsearch .mgt{max-width:220px}:root:root:root #vocab #vsearch .mgt::before{letter-spacing:.16em;font-size:10px}:root:root:root #vocab #vsearch .mgt p.slg{font-size:.84rem}}
