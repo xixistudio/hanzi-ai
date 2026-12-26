@@ -1,0 +1,4308 @@
+{
+ "applied": {
+  "没关系@ced:méi guān xi:1:#1|vi": {
+   "id": "p2v-0001",
+   "type": "vi-loai-tru",
+   "headword": "没关系",
+   "sense": "没关系@ced:méi guān xi:1:#1",
+   "reading": "méi guān xi",
+   "en": "it doesn't matter",
+   "gv_before": {
+    "v": "không sao",
+    "ck": 0
+   },
+   "after": [
+    "không sao đâu"
+   ],
+   "cids": [
+    "cvdict:L62183:0"
+   ]
+  },
+  "诚实@ced:chéng shí:1:#1|vi": {
+   "id": "p2v-0002",
+   "type": "vi-loai-tru",
+   "headword": "诚实",
+   "sense": "诚实@ced:chéng shí:1:#1",
+   "reading": "chéng shí",
+   "en": "honest",
+   "gv_before": {
+    "v": "trung thực",
+    "ck": 0
+   },
+   "after": [
+    "thành thật"
+   ],
+   "cids": [
+    "cvdict:L99262:0"
+   ]
+  },
+  "豪华@ced:háo huá:1:#1|vi": {
+   "id": "p2v-0003",
+   "type": "vi-loai-tru",
+   "headword": "豪华",
+   "sense": "豪华@ced:háo huá:1:#1",
+   "reading": "háo huá",
+   "en": "luxurious",
+   "gv_before": {
+    "v": "xa hoa",
+    "ck": 0
+   },
+   "after": [
+    "sang trọng"
+   ],
+   "cids": [
+    "cvdict:L100739:0"
+   ]
+  },
+  "跟随@ced:gēn suí:1:#1|vi": {
+   "id": "p2v-0004",
+   "type": "vi-loai-tru",
+   "headword": "跟随",
+   "sense": "跟随@ced:gēn suí:1:#1",
+   "reading": "gēn suí",
+   "en": "to follow",
+   "gv_before": {
+    "v": "theo",
+    "ck": 0
+   },
+   "after": [
+    "đi theo"
+   ],
+   "cids": [
+    "cvdict:L102911:0"
+   ]
+  },
+  "擅自@ced:shàn zì:1:#1|vi": {
+   "id": "p2v-0005",
+   "type": "vi-loai-tru",
+   "headword": "擅自",
+   "sense": "擅自@ced:shàn zì:1:#1",
+   "reading": "shàn zì",
+   "en": "without permission",
+   "gv_before": {
+    "v": "tự ý",
+    "ck": 0
+   },
+   "after": [
+    "không được phép"
+   ],
+   "cids": [
+    "cvdict:L48591:0"
+   ]
+  },
+  "销量@ced:xiāo liàng:1:#1|vi": {
+   "id": "p2v-0006",
+   "type": "vi-loai-tru",
+   "headword": "销量",
+   "sense": "销量@ced:xiāo liàng:1:#1",
+   "reading": "xiāo liàng",
+   "en": "sales volume",
+   "gv_before": {
+    "v": "doanh số",
+    "ck": 0
+   },
+   "after": [
+    "khối lượng bán ra"
+   ],
+   "cids": [
+    "cvdict:L109628:0"
+   ]
+  },
+  "中药@ced:zhōng yào:1:#1|vi": {
+   "id": "p2v-0007",
+   "type": "vi-loai-tru",
+   "headword": "中药",
+   "sense": "中药@ced:zhōng yào:1:#1",
+   "reading": "zhōng yào",
+   "en": "traditional Chinese medicine",
+   "gv_before": {
+    "v": "Đông y",
+    "ck": 0
+   },
+   "after": [
+    "y học cổ truyền Trung Quốc"
+   ],
+   "cids": [
+    "cvdict:L3720:0"
+   ]
+  },
+  "总部@ced:zǒng bù:1:#1|vi": {
+   "id": "p2v-0008",
+   "type": "vi-loai-tru",
+   "headword": "总部",
+   "sense": "总部@ced:zǒng bù:1:#1",
+   "reading": "zǒng bù",
+   "en": "general headquarters",
+   "gv_before": {
+    "v": "tổng hành dinh; tổng bộ",
+    "ck": 0
+   },
+   "after": [
+    "trụ sở chính"
+   ],
+   "cids": [
+    "cvdict:L85369:0"
+   ]
+  },
+  "食欲@ced:shí yù:1:#1|vi": {
+   "id": "p2v-0009",
+   "type": "vi-loai-tru",
+   "headword": "食欲",
+   "sense": "食欲@ced:shí yù:1:#1",
+   "reading": "shí yù",
+   "en": "appetite",
+   "gv_before": {
+    "v": "khẩu vị",
+    "ck": 0
+   },
+   "after": [
+    "sự thèm ăn"
+   ],
+   "cids": [
+    "cvdict:L117325:0"
+   ]
+  },
+  "秉持@ced:bǐngchí:1:#1|vi": {
+   "id": "p2v-0010",
+   "type": "vi-loai-tru",
+   "headword": "秉持",
+   "sense": "秉持@ced:bǐngchí:1:#1",
+   "reading": "bǐngchí",
+   "en": "to uphold",
+   "gv_before": {
+    "v": "bảo vệ",
+    "ck": 0
+   },
+   "after": [
+    "giữ vững",
+    "kiên trì"
+   ],
+   "cids": [
+    "cvdict:L79664:0",
+    "cvdict:L79664:1"
+   ]
+  },
+  "衬托@ced:chèn tuō:1:#1|vi": {
+   "id": "p2v-0011",
+   "type": "vi-loai-tru",
+   "headword": "衬托",
+   "sense": "衬托@ced:chèn tuō:1:#1",
+   "reading": "chèn tuō",
+   "en": "to set off",
+   "gv_before": {
+    "v": "lên đường",
+    "ck": 0
+   },
+   "after": [
+    "làm nổi bật; làm nền hoặc yếu tố tương phản"
+   ],
+   "cids": [
+    "cvdict:L97278:0"
+   ]
+  },
+  "发愣@ced:fā lèng:1:#1|vi": {
+   "id": "p2v-0012",
+   "type": "vi-loai-tru",
+   "headword": "发愣",
+   "sense": "发愣@ced:fā lèng:1:#1",
+   "reading": "fā lèng",
+   "en": "to stare blankly; to be in a daze",
+   "gv_before": {
+    "v": "ngơ ngác; thẫn thờ",
+    "ck": 0
+   },
+   "after": [
+    "ngẩn người; đờ đẫn"
+   ],
+   "cids": [
+    "cvdict:L74877:0"
+   ]
+  },
+  "翻身@ced:fānshēn:1:#1|vi": {
+   "id": "p2v-0013",
+   "type": "vi-loai-tru",
+   "headword": "翻身",
+   "sense": "翻身@ced:fānshēn:1:#1",
+   "reading": "fānshēn",
+   "en": "to turn over",
+   "gv_before": {
+    "v": "nộp lại",
+    "ck": 0
+   },
+   "after": [
+    "xoay người (khi nằm)",
+    "(nghĩa bóng) tự giải phóng",
+    "tự mình thoát khỏi",
+    "thay đổi vận mệnh của mình"
+   ],
+   "cids": [
+    "cvdict:L86789:0",
+    "cvdict:L86789:1",
+    "cvdict:L86789:2",
+    "cvdict:L86789:3"
+   ]
+  },
+  "烦闷@ced:fán mèn:1:#1|vi": {
+   "id": "p2v-0014",
+   "type": "vi-loai-tru",
+   "headword": "烦闷",
+   "sense": "烦闷@ced:fán mèn:1:#1",
+   "reading": "fán mèn",
+   "en": "moody; gloomy",
+   "gv_before": {
+    "v": "ủ rũ; u ám",
+    "ck": 0
+   },
+   "after": [
+    "buồn bực; u sầu"
+   ],
+   "cids": [
+    "cvdict:L69245:0"
+   ]
+  },
+  "功利@ced:gōnglì:1:#1|vi": {
+   "id": "p2v-0015",
+   "type": "vi-loai-tru",
+   "headword": "功利",
+   "sense": "功利@ced:gōnglì:1:#1",
+   "reading": "gōnglì",
+   "en": "utilitarian",
+   "gv_before": {
+    "v": "công lợi; vụ lợi",
+    "ck": 0
+   },
+   "after": [
+    "tính hữu dụng"
+   ],
+   "cids": [
+    "cvdict:L14916:0"
+   ]
+  },
+  "涉猎@ced:shèliè:1:#1|vi": {
+   "id": "p2v-0016",
+   "type": "vi-loai-tru",
+   "headword": "涉猎",
+   "sense": "涉猎@ced:shèliè:1:#1",
+   "reading": "shèliè",
+   "en": "to dabble in",
+   "gv_before": {
+    "v": "tìm hiểu rộng",
+    "ck": 0
+   },
+   "after": [
+    "đọc lướt (một cuốn sách)",
+    "đọc qua loa",
+    "đọc lướt qua"
+   ],
+   "cids": [
+    "cvdict:L64576:0",
+    "cvdict:L64576:1",
+    "cvdict:L64576:2"
+   ]
+  },
+  "世间@ced:shìjiān:1:#1|vi": {
+   "id": "p2v-0017",
+   "type": "vi-loai-tru",
+   "headword": "世间",
+   "sense": "世间@ced:shìjiān:1:#1",
+   "reading": "shìjiān",
+   "en": "world",
+   "gv_before": {
+    "v": "thế giới",
+    "ck": 0
+   },
+   "after": [
+    "thế gian",
+    "trái đất"
+   ],
+   "cids": [
+    "cvdict:L3091:0",
+    "cvdict:L3091:1"
+   ]
+  },
+  "数一数二@ced:shǔyī-shǔ’èr:1:#1|vi": {
+   "id": "p2v-0018",
+   "type": "vi-loai-tru",
+   "headword": "数一数二",
+   "sense": "数一数二@ced:shǔyī-shǔ’èr:1:#1",
+   "reading": "shǔyī-shǔ’èr",
+   "en": "among the very best",
+   "gv_before": {
+    "v": "hàng đầu",
+    "ck": 0
+   },
+   "after": [
+    "(thành ngữ) được xem là nhất hoặc nhì; một trong những người giỏi nhất",
+    "(thành ngữ) liệt kê từng cái một"
+   ],
+   "cids": [
+    "cvdict:L50262:0",
+    "cvdict:L50262:1"
+   ]
+  },
+  "搜查@ced:sōu chá:1:#1|vi": {
+   "id": "p2v-0019",
+   "type": "vi-loai-tru",
+   "headword": "搜查",
+   "sense": "搜查@ced:sōu chá:1:#1",
+   "reading": "sōu chá",
+   "en": "to search",
+   "gv_before": {
+    "v": "tìm kiếm",
+    "ck": 0
+   },
+   "after": [
+    "lục soát"
+   ],
+   "cids": [
+    "cvdict:L47832:0"
+   ]
+  },
+  "徒劳@ced:túláo:1:#1|vi": {
+   "id": "p2v-0020",
+   "type": "vi-loai-tru",
+   "headword": "徒劳",
+   "sense": "徒劳@ced:túláo:1:#1",
+   "reading": "túláo",
+   "en": "futile",
+   "gv_before": {
+    "v": "uổng công",
+    "ck": 0
+   },
+   "after": [
+    "vô ích"
+   ],
+   "cids": [
+    "cvdict:L39583:0"
+   ]
+  },
+  "唯有@ced:wéiyǒu:1:#1|vi": {
+   "id": "p2v-0021",
+   "type": "vi-loai-tru",
+   "headword": "唯有",
+   "sense": "唯有@ced:wéiyǒu:1:#1",
+   "reading": "wéiyǒu",
+   "en": "only",
+   "gv_before": {
+    "v": "chỉ",
+    "ck": 0
+   },
+   "after": [
+    "chỉ có"
+   ],
+   "cids": [
+    "cvdict:L21785:0"
+   ]
+  },
+  "我@ced:wǒ:1:#1|vi": {
+   "id": "p2v-0022",
+   "type": "vi-loai-tru",
+   "headword": "我",
+   "sense": "我@ced:wǒ:1:#1",
+   "reading": "wǒ",
+   "en": "I; me; my",
+   "gv_before": {
+    "v": "tôi; của tôi",
+    "ck": 0
+   },
+   "after": [
+    "tôi; mình; của tôi"
+   ],
+   "cids": [
+    "cvdict:L43183:0"
+   ]
+  },
+  "故事@ced:gù shì:1:#1|vi": {
+   "id": "p2v-0023",
+   "type": "vi-loai-tru",
+   "headword": "故事",
+   "sense": "故事@ced:gù shì:1:#1",
+   "reading": "gù shì",
+   "en": "old practice",
+   "gv_before": {
+    "v": "tập quán xưa",
+    "ck": 0
+   },
+   "after": [
+    "tục lệ cũ"
+   ],
+   "cids": [
+    "cvdict:L49675:0"
+   ]
+  },
+  "范畴@ced:fàn chóu:1:#1|vi": {
+   "id": "p2v-0024",
+   "type": "vi-loai-tru",
+   "headword": "范畴",
+   "sense": "范畴@ced:fàn chóu:1:#1",
+   "reading": "fàn chóu",
+   "en": "category",
+   "gv_before": {
+    "v": "loại",
+    "ck": 0
+   },
+   "after": [
+    "phạm trù"
+   ],
+   "cids": [
+    "cvdict:L81899:0"
+   ]
+  },
+  "华丽@ced:huá lì:1:#1|vi": {
+   "id": "p2v-0025",
+   "type": "vi-loai-tru",
+   "headword": "华丽",
+   "sense": "华丽@ced:huá lì:1:#1",
+   "reading": "huá lì",
+   "en": "gorgeous",
+   "gv_before": {
+    "v": "lộng lẫy",
+    "ck": 0
+   },
+   "after": [
+    "rực rỡ"
+   ],
+   "cids": [
+    "cvdict:L92748:0"
+   ]
+  },
+  "如此@ced:rú cǐ:1:#1|vi": {
+   "id": "p2v-0026",
+   "type": "vi-loai-tru",
+   "headword": "如此",
+   "sense": "如此@ced:rú cǐ:1:#1",
+   "reading": "rú cǐ",
+   "en": "like this; so; such",
+   "gv_before": {
+    "v": "như vậy; như thế",
+    "ck": 0
+   },
+   "after": [
+    "như thế; như vậy; như là"
+   ],
+   "cids": [
+    "cvdict:L29818:0"
+   ]
+  },
+  "就算@ced:jiù suàn:1:#1|vi": {
+   "id": "p2v-0027",
+   "type": "vi-loai-tru",
+   "headword": "就算",
+   "sense": "就算@ced:jiù suàn:1:#1",
+   "reading": "jiù suàn",
+   "en": "(coll.) even if",
+   "gv_before": {
+    "v": "(khẩu ngữ) cho dù",
+    "ck": 0
+   },
+   "after": [
+    "(thông tục) ngay cả khi"
+   ],
+   "cids": [
+    "cvdict:L34566:0"
+   ]
+  },
+  "便携式@ced:biànxiéshì:1:#1|vi": {
+   "id": "p2v-0028",
+   "type": "vi-loai-tru",
+   "headword": "便携式",
+   "sense": "便携式@ced:biànxiéshì:1:#1",
+   "reading": "biànxiéshì",
+   "en": "portable",
+   "gv_before": {
+    "v": "xách tay",
+    "ck": 0
+   },
+   "after": [
+    "có thể mang đi di động"
+   ],
+   "cids": [
+    "cvdict:L7944:0"
+   ]
+  },
+  "低落@ced:dīluò:1:#1|vi": {
+   "id": "p2v-0029",
+   "type": "vi-loai-tru",
+   "headword": "低落",
+   "sense": "低落@ced:dīluò:1:#1",
+   "reading": "dīluò",
+   "en": "low (of spirits)",
+   "gv_before": {
+    "v": "sa sút; xuống thấp",
+    "ck": 0
+   },
+   "after": [
+    "chán nản; u sầu",
+    "suy giảm; trở nên tồi tệ hơn"
+   ],
+   "cids": [
+    "cvdict:L7180:0",
+    "cvdict:L7180:1"
+   ]
+  },
+  "非但@ced:fēidàn:1:#1|vi": {
+   "id": "p2v-0030",
+   "type": "vi-loai-tru",
+   "headword": "非但",
+   "sense": "非但@ced:fēidàn:1:#1",
+   "reading": "fēidàn",
+   "en": "not only",
+   "gv_before": {
+    "v": "không chỉ",
+    "ck": 0
+   },
+   "after": [
+    "không những"
+   ],
+   "cids": [
+    "cvdict:L115444:0"
+   ]
+  },
+  "投身@ced:tóu shēn:1:#1|vi": {
+   "id": "p2v-0031",
+   "type": "vi-loai-tru",
+   "headword": "投身",
+   "sense": "投身@ced:tóu shēn:1:#1",
+   "reading": "tóu shēn",
+   "en": "to throw oneself into sth",
+   "gv_before": {
+    "v": "lao mình vào điều gì",
+    "ck": 0
+   },
+   "after": [
+    "dấn thân vào việc gì đó"
+   ],
+   "cids": [
+    "cvdict:L44808:0"
+   ]
+  },
+  "揠苗助长@ced:yàmiáo-zhùzhǎng:1:#1|vi": {
+   "id": "p2v-0032",
+   "type": "vi-loai-tru",
+   "headword": "揠苗助长",
+   "sense": "揠苗助长@ced:yàmiáo-zhùzhǎng:1:#1",
+   "reading": "yàmiáo-zhùzhǎng",
+   "en": "to spoil things by being too eager",
+   "gv_before": {
+    "v": "nhổ mạ cho mau lớn",
+    "ck": 0
+   },
+   "after": [
+    "xem 拔苗助長|拔苗助长[ba2 miao2 zhu4 zhang3]"
+   ],
+   "cids": [
+    "cvdict:L47602:0"
+   ]
+  },
+  "因地制宜@ced:yīndì-zhìyí:1:#1|vi": {
+   "id": "p2v-0033",
+   "type": "vi-loai-tru",
+   "headword": "因地制宜",
+   "sense": "因地制宜@ced:yīndì-zhìyí:1:#1",
+   "reading": "yīndì-zhìyí",
+   "en": "to suit measures to local conditions",
+   "gv_before": {
+    "v": "tùy nơi mà làm",
+    "ck": 0
+   },
+   "after": [
+    "(thành ngữ) áp dụng phương pháp phù hợp với hoàn cảnh địa phương"
+   ],
+   "cids": [
+    "cvdict:L23752:0"
+   ]
+  },
+  "栽赃@ced:zāizāng:1:#1|vi": {
+   "id": "p2v-0034",
+   "type": "vi-loai-tru",
+   "headword": "栽赃",
+   "sense": "栽赃@ced:zāizāng:1:#1",
+   "reading": "zāizāng",
+   "en": "to frame",
+   "gv_before": {
+    "v": "vu oan",
+    "ck": 0
+   },
+   "after": [
+    "gài bẫy ai đó (bằng cách gài đồ)"
+   ],
+   "cids": [
+    "cvdict:L56640:0"
+   ]
+  },
+  "教材@ced:jiào cái:1:#1|vi": {
+   "id": "p2v-0035",
+   "type": "vi-loai-tru",
+   "headword": "教材",
+   "sense": "教材@ced:jiào cái:1:#1",
+   "reading": "jiào cái",
+   "en": "teaching material",
+   "gv_before": {
+    "v": "giáo trình",
+    "ck": 0
+   },
+   "after": [
+    "tài liệu giảng dạy"
+   ],
+   "cids": [
+    "cvdict:L49918:0"
+   ]
+  },
+  "幢@ced:chuáng:1:#1|vi": {
+   "id": "p2v-0036",
+   "type": "vi-loai-tru",
+   "headword": "幢",
+   "sense": "幢@ced:chuáng:1:#1",
+   "reading": "chuáng",
+   "en": "banner",
+   "gv_before": {
+    "v": "biểu ngữ",
+    "ck": 0
+   },
+   "after": [
+    "lá cờ"
+   ],
+   "cids": [
+    "cvdict:L37044:0"
+   ]
+  },
+  "哪个@ced:nǎge:1:#1|vi": {
+   "id": "p2v-0037",
+   "type": "vi-loai-tru",
+   "headword": "哪个",
+   "sense": "哪个@ced:nǎge:1:#1",
+   "reading": "nǎge",
+   "en": "which one",
+   "gv_before": {
+    "v": "cái nào; người nào",
+    "ck": 0
+   },
+   "after": [
+    "nào",
+    "ai"
+   ],
+   "cids": [
+    "cvdict:L21541:0",
+    "cvdict:L21541:1"
+   ]
+  },
+  "折扣@ced:zhé kòu:1:#1|vi": {
+   "id": "p2v-0038",
+   "type": "vi-loai-tru",
+   "headword": "折扣",
+   "sense": "折扣@ced:zhé kòu:1:#1",
+   "reading": "zhé kòu",
+   "en": "discount",
+   "gv_before": {
+    "v": "giảm giá",
+    "ck": 0
+   },
+   "after": [
+    "chiết khấu"
+   ],
+   "cids": [
+    "cvdict:L44912:0"
+   ]
+  },
+  "看好@ced:kān hǎo:1:#1|vi": {
+   "id": "p2v-0039",
+   "type": "vi-loai-tru",
+   "headword": "看好",
+   "sense": "看好@ced:kān hǎo:1:#1",
+   "reading": "kān hǎo",
+   "en": "to keep an eye on",
+   "gv_before": {
+    "v": "để mắt đến",
+    "ck": 0
+   },
+   "after": [
+    "trông chừng"
+   ],
+   "cids": [
+    "cvdict:L76766:0"
+   ]
+  },
+  "逗留@ced:dòuliú:1:#1|vi": {
+   "id": "p2v-0040",
+   "type": "vi-loai-tru",
+   "headword": "逗留",
+   "sense": "逗留@ced:dòuliú:1:#1",
+   "reading": "dòuliú",
+   "en": "to stay for a while",
+   "gv_before": {
+    "v": "lưu lại",
+    "ck": 0
+   },
+   "after": [
+    "ở lại",
+    "dừng chân"
+   ],
+   "cids": [
+    "cvdict:L105433:0",
+    "cvdict:L105433:1"
+   ]
+  },
+  "挂念@ced:guà niàn:1:#1|vi": {
+   "id": "p2v-0041",
+   "type": "vi-loai-tru",
+   "headword": "挂念",
+   "sense": "挂念@ced:guà niàn:1:#1",
+   "reading": "guà niàn",
+   "en": "concerned",
+   "gv_before": {
+    "v": "quan tâm",
+    "ck": 0
+   },
+   "after": [
+    "cảm thấy lo lắng về; có điều gì đó nặng trĩu trong lòng"
+   ],
+   "cids": [
+    "cvdict:L46879:0"
+   ]
+  },
+  "何等@ced:héděng:1:#1|vi": {
+   "id": "p2v-0042",
+   "type": "vi-loai-tru",
+   "headword": "何等",
+   "sense": "何等@ced:héděng:1:#1",
+   "reading": "héděng",
+   "en": "how (exclamation)",
+   "gv_before": {
+    "v": "biết bao",
+    "ck": 0
+   },
+   "after": [
+    "loại gì?",
+    "như thế nào, gì đó",
+    "phần nào"
+   ],
+   "cids": [
+    "cvdict:L7314:0",
+    "cvdict:L7314:1",
+    "cvdict:L7314:2"
+   ]
+  },
+  "基金会@ced:jījīnhuì:1:#1|vi": {
+   "id": "p2v-0043",
+   "type": "vi-loai-tru",
+   "headword": "基金会",
+   "sense": "基金会@ced:jījīnhuì:1:#1",
+   "reading": "jījīnhuì",
+   "en": "foundation",
+   "gv_before": {
+    "v": "nền tảng",
+    "ck": 0
+   },
+   "after": [
+    "quỹ (tổ chức được hỗ trợ bởi một khoản tài trợ)"
+   ],
+   "cids": [
+    "cvdict:L25582:0"
+   ]
+  },
+  "凯旋@ced:kǎixuán:1:#1|vi": {
+   "id": "p2v-0044",
+   "type": "vi-loai-tru",
+   "headword": "凯旋",
+   "sense": "凯旋@ced:kǎixuán:1:#1",
+   "reading": "kǎixuán",
+   "en": "to return in triumph",
+   "gv_before": {
+    "v": "khải hoàn",
+    "ck": 0
+   },
+   "after": [
+    "quay về trong thắng lợi; trở về chiến thắng"
+   ],
+   "cids": [
+    "cvdict:L12848:0"
+   ]
+  },
+  "排查@ced:páichá:1:#1|vi": {
+   "id": "p2v-0045",
+   "type": "vi-loai-tru",
+   "headword": "排查",
+   "sense": "排查@ced:páichá:1:#1",
+   "reading": "páichá",
+   "en": "to screen",
+   "gv_before": {
+    "v": "che chắn",
+    "ck": 0
+   },
+   "after": [
+    "kiểm tra",
+    "kiểm duyệt theo danh sách",
+    "kiểm kê",
+    "kiểm toán"
+   ],
+   "cids": [
+    "cvdict:L46775:0",
+    "cvdict:L46775:1",
+    "cvdict:L46775:2",
+    "cvdict:L46775:3"
+   ]
+  },
+  "水土@ced:shuǐtǔ:1:#1|vi": {
+   "id": "p2v-0046",
+   "type": "vi-loai-tru",
+   "headword": "水土",
+   "sense": "水土@ced:shuǐtǔ:1:#1",
+   "reading": "shuǐtǔ",
+   "en": "climate and soil",
+   "gv_before": {
+    "v": "thủy thổ",
+    "ck": 0
+   },
+   "after": [
+    "nước và đất",
+    "nước bề mặt",
+    "môi trường tự nhiên (nghĩa mở rộng)",
+    "khí hậu"
+   ],
+   "cids": [
+    "cvdict:L61202:0",
+    "cvdict:L61202:1",
+    "cvdict:L61202:2",
+    "cvdict:L61202:3"
+   ]
+  },
+  "丸子@ced:wánzi:1:#1|vi": {
+   "id": "p2v-0047",
+   "type": "vi-loai-tru",
+   "headword": "丸子",
+   "sense": "丸子@ced:wánzi:1:#1",
+   "reading": "wánzi",
+   "en": "ball",
+   "gv_before": {
+    "v": "quả bóng",
+    "ck": 0
+   },
+   "after": [
+    "viên thuốc",
+    "viên",
+    "viên thịt"
+   ],
+   "cids": [
+    "cvdict:L3845:0",
+    "cvdict:L3845:1",
+    "cvdict:L3845:2"
+   ]
+  },
+  "务工@ced:wùgōng:1:#1|vi": {
+   "id": "p2v-0048",
+   "type": "vi-loai-tru",
+   "headword": "务工",
+   "sense": "务工@ced:wùgōng:1:#1",
+   "reading": "wùgōng",
+   "en": "to work away from home",
+   "gv_before": {
+    "v": "đi làm thuê",
+    "ck": 0
+   },
+   "after": [
+    "lao động"
+   ],
+   "cids": [
+    "cvdict:L15485:0"
+   ]
+  },
+  "遗物@ced:yí wù:1:#1|vi": {
+   "id": "p2v-0049",
+   "type": "vi-loai-tru",
+   "headword": "遗物",
+   "sense": "遗物@ced:yí wù:1:#1",
+   "reading": "yí wù",
+   "en": "remnant",
+   "gv_before": {
+    "v": "tàn tích",
+    "ck": 0
+   },
+   "after": [
+    "di vật"
+   ],
+   "cids": [
+    "cvdict:L107025:0"
+   ]
+  },
+  "追捧@ced:zhuīpěng:1:#1|vi": {
+   "id": "p2v-0050",
+   "type": "vi-loai-tru",
+   "headword": "追捧",
+   "sense": "追捧@ced:zhuīpěng:1:#1",
+   "reading": "zhuīpěng",
+   "en": "to chase after",
+   "gv_before": {
+    "v": "theo đuổi",
+    "ck": 0
+   },
+   "after": [
+    "thể hiện sự nhiệt tình lớn với ai đó hoặc điều gì đó; đón nhận",
+    "ưu ái; ca ngợi; tán dương; nhu cầu cao"
+   ],
+   "cids": [
+    "cvdict:L105074:0",
+    "cvdict:L105074:1"
+   ]
+  },
+  "综艺@ced:zōngyì:1:#1|vi": {
+   "id": "p2v-0051",
+   "type": "vi-loai-tru",
+   "headword": "综艺",
+   "sense": "综艺@ced:zōngyì:1:#1",
+   "reading": "zōngyì",
+   "en": "variety show",
+   "gv_before": {
+    "v": "chương trình tạp kỹ",
+    "ck": 0
+   },
+   "after": [
+    "hình thức giải trí tổng hợp"
+   ],
+   "cids": [
+    "cvdict:L84434:0"
+   ]
+  },
+  "它@ced:tā:1:#1|vi": {
+   "id": "p2v-0052",
+   "type": "vi-loai-tru",
+   "headword": "它",
+   "sense": "它@ced:tā:1:#1",
+   "reading": "tā",
+   "en": "it",
+   "gv_before": {
+    "v": "nó",
+    "ck": 0
+   },
+   "after": [
+    "nó"
+   ],
+   "cids": [
+    "cvdict:L31343:0"
+   ]
+  },
+  "流利@ced:liú lì:1:#1|vi": {
+   "id": "p2v-0053",
+   "type": "vi-loai-tru",
+   "headword": "流利",
+   "sense": "流利@ced:liú lì:1:#1",
+   "reading": "liú lì",
+   "en": "fluent",
+   "gv_before": {
+    "v": "trôi chảy",
+    "ck": 0
+   },
+   "after": [
+    "lưu loát"
+   ],
+   "cids": [
+    "cvdict:L63779:0"
+   ]
+  },
+  "散布@ced:sàn bù:1:#1|vi": {
+   "id": "p2v-0054",
+   "type": "vi-loai-tru",
+   "headword": "散布",
+   "sense": "散布@ced:sàn bù:1:#1",
+   "reading": "sàn bù",
+   "en": "to disseminate",
+   "gv_before": {
+    "v": "phổ biến",
+    "ck": 0
+   },
+   "after": [
+    "phát tán"
+   ],
+   "cids": [
+    "cvdict:L49999:0"
+   ]
+  },
+  "陪伴@ced:péi bàn:1:#1|vi": {
+   "id": "p2v-0055",
+   "type": "vi-loai-tru",
+   "headword": "陪伴",
+   "sense": "陪伴@ced:péi bàn:1:#1",
+   "reading": "péi bàn",
+   "en": "to accompany",
+   "gv_before": {
+    "v": "đi cùng",
+    "ck": 0
+   },
+   "after": [
+    "đồng hành"
+   ],
+   "cids": [
+    "cvdict:L112663:0"
+   ]
+  },
+  "寒带@ced:hándài:1:#1|vi": {
+   "id": "p2v-0056",
+   "type": "vi-loai-tru",
+   "headword": "寒带",
+   "sense": "寒带@ced:hándài:1:#1",
+   "reading": "hándài",
+   "en": "frigid zone",
+   "gv_before": {
+    "v": "hàn đới",
+    "ck": 0
+   },
+   "after": [
+    "khí hậu vùng cực"
+   ],
+   "cids": [
+    "cvdict:L32793:0"
+   ]
+  },
+  "晃@ced:huàng:3:#1|vi": {
+   "id": "p2v-0057",
+   "type": "vi-loai-tru",
+   "headword": "晃",
+   "sense": "晃@ced:huàng:3:#1",
+   "reading": "huàng",
+   "en": "to sway",
+   "gv_before": {
+    "v": "đung đưa",
+    "ck": 0
+   },
+   "after": [
+    "lung lay",
+    "rung lắc",
+    "đi lang thang"
+   ],
+   "cids": [
+    "cvdict:L52611:0",
+    "cvdict:L52611:1",
+    "cvdict:L52611:2"
+   ]
+  },
+  "汲取@ced:jíqǔ:1:#1|vi": {
+   "id": "p2v-0058",
+   "type": "vi-loai-tru",
+   "headword": "汲取",
+   "sense": "汲取@ced:jíqǔ:1:#1",
+   "reading": "jíqǔ",
+   "en": "to draw",
+   "gv_before": {
+    "v": "vẽ; kéo",
+    "ck": 0
+   },
+   "after": [
+    "rút ra; lấy được; hấp thụ"
+   ],
+   "cids": [
+    "cvdict:L61861:0"
+   ]
+  },
+  "受宠若惊@ced:shòuchǒng-ruòjīng:1:#1|vi": {
+   "id": "p2v-0059",
+   "type": "vi-loai-tru",
+   "headword": "受宠若惊",
+   "sense": "受宠若惊@ced:shòuchǒng-ruòjīng:1:#1",
+   "reading": "shòuchǒng-ruòjīng",
+   "en": "to be flattered",
+   "gv_before": {
+    "v": "được yêu chiều mà lo sợ",
+    "ck": 0
+   },
+   "after": [
+    "quá bất ngờ vì được cấp trên ưu ái (cách nói khiêm tốn)"
+   ],
+   "cids": [
+    "cvdict:L18375:0"
+   ]
+  },
+  "晚霞@ced:wǎnxiá:1:#1|vi": {
+   "id": "p2v-0060",
+   "type": "vi-loai-tru",
+   "headword": "晚霞",
+   "sense": "晚霞@ced:wǎnxiá:1:#1",
+   "reading": "wǎnxiá",
+   "en": "sunset glow",
+   "gv_before": {
+    "v": "ráng chiều",
+    "ck": 0
+   },
+   "after": [
+    "ánh hoàng hôn",
+    "mây hoàng hôn",
+    "dư âm"
+   ],
+   "cids": [
+    "cvdict:L52685:0",
+    "cvdict:L52685:1",
+    "cvdict:L52685:2"
+   ]
+  },
+  "源远流长@ced:yuányuǎn-liúcháng:1:#1|vi": {
+   "id": "p2v-0061",
+   "type": "vi-loai-tru",
+   "headword": "源远流长",
+   "sense": "源远流长@ced:yuányuǎn-liúcháng:1:#1",
+   "reading": "yuányuǎn-liúcháng",
+   "en": "of long standing",
+   "gv_before": {
+    "v": "lâu năm",
+    "ck": 0
+   },
+   "after": [
+    "nghĩa đen: nguồn thì xa và dòng chảy thì dài (thành ngữ); nghĩa bóng: điều gì đó bắt nguồn từ quá khứ xa xưa",
+    "rất nhiều nước đã chảy qua cầu từ đó đến nay"
+   ],
+   "cids": [
+    "cvdict:L65922:0",
+    "cvdict:L65922:1"
+   ]
+  },
+  "讥笑@ced:jī xiào:1:#1|vi": {
+   "id": "p2v-0062",
+   "type": "vi-loai-tru",
+   "headword": "讥笑",
+   "sense": "讥笑@ced:jī xiào:1:#1",
+   "reading": "jī xiào",
+   "en": "to sneer",
+   "gv_before": {
+    "v": "cười khẩy",
+    "ck": 0
+   },
+   "after": [
+    "chế giễu"
+   ],
+   "cids": [
+    "cvdict:L100075:0"
+   ]
+  },
+  "纤维@ced:xiān wéi:1:#1|vi": {
+   "id": "p2v-0063",
+   "type": "vi-loai-tru",
+   "headword": "纤维",
+   "sense": "纤维@ced:xiān wéi:1:#1",
+   "reading": "xiān wéi",
+   "en": "fiber",
+   "gv_before": {
+    "v": "sợi",
+    "ck": 0
+   },
+   "after": [
+    "chất xơ"
+   ],
+   "cids": [
+    "cvdict:L85685:0"
+   ]
+  },
+  "此@ced:cǐ:1:#1|vi": {
+   "id": "p2v-0064",
+   "type": "vi-loai-tru",
+   "headword": "此",
+   "sense": "此@ced:cǐ:1:#1",
+   "reading": "cǐ",
+   "en": "this; these",
+   "gv_before": {
+    "v": "này; những cái này",
+    "ck": 0
+   },
+   "after": [
+    "này; những...này"
+   ],
+   "cids": [
+    "cvdict:L59544:0"
+   ]
+  },
+  "矗立@ced:chùlì:1:#1|vi": {
+   "id": "p2v-0065",
+   "type": "vi-loai-tru",
+   "headword": "矗立",
+   "sense": "矗立@ced:chùlì:1:#1",
+   "reading": "chùlì",
+   "en": "to stand tall",
+   "gv_before": {
+    "v": "sừng sững",
+    "ck": 0
+   },
+   "after": [
+    "vươn cao",
+    "đứng cao và thẳng (về tòa nhà lớn)"
+   ],
+   "cids": [
+    "cvdict:L77432:0",
+    "cvdict:L77432:1"
+   ]
+  },
+  "画册@ced:huà cè:1:#1|vi": {
+   "id": "p2v-0066",
+   "type": "vi-loai-tru",
+   "headword": "画册",
+   "sense": "画册@ced:huà cè:1:#1",
+   "reading": "huà cè",
+   "en": "picture album",
+   "gv_before": {
+    "v": "album ảnh",
+    "ck": 0
+   },
+   "after": [
+    "tập tranh"
+   ],
+   "cids": [
+    "cvdict:L73879:0"
+   ]
+  },
+  "烈日@ced:lièrì:1:#1|vi": {
+   "id": "p2v-0067",
+   "type": "vi-loai-tru",
+   "headword": "烈日",
+   "sense": "烈日@ced:lièrì:1:#1",
+   "reading": "lièrì",
+   "en": "scorching sun",
+   "gv_before": {
+    "v": "nắng gắt",
+    "ck": 0
+   },
+   "after": [
+    "Liège, thị trấn ở Bỉ",
+    "mặt trời chói chang"
+   ],
+   "cids": [
+    "cvdict:L68225:0",
+    "cvdict:L68226:0"
+   ]
+  },
+  "气馁@ced:qì něi:1:#1|vi": {
+   "id": "p2v-0068",
+   "type": "vi-loai-tru",
+   "headword": "气馁",
+   "sense": "气馁@ced:qì něi:1:#1",
+   "reading": "qì něi",
+   "en": "to be discouraged",
+   "gv_before": {
+    "v": "bị nản lòng",
+    "ck": 0
+   },
+   "after": [
+    "mất tinh thần"
+   ],
+   "cids": [
+    "cvdict:L61025:0"
+   ]
+  },
+  "浅显@ced:qiǎnxiǎn:1:#1|vi": {
+   "id": "p2v-0069",
+   "type": "vi-loai-tru",
+   "headword": "浅显",
+   "sense": "浅显@ced:qiǎnxiǎn:1:#1",
+   "reading": "qiǎnxiǎn",
+   "en": "plain",
+   "gv_before": {
+    "v": "giản dị",
+    "ck": 0
+   },
+   "after": [
+    "(về tài liệu viết hoặc nói) dễ hiểu; dễ tiếp cận"
+   ],
+   "cids": [
+    "cvdict:L65208:0"
+   ]
+  },
+  "毯子@ced:tǎn zi:1:#1|vi": {
+   "id": "p2v-0070",
+   "type": "vi-loai-tru",
+   "headword": "毯子",
+   "sense": "毯子@ced:tǎn zi:1:#1",
+   "reading": "tǎn zi",
+   "en": "blanket",
+   "gv_before": {
+    "v": "chăn",
+    "ck": 0
+   },
+   "after": [
+    "mền"
+   ],
+   "cids": [
+    "cvdict:L60704:0"
+   ]
+  },
+  "投放@ced:tóufàng:1:#1|vi": {
+   "id": "p2v-0071",
+   "type": "vi-loai-tru",
+   "headword": "投放",
+   "sense": "投放@ced:tóufàng:1:#1",
+   "reading": "tóufàng",
+   "en": "to put in",
+   "gv_before": {
+    "v": "cho vào",
+    "ck": 0
+   },
+   "after": [
+    "đưa vào",
+    "ném vào",
+    "dỡ xuống",
+    "đưa vào lưu thông"
+   ],
+   "cids": [
+    "cvdict:L44757:0",
+    "cvdict:L44757:1",
+    "cvdict:L44757:2",
+    "cvdict:L44757:3"
+   ]
+  },
+  "雄性@ced:xióngxìng:1:#1|vi": {
+   "id": "p2v-0072",
+   "type": "vi-loai-tru",
+   "headword": "雄性",
+   "sense": "雄性@ced:xióngxìng:1:#1",
+   "reading": "xióngxìng",
+   "en": "male",
+   "gv_before": {
+    "v": "nam",
+    "ck": 0
+   },
+   "after": [
+    "giống đực"
+   ],
+   "cids": [
+    "cvdict:L113432:0"
+   ]
+  },
+  "否则@ced:fǒu zé:1:#1|vi": {
+   "id": "p2v-0073",
+   "type": "vi-loai-tru",
+   "headword": "否则",
+   "sense": "否则@ced:fǒu zé:1:#1",
+   "reading": "fǒu zé",
+   "en": "otherwise; if not; or (else)",
+   "gv_before": {
+    "v": "nếu không thì",
+    "ck": 0
+   },
+   "after": [
+    "nếu không thì; nếu không; hoặc (là)"
+   ],
+   "cids": [
+    "cvdict:L20262:0"
+   ]
+  },
+  "冠军@ced:guàn jūn:1:#1|vi": {
+   "id": "p2v-0074",
+   "type": "vi-loai-tru",
+   "headword": "冠军",
+   "sense": "冠军@ced:guàn jūn:1:#1",
+   "reading": "guàn jūn",
+   "en": "champion",
+   "gv_before": {
+    "v": "quán quân",
+    "ck": 0
+   },
+   "after": [
+    "nhà vô địch"
+   ],
+   "cids": [
+    "cvdict:L12379:0"
+   ]
+  },
+  "日期@ced:rì qī:1:#1|vi": {
+   "id": "p2v-0075",
+   "type": "vi-loai-tru",
+   "headword": "日期",
+   "sense": "日期@ced:rì qī:1:#1",
+   "reading": "rì qī",
+   "en": "date",
+   "gv_before": {
+    "v": "buổi hẹn",
+    "ck": 0
+   },
+   "after": [
+    "ngày tháng"
+   ],
+   "cids": [
+    "cvdict:L51733:0"
+   ]
+  },
+  "导航@ced:dǎo háng:1:#1|vi": {
+   "id": "p2v-0076",
+   "type": "vi-loai-tru",
+   "headword": "导航",
+   "sense": "导航@ced:dǎo háng:1:#1",
+   "reading": "dǎo háng",
+   "en": "navigation",
+   "gv_before": {
+    "v": "dẫn đường; hàng hải",
+    "ck": 0
+   },
+   "after": [
+    "(nghĩa đen và bóng) điều hướng"
+   ],
+   "cids": [
+    "cvdict:L33870:0"
+   ]
+  },
+  "气色@ced:qì sè:1:#1|vi": {
+   "id": "p2v-0077",
+   "type": "vi-loai-tru",
+   "headword": "气色",
+   "sense": "气色@ced:qì sè:1:#1",
+   "reading": "qì sè",
+   "en": "complexion",
+   "gv_before": {
+    "v": "sắc mặt",
+    "ck": 0
+   },
+   "after": [
+    "nước da"
+   ],
+   "cids": [
+    "cvdict:L60995:0"
+   ]
+  },
+  "视线@ced:shì xiàn:1:#1|vi": {
+   "id": "p2v-0078",
+   "type": "vi-loai-tru",
+   "headword": "视线",
+   "sense": "视线@ced:shì xiàn:1:#1",
+   "reading": "shì xiàn",
+   "en": "line of sight",
+   "gv_before": {
+    "v": "tầm nhìn",
+    "ck": 0
+   },
+   "after": [
+    "đường ngắm"
+   ],
+   "cids": [
+    "cvdict:L97832:0"
+   ]
+  },
+  "课文@ced:kè wén:1:#1|vi": {
+   "id": "p2v-0079",
+   "type": "vi-loai-tru",
+   "headword": "课文",
+   "sense": "课文@ced:kè wén:1:#1",
+   "reading": "kè wén",
+   "en": "text",
+   "gv_before": {
+    "v": "văn bản",
+    "ck": 0
+   },
+   "after": [
+    "bài đọc"
+   ],
+   "cids": [
+    "cvdict:L99433:0"
+   ]
+  },
+  "待@ced:dāi:1:#1|vi": {
+   "id": "p2v-0080",
+   "type": "vi-loai-tru",
+   "headword": "待",
+   "sense": "待@ced:dāi:1:#1",
+   "reading": "dāi",
+   "en": "to stay",
+   "gv_before": {
+    "v": "ở lại",
+    "ck": 0
+   },
+   "after": [
+    "ở lại"
+   ],
+   "cids": [
+    "cvdict:L39328:0"
+   ]
+  },
+  "泥@ced:nì:2:#1|vi": {
+   "id": "p2v-0081",
+   "type": "vi-loai-tru",
+   "headword": "泥",
+   "sense": "泥@ced:nì:2:#1",
+   "reading": "nì",
+   "en": "restrained",
+   "gv_before": {
+    "v": "kiềm chế",
+    "ck": 0
+   },
+   "after": [
+    "bị gò bó"
+   ],
+   "cids": [
+    "cvdict:L63080:0"
+   ]
+  },
+  "抽样@ced:chōuyàng:1:#1|vi": {
+   "id": "p2v-0082",
+   "type": "vi-loai-tru",
+   "headword": "抽样",
+   "sense": "抽样@ced:chōuyàng:1:#1",
+   "reading": "chōuyàng",
+   "en": "to sample",
+   "gv_before": {
+    "v": "nếm thử",
+    "ck": 0
+   },
+   "after": [
+    "mẫu; lấy mẫu"
+   ],
+   "cids": [
+    "cvdict:L45126:0"
+   ]
+  },
+  "翻新@ced:fānxīn:1:#1|vi": {
+   "id": "p2v-0083",
+   "type": "vi-loai-tru",
+   "headword": "翻新",
+   "sense": "翻新@ced:fānxīn:1:#1",
+   "reading": "fānxīn",
+   "en": "to renovate",
+   "gv_before": {
+    "v": "cải tạo",
+    "ck": 0
+   },
+   "after": [
+    "tân trang",
+    "căng da mặt",
+    "tái chế (lốp xe)",
+    "phục hồi (quần áo cũ)",
+    "mới nổi"
+   ],
+   "cids": [
+    "cvdict:L86747:0",
+    "cvdict:L86747:1",
+    "cvdict:L86747:2",
+    "cvdict:L86747:3",
+    "cvdict:L86747:4"
+   ]
+  },
+  "公顷@ced:gōng qǐng:1:#1|vi": {
+   "id": "p2v-0084",
+   "type": "vi-loai-tru",
+   "headword": "公顷",
+   "sense": "公顷@ced:gōng qǐng:1:#1",
+   "reading": "gōng qǐng",
+   "en": "hectare",
+   "gv_before": {
+    "v": "héc-ta",
+    "ck": 0
+   },
+   "after": [
+    "hecta"
+   ],
+   "cids": [
+    "cvdict:L11882:0"
+   ]
+  },
+  "精巧@ced:jīngqiǎo:1:#1|vi": {
+   "id": "p2v-0085",
+   "type": "vi-loai-tru",
+   "headword": "精巧",
+   "sense": "精巧@ced:jīngqiǎo:1:#1",
+   "reading": "jīngqiǎo",
+   "en": "exquisite",
+   "gv_before": {
+    "v": "tinh xảo",
+    "ck": 0
+   },
+   "after": [
+    "công phu"
+   ],
+   "cids": [
+    "cvdict:L82506:0"
+   ]
+  },
+  "就医@ced:jiù yī:1:#1|vi": {
+   "id": "p2v-0086",
+   "type": "vi-loai-tru",
+   "headword": "就医",
+   "sense": "就医@ced:jiù yī:1:#1",
+   "reading": "jiù yī",
+   "en": "to receive medical treatment",
+   "gv_before": {
+    "v": "chữa bệnh",
+    "ck": 0
+   },
+   "after": [
+    "nhận điều trị y tế"
+   ],
+   "cids": [
+    "cvdict:L34581:0"
+   ]
+  },
+  "乐此不疲@ced:lècǐ-bùpí:1:#1|vi": {
+   "id": "p2v-0087",
+   "type": "vi-loai-tru",
+   "headword": "乐此不疲",
+   "sense": "乐此不疲@ced:lècǐ-bùpí:1:#1",
+   "reading": "lècǐ-bùpí",
+   "en": "to never tire of it",
+   "gv_before": {
+    "v": "vui không biết mệt",
+    "ck": 0
+   },
+   "after": [
+    "rất thích điều gì đó và không bao giờ chán (thành ngữ)"
+   ],
+   "cids": [
+    "cvdict:L58030:0"
+   ]
+  },
+  "琐碎@ced:suǒsuì:1:#1|vi": {
+   "id": "p2v-0088",
+   "type": "vi-loai-tru",
+   "headword": "琐碎",
+   "sense": "琐碎@ced:suǒsuì:1:#1",
+   "reading": "suǒsuì",
+   "en": "trivial",
+   "gv_before": {
+    "v": "tầm thường",
+    "ck": 0
+   },
+   "after": [
+    "nhỏ nhặt",
+    "vặt vãnh",
+    "gây mệt mỏi",
+    "không đáng kể"
+   ],
+   "cids": [
+    "cvdict:L72394:0",
+    "cvdict:L72394:1",
+    "cvdict:L72394:2",
+    "cvdict:L72394:3"
+   ]
+  },
+  "闲置@ced:xiánzhì:1:#1|vi": {
+   "id": "p2v-0089",
+   "type": "vi-loai-tru",
+   "headword": "闲置",
+   "sense": "闲置@ced:xiánzhì:1:#1",
+   "reading": "xiánzhì",
+   "en": "to leave idle",
+   "gv_before": {
+    "v": "bỏ không",
+    "ck": 0
+   },
+   "after": [
+    "để mặc không dùng",
+    "để không"
+   ],
+   "cids": [
+    "cvdict:L111499:0",
+    "cvdict:L111499:1"
+   ]
+  },
+  "续航@ced:xùháng:1:#1|vi": {
+   "id": "p2v-0090",
+   "type": "vi-loai-tru",
+   "headword": "续航",
+   "sense": "续航@ced:xùháng:1:#1",
+   "reading": "xùháng",
+   "en": "endurance",
+   "gv_before": {
+    "v": "sức chịu đựng",
+    "ck": 0
+   },
+   "after": [
+    "(của máy bay, tàu, xe v.v.) tiếp tục hành trình mà không cần tiếp nhiên liệu",
+    "(của thiết bị điện tử, pin v.v.) hoạt động trước khi cần sạc lại"
+   ],
+   "cids": [
+    "cvdict:L85632:0",
+    "cvdict:L85632:1"
+   ]
+  },
+  "依附@ced:yīfù:1:#1|vi": {
+   "id": "p2v-0091",
+   "type": "vi-loai-tru",
+   "headword": "依附",
+   "sense": "依附@ced:yīfù:1:#1",
+   "reading": "yīfù",
+   "en": "to be attached to",
+   "gv_before": {
+    "v": "dựa vào",
+    "ck": 0
+   },
+   "after": [
+    "gắn bó",
+    "gắn kết",
+    "phụ thuộc vào"
+   ],
+   "cids": [
+    "cvdict:L7860:0",
+    "cvdict:L7860:1",
+    "cvdict:L7860:2"
+   ]
+  },
+  "晕头转向@ced:yūntóu-zhuànxiàng:1:#1|vi": {
+   "id": "p2v-0092",
+   "type": "vi-loai-tru",
+   "headword": "晕头转向",
+   "sense": "晕头转向@ced:yūntóu-zhuànxiàng:1:#1",
+   "reading": "yūntóu-zhuànxiàng",
+   "en": "dizzy",
+   "gv_before": {
+    "v": "chóng mặt",
+    "ck": 0
+   },
+   "after": [
+    "mơ hồ và mất phương hướng"
+   ],
+   "cids": [
+    "cvdict:L53002:0"
+   ]
+  },
+  "收音机@ced:shōu yīn jī:1:#1|vi": {
+   "id": "p2v-0093",
+   "type": "vi-loai-tru",
+   "headword": "收音机",
+   "sense": "收音机@ced:shōu yīn jī:1:#1",
+   "reading": "shōu yīn jī",
+   "en": "radio",
+   "gv_before": {
+    "v": "đài phát thanh",
+    "ck": 0
+   },
+   "after": [
+    "radio",
+    "Lượng từ: 臺|台[tai2]"
+   ],
+   "cids": [
+    "cvdict:L49328:0",
+    "cvdict:L49328:1"
+   ]
+  },
+  "团圆@ced:tuán yuán:1:#1|vi": {
+   "id": "p2v-0094",
+   "type": "vi-loai-tru",
+   "headword": "团圆",
+   "sense": "团圆@ced:tuán yuán:1:#1",
+   "reading": "tuán yuán",
+   "en": "to have a reunion",
+   "gv_before": {
+    "v": "họp mặt",
+    "ck": 0
+   },
+   "after": [
+    "đoàn tụ"
+   ],
+   "cids": [
+    "cvdict:L24432:0"
+   ]
+  },
+  "亦@ced:yì:1:#1|vi": {
+   "id": "p2v-0095",
+   "type": "vi-loai-tru",
+   "headword": "亦",
+   "sense": "亦@ced:yì:1:#1",
+   "reading": "yì",
+   "en": "also",
+   "gv_before": {
+    "v": "cũng",
+    "ck": 0
+   },
+   "after": [
+    "cũng"
+   ],
+   "cids": [
+    "cvdict:L5503:0"
+   ]
+  },
+  "你们@ced:nǐ men:1:#1|vi": {
+   "id": "p2v-0096",
+   "type": "vi-loai-tru",
+   "headword": "你们",
+   "sense": "你们@ced:nǐ men:1:#1",
+   "reading": "nǐ men",
+   "en": "you (plural)",
+   "gv_before": {
+    "v": "các bạn",
+    "ck": 0
+   },
+   "after": [
+    "các bạn (số nhiều)"
+   ],
+   "cids": [
+    "cvdict:L7493:0"
+   ]
+  },
+  "塑料@ced:sù liào:1:#1|vi": {
+   "id": "p2v-0097",
+   "type": "vi-loai-tru",
+   "headword": "塑料",
+   "sense": "塑料@ced:sù liào:1:#1",
+   "reading": "sù liào",
+   "en": "plastics",
+   "gv_before": {
+    "v": "chất dẻo",
+    "ck": 0
+   },
+   "after": [
+    "nhựa"
+   ],
+   "cids": [
+    "cvdict:L25906:0"
+   ]
+  },
+  "小偷儿@ced:xiǎotōur:1:#1|vi": {
+   "id": "p2v-0098",
+   "type": "vi-loai-tru",
+   "headword": "小偷儿",
+   "sense": "小偷儿@ced:xiǎotōur:1:#1",
+   "reading": "xiǎotōur",
+   "en": "Thief",
+   "gv_before": {
+    "v": "Kẻ trộm",
+    "ck": 0
+   },
+   "after": [
+    "biến thể er hoá của 小偷|小偷[xiao3 tou1]"
+   ],
+   "cids": [
+    "cvdict:L33919:0"
+   ]
+  },
+  "标示@ced:biāo shì:1:#1|vi": {
+   "id": "p2v-0099",
+   "type": "vi-loai-tru",
+   "headword": "标示",
+   "sense": "标示@ced:biāo shì:1:#1",
+   "reading": "biāo shì",
+   "en": "to indicate",
+   "gv_before": {
+    "v": "chỉ ra",
+    "ck": 0
+   },
+   "after": [
+    "chỉ ra"
+   ],
+   "cids": [
+    "cvdict:L58171:0"
+   ]
+  },
+  "存货@ced:cúnhuò:1:#1|vi": {
+   "id": "p2v-0100",
+   "type": "vi-loai-tru",
+   "headword": "存货",
+   "sense": "存货@ced:cúnhuò:1:#1",
+   "reading": "cúnhuò",
+   "en": "stock",
+   "gv_before": {
+    "v": "cổ phiếu",
+    "ck": 0
+   },
+   "after": [
+    "hàng tồn kho",
+    "hàng lưu kho"
+   ],
+   "cids": [
+    "cvdict:L30992:0",
+    "cvdict:L30992:1"
+   ]
+  },
+  "供养@ced:gōngyǎng:1:#1|vi": {
+   "id": "p2v-0101",
+   "type": "vi-loai-tru",
+   "headword": "供养",
+   "sense": "供养@ced:gōngyǎng:1:#1",
+   "reading": "gōngyǎng",
+   "en": "to support",
+   "gv_before": {
+    "v": "ủng hộ",
+    "ck": 0
+   },
+   "after": [
+    "cung cấp",
+    "phụng dưỡng người lớn tuổi",
+    "hỗ trợ cha mẹ"
+   ],
+   "cids": [
+    "cvdict:L7815:0",
+    "cvdict:L7815:1",
+    "cvdict:L7815:2"
+   ]
+  },
+  "刻画@ced:kèhuà:1:#1|vi": {
+   "id": "p2v-0102",
+   "type": "vi-loai-tru",
+   "headword": "刻画",
+   "sense": "刻画@ced:kèhuà:1:#1",
+   "reading": "kèhuà",
+   "en": "to depict",
+   "gv_before": {
+    "v": "mô tả",
+    "ck": 0
+   },
+   "after": [
+    "khắc họa"
+   ],
+   "cids": [
+    "cvdict:L14135:0"
+   ]
+  },
+  "谈及@ced:tánjí:1:#1|vi": {
+   "id": "p2v-0103",
+   "type": "vi-loai-tru",
+   "headword": "谈及",
+   "sense": "谈及@ced:tánjí:1:#1",
+   "reading": "tánjí",
+   "en": "to mention",
+   "gv_before": {
+    "v": "nhắc đến",
+    "ck": 0
+   },
+   "after": [
+    "nói về",
+    "đề cập"
+   ],
+   "cids": [
+    "cvdict:L99596:0",
+    "cvdict:L99596:1"
+   ]
+  },
+  "特此@ced:tècǐ:1:#1|vi": {
+   "id": "p2v-0104",
+   "type": "vi-loai-tru",
+   "headword": "特此",
+   "sense": "特此@ced:tècǐ:1:#1",
+   "reading": "tècǐ",
+   "en": "hereby",
+   "gv_before": {
+    "v": "nay xin",
+    "ck": 0
+   },
+   "after": [
+    "bằng cách này"
+   ],
+   "cids": [
+    "cvdict:L70600:0"
+   ]
+  },
+  "燕子@ced:yàn zi:1:#1|vi": {
+   "id": "p2v-0105",
+   "type": "vi-loai-tru",
+   "headword": "燕子",
+   "sense": "燕子@ced:yàn zi:1:#1",
+   "reading": "yàn zi",
+   "en": "swallow",
+   "gv_before": {
+    "v": "nuốt",
+    "ck": 0
+   },
+   "after": [
+    "chim én"
+   ],
+   "cids": [
+    "cvdict:L69734:0"
+   ]
+  },
+  "吗@ced:má:1:#1|vi": {
+   "id": "p2v-0106",
+   "type": "vi-loai-tru",
+   "headword": "吗",
+   "sense": "吗@ced:má:1:#1",
+   "reading": "má",
+   "en": "(coll.) what?",
+   "gv_before": {
+    "v": "(khẩu ngữ) cái gì?",
+    "ck": 0
+   },
+   "after": [
+    "(thông tục) gì?"
+   ],
+   "cids": [
+    "cvdict:L22697:0"
+   ]
+  },
+  "食物@ced:shí wù:1:#1|vi": {
+   "id": "p2v-0107",
+   "type": "vi-loai-tru",
+   "headword": "食物",
+   "sense": "食物@ced:shí wù:1:#1",
+   "reading": "shí wù",
+   "en": "food",
+   "gv_before": {
+    "v": "thức ăn",
+    "ck": 0
+   },
+   "after": [
+    "thực phẩm"
+   ],
+   "cids": [
+    "cvdict:L117333:0"
+   ]
+  },
+  "真理@ced:zhēn lǐ:1:#1|vi": {
+   "id": "p2v-0108",
+   "type": "vi-loai-tru",
+   "headword": "真理",
+   "sense": "真理@ced:zhēn lǐ:1:#1",
+   "reading": "zhēn lǐ",
+   "en": "truth",
+   "gv_before": {
+    "v": "sự thật",
+    "ck": 0
+   },
+   "after": [
+    "chân lý"
+   ],
+   "cids": [
+    "cvdict:L76895:0"
+   ]
+  },
+  "赞叹@ced:zàn tàn:1:#1|vi": {
+   "id": "p2v-0109",
+   "type": "vi-loai-tru",
+   "headword": "赞叹",
+   "sense": "赞叹@ced:zàn tàn:1:#1",
+   "reading": "zàn tàn",
+   "en": "to exclaim in admiration",
+   "gv_before": {
+    "v": "thốt lên ngưỡng mộ",
+    "ck": 0
+   },
+   "after": [
+    "thán phục khen ngợi"
+   ],
+   "cids": [
+    "cvdict:L100493:0"
+   ]
+  },
+  "追悼@ced:zhuī dào:1:#1|vi": {
+   "id": "p2v-0110",
+   "type": "vi-loai-tru",
+   "headword": "追悼",
+   "sense": "追悼@ced:zhuī dào:1:#1",
+   "reading": "zhuī dào",
+   "en": "to mourn; to pay last respects",
+   "gv_before": {
+    "v": "viếng; tỏ lòng kính viếng lần cuối",
+    "ck": 0
+   },
+   "after": [
+    "tưởng nhớ; tiễn biệt"
+   ],
+   "cids": [
+    "cvdict:L105066:0"
+   ]
+  },
+  "常用@ced:cháng yòng:1:#1|vi": {
+   "id": "p2v-0111",
+   "type": "vi-loai-tru",
+   "headword": "常用",
+   "sense": "常用@ced:cháng yòng:1:#1",
+   "reading": "cháng yòng",
+   "en": "in common usage",
+   "gv_before": {
+    "v": "thường dùng",
+    "ck": 0
+   },
+   "after": [
+    "được sử dụng phổ biến"
+   ],
+   "cids": [
+    "cvdict:L36963:0"
+   ]
+  },
+  "绩效@ced:jìxiào:1:#1|vi": {
+   "id": "p2v-0112",
+   "type": "vi-loai-tru",
+   "headword": "绩效",
+   "sense": "绩效@ced:jìxiào:1:#1",
+   "reading": "jìxiào",
+   "en": "performance",
+   "gv_before": {
+    "v": "màn trình diễn",
+    "ck": 0
+   },
+   "after": [
+    "hiệu suất",
+    "kết quả",
+    "thành tích"
+   ],
+   "cids": [
+    "cvdict:L85389:0",
+    "cvdict:L85389:1",
+    "cvdict:L85389:2"
+   ]
+  },
+  "径直@ced:jìngzhí:1:#1|vi": {
+   "id": "p2v-0113",
+   "type": "vi-loai-tru",
+   "headword": "径直",
+   "sense": "径直@ced:jìngzhí:1:#1",
+   "reading": "jìngzhí",
+   "en": "straight",
+   "gv_before": {
+    "v": "thẳng",
+    "ck": 0
+   },
+   "after": [
+    "trực tiếp"
+   ],
+   "cids": [
+    "cvdict:L39573:0"
+   ]
+  },
+  "均@ced:jūn:1:#1|vi": {
+   "id": "p2v-0114",
+   "type": "vi-loai-tru",
+   "headword": "均",
+   "sense": "均@ced:jūn:1:#1",
+   "reading": "jūn",
+   "en": "all",
+   "gv_before": {
+    "v": "tất cả",
+    "ck": 0
+   },
+   "after": [
+    "bằng",
+    "ngang",
+    "bình đẳng",
+    "đồng đều"
+   ],
+   "cids": [
+    "cvdict:L24908:0",
+    "cvdict:L24908:1",
+    "cvdict:L24908:2",
+    "cvdict:L24908:3"
+   ]
+  },
+  "莅临@ced:lìlín:1:#1|vi": {
+   "id": "p2v-0115",
+   "type": "vi-loai-tru",
+   "headword": "莅临",
+   "sense": "莅临@ced:lìlín:1:#1",
+   "reading": "lìlín",
+   "en": "to be present",
+   "gv_before": {
+    "v": "có mặt",
+    "ck": 0
+   },
+   "after": [
+    "đến (đặc biệt là người quan trọng)",
+    "thăm (trang trọng hơn 光臨|光临[guang1 lin2])"
+   ],
+   "cids": [
+    "cvdict:L93504:0",
+    "cvdict:L93504:1"
+   ]
+  },
+  "憔悴@ced:qiáocuì:1:#1|vi": {
+   "id": "p2v-0116",
+   "type": "vi-loai-tru",
+   "headword": "憔悴",
+   "sense": "憔悴@ced:qiáocuì:1:#1",
+   "reading": "qiáocuì",
+   "en": "haggard",
+   "gv_before": {
+    "v": "tiều tụy",
+    "ck": 0
+   },
+   "after": [
+    "héo hon và vàng vọt",
+    "gầy gò và xanh xao",
+    "hốc hác",
+    "(cây cối) khô héo"
+   ],
+   "cids": [
+    "cvdict:L42592:0",
+    "cvdict:L42592:1",
+    "cvdict:L42592:2",
+    "cvdict:L42592:3"
+   ]
+  },
+  "曲艺@ced:qǔyì:1:#1|vi": {
+   "id": "p2v-0117",
+   "type": "vi-loai-tru",
+   "headword": "曲艺",
+   "sense": "曲艺@ced:qǔyì:1:#1",
+   "reading": "qǔyì",
+   "en": "folk performing arts",
+   "gv_before": {
+    "v": "nghệ thuật hát kể",
+    "ck": 0
+   },
+   "after": [
+    "nhạc kịch dân gian"
+   ],
+   "cids": [
+    "cvdict:L53404:0"
+   ]
+  },
+  "赏识@ced:shǎngshí:1:#1|vi": {
+   "id": "p2v-0118",
+   "type": "vi-loai-tru",
+   "headword": "赏识",
+   "sense": "赏识@ced:shǎngshí:1:#1",
+   "reading": "shǎngshí",
+   "en": "to appreciate",
+   "gv_before": {
+    "v": "cảm kích",
+    "ck": 0
+   },
+   "after": [
+    "đánh giá cao",
+    "nhận ra giá trị của điều gì đó",
+    "sự đánh giá cao"
+   ],
+   "cids": [
+    "cvdict:L101672:0",
+    "cvdict:L101672:1",
+    "cvdict:L101672:2"
+   ]
+  },
+  "托付@ced:tuō fù:1:#1|vi": {
+   "id": "p2v-0119",
+   "type": "vi-loai-tru",
+   "headword": "托付",
+   "sense": "托付@ced:tuō fù:1:#1",
+   "reading": "tuō fù",
+   "en": "to entrust",
+   "gv_before": {
+    "v": "giao phó",
+    "ck": 0
+   },
+   "after": [
+    "ủy thác"
+   ],
+   "cids": [
+    "cvdict:L44200:0"
+   ]
+  },
+  "滋生@ced:zīshēng:1:#1|vi": {
+   "id": "p2v-0120",
+   "type": "vi-loai-tru",
+   "headword": "滋生",
+   "sense": "滋生@ced:zīshēng:1:#1",
+   "reading": "zīshēng",
+   "en": "to breed",
+   "gv_before": {
+    "v": "nuôi (giống)",
+    "ck": 0
+   },
+   "after": [
+    "sinh sôi",
+    "phát triển",
+    "gây ra",
+    "kích thích",
+    "tạo ra"
+   ],
+   "cids": [
+    "cvdict:L66213:0",
+    "cvdict:L66213:1",
+    "cvdict:L66213:2",
+    "cvdict:L66213:3",
+    "cvdict:L66213:4"
+   ]
+  },
+  "作物@ced:zuò wù:1:#1|vi": {
+   "id": "p2v-0121",
+   "type": "vi-loai-tru",
+   "headword": "作物",
+   "sense": "作物@ced:zuò wù:1:#1",
+   "reading": "zuò wù",
+   "en": "crop",
+   "gv_before": {
+    "v": "mùa màng",
+    "ck": 0
+   },
+   "after": [
+    "cây trồng"
+   ],
+   "cids": [
+    "cvdict:L7453:0"
+   ]
+  },
+  "飘@ced:piāo:2:#1|vi": {
+   "id": "p2v-0122",
+   "type": "vi-loai-tru",
+   "headword": "飘",
+   "sense": "飘@ced:piāo:2:#1",
+   "reading": "piāo",
+   "en": "to float",
+   "gv_before": {
+    "v": "nổi",
+    "ck": 0
+   },
+   "after": [
+    "trôi (trong không khí); phấp phới; bay nhẹ",
+    "tự mãn; phù phiếm",
+    "yếu; lung lay; lảo đảo"
+   ],
+   "cids": [
+    "cvdict:L117149:0",
+    "cvdict:L117149:1",
+    "cvdict:L117149:2"
+   ]
+  },
+  "他们@ced:tā men:1:#1|vi": {
+   "id": "p2v-0123",
+   "type": "vi-loai-tru",
+   "headword": "他们",
+   "sense": "他们@ced:tā men:1:#1",
+   "reading": "tā men",
+   "en": "they",
+   "gv_before": {
+    "v": "họ; chúng nó",
+    "ck": 0
+   },
+   "after": [
+    "họ; bọn họ"
+   ],
+   "cids": [
+    "cvdict:L6153:0"
+   ]
+  },
+  "国旗@ced:guó qí:1:#1|vi": {
+   "id": "p2v-0124",
+   "type": "vi-loai-tru",
+   "headword": "国旗",
+   "sense": "国旗@ced:guó qí:1:#1",
+   "reading": "guó qí",
+   "en": "flag (of a country)",
+   "gv_before": {
+    "v": "lá cờ (của một nước)",
+    "ck": 0
+   },
+   "after": [
+    "quốc kỳ"
+   ],
+   "cids": [
+    "cvdict:L24047:0"
+   ]
+  },
+  "重重@ced:chóngchóng:1:#1|vi": {
+   "id": "p2v-0125",
+   "type": "vi-loai-tru",
+   "headword": "重重",
+   "sense": "重重@ced:chóngchóng:1:#1",
+   "reading": "chóngchóng",
+   "en": "layer upon layer",
+   "gv_before": {
+    "v": "chồng chất",
+    "ck": 0
+   },
+   "after": [
+    "từng lớp từng lớp",
+    "một cái sau cái khác"
+   ],
+   "cids": [
+    "cvdict:L108663:0",
+    "cvdict:L108663:1"
+   ]
+  },
+  "激荡@ced:jīdàng:1:#1|vi": {
+   "id": "p2v-0126",
+   "type": "vi-loai-tru",
+   "headword": "激荡",
+   "sense": "激荡@ced:jīdàng:1:#1",
+   "reading": "jīdàng",
+   "en": "to surge",
+   "gv_before": {
+    "v": "tăng vọt",
+    "ck": 0
+   },
+   "after": [
+    "mãnh liệt",
+    "lao tới",
+    "dâng trào",
+    "nổi giận",
+    "lao tới",
+    "dâng trào",
+    "cũng được viết 激盪|激荡"
+   ],
+   "cids": [
+    "cvdict:L67319:0",
+    "cvdict:L67319:1",
+    "cvdict:L67319:2",
+    "cvdict:L67321:0",
+    "cvdict:L67321:1",
+    "cvdict:L67321:2",
+    "cvdict:L67321:3"
+   ]
+  },
+  "暨@ced:jì:1:#1|vi": {
+   "id": "p2v-0127",
+   "type": "vi-loai-tru",
+   "headword": "暨",
+   "sense": "暨@ced:jì:1:#1",
+   "reading": "jì",
+   "en": "and",
+   "gv_before": {
+    "v": "và",
+    "ck": 0
+   },
+   "after": [
+    "và",
+    "đạt đến",
+    "giới hạn"
+   ],
+   "cids": [
+    "cvdict:L53171:0",
+    "cvdict:L53171:1",
+    "cvdict:L53171:2"
+   ]
+  },
+  "家政@ced:jiā zhèng:1:#1|vi": {
+   "id": "p2v-0128",
+   "type": "vi-loai-tru",
+   "headword": "家政",
+   "sense": "家政@ced:jiā zhèng:1:#1",
+   "reading": "jiā zhèng",
+   "en": "housekeeping",
+   "gv_before": {
+    "v": "việc nội trợ",
+    "ck": 0
+   },
+   "after": [
+    "quản lý gia đình"
+   ],
+   "cids": [
+    "cvdict:L32385:0"
+   ]
+  },
+  "聚焦@ced:jùjiāo:1:#1|vi": {
+   "id": "p2v-0129",
+   "type": "vi-loai-tru",
+   "headword": "聚焦",
+   "sense": "聚焦@ced:jùjiāo:1:#1",
+   "reading": "jùjiāo",
+   "en": "to focus",
+   "gv_before": {
+    "v": "hướng sự chú ý vào",
+    "ck": 0
+   },
+   "after": [
+    "tập trung"
+   ],
+   "cids": [
+    "cvdict:L87629:0"
+   ]
+  },
+  "老乡@ced:lǎo xiāng:1:#1|vi": {
+   "id": "p2v-0130",
+   "type": "vi-loai-tru",
+   "headword": "老乡",
+   "sense": "老乡@ced:lǎo xiāng:1:#1",
+   "reading": "lǎo xiāng",
+   "en": "fellow townsman; fellow villager; sb from the same hometown",
+   "gv_before": {
+    "v": "đồng hương",
+    "ck": 0
+   },
+   "after": [
+    "người cùng thị trấn; người cùng làng; người cùng quê"
+   ],
+   "cids": [
+    "cvdict:L87048:0"
+   ]
+  },
+  "磨炼@ced:móliàn:1:#1|vi": {
+   "id": "p2v-0131",
+   "type": "vi-loai-tru",
+   "headword": "磨炼",
+   "sense": "磨炼@ced:móliàn:1:#1",
+   "reading": "móliàn",
+   "en": "to temper",
+   "gv_before": {
+    "v": "rèn luyện",
+    "ck": 0
+   },
+   "after": [
+    "xem 磨練|磨练[mo2 lian4]"
+   ],
+   "cids": [
+    "cvdict:L78629:0"
+   ]
+  },
+  "偏爱@ced:piān’ài:1:#1|vi": {
+   "id": "p2v-0132",
+   "type": "vi-loai-tru",
+   "headword": "偏爱",
+   "sense": "偏爱@ced:piān’ài:1:#1",
+   "reading": "piān’ài",
+   "en": "to favor",
+   "gv_before": {
+    "v": "ưu ái",
+    "ck": 0
+   },
+   "after": [
+    "thiên vị",
+    "yêu thích hơn",
+    "thích hơn",
+    "sự ưa thích",
+    "yêu thích nhất"
+   ],
+   "cids": [
+    "cvdict:L9061:0",
+    "cvdict:L9061:1",
+    "cvdict:L9061:2",
+    "cvdict:L9061:3",
+    "cvdict:L9061:4"
+   ]
+  },
+  "平庸@ced:píngyōng:1:#1|vi": {
+   "id": "p2v-0133",
+   "type": "vi-loai-tru",
+   "headword": "平庸",
+   "sense": "平庸@ced:píngyōng:1:#1",
+   "reading": "píngyōng",
+   "en": "mediocre",
+   "gv_before": {
+    "v": "xoàng xĩnh",
+    "ck": 0
+   },
+   "after": [
+    "tầm thường",
+    "không nổi bật",
+    "bình thường"
+   ],
+   "cids": [
+    "cvdict:L37189:0",
+    "cvdict:L37189:1",
+    "cvdict:L37189:2"
+   ]
+  },
+  "显性@ced:xiǎnxìng:1:#1|vi": {
+   "id": "p2v-0134",
+   "type": "vi-loai-tru",
+   "headword": "显性",
+   "sense": "显性@ced:xiǎnxìng:1:#1",
+   "reading": "xiǎnxìng",
+   "en": "dominant",
+   "gv_before": {
+    "v": "chi phối",
+    "ck": 0
+   },
+   "after": [
+    "có thể thấy",
+    "dễ thấy",
+    "pha-nê-",
+    "trội (gen)"
+   ],
+   "cids": [
+    "cvdict:L116905:0",
+    "cvdict:L116905:1",
+    "cvdict:L116905:2",
+    "cvdict:L116905:3"
+   ]
+  },
+  "相貌@ced:xiàngmào:1:#1|vi": {
+   "id": "p2v-0135",
+   "type": "vi-loai-tru",
+   "headword": "相貌",
+   "sense": "相貌@ced:xiàngmào:1:#1",
+   "reading": "xiàngmào",
+   "en": "looks",
+   "gv_before": {
+    "v": "ngoại hình",
+    "ck": 0
+   },
+   "after": [
+    "diện mạo"
+   ],
+   "cids": [
+    "cvdict:L76614:0"
+   ]
+  },
+  "资质@ced:zīzhì:1:#1|vi": {
+   "id": "p2v-0136",
+   "type": "vi-loai-tru",
+   "headword": "资质",
+   "sense": "资质@ced:zīzhì:1:#1",
+   "reading": "zīzhì",
+   "en": "qualifications",
+   "gv_before": {
+    "v": "trình độ chuyên môn",
+    "ck": 0
+   },
+   "after": [
+    "năng khiếu",
+    "phẩm chất bẩm sinh"
+   ],
+   "cids": [
+    "cvdict:L101564:0",
+    "cvdict:L101564:1"
+   ]
+  },
+  "车库@ced:chē kù:1:#1|vi": {
+   "id": "p2v-0137",
+   "type": "vi-loai-tru",
+   "headword": "车库",
+   "sense": "车库@ced:chē kù:1:#1",
+   "reading": "chē kù",
+   "en": "garage",
+   "gv_before": {
+    "v": "nhà để xe",
+    "ck": 0
+   },
+   "after": [
+    "garage"
+   ],
+   "cids": [
+    "cvdict:L103584:0"
+   ]
+  },
+  "备份@ced:bèi fèn:1:#1|vi": {
+   "id": "p2v-0138",
+   "type": "vi-loai-tru",
+   "headword": "备份",
+   "sense": "备份@ced:bèi fèn:1:#1",
+   "reading": "bèi fèn",
+   "en": "backup",
+   "gv_before": {
+    "v": "dự phòng",
+    "ck": 0
+   },
+   "after": [
+    "sao lưu"
+   ],
+   "cids": [
+    "cvdict:L9523:0"
+   ]
+  },
+  "雌雄@ced:cí xióng:1:#1|vi": {
+   "id": "p2v-0139",
+   "type": "vi-loai-tru",
+   "headword": "雌雄",
+   "sense": "雌雄@ced:cí xióng:1:#1",
+   "reading": "cí xióng",
+   "en": "male and female",
+   "gv_before": {
+    "v": "nam và nữ",
+    "ck": 0
+   },
+   "after": [
+    "đực và cái"
+   ],
+   "cids": [
+    "cvdict:L113658:0"
+   ]
+  },
+  "性命@ced:xìng mìng:1:#1|vi": {
+   "id": "p2v-0140",
+   "type": "vi-loai-tru",
+   "headword": "性命",
+   "sense": "性命@ced:xìng mìng:1:#1",
+   "reading": "xìng mìng",
+   "en": "life",
+   "gv_before": {
+    "v": "cuộc sống",
+    "ck": 0
+   },
+   "after": [
+    "sinh mệnh"
+   ],
+   "cids": [
+    "cvdict:L40947:0"
+   ]
+  },
+  "这个@ced:zhège:1:#1|vi": {
+   "id": "p2v-0141",
+   "type": "vi-loai-tru",
+   "headword": "这个",
+   "sense": "这个@ced:zhège:1:#1",
+   "reading": "zhège",
+   "en": "this one",
+   "gv_before": {
+    "v": "cái này; người này",
+    "ck": 0
+   },
+   "after": [
+    "(đại từ) này",
+    "(tính từ) này"
+   ],
+   "cids": [
+    "cvdict:L105450:0",
+    "cvdict:L105450:1"
+   ]
+  },
+  "众多@ced:zhòng duō:1:#1|vi": {
+   "id": "p2v-0142",
+   "type": "vi-loai-tru",
+   "headword": "众多",
+   "sense": "众多@ced:zhòng duō:1:#1",
+   "reading": "zhòng duō",
+   "en": "numerous",
+   "gv_before": {
+    "v": "nhiều",
+    "ck": 0
+   },
+   "after": [
+    "đông đảo"
+   ],
+   "cids": [
+    "cvdict:L77126:0"
+   ]
+  },
+  "当天@ced:dāng tiān:1:#1|vi": {
+   "id": "p2v-0143",
+   "type": "vi-loai-tru",
+   "headword": "当天",
+   "sense": "当天@ced:dāng tiān:1:#1",
+   "reading": "dāng tiān",
+   "en": "on that day",
+   "gv_before": {
+    "v": "hôm đó",
+    "ck": 0
+   },
+   "after": [
+    "vào ngày đó"
+   ],
+   "cids": [
+    "cvdict:L74068:0"
+   ]
+  },
+  "背影@ced:bèiyǐng:1:#1|vi": {
+   "id": "p2v-0144",
+   "type": "vi-loai-tru",
+   "headword": "背影",
+   "sense": "背影@ced:bèiyǐng:1:#1",
+   "reading": "bèiyǐng",
+   "en": "view of sb's back",
+   "gv_before": {
+    "v": "bóng lưng",
+    "ck": 0
+   },
+   "after": [
+    "nhìn từ phía sau",
+    "hình dáng nhìn từ phía sau",
+    "quang cảnh phía sau (của người hoặc vật)"
+   ],
+   "cids": [
+    "cvdict:L88441:0",
+    "cvdict:L88441:1",
+    "cvdict:L88441:2"
+   ]
+  },
+  "地板@ced:dì bǎn:1:#1|vi": {
+   "id": "p2v-0145",
+   "type": "vi-loai-tru",
+   "headword": "地板",
+   "sense": "地板@ced:dì bǎn:1:#1",
+   "reading": "dì bǎn",
+   "en": "floor",
+   "gv_before": {
+    "v": "tầng",
+    "ck": 0
+   },
+   "after": [
+    "sàn nhà"
+   ],
+   "cids": [
+    "cvdict:L24767:0"
+   ]
+  },
+  "爹@ced:diē:1:#1|vi": {
+   "id": "p2v-0146",
+   "type": "vi-loai-tru",
+   "headword": "爹",
+   "sense": "爹@ced:diē:1:#1",
+   "reading": "diē",
+   "en": "dad",
+   "gv_before": {
+    "v": "bố",
+    "ck": 0
+   },
+   "after": [
+    "ba"
+   ],
+   "cids": [
+    "cvdict:L70084:0"
+   ]
+  },
+  "繁杂@ced:fánzá:1:#1|vi": {
+   "id": "p2v-0147",
+   "type": "vi-loai-tru",
+   "headword": "繁杂",
+   "sense": "繁杂@ced:fánzá:1:#1",
+   "reading": "fánzá",
+   "en": "numerous and complicated",
+   "gv_before": {
+    "v": "phức tạp; rườm rà",
+    "ck": 0
+   },
+   "after": [
+    "nhiều; đa dạng"
+   ],
+   "cids": [
+    "cvdict:L85426:0"
+   ]
+  },
+  "急促@ced:jícù:1:#1|vi": {
+   "id": "p2v-0148",
+   "type": "vi-loai-tru",
+   "headword": "急促",
+   "sense": "急促@ced:jícù:1:#1",
+   "reading": "jícù",
+   "en": "rapid",
+   "gv_before": {
+    "v": "nhanh chóng",
+    "ck": 0
+   },
+   "after": [
+    "khẩn cấp",
+    "vội vã và ngắn gọn",
+    "gấp rút"
+   ],
+   "cids": [
+    "cvdict:L40860:0",
+    "cvdict:L40860:1",
+    "cvdict:L40860:2"
+   ]
+  },
+  "剪辑@ced:jiǎnjí:1:#1|vi": {
+   "id": "p2v-0149",
+   "type": "vi-loai-tru",
+   "headword": "剪辑",
+   "sense": "剪辑@ced:jiǎnjí:1:#1",
+   "reading": "jiǎnjí",
+   "en": "to edit",
+   "gv_before": {
+    "v": "biên tập",
+    "ck": 0
+   },
+   "after": [
+    "chỉnh sửa (hình ảnh video, phim)"
+   ],
+   "cids": [
+    "cvdict:L14527:0"
+   ]
+  },
+  "精湛@ced:jīngzhàn:1:#1|vi": {
+   "id": "p2v-0150",
+   "type": "vi-loai-tru",
+   "headword": "精湛",
+   "sense": "精湛@ced:jīngzhàn:1:#1",
+   "reading": "jīngzhàn",
+   "en": "consummate",
+   "gv_before": {
+    "v": "hoàn hảo",
+    "ck": 0
+   },
+   "after": [
+    "tuyệt vời",
+    "tinh xảo"
+   ],
+   "cids": [
+    "cvdict:L82532:0",
+    "cvdict:L82532:1"
+   ]
+  },
+  "难为情@ced:nán wéi qíng:1:#1|vi": {
+   "id": "p2v-0151",
+   "type": "vi-loai-tru",
+   "headword": "难为情",
+   "sense": "难为情@ced:nán wéi qíng:1:#1",
+   "reading": "nán wéi qíng",
+   "en": "embarrassed",
+   "gv_before": {
+    "v": "ngượng ngùng",
+    "ck": 0
+   },
+   "after": [
+    "xấu hổ"
+   ],
+   "cids": [
+    "cvdict:L114180:0"
+   ]
+  },
+  "佩戴@ced:pèidài:1:#1|vi": {
+   "id": "p2v-0152",
+   "type": "vi-loai-tru",
+   "headword": "佩戴",
+   "sense": "佩戴@ced:pèidài:1:#1",
+   "reading": "pèidài",
+   "en": "to wear",
+   "gv_before": {
+    "v": "mặc",
+    "ck": 0
+   },
+   "after": [
+    "đeo (phụ kiện)"
+   ],
+   "cids": [
+    "cvdict:L7518:0"
+   ]
+  },
+  "申诉@ced:shēnsù:1:#1|vi": {
+   "id": "p2v-0153",
+   "type": "vi-loai-tru",
+   "headword": "申诉",
+   "sense": "申诉@ced:shēnsù:1:#1",
+   "reading": "shēnsù",
+   "en": "to appeal",
+   "gv_before": {
+    "v": "kêu gọi",
+    "ck": 0
+   },
+   "after": [
+    "nộp đơn khiếu nại",
+    "kháng cáo (lên cơ quan có thẩm quyền, tòa án cấp trên, v.v.)",
+    "khiếu nại",
+    "kháng cáo"
+   ],
+   "cids": [
+    "cvdict:L73534:0",
+    "cvdict:L73534:1",
+    "cvdict:L73534:2",
+    "cvdict:L73534:3"
+   ]
+  },
+  "脱节@ced:tuō jié:1:#1|vi": {
+   "id": "p2v-0154",
+   "type": "vi-loai-tru",
+   "headword": "脱节",
+   "sense": "脱节@ced:tuō jié:1:#1",
+   "reading": "tuō jié",
+   "en": "to come apart",
+   "gv_before": {
+    "v": "rã ra",
+    "ck": 0
+   },
+   "after": [
+    "rời ra"
+   ],
+   "cids": [
+    "cvdict:L88935:0"
+   ]
+  },
+  "修补@ced:xiū bǔ:1:#1|vi": {
+   "id": "p2v-0155",
+   "type": "vi-loai-tru",
+   "headword": "修补",
+   "sense": "修补@ced:xiū bǔ:1:#1",
+   "reading": "xiū bǔ",
+   "en": "to mend",
+   "gv_before": {
+    "v": "vá",
+    "ck": 0
+   },
+   "after": [
+    "sửa chữa"
+   ],
+   "cids": [
+    "cvdict:L8422:0"
+   ]
+  },
+  "著称@ced:zhùchēng:1:#1|vi": {
+   "id": "p2v-0156",
+   "type": "vi-loai-tru",
+   "headword": "著称",
+   "sense": "著称@ced:zhùchēng:1:#1",
+   "reading": "zhùchēng",
+   "en": "to be famous",
+   "gv_before": {
+    "v": "nổi tiếng",
+    "ck": 0
+   },
+   "after": [
+    "được biết đến rộng rãi là"
+   ],
+   "cids": [
+    "cvdict:L93263:0"
+   ]
+  },
+  "公里@ced:gōng lǐ:1:#1|vi": {
+   "id": "p2v-0157",
+   "type": "vi-loai-tru",
+   "headword": "公里",
+   "sense": "公里@ced:gōng lǐ:1:#1",
+   "reading": "gōng lǐ",
+   "en": "kilometer",
+   "gv_before": {
+    "v": "ki-lô-mét",
+    "ck": 0
+   },
+   "after": [
+    "kilômét"
+   ],
+   "cids": [
+    "cvdict:L11869:0"
+   ]
+  },
+  "这些@ced:zhè xiē:1:#1|vi": {
+   "id": "p2v-0158",
+   "type": "vi-loai-tru",
+   "headword": "这些",
+   "sense": "这些@ced:zhè xiē:1:#1",
+   "reading": "zhè xiē",
+   "en": "these",
+   "gv_before": {
+    "v": "những cái này",
+    "ck": 0
+   },
+   "after": [
+    "những... này"
+   ],
+   "cids": [
+    "cvdict:L105447:0"
+   ]
+  },
+  "进来@ced:jìn lái:1:#1|vi": {
+   "id": "p2v-0159",
+   "type": "vi-loai-tru",
+   "headword": "进来",
+   "sense": "进来@ced:jìn lái:1:#1",
+   "reading": "jìn lái",
+   "en": "to come in",
+   "gv_before": {
+    "v": "vào",
+    "ck": 0
+   },
+   "after": [
+    "đến",
+    "vào"
+   ],
+   "cids": [
+    "cvdict:L105967:0",
+    "cvdict:L105967:1"
+   ]
+  },
+  "中等@ced:zhōng děng:1:#1|vi": {
+   "id": "p2v-0160",
+   "type": "vi-loai-tru",
+   "headword": "中等",
+   "sense": "中等@ced:zhōng děng:1:#1",
+   "reading": "zhōng děng",
+   "en": "medium",
+   "gv_before": {
+    "v": "môi trường truyền; phương tiện",
+    "ck": 0
+   },
+   "after": [
+    "trung bình"
+   ],
+   "cids": [
+    "cvdict:L3655:0"
+   ]
+  },
+  "后世@ced:hòushì:1:#1|vi": {
+   "id": "p2v-0161",
+   "type": "vi-loai-tru",
+   "headword": "后世",
+   "sense": "后世@ced:hòushì:1:#1",
+   "reading": "hòushì",
+   "en": "later generations",
+   "gv_before": {
+    "v": "các thế hệ sau",
+    "ck": 0
+   },
+   "after": [
+    "hậu thế"
+   ],
+   "cids": [
+    "cvdict:L39375:0"
+   ]
+  },
+  "礁石@ced:jiāo shí:1:#1|vi": {
+   "id": "p2v-0162",
+   "type": "vi-loai-tru",
+   "headword": "礁石",
+   "sense": "礁石@ced:jiāo shí:1:#1",
+   "reading": "jiāo shí",
+   "en": "reef",
+   "gv_before": {
+    "v": "đá ngầm",
+    "ck": 0
+   },
+   "after": [
+    "rạn san hô"
+   ],
+   "cids": [
+    "cvdict:L78697:0"
+   ]
+  },
+  "就餐@ced:jiù cān:1:#1|vi": {
+   "id": "p2v-0163",
+   "type": "vi-loai-tru",
+   "headword": "就餐",
+   "sense": "就餐@ced:jiù cān:1:#1",
+   "reading": "jiù cān",
+   "en": "to dine",
+   "gv_before": {
+    "v": "dùng bữa",
+    "ck": 0
+   },
+   "after": [
+    "ăn uống"
+   ],
+   "cids": [
+    "cvdict:L34582:0"
+   ]
+  },
+  "礼尚往来@ced:lǐshàngwǎnglái:1:#1|vi": {
+   "id": "p2v-0164",
+   "type": "vi-loai-tru",
+   "headword": "礼尚往来",
+   "sense": "礼尚往来@ced:lǐshàngwǎnglái:1:#1",
+   "reading": "lǐshàngwǎnglái",
+   "en": "courtesy demands reciprocity",
+   "gv_before": {
+    "v": "có đi có lại",
+    "ck": 0
+   },
+   "after": [
+    "nghĩa đen: hành vi đúng mực dựa trên nguyên tắc có qua có lại (thành ngữ)",
+    "nghĩa bóng: đáp lại lịch sự bằng lịch sự"
+   ],
+   "cids": [
+    "cvdict:L79459:0",
+    "cvdict:L79459:1"
+   ]
+  },
+  "惬意@ced:qièyì:1:#1|vi": {
+   "id": "p2v-0165",
+   "type": "vi-loai-tru",
+   "headword": "惬意",
+   "sense": "惬意@ced:qièyì:1:#1",
+   "reading": "qièyì",
+   "en": "pleasant",
+   "gv_before": {
+    "v": "dễ chịu",
+    "ck": 0
+   },
+   "after": [
+    "hài lòng; vui vẻ; mãn nguyện"
+   ],
+   "cids": [
+    "cvdict:L42172:0"
+   ]
+  },
+  "杀害@ced:shā hài:1:#1|vi": {
+   "id": "p2v-0166",
+   "type": "vi-loai-tru",
+   "headword": "杀害",
+   "sense": "杀害@ced:shā hài:1:#1",
+   "reading": "shā hài",
+   "en": "to murder",
+   "gv_before": {
+    "v": "giết người",
+    "ck": 0
+   },
+   "after": [
+    "sát hại"
+   ],
+   "cids": [
+    "cvdict:L60224:0"
+   ]
+  },
+  "筛查@ced:shāichá:1:#1|vi": {
+   "id": "p2v-0167",
+   "type": "vi-loai-tru",
+   "headword": "筛查",
+   "sense": "筛查@ced:shāichá:1:#1",
+   "reading": "shāichá",
+   "en": "to screen",
+   "gv_before": {
+    "v": "che chắn",
+    "ck": 0
+   },
+   "after": [
+    "sàng lọc (bệnh tật, v.v.)"
+   ],
+   "cids": [
+    "cvdict:L81972:0"
+   ]
+  },
+  "固体@ced:gù tǐ:1:#1|vi": {
+   "id": "p2v-0168",
+   "type": "vi-loai-tru",
+   "headword": "固体",
+   "sense": "固体@ced:gù tǐ:1:#1",
+   "reading": "gù tǐ",
+   "en": "solid",
+   "gv_before": {
+    "v": "vững chắc",
+    "ck": 0
+   },
+   "after": [
+    "chất rắn"
+   ],
+   "cids": [
+    "cvdict:L23865:0"
+   ]
+  },
+  "傻@ced:shǎ:1:#1|vi": {
+   "id": "p2v-0169",
+   "type": "vi-loai-tru",
+   "headword": "傻",
+   "sense": "傻@ced:shǎ:1:#1",
+   "reading": "shǎ",
+   "en": "foolish",
+   "gv_before": {
+    "v": "dại dột",
+    "ck": 0
+   },
+   "after": [
+    "ngu ngốc"
+   ],
+   "cids": [
+    "cvdict:L9834:0"
+   ]
+  },
+  "沿海@ced:yán hǎi:1:#1|vi": {
+   "id": "p2v-0170",
+   "type": "vi-loai-tru",
+   "headword": "沿海",
+   "sense": "沿海@ced:yán hǎi:1:#1",
+   "reading": "yán hǎi",
+   "en": "coastal",
+   "gv_before": {
+    "v": "ven biển",
+    "ck": 0
+   },
+   "after": [
+    "duyên hải"
+   ],
+   "cids": [
+    "cvdict:L62632:0"
+   ]
+  },
+  "这里@ced:zhè lǐ:2:#1|vi": {
+   "id": "p2v-0171",
+   "type": "vi-loai-tru",
+   "headword": "这里",
+   "sense": "这里@ced:zhè lǐ:2:#1",
+   "reading": "zhè lǐ",
+   "en": "here",
+   "gv_before": {
+    "v": "ở đây",
+    "ck": 0
+   },
+   "after": [
+    "ở đây"
+   ],
+   "cids": [
+    "cvdict:L105472:0"
+   ]
+  },
+  "好不@ced:hǎobù:1:#1|vi": {
+   "id": "p2v-0172",
+   "type": "vi-loai-tru",
+   "headword": "好不",
+   "sense": "好不@ced:hǎobù:1:#1",
+   "reading": "hǎobù",
+   "en": "so; how (emphatic)",
+   "gv_before": {
+    "v": "thật là; biết bao (nhấn mạnh)",
+    "ck": 0
+   },
+   "after": [
+    "không ... chút nào",
+    "rất ..."
+   ],
+   "cids": [
+    "cvdict:L29641:0",
+    "cvdict:L29641:1"
+   ]
+  },
+  "不及@ced:bùjí:1:#1|vi": {
+   "id": "p2v-0173",
+   "type": "vi-loai-tru",
+   "headword": "不及",
+   "sense": "不及@ced:bùjí:1:#1",
+   "reading": "bùjí",
+   "en": "not as good as",
+   "gv_before": {
+    "v": "không tốt bằng",
+    "ck": 0
+   },
+   "after": [
+    "không đạt",
+    "kém hơn",
+    "quá muộn"
+   ],
+   "cids": [
+    "cvdict:L2254:0",
+    "cvdict:L2254:1",
+    "cvdict:L2254:2"
+   ]
+  },
+  "耕耘@ced:gēngyún:1:#1|vi": {
+   "id": "p2v-0174",
+   "type": "vi-loai-tru",
+   "headword": "耕耘",
+   "sense": "耕耘@ced:gēngyún:1:#1",
+   "reading": "gēngyún",
+   "en": "to cultivate",
+   "gv_before": {
+    "v": "trồng; bồi dưỡng",
+    "ck": 0
+   },
+   "after": [
+    "cày và nhổ cỏ",
+    "làm nông",
+    "(ví von) làm việc hoặc học tập chăm chỉ"
+   ],
+   "cids": [
+    "cvdict:L87247:0",
+    "cvdict:L87247:1",
+    "cvdict:L87247:2"
+   ]
+  },
+  "进取@ced:jìnqǔ:1:#1|vi": {
+   "id": "p2v-0175",
+   "type": "vi-loai-tru",
+   "headword": "进取",
+   "sense": "进取@ced:jìnqǔ:1:#1",
+   "reading": "jìnqǔ",
+   "en": "enterprising",
+   "gv_before": {
+    "v": "cầu tiến",
+    "ck": 0
+   },
+   "after": [
+    "thể hiện sáng kiến",
+    "người chủ động",
+    "thúc đẩy kế hoạch của mình"
+   ],
+   "cids": [
+    "cvdict:L105978:0",
+    "cvdict:L105978:1",
+    "cvdict:L105978:2"
+   ]
+  },
+  "体质@ced:tǐ zhì:1:#1|vi": {
+   "id": "p2v-0176",
+   "type": "vi-loai-tru",
+   "headword": "体质",
+   "sense": "体质@ced:tǐ zhì:1:#1",
+   "reading": "tǐ zhì",
+   "en": "constitution",
+   "gv_before": {
+    "v": "điều lệ",
+    "ck": 0
+   },
+   "after": [
+    "thể chất"
+   ],
+   "cids": [
+    "cvdict:L119122:0"
+   ]
+  },
+  "蕴含@ced:yùnhán:1:#1|vi": {
+   "id": "p2v-0177",
+   "type": "vi-loai-tru",
+   "headword": "蕴含",
+   "sense": "蕴含@ced:yùnhán:1:#1",
+   "reading": "yùnhán",
+   "en": "to contain",
+   "gv_before": {
+    "v": "bao hàm",
+    "ck": 0
+   },
+   "after": [
+    "chứa đựng",
+    "tích lũy"
+   ],
+   "cids": [
+    "cvdict:L94656:0",
+    "cvdict:L94656:1"
+   ]
+  },
+  "那儿@ced:nà r:1:#1|vi": {
+   "id": "p2v-0178",
+   "type": "vi-loai-tru",
+   "headword": "那儿",
+   "sense": "那儿@ced:nà r:1:#1",
+   "reading": "nà r",
+   "en": "there",
+   "gv_before": {
+    "v": "ở đó",
+    "ck": 0
+   },
+   "after": [
+    "ở đó"
+   ],
+   "cids": [
+    "cvdict:L107315:0"
+   ]
+  },
+  "它们@ced:tā men:1:#1|vi": {
+   "id": "p2v-0179",
+   "type": "vi-loai-tru",
+   "headword": "它们",
+   "sense": "它们@ced:tā men:1:#1",
+   "reading": "tā men",
+   "en": "they (for inanimate objects)",
+   "gv_before": {
+    "v": "chúng (chỉ vật)",
+    "ck": 0
+   },
+   "after": [
+    "chúng; chúng nó"
+   ],
+   "cids": [
+    "cvdict:L31344:0"
+   ]
+  },
+  "必将@ced:bì jiāng:1:#1|vi": {
+   "id": "p2v-0180",
+   "type": "vi-loai-tru",
+   "headword": "必将",
+   "sense": "必将@ced:bì jiāng:1:#1",
+   "reading": "bì jiāng",
+   "en": "inevitably",
+   "gv_before": {
+    "v": "khó tránh khỏi",
+    "ck": 0
+   },
+   "after": [
+    "nhất định"
+   ],
+   "cids": [
+    "cvdict:L40418:0"
+   ]
+  },
+  "恒星@ced:héngxīng:1:#1|vi": {
+   "id": "p2v-0181",
+   "type": "vi-loai-tru",
+   "headword": "恒星",
+   "sense": "恒星@ced:héngxīng:1:#1",
+   "reading": "héngxīng",
+   "en": "fixed star",
+   "gv_before": {
+    "v": "hằng tinh",
+    "ck": 0
+   },
+   "after": [
+    "ngôi sao (cố định)"
+   ],
+   "cids": [
+    "cvdict:L41108:0"
+   ]
+  },
+  "回合@ced:huíhé:1:#1|vi": {
+   "id": "p2v-0182",
+   "type": "vi-loai-tru",
+   "headword": "回合",
+   "sense": "回合@ced:huíhé:1:#1",
+   "reading": "huíhé",
+   "en": "round",
+   "gv_before": {
+    "v": "tròn",
+    "ck": 0
+   },
+   "after": [
+    "một phần của chuỗi trận đấu (hoặc phân đoạn của trận đấu) giữa cùng hai đối thủ",
+    "ván (quyền anh, v.v.)",
+    "cuộc đánh trả (quần vợt, v.v.)",
+    "ván (bi-da, v.v.)",
+    "hiệp",
+    "(quần vợt, bóng đá, v.v.) trận hoặc lượt",
+    "phiên (đàm phán)"
+   ],
+   "cids": [
+    "cvdict:L23592:0",
+    "cvdict:L23592:1",
+    "cvdict:L23592:2",
+    "cvdict:L23592:3",
+    "cvdict:L23592:4",
+    "cvdict:L23592:5",
+    "cvdict:L23592:6"
+   ]
+  },
+  "精明@ced:jīng míng:1:#1|vi": {
+   "id": "p2v-0183",
+   "type": "vi-loai-tru",
+   "headword": "精明",
+   "sense": "精明@ced:jīng míng:1:#1",
+   "reading": "jīng míng",
+   "en": "astute; shrewd; smart",
+   "gv_before": {
+    "v": "sắc sảo; khôn ngoan; lanh lợi",
+    "ck": 0
+   },
+   "after": [
+    "tinh tường; nhạy bén; thông minh"
+   ],
+   "cids": [
+    "cvdict:L82520:0"
+   ]
+  },
+  "无故@ced:wú gù:1:#1|vi": {
+   "id": "p2v-0184",
+   "type": "vi-loai-tru",
+   "headword": "无故",
+   "sense": "无故@ced:wú gù:1:#1",
+   "reading": "wú gù",
+   "en": "without cause or reason",
+   "gv_before": {
+    "v": "vô cớ",
+    "ck": 0
+   },
+   "after": [
+    "không có nguyên nhân hay lý do"
+   ],
+   "cids": [
+    "cvdict:L68704:0"
+   ]
+  },
+  "营利@ced:yínglì:1:#1|vi": {
+   "id": "p2v-0185",
+   "type": "vi-loai-tru",
+   "headword": "营利",
+   "sense": "营利@ced:yínglì:1:#1",
+   "reading": "yínglì",
+   "en": "to seek profit",
+   "gv_before": {
+    "v": "kinh doanh lấy lãi",
+    "ck": 0
+   },
+   "after": [
+    "vì lợi nhuận",
+    "tìm kiếm lợi nhuận"
+   ],
+   "cids": [
+    "cvdict:L69770:0",
+    "cvdict:L69770:1"
+   ]
+  },
+  "喝@ced:hè:2:#1|vi": {
+   "id": "p2v-0186",
+   "type": "vi-loai-tru",
+   "headword": "喝",
+   "sense": "喝@ced:hè:2:#1",
+   "reading": "hè",
+   "en": "to shout",
+   "gv_before": {
+    "v": "hét; gọi to",
+    "ck": 0
+   },
+   "after": [
+    "hô"
+   ],
+   "cids": [
+    "cvdict:L22361:0"
+   ]
+  },
+  "年纪@ced:nián jì:1:#1|vi": {
+   "id": "p2v-0187",
+   "type": "vi-loai-tru",
+   "headword": "年纪",
+   "sense": "年纪@ced:nián jì:1:#1",
+   "reading": "nián jì",
+   "en": "age",
+   "gv_before": {
+    "v": "thời đại",
+    "ck": 0
+   },
+   "after": [
+    "tuổi"
+   ],
+   "cids": [
+    "cvdict:L37415:0"
+   ]
+  },
+  "迸发@ced:bèng fā:1:#1|vi": {
+   "id": "p2v-0188",
+   "type": "vi-loai-tru",
+   "headword": "迸发",
+   "sense": "迸发@ced:bèng fā:1:#1",
+   "reading": "bèng fā",
+   "en": "to burst forth",
+   "gv_before": {
+    "v": "vọt ra",
+    "ck": 0
+   },
+   "after": [
+    "bung ra"
+   ],
+   "cids": [
+    "cvdict:L105036:0"
+   ]
+  },
+  "杂技@ced:zá jì:1:#1|vi": {
+   "id": "p2v-0189",
+   "type": "vi-loai-tru",
+   "headword": "杂技",
+   "sense": "杂技@ced:zá jì:1:#1",
+   "reading": "zá jì",
+   "en": "acrobatics",
+   "gv_before": {
+    "v": "nhào lộn",
+    "ck": 0
+   },
+   "after": [
+    "xiếc"
+   ],
+   "cids": [
+    "cvdict:L113955:0"
+   ]
+  },
+  "小时候@ced:xiǎo shí hou:1:#1|vi": {
+   "id": "p2v-0190",
+   "type": "vi-loai-tru",
+   "headword": "小时候",
+   "sense": "小时候@ced:xiǎo shí hou:1:#1",
+   "reading": "xiǎo shí hou",
+   "en": "in one's childhood",
+   "gv_before": {
+    "v": "thời thơ ấu của mình",
+    "ck": 0
+   },
+   "after": [
+    "khi còn nhỏ"
+   ],
+   "cids": [
+    "cvdict:L34086:0"
+   ]
+  },
+  "用于@ced:yòng yú:1:#1|vi": {
+   "id": "p2v-0191",
+   "type": "vi-loai-tru",
+   "headword": "用于",
+   "sense": "用于@ced:yòng yú:1:#1",
+   "reading": "yòng yú",
+   "en": "to use in; to use on; to use for",
+   "gv_before": {
+    "v": "dùng vào; dùng cho",
+    "ck": 0
+   },
+   "after": [
+    "sử dụng trong; sử dụng trên; sử dụng cho"
+   ],
+   "cids": [
+    "cvdict:L73314:0"
+   ]
+  },
+  "为何@ced:wèi hé:1:#1|vi": {
+   "id": "p2v-0192",
+   "type": "vi-loai-tru",
+   "headword": "为何",
+   "sense": "为何@ced:wèi hé:1:#1",
+   "reading": "wèi hé",
+   "en": "why",
+   "gv_before": {
+    "v": "tại sao",
+    "ck": 0
+   },
+   "after": [
+    "tại sao"
+   ],
+   "cids": [
+    "cvdict:L68179:0"
+   ]
+  },
+  "并发症@ced:bìngfāzhèng:1:#1|vi": {
+   "id": "p2v-0193",
+   "type": "vi-loai-tru",
+   "headword": "并发症",
+   "sense": "并发症@ced:bìngfāzhèng:1:#1",
+   "reading": "bìngfāzhèng",
+   "en": "complication",
+   "gv_before": {
+    "v": "sự phức tạp",
+    "ck": 0
+   },
+   "after": [
+    "biến chứng (tác dụng không mong muốn của thủ thuật y tế)"
+   ],
+   "cids": [
+    "cvdict:L7575:0"
+   ]
+  },
+  "欺诈@ced:qī zhà:1:#1|vi": {
+   "id": "p2v-0194",
+   "type": "vi-loai-tru",
+   "headword": "欺诈",
+   "sense": "欺诈@ced:qī zhà:1:#1",
+   "reading": "qī zhà",
+   "en": "to cheat",
+   "gv_before": {
+    "v": "lừa",
+    "ck": 0
+   },
+   "after": [
+    "gian lận"
+   ],
+   "cids": [
+    "cvdict:L59064:0"
+   ]
+  },
+  "韧性@ced:rèn xìng:1:#1|vi": {
+   "id": "p2v-0195",
+   "type": "vi-loai-tru",
+   "headword": "韧性",
+   "sense": "韧性@ced:rèn xìng:1:#1",
+   "reading": "rèn xìng",
+   "en": "toughness",
+   "gv_before": {
+    "v": "sự dẻo dai",
+    "ck": 0
+   },
+   "after": [
+    "độ bền"
+   ],
+   "cids": [
+    "cvdict:L115886:0"
+   ]
+  },
+  "眺望@ced:tiàowàng:1:#1|vi": {
+   "id": "p2v-0196",
+   "type": "vi-loai-tru",
+   "headword": "眺望",
+   "sense": "眺望@ced:tiàowàng:1:#1",
+   "reading": "tiàowàng",
+   "en": "to look into the distance",
+   "gv_before": {
+    "v": "nhìn xa",
+    "ck": 0
+   },
+   "after": [
+    "quan sát khung cảnh từ vị trí cao"
+   ],
+   "cids": [
+    "cvdict:L76985:0"
+   ]
+  },
+  "稀有@ced:xīyǒu:1:#1|vi": {
+   "id": "p2v-0197",
+   "type": "vi-loai-tru",
+   "headword": "稀有",
+   "sense": "稀有@ced:xīyǒu:1:#1",
+   "reading": "xīyǒu",
+   "en": "rare",
+   "gv_before": {
+    "v": "hiếm",
+    "ck": 0
+   },
+   "after": [
+    "không phổ biến"
+   ],
+   "cids": [
+    "cvdict:L80026:0"
+   ]
+  },
+  "靴子@ced:xuē zi:1:#1|vi": {
+   "id": "p2v-0198",
+   "type": "vi-loai-tru",
+   "headword": "靴子",
+   "sense": "靴子@ced:xuē zi:1:#1",
+   "reading": "xuē zi",
+   "en": "boots",
+   "gv_before": {
+    "v": "giày ống",
+    "ck": 0
+   },
+   "after": [
+    "đôi ủng"
+   ],
+   "cids": [
+    "cvdict:L115734:0"
+   ]
+  },
+  "运筹帷幄@ced:yùnchóu-wéiwò:1:#1|vi": {
+   "id": "p2v-0199",
+   "type": "vi-loai-tru",
+   "headword": "运筹帷幄",
+   "sense": "运筹帷幄@ced:yùnchóu-wéiwò:1:#1",
+   "reading": "yùnchóu-wéiwò",
+   "en": "to strategize",
+   "gv_before": {
+    "v": "trù tính trong màn trướng",
+    "ck": 0
+   },
+   "after": [
+    "nghĩa đen: lập kế hoạch chiến đấu trong lều (thành ngữ)",
+    "nghĩa bóng: lập chiến lược"
+   ],
+   "cids": [
+    "cvdict:L106250:0",
+    "cvdict:L106250:1"
+   ]
+  },
+  "保重@ced:bǎo zhòng:1:#1|vi": {
+   "id": "p2v-0200",
+   "type": "vi-loai-tru",
+   "headword": "保重",
+   "sense": "保重@ced:bǎo zhòng:1:#1",
+   "reading": "bǎo zhòng",
+   "en": "to take care of oneself",
+   "gv_before": {
+    "v": "chăm sóc bản thân",
+    "ck": 0
+   },
+   "after": [
+    "giữ gìn sức khỏe"
+   ],
+   "cids": [
+    "cvdict:L8208:0"
+   ]
+  },
+  "清澈@ced:qīng chè:1:#1|vi": {
+   "id": "p2v-0201",
+   "type": "vi-loai-tru",
+   "headword": "清澈",
+   "sense": "清澈@ced:qīng chè:1:#1",
+   "reading": "qīng chè",
+   "en": "clear; limpid",
+   "gv_before": {
+    "v": "trong trẻo",
+    "ck": 0
+   },
+   "after": [
+    "trong; trong veo"
+   ],
+   "cids": [
+    "cvdict:L65337:0"
+   ]
+  },
+  "温和@ced:wēn huo:2:#1|vi": {
+   "id": "p2v-0202",
+   "type": "vi-loai-tru",
+   "headword": "温和",
+   "sense": "温和@ced:wēn huo:2:#1",
+   "reading": "wēn huo",
+   "en": "lukewarm",
+   "gv_before": {
+    "v": "âm ấm",
+    "ck": 0
+   },
+   "after": [
+    "ôn hòa"
+   ],
+   "cids": [
+    "cvdict:L66029:0"
+   ]
+  },
+  "崭新@ced:zhǎn xīn:1:#1|vi": {
+   "id": "p2v-0203",
+   "type": "vi-loai-tru",
+   "headword": "崭新",
+   "sense": "崭新@ced:zhǎn xīn:1:#1",
+   "reading": "zhǎn xīn",
+   "en": "brand new",
+   "gv_before": {
+    "v": "hoàn toàn mới",
+    "ck": 0
+   },
+   "after": [
+    "mới tinh"
+   ],
+   "cids": [
+    "cvdict:L35692:0"
+   ]
+  },
+  "这儿@ced:zhè r:1:#1|vi": {
+   "id": "p2v-0204",
+   "type": "vi-loai-tru",
+   "headword": "这儿",
+   "sense": "这儿@ced:zhè r:1:#1",
+   "reading": "zhè r",
+   "en": "here",
+   "gv_before": {
+    "v": "ở đây",
+    "ck": 0
+   },
+   "after": [
+    "ở đây"
+   ],
+   "cids": [
+    "cvdict:L105451:0"
+   ]
+  },
+  "千克@ced:qiān kè:1:#1|vi": {
+   "id": "p2v-0205",
+   "type": "vi-loai-tru",
+   "headword": "千克",
+   "sense": "千克@ced:qiān kè:1:#1",
+   "reading": "qiān kè",
+   "en": "kilogram",
+   "gv_before": {
+    "v": "ki-lô-gam",
+    "ck": 0
+   },
+   "after": [
+    "kilogram"
+   ],
+   "cids": [
+    "cvdict:L16437:0"
+   ]
+  },
+  "师生@ced:shī shēng:1:#1|vi": {
+   "id": "p2v-0206",
+   "type": "vi-loai-tru",
+   "headword": "师生",
+   "sense": "师生@ced:shī shēng:1:#1",
+   "reading": "shī shēng",
+   "en": "teachers and students",
+   "gv_before": {
+    "v": "thầy và trò",
+    "ck": 0
+   },
+   "after": [
+    "giáo viên và học sinh"
+   ],
+   "cids": [
+    "cvdict:L36826:0"
+   ]
+  },
+  "行驶@ced:xíng shǐ:1:#1|vi": {
+   "id": "p2v-0207",
+   "type": "vi-loai-tru",
+   "headword": "行驶",
+   "sense": "行驶@ced:xíng shǐ:1:#1",
+   "reading": "xíng shǐ",
+   "en": "to travel along a route (of vehicles etc)",
+   "gv_before": {
+    "v": "đi theo tuyến (phương tiện…)",
+    "ck": 0
+   },
+   "after": [
+    "di chuyển dọc theo lộ trình (của xe cộ, v.v.)"
+   ],
+   "cids": [
+    "cvdict:L96201:0"
+   ]
+  },
+  "从未@ced:cóng wèi:1:#1|vi": {
+   "id": "p2v-0208",
+   "type": "vi-loai-tru",
+   "headword": "从未",
+   "sense": "从未@ced:cóng wèi:1:#1",
+   "reading": "cóng wèi",
+   "en": "never",
+   "gv_before": {
+    "v": "không bao giờ",
+    "ck": 0
+   },
+   "after": [
+    "chưa từng"
+   ],
+   "cids": [
+    "cvdict:L39731:0"
+   ]
+  },
+  "录用@ced:lùyòng:1:#1|vi": {
+   "id": "p2v-0209",
+   "type": "vi-loai-tru",
+   "headword": "录用",
+   "sense": "录用@ced:lùyòng:1:#1",
+   "reading": "lùyòng",
+   "en": "to employ; to recruit",
+   "gv_before": {
+    "v": "tuyển dụng",
+    "ck": 0
+   },
+   "after": [
+    "thuê (nhân viên)",
+    "chấp nhận (bản thảo) để xuất bản"
+   ],
+   "cids": [
+    "cvdict:L109828:0",
+    "cvdict:L109828:1"
+   ]
+  },
+  "固化@ced:gùhuà:1:#1|vi": {
+   "id": "p2v-0210",
+   "type": "vi-loai-tru",
+   "headword": "固化",
+   "sense": "固化@ced:gùhuà:1:#1",
+   "reading": "gùhuà",
+   "en": "to solidify",
+   "gv_before": {
+    "v": "đông đặc",
+    "ck": 0
+   },
+   "after": [
+    "làm rắn lại; làm cứng",
+    "(bóng) làm cho vĩnh viễn; trở nên cố định"
+   ],
+   "cids": [
+    "cvdict:L23834:0",
+    "cvdict:L23834:1"
+   ]
+  },
+  "就此@ced:jiùcǐ:1:#1|vi": {
+   "id": "p2v-0211",
+   "type": "vi-loai-tru",
+   "headword": "就此",
+   "sense": "就此@ced:jiùcǐ:1:#1",
+   "reading": "jiùcǐ",
+   "en": "at this point",
+   "gv_before": {
+    "v": "do đó; từ đây",
+    "ck": 0
+   },
+   "after": [
+    "tại thời điểm này",
+    "như vậy",
+    "từ đó trở đi"
+   ],
+   "cids": [
+    "cvdict:L34565:0",
+    "cvdict:L34565:1",
+    "cvdict:L34565:2"
+   ]
+  },
+  "诠释@ced:quánshì:1:#1|vi": {
+   "id": "p2v-0212",
+   "type": "vi-loai-tru",
+   "headword": "诠释",
+   "sense": "诠释@ced:quánshì:1:#1",
+   "reading": "quánshì",
+   "en": "to interpret",
+   "gv_before": {
+    "v": "phiên dịch",
+    "ck": 0
+   },
+   "after": [
+    "diễn giải",
+    "bình luận và giải thích",
+    "chú giải",
+    "biểu diễn (tức là diễn một vai kịch)",
+    "giải mã"
+   ],
+   "cids": [
+    "cvdict:L98975:0",
+    "cvdict:L98975:1",
+    "cvdict:L98975:2",
+    "cvdict:L98975:3",
+    "cvdict:L98975:4"
+   ]
+  },
+  "生命线@ced:shēng mìng xiàn:1:#1|vi": {
+   "id": "p2v-0213",
+   "type": "vi-loai-tru",
+   "headword": "生命线",
+   "sense": "生命线@ced:shēng mìng xiàn:1:#1",
+   "reading": "shēng mìng xiàn",
+   "en": "lifeline",
+   "gv_before": {
+    "v": "huyết mạch",
+    "ck": 0
+   },
+   "after": [
+    "dây sinh mệnh"
+   ],
+   "cids": [
+    "cvdict:L72969:0"
+   ]
+  },
+  "天敌@ced:tiāndí:1:#1|vi": {
+   "id": "p2v-0214",
+   "type": "vi-loai-tru",
+   "headword": "天敌",
+   "sense": "天敌@ced:tiāndí:1:#1",
+   "reading": "tiāndí",
+   "en": "natural enemy",
+   "gv_before": {
+    "v": "thiên địch",
+    "ck": 0
+   },
+   "after": [
+    "kẻ săn mồi; kẻ thù tự nhiên"
+   ],
+   "cids": [
+    "cvdict:L28410:0"
+   ]
+  },
+  "一鼓作气@ced:yī gǔ zuò qì:1:#1|vi": {
+   "id": "p2v-0215",
+   "type": "vi-loai-tru",
+   "headword": "一鼓作气",
+   "sense": "一鼓作气@ced:yī gǔ zuò qì:1:#1",
+   "reading": "yī gǔ zuò qì",
+   "en": "in a spurt of energy",
+   "gv_before": {
+    "v": "trong một cơn hứng khởi",
+    "ck": 0
+   },
+   "after": [
+    "làm việc một mạch với sự hăng hái"
+   ],
+   "cids": [
+    "cvdict:L1012:0"
+   ]
+  },
+  "发财@ced:fā cái:1:#1|vi": {
+   "id": "p2v-0216",
+   "type": "vi-loai-tru",
+   "headword": "发财",
+   "sense": "发财@ced:fā cái:1:#1",
+   "reading": "fā cái",
+   "en": "to get rich",
+   "gv_before": {
+    "v": "làm giàu",
+    "ck": 0
+   },
+   "after": [
+    "phát tài"
+   ],
+   "cids": [
+    "cvdict:L75001:0"
+   ]
+  },
+  "紧密@ced:jǐn mì:1:#1|vi": {
+   "id": "p2v-0217",
+   "type": "vi-loai-tru",
+   "headword": "紧密",
+   "sense": "紧密@ced:jǐn mì:1:#1",
+   "reading": "jǐn mì",
+   "en": "inseparably close",
+   "gv_before": {
+    "v": "gắn bó khăng khít",
+    "ck": 0
+   },
+   "after": [
+    "gần gũi không tách rời"
+   ],
+   "cids": [
+    "cvdict:L84838:0"
+   ]
+  },
+  "庄稼@ced:zhuāng jia:1:#1|vi": {
+   "id": "p2v-0218",
+   "type": "vi-loai-tru",
+   "headword": "庄稼",
+   "sense": "庄稼@ced:zhuāng jia:1:#1",
+   "reading": "zhuāng jia",
+   "en": "farm crop",
+   "gv_before": {
+    "v": "cây trồng nông nghiệp",
+    "ck": 0
+   },
+   "after": [
+    "hoa màu"
+   ],
+   "cids": [
+    "cvdict:L92377:0"
+   ]
+  },
+  "嘀咕@ced:dígu:1:#1|vi": {
+   "id": "p2v-0219",
+   "type": "vi-loai-tru",
+   "headword": "嘀咕",
+   "sense": "嘀咕@ced:dígu:1:#1",
+   "reading": "dígu",
+   "en": "to mutter",
+   "gv_before": {
+    "v": "thì thầm; lầm bầm",
+    "ck": 0
+   },
+   "after": [
+    "lẩm bẩm",
+    "cảm thấy lo lắng"
+   ],
+   "cids": [
+    "cvdict:L22808:0",
+    "cvdict:L22808:1"
+   ]
+  },
+  "订阅@ced:dìngyuè:1:#1|vi": {
+   "id": "p2v-0220",
+   "type": "vi-loai-tru",
+   "headword": "订阅",
+   "sense": "订阅@ced:dìngyuè:1:#1",
+   "reading": "dìngyuè",
+   "en": "to subscribe",
+   "gv_before": {
+    "v": "đặt mua dài hạn",
+    "ck": 0
+   },
+   "after": [
+    "sự đăng ký",
+    "theo dõi"
+   ],
+   "cids": [
+    "cvdict:L98358:0",
+    "cvdict:L98358:1"
+   ]
+  },
+  "放置@ced:fàng zhì:1:#1|vi": {
+   "id": "p2v-0221",
+   "type": "vi-loai-tru",
+   "headword": "放置",
+   "sense": "放置@ced:fàng zhì:1:#1",
+   "reading": "fàng zhì",
+   "en": "to put",
+   "gv_before": {
+    "v": "để",
+    "ck": 0
+   },
+   "after": [
+    "đặt"
+   ],
+   "cids": [
+    "cvdict:L49553:0"
+   ]
+  },
+  "同仁@ced:tóngrén:1:#1|vi": {
+   "id": "p2v-0222",
+   "type": "vi-loai-tru",
+   "headword": "同仁",
+   "sense": "同仁@ced:tóngrén:1:#1",
+   "reading": "tóngrén",
+   "en": "colleague",
+   "gv_before": {
+    "v": "đồng nghiệp",
+    "ck": 0
+   },
+   "after": [
+    "huyện Tongren trong Châu tự trị dân tộc Tạng Hoàng Nam 黃南藏族自治州|黄南藏族自治州[Huang2 nan2 Zang4 zu2 Zi4 zhi4 zhou1], Thanh Hải",
+    "biến thể của 同人[tong2 ren2]"
+   ],
+   "cids": [
+    "cvdict:L19784:0",
+    "cvdict:L19785:0"
+   ]
+  },
+  "微微@ced:wēiwēi:1:#1|vi": {
+   "id": "p2v-0223",
+   "type": "vi-loai-tru",
+   "headword": "微微",
+   "sense": "微微@ced:wēiwēi:1:#1",
+   "reading": "wēiwēi",
+   "en": "slightly",
+   "gv_before": {
+    "v": "hơi",
+    "ck": 0
+   },
+   "after": [
+    "nhẹ",
+    "mờ nhạt",
+    "khiêm tốn"
+   ],
+   "cids": [
+    "cvdict:L39908:0",
+    "cvdict:L39908:1",
+    "cvdict:L39908:2"
+   ]
+  },
+  "星系@ced:xīngxì:1:#1|vi": {
+   "id": "p2v-0224",
+   "type": "vi-loai-tru",
+   "headword": "星系",
+   "sense": "星系@ced:xīngxì:1:#1",
+   "reading": "xīngxì",
+   "en": "galaxy",
+   "gv_before": {
+    "v": "thiên hà",
+    "ck": 0
+   },
+   "after": [
+    "xem 恆星系|恒星系[heng2 xing1 xi4]"
+   ],
+   "cids": [
+    "cvdict:L52309:0"
+   ]
+  },
+  "姓氏@ced:xìng shì:1:#1|vi": {
+   "id": "p2v-0225",
+   "type": "vi-loai-tru",
+   "headword": "姓氏",
+   "sense": "姓氏@ced:xìng shì:1:#1",
+   "reading": "xìng shì",
+   "en": "family name",
+   "gv_before": {
+    "v": "họ",
+    "ck": 0
+   },
+   "after": [
+    "họ"
+   ],
+   "cids": [
+    "cvdict:L30091:0"
+   ]
+  }
+ },
+ "skipped": {},
+ "stats": {
+  "V:skip:nhieu-nghia-cung-cach-doc": 3102,
+  "V:skip:khong-co-dong-CVDICT-chua-ghep": 35,
+  "V:skip:rd-khong-tach-duoc": 24
+ }
+}
