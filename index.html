@@ -8296,7 +8296,7 @@ function synUnion(h){const rec=synRec(h);if(!rec)return {G:[],frameSenses:[],rec
   fs.push({id:s.id,pos:g.unk?'':g.label,pc:g.unk?(rec.xb?SYN_ORD.filter(z=>z!=='unk'):(rec.pc||[])):[],zhdef:s.zhdef,en:s.en||'',mem:'',rd:s.rd||'',others:all.filter(x=>x.id!==s.id).map(x=>x.en||x.zh).slice(0,12)})}));
  return {G,frameSenses:fs,rec,hw:h}}
 const synChip=(id,extra)=>{const t=SYN_T[id]||'G',n=SYN_N[id]||SRC_NAME[id]||id;return `<span class="srcb s-${id} t-${t}" title="${esc((SYN_TIP[t]||'')+(extra?' · '+extra:''))}">${esc(n)}</span>`};
-const synLk=lk=>lk?`<span class="srcb t-L" title="Cách ghép nghĩa Việt (CVDICT) vào nghĩa này. Chỉ là bằng chứng ghép, không phải nguồn nội dung">ghép: ${lk==='a'?'mỏ neo':lk==='b'?'cầu nối':'mỏ neo + cầu nối'}</span>`:'';
+const synLk=lk=>lk?`<span class="srcb t-L" title="${lk==='x'?'Đây là nghĩa CC-CEDICT duy nhất của từ này ở cách đọc này, nên các dòng CVDICT cùng cách đọc chỉ có thể thuộc nghĩa này. Chỉ là bằng chứng ghép, không phải nguồn nội dung':'Cách ghép nghĩa Việt (CVDICT) vào nghĩa này. Chỉ là bằng chứng ghép, không phải nguồn nội dung'}">ghép: ${lk==='a'?'mỏ neo':lk==='b'?'cầu nối':lk==='x'?'loại trừ':'mỏ neo + cầu nối'}</span>`:'';
 const synVfmt=t=>String(t||'').replace(/([\u3400-\u9fff]+)\|([\u3400-\u9fff]+)\[([A-Za-z0-9: ]+)\]/g,(m,a,b,py)=>b+' ('+pyNumToMark(py)+')').replace(/([\u3400-\u9fff]+)\[([A-Za-z0-9: ]+)\]/g,(m,a,py)=>a+' ('+pyNumToMark(py)+')');
 function synSense(h,s,j,rd,hidePs,flat){
  const vi=(s.vi||[]).length?`<div class="dvvi" title="${esc(s.vi.map(x=>x.v).join('; '))}">${esc(synVfmt(s.vi.map(x=>x.v).join('; ')))} ${synChip('cvdict')} ${synLk(s.vi[0].lk)}</div>`:'';
